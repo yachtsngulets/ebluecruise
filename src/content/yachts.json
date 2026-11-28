@@ -1516,20 +1516,6 @@
     "category": "gulet"
   },
   {
-    "name": "Opal Adriatic",
-    "country": "croatia",
-    "port": "split",
-    "cabins": 3,
-    "cabinsLabel": "3",
-    "lengthM": 23,
-    "guests": 6,
-    "type": "Motor Yacht",
-    "source": "https://www.mastercharter.com/en/yacht/luxury-motor-yacht-opal-adriatic/188",
-    "slug": "opal-adriatic",
-    "images": [],
-    "category": "motor-yacht"
-  },
-  {
     "name": "Cataleya",
     "country": "croatia",
     "port": "split",
@@ -1549,20 +1535,6 @@
     ],
     "category": "motorsailer",
     "summary": "Cataleya is a 34.5 m steel motor sailer built in 2009, cruising the Dalmatian coast with 9 cabins for up to 21 guests."
-  },
-  {
-    "name": "Gallant",
-    "country": "croatia",
-    "port": "split",
-    "cabins": 5,
-    "cabinsLabel": "5",
-    "lengthM": 31,
-    "guests": 10,
-    "type": "Motor Yacht",
-    "source": "https://www.mastercharter.com/en/yacht/luxury-motor-yacht-gallant/94",
-    "slug": "gallant",
-    "images": [],
-    "category": "motor-yacht"
   },
   {
     "name": "Romanca",
@@ -1605,76 +1577,6 @@
     ],
     "category": "motorsailer",
     "summary": "Morning Star is a 27 m steel motor sailer built in 2008 and redesigned in 2021, with 6 cabins for 12 guests."
-  },
-  {
-    "name": "Allure",
-    "country": "croatia",
-    "port": "split",
-    "cabins": 7,
-    "cabinsLabel": "7",
-    "lengthM": 28,
-    "guests": 14,
-    "type": "Motorsailer",
-    "source": "https://www.mastercharter.com/en/yacht/gulet-motor-sailer-allure/95",
-    "slug": "allure",
-    "images": [],
-    "category": "motorsailer"
-  },
-  {
-    "name": "Pacha",
-    "country": "croatia",
-    "port": "split",
-    "cabins": 4,
-    "cabinsLabel": "4",
-    "lengthM": 28,
-    "guests": 9,
-    "type": "Motorsailer",
-    "source": "https://www.mastercharter.com/en/yacht/gulet-motor-sailer-pacha/97",
-    "slug": "pacha",
-    "images": [],
-    "category": "motorsailer"
-  },
-  {
-    "name": "Fortuna",
-    "country": "croatia",
-    "port": "split",
-    "cabins": 6,
-    "cabinsLabel": "6",
-    "lengthM": 33,
-    "guests": 12,
-    "type": "Motorsailer",
-    "source": "https://www.mastercharter.com/en/yacht/gulet-motor-sailer-fortuna/96",
-    "slug": "fortuna-croatia",
-    "images": [],
-    "category": "motorsailer"
-  },
-  {
-    "name": "Altair",
-    "country": "croatia",
-    "port": "split",
-    "cabins": 6,
-    "cabinsLabel": "6",
-    "lengthM": 24,
-    "guests": 12,
-    "type": "Motorsailer",
-    "source": "https://www.mastercharter.com/en/yacht/gulet-motor-sailer-altair/93",
-    "slug": "altair",
-    "images": [],
-    "category": "motorsailer"
-  },
-  {
-    "name": "Il Mare",
-    "country": "croatia",
-    "port": "split",
-    "cabins": 17,
-    "cabinsLabel": "17",
-    "lengthM": 48,
-    "guests": 36,
-    "type": "Small Cruise Ship",
-    "source": "https://www.mastercharter.com/en/yacht/small-cruise-ship-il-mare/246",
-    "slug": "ii-mare",
-    "images": [],
-    "category": "motor-yacht"
   },
   {
     "name": "Love Story",
@@ -1912,20 +1814,6 @@
     ],
     "category": "motor-yacht",
     "summary": "Oriy is a brand-new 50 m luxury motor yacht launched in 2026, with a steel hull, iroko wood decks and elegant interiors for Mediterranean cruising."
-  },
-  {
-    "name": "Lotus",
-    "country": "croatia",
-    "port": "split",
-    "cabins": 4,
-    "cabinsLabel": "4",
-    "lengthM": 30,
-    "guests": 8,
-    "type": "Motorsailer",
-    "source": "https://www.otiumyachts.com/motor-sailer/lotus",
-    "slug": "lotus",
-    "images": [],
-    "category": "motorsailer"
   },
   {
     "slug": "golden-glory",

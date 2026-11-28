@@ -27,6 +27,8 @@ for e in (json.load(open(extra_file)) if os.path.exists(extra_file) else []):
         n = e.pop("mirya")
         e["images"] = [f"{BASE}/wp-content/uploads/2026/11/{n}-{i}.jpg" for i in range(1, 6)]
         e["miryaUrl"] = f"{BASE}/{n}/"
+    if e["slug"] in removed:
+        continue
     if e.pop("update", False):
         by[e["slug"]].update(e)
     elif e["slug"] not in by:
