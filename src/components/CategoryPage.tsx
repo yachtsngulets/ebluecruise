@@ -35,6 +35,17 @@ export function CategoryPage({ slug }: { slug: string }) {
           ))}
         </nav>
 
+        {byCountry.length > 1 && (
+          <div className="mt-6 flex flex-wrap items-center gap-2 text-sm">
+            <span className="font-semibold text-slate-600">Jump to:</span>
+            {byCountry.map((g) => (
+              <a key={g.k} href={`#${g.k}`} className="rounded-full border border-sea-500 px-4 py-1.5 font-bold text-sea-700 hover:bg-sea-500 hover:text-white">
+                {countryName(g.k)} ({g.items.length})
+              </a>
+            ))}
+          </div>
+        )}
+
         <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {c.points.map((p) => (
             <li key={p} className="flex gap-2 rounded-xl border border-sea-100 bg-white p-4 text-sm text-slate-700">
@@ -44,7 +55,7 @@ export function CategoryPage({ slug }: { slug: string }) {
         </ul>
 
         {byCountry.map((g, gi) => (
-          <section key={g.k} className="mt-12">
+          <section key={g.k} id={g.k} className="mt-12 scroll-mt-28">
             <h2 className="font-display text-3xl font-bold text-sea-900">
               {c.label} in {countryName(g.k)} <span className="text-lg font-normal text-slate-500">({g.items.length})</span>
             </h2>
