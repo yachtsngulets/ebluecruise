@@ -34,6 +34,13 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   };
 }
 
+const includedBareboat = [
+  "Fully equipped yacht with sails, dinghy and outboard",
+  "Bed linen, galley equipment and safety gear",
+  "Check-in briefing at the base marina",
+  "Optional skipper, hostess or cook on request",
+];
+
 const included = [
   "Professional captain and crew",
   "Fuel for a standard cruising programme",
@@ -53,6 +60,7 @@ export default async function YachtPage({ params }: P) {
   const similar = yachtsNear(y.country, y.port, 7).filter((o) => o.slug !== y.slug).slice(0, 3);
   const routes = routesIn(y.country, y.port).slice(0, 3);
   const [main, ...thumbs] = y.images;
+  const selfSail = y.category === "bareboat" || y.category === "catamaran";
 
   const facts = [
     { icon: Ship, label: "Type", value: y.type },
@@ -121,21 +129,29 @@ export default async function YachtPage({ params }: P) {
             </dl>
             <div className="prose-ebc mt-6">
               {y.summary && <p>{y.summary}</p>}
-              <p>
-                {y.name} sails from {where} on private blue cruise charters. Choose a classic week along the coast, a shorter
-                3 or 4 night escape, or tell us your own idea and the captain will shape the route around your group.
-                Prices change with the season and the number of guests, so we always confirm the current rate and free
-                weeks for you personally.
-              </p>
+              {selfSail ? (
+                <p>
+                  {y.name} is based in {where}. Sail her yourself with a valid skipper licence, or add one of our professional
+                  skippers and enjoy the coast without the work. Prices change with the season, so we always confirm the current
+                  rate and free weeks for you personally.
+                </p>
+              ) : (
+                <p>
+                  {y.name} sails from {where} on private blue cruise charters. Choose a classic week along the coast, a shorter
+                  3 or 4 night escape, or tell us your own idea and the captain will shape the route around your group.
+                  Prices change with the season and the number of guests, so we always confirm the current rate and free
+                  weeks for you personally.
+                </p>
+              )}
             </div>
           </section>
 
           <section className="rounded-2xl bg-cream-100 p-6">
-            <h2 className="font-display text-2xl font-bold text-sea-900">Usually included in a private charter</h2>
+            <h2 className="font-display text-2xl font-bold text-sea-900">{selfSail ? "Usually included in a bareboat charter" : "Usually included in a private charter"}</h2>
             <ul className="mt-4 grid gap-2 sm:grid-cols-2">
-              {included.map((t) => <li key={t} className="flex gap-2 text-slate-700"><CheckCircle2 size={18} className="mt-0.5 shrink-0 text-sea-500" /> {t}</li>)}
+              {(selfSail ? includedBareboat : included).map((t) => <li key={t} className="flex gap-2 text-slate-700"><CheckCircle2 size={18} className="mt-0.5 shrink-0 text-sea-500" /> {t}</li>)}
             </ul>
-            <p className="mt-4 text-sm text-slate-600">Food and drinks, port fees and extras depend on the package. We list everything clearly in your offer.</p>
+            <p className="mt-4 text-sm text-slate-600">{selfSail ? "Fuel, marina fees, transit log and final cleaning are usually extra." : "Food and drinks, port fees and extras depend on the package."} We list everything clearly in your offer.</p>
           </section>
 
           <NewsletterBox source={`yacht-${y.slug}`} />

@@ -2137,5 +2137,299 @@
     "cabinsLabel": "5",
     "source": null,
     "category": "trawler"
+  },
+  {
+    "slug": "mocha-ii",
+    "name": "Mocha II",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 5,
+    "cabinsLabel": "4+1",
+    "lengthM": 16.06,
+    "guests": 9,
+    "type": "Bareboat",
+    "summary": "Mocha II is a 2011 Jeanneau 53 sailing yacht based in Marmaris, 16.06 m long with 4+1 cabins for up to 9 guests. Available for bareboat charter, or with a skipper.",
+    "images": [
+      "https://static.wixstatic.com/media/2533c8_a2064c6f1b0645df80b053d1c897bae3~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_0440a39beee24847aadc8e9ec9b7c246~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_64bfa9f3d473446daa6c64224563d043~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_25ba607f046d46b0b99341d91f130e1b~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_b881bf561cb4422b9eb2af696799510d~mv2.jpg"
+    ],
+    "source": null,
+    "category": "bareboat"
+  },
+  {
+    "slug": "kia-ora",
+    "name": "Kia Ora",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 5,
+    "cabinsLabel": "4+1",
+    "lengthM": 15.4,
+    "guests": 9,
+    "type": "Bareboat",
+    "summary": "Kia Ora is a 2016 Hanse 505 sailing yacht based in Marmaris, 15.4 m long with 4+1 cabins for up to 9 guests. Available for bareboat charter, or with a skipper.",
+    "images": [
+      "https://static.wixstatic.com/media/2533c8_0ec0694609be4ef7852058ea1e664f56~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_6eea0b6b6b2e4401bbb1ecd544503731~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_b559d25bb21e411d90f6be0360b0b477~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_8f9b00a5f804469aa826801e7f8f5ec8~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_b797c119a344404fa3a829d649a9b218~mv2.jpg"
+    ],
+    "source": null,
+    "category": "bareboat"
+  },
+  {
+    "slug": "te-amo",
+    "name": "Te Amo",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 5,
+    "cabinsLabel": "4+1",
+    "lengthM": 15.1,
+    "guests": 9,
+    "type": "Bareboat",
+    "summary": "Te Amo is a 2023 Jeanneau Sun Odyssey 490 sailing yacht based in Marmaris, 15.1 m long with 4+1 cabins for up to 9 guests. Available for bareboat charter, or with a skipper.",
+    "images": [
+      "https://static.wixstatic.com/media/7925e2_ca4e7b2aa22c41519b341cd2914b927d~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_271cb6c881a7405387a00f5d85a29dbc~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_b5d612c634434390a8ea65979f3d297e~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_ac824de7587e4c22b5953b19537f13f6~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_ab8d0702cbe241df917add9acb88981a~mv2.jpg"
+    ],
+    "source": null,
+    "category": "bareboat"
+  },
+  {
+    "slug": "yakamozi",
+    "name": "Yakamozi",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 3,
+    "cabinsLabel": "3",
+    "lengthM": 13.39,
+    "guests": 6,
+    "type": "Bareboat",
+    "summary": "Yakamozi is a 2022 Jeanneau Sun Odyssey 440 sailing yacht based in Marmaris, 13.39 m long with 3 cabins for up to 6 guests. Available for bareboat charter, or with a skipper.",
+    "images": [
+      "https://static.wixstatic.com/media/7925e2_ec68f0cf0f734a4b87e43552f82402db~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_c82ced956f8c4cb985d461ab57ba5b6c~mv2.jpeg",
+      "https://static.wixstatic.com/media/7925e2_f222cf2516e742279ace54af632e316d~mv2.jpeg",
+      "https://static.wixstatic.com/media/7925e2_29c7772a1ba149d3ba087824ac5691ea~mv2.jpeg",
+      "https://static.wixstatic.com/media/7925e2_eff14b1123494646b40acd31c66e2f9f~mv2.jpeg"
+    ],
+    "source": null,
+    "category": "bareboat"
+  },
+  {
+    "slug": "capella-ii",
+    "name": "Capella II",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 3,
+    "cabinsLabel": "3",
+    "lengthM": 13.75,
+    "guests": 6,
+    "type": "Bareboat",
+    "summary": "Capella II is a 2011 Jeanneau Sun Odyssey 44i sailing yacht based in Marmaris, 13.75 m long with 3 cabins for up to 6 guests. Available for bareboat charter, or with a skipper.",
+    "images": [
+      "https://static.wixstatic.com/media/2533c8_c64ab7df4c754634a844f2eff50b3af1~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_9bed3cd881ad449e83425c47a313b181~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_ea01031e924343418a10189ec399a8e9~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_714f5a1430db449eb371e2b32eac01f4~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_eb93a5e719004b248fddd76d9ff8de1f~mv2.jpg"
+    ],
+    "source": null,
+    "category": "bareboat"
+  },
+  {
+    "slug": "sirius-ii",
+    "name": "Sirius II",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 3,
+    "cabinsLabel": "3",
+    "lengthM": 12.95,
+    "guests": 6,
+    "type": "Bareboat",
+    "summary": "Sirius II is a 2022 Jeanneau Sun Odyssey 410 sailing yacht based in Marmaris, 12.95 m long with 3 cabins for up to 6 guests. Available for bareboat charter, or with a skipper.",
+    "images": [
+      "https://static.wixstatic.com/media/7925e2_d8638e07b5dc4d2e89d9a923432e7e57~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_882281b51c1b4920810444967504678f~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_d85db1c3c4f14ab2b925bb986220c707~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_e3098064554b40afaf474d3a73f43ac8~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_5b917dd999f741e9946be27b02b3272f~mv2.jpg"
+    ],
+    "source": null,
+    "category": "bareboat"
+  },
+  {
+    "slug": "imagine",
+    "name": "Imagine",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 3,
+    "cabinsLabel": "3",
+    "lengthM": 12.58,
+    "guests": null,
+    "type": "Bareboat",
+    "summary": "Imagine is a 2011 Beneteau First 40 sailing yacht based in Marmaris, 12.58 m long with 3 cabins. Available for bareboat charter, or with a skipper.",
+    "images": [
+      "https://static.wixstatic.com/media/2533c8_7b3504b09cff4f618018cef3229a468a~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_38e4173c649845a28db00a85acf66487~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_caaa8f891fbf4e5a8316cc3339c1611e~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_ac178af2813a4ddfa67f2fc03827ef38~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_5e9985e8c0e64060a9d797d3944753ba~mv2.jpg"
+    ],
+    "source": null,
+    "category": "bareboat"
+  },
+  {
+    "slug": "cordelia",
+    "name": "Cordelia",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 3,
+    "cabinsLabel": "3",
+    "lengthM": 11.94,
+    "guests": 6,
+    "type": "Bareboat",
+    "summary": "Cordelia is a 2020 Dufour 390 Grand Large sailing yacht based in Marmaris, 11.94 m long with 3 cabins for up to 6 guests. Available for bareboat charter, or with a skipper.",
+    "images": [
+      "https://static.wixstatic.com/media/7925e2_3b229ca2dd3e4a6a8f3a2c4fe5243501~mv2.jpeg",
+      "https://static.wixstatic.com/media/7925e2_f2100e3f3b7041b29f9566d787fc2154~mv2.jpeg",
+      "https://static.wixstatic.com/media/7925e2_64297c87384b4c47beeda77b1bf46c5f~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_27b6190767d0453b90e1e0f68ba9b3e0~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_259020f61976461c9b7537e314ebe9a7~mv2.jpg"
+    ],
+    "source": null,
+    "category": "bareboat"
+  },
+  {
+    "slug": "pasha",
+    "name": "Pasha",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 7,
+    "cabinsLabel": "6+1",
+    "lengthM": 15.35,
+    "guests": 12,
+    "type": "Catamaran",
+    "summary": "Pasha is a 2024 Lagoon 51 sailing catamaran based in Marmaris, 15.35 m long with 6+1 cabins for up to 12 guests. Available for bareboat charter, or with a skipper.",
+    "images": [
+      "https://static.wixstatic.com/media/7925e2_98a86e08b7b449da8791f98f2c90cbf1~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_73b0e1ee6e4646c39faa2b778c250c64~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_caf892f0966d49e4ac438b00ce82e70c~mv2.webp",
+      "https://static.wixstatic.com/media/7925e2_113c8e9960e74de6bee575a2bfd4e801~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_03f317a1fe2e4c9a8a52f4d6d7b7ec7f~mv2.jpg"
+    ],
+    "source": null,
+    "category": "catamaran"
+  },
+  {
+    "slug": "clara",
+    "name": "Clara",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 6,
+    "cabinsLabel": "5+1",
+    "lengthM": 14.75,
+    "guests": 10,
+    "type": "Catamaran",
+    "summary": "Clara is a 2021 Lagoon 50 sailing catamaran based in Marmaris, 14.75 m long with 5+1 cabins for up to 10 guests. Available for bareboat charter, or with a skipper.",
+    "images": [
+      "https://static.wixstatic.com/media/7925e2_1e7e758fd8f64f78a1f50bd4ad632398~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_428cd6ee073e44f9b87f5e5a7003e507~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_92c3f29d03cb43d6a26ec5d805ff88fa~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_ccb1aba583594a6796960ea07ceeebe5~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_95e954fd68d7412cb8e93221d7c6e191~mv2.jpg"
+    ],
+    "source": null,
+    "category": "catamaran"
+  },
+  {
+    "slug": "bella-ii",
+    "name": "Bella II",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 5,
+    "cabinsLabel": "4+1",
+    "lengthM": 12.85,
+    "guests": 9,
+    "type": "Catamaran",
+    "summary": "Bella II is a 2022 Bali 4.2 Open Space sailing catamaran based in Marmaris, 12.85 m long with 4+1 cabins for up to 9 guests. Available for bareboat charter, or with a skipper.",
+    "images": [
+      "https://static.wixstatic.com/media/2533c8_418753f58b0d4774a21666149850fce7~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_bb293c6f5095487ca98f440dd3cbccd0~mv2.jpeg",
+      "https://static.wixstatic.com/media/7925e2_ba3fcabf07614c24b2cc877114d1cdac~mv2.jpeg",
+      "https://static.wixstatic.com/media/2533c8_19278097d0dd4ed1a769482be0bca9d9~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_2019f06e054b43f48b412be9c74e2125~mv2.jpeg"
+    ],
+    "source": null,
+    "category": "catamaran"
+  },
+  {
+    "slug": "grampis",
+    "name": "Grampis",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 5,
+    "cabinsLabel": "4+1",
+    "lengthM": 12.12,
+    "guests": 9,
+    "type": "Catamaran",
+    "summary": "Grampis is a 2020 Bali 4.1 Maxi Lounge sailing catamaran based in Marmaris, 12.12 m long with 4+1 cabins for up to 9 guests. Available for bareboat charter, or with a skipper.",
+    "images": [
+      "https://static.wixstatic.com/media/2533c8_424767b311234a1b9a712dba99d4a018~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_2ae4dc7632a44e8295164c4bbec013f6~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_7882027ae960458496e6e8555f9095ac~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_39cfc5cdda1140aaab14decc6b3d7443~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_1b67d3b6b51342b681345e78c5202244~mv2.jpg"
+    ],
+    "source": null,
+    "category": "catamaran"
+  },
+  {
+    "slug": "dreams-nk",
+    "name": "Dreams NK",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 4,
+    "cabinsLabel": "4",
+    "lengthM": 12.05,
+    "guests": 10,
+    "type": "Catamaran",
+    "summary": "Dreams NK is a 2023 Bali Catspace sailing catamaran based in Marmaris, 12.05 m long with 4 cabins for up to 10 guests. Available for bareboat charter, or with a skipper.",
+    "images": [
+      "https://static.wixstatic.com/media/7925e2_5d0e0ecfbecb44b9a9fed9a809ac1da7~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_1707d207fb744d2ca86564a139efa542~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_d8905b96bbfe4c4f986961a52833befb~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_1ffcb4b285374b67b30bae82ea6c97ce~mv2.jpg",
+      "https://static.wixstatic.com/media/7925e2_a3b1fe7268fa459db0575c7560f463b8~mv2.jpg"
+    ],
+    "source": null,
+    "category": "catamaran"
+  },
+  {
+    "slug": "balize",
+    "name": "Balize",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 4,
+    "cabinsLabel": "4",
+    "lengthM": 12.05,
+    "guests": 10,
+    "type": "Catamaran",
+    "summary": "Balize is a 2022 Bali Catspace sailing catamaran based in Marmaris, 12.05 m long with 4 cabins for up to 10 guests. Available for bareboat charter, or with a skipper.",
+    "images": [
+      "https://static.wixstatic.com/media/2533c8_ccfedfe879404aba9ec88fa3207191fd~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_8d0517ead3d44bd6bf5e14e882e8c506~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_7c1b940be2f74653a4e75a0f3ceb509f~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_b2863221f1e44256b272aee9a1341b6b~mv2.jpg",
+      "https://static.wixstatic.com/media/2533c8_1c2d79072a03496389398a15b97749f9~mv2.jpg"
+    ],
+    "source": null,
+    "category": "catamaran"
   }
 ]
