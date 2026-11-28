@@ -35,8 +35,7 @@ export default async function CabinCruisePage({ params }: P) {
   const boat = getYacht(c.heroYacht);
   const photos = boat ? (await getGallery(boat)).slice(0, 12) : [];
   const hero = photos[cabinCruises.indexOf(c) % Math.max(photos.length, 1)];
-  const interest = `Cabin Charter: ${c.title}`;
-  const quote = (date?: string) => `/get-a-quote?interest=${encodeURIComponent(date ? `${interest}, departure ${date}.${cabinYear}` : interest)}`;
+  const quote = (date?: string) => `/cabin-charter/book?cruise=${c.slug}${date ? `&date=${date}` : ""}`;
   const wa = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(`Hello ${site.broker.firstName}, I am interested in a cabin on the ${c.title} (${cabinYear}).`)}`;
   const hasTriple = c.departures.some((d) => d.trp);
   const others = cabinCruises.filter((o) => o.slug !== c.slug && (o.region === c.region || o.area === c.area)).slice(0, 3);

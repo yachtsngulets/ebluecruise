@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/cabin-charter" },
 };
 
-const quote = `/get-a-quote?interest=${encodeURIComponent("Cabin Charter")}`;
+const quote = "/cabin-charter/book";
 const turkey = cabinCruises.filter((c) => c.region === "Turkey");
 const greece = cabinCruises.filter((c) => c.region === "Greece");
 
@@ -55,7 +55,7 @@ export default function CabinCharterPage() {
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <a href="#routes" className="rounded-full bg-sun-400 px-6 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">See Routes and Prices</a>
-            <Link href={quote} className="rounded-full border border-white/60 px-6 py-3 font-bold hover:bg-white/10">Ask for a Cabin</Link>
+            <Link href={quote} className="rounded-full border border-white/60 px-6 py-3 font-bold hover:bg-white/10">Book a Cabin</Link>
           </div>
         </div>
       </section>
