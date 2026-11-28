@@ -50,13 +50,13 @@ export function GalleryHero() {
 }
 
 /** Every photo as a thumbnail grid, for the page body. */
-export function GalleryGrid() {
+export function GalleryGrid({ title = "Photo gallery", note }: { title?: string; note?: string }) {
   const { images, alt, open } = useGallery();
   if (images.length < 2) return null;
   return (
     <section id="photos">
-      <h2 className="font-display text-3xl font-bold text-sea-900">Photo gallery</h2>
-      <p className="mt-2 text-slate-600">{images.length} photos. Click any photo to see it full screen.</p>
+      <h2 className="font-display text-3xl font-bold text-sea-900">{title}</h2>
+      <p className="mt-2 text-slate-600">{note ?? `${images.length} photos. Click any photo to see it full screen.`}</p>
       <div className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-3">
         {images.map((src, i) => (
           <button type="button" key={src} onClick={() => open(i)} className="relative aspect-[4/3] cursor-zoom-in overflow-hidden rounded-lg bg-sea-100" aria-label={`Open photo ${i + 1}`}>

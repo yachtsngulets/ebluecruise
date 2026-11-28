@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { countries, yachts, yachtHref, placeHref, places, portsIn, routeHref, routes } from "@/lib/content";
 import { site } from "@/lib/site";
 import { boatCategories } from "@/lib/categories";
+import { cabinCruises, cabinHref } from "@/lib/cabin-cruises";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
@@ -19,6 +20,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about-us",
     "/get-a-quote",
     "/3-nights-charter",
+    "/cabin-charter",
+    ...cabinCruises.map(cabinHref),
   ];
   return paths.map((p) => ({ url: site.url + p }));
 }
