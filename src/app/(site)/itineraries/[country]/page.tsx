@@ -1,0 +1,76 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { PageHero } from "@/components/PageHero";
+import { Prose } from "@/components/Prose";
+import { RouteCard } from "@/components/RouteCard";
+import { QuoteCta } from "@/components/QuoteCta";
+import { countries, countryIntro, countryName, portName, portsIn, routesIn } from "@/lib/content";
+
+export function generateStaticParams() {
+  return countries.map((c) => ({ country: c.slug }));
+}
+
+const SEO: Record<string, { title: string; description: string; h1: string }> = {
+  turkey: {
+    title: "Blue Cruise in Turkey: 7-Night Gulet Routes & Itineraries",
+    h1: "Blue Cruise in Turkey",
+    description:
+      "Plan your blue cruise in Turkey. 7-night gulet itineraries from Bodrum, Marmaris, Fethiye, Göcek and Bozburun along the Turkish Riviera, personally handled since 2011.",
+  },
+  greece: {
+    title: "Blue Cruise in Greece: Dodecanese Gulet Routes",
+    h1: "Blue Cruise in Greece",
+    description: "Gulet cruise itineraries in Greece: South and North Dodecanese routes from Rhodes and Kos, with Symi, Nisyros, Patmos and more.",
+  },
+  croatia: {
+    title: "Gulet Cruise in Croatia: Split & Dubrovnik Routes",
+    h1: "Gulet Cruise in Croatia",
+    description: "7-night gulet cruise itineraries in Croatia between Split and Dubrovnik: Hvar, Brač, Korčula, Mljet and the Elafiti islands.",
+  },
+};
+
+export async function generateMetadata({ params }: PageProps<"/itineraries/[country]">): Promise<Metadata> {
+  const { country } = await params;
+  const s = SEO[country];
+  return { title: s.title, description: s.description, alternates: { canonical: `/itineraries/${country}` } };
+}
+
+export default async function CountryItinerariesPage({ params }: PageProps<"/itineraries/[country]">) {
+  const { country } = await params;
+  const s = SEO[country];
+  if (!s) notFound();
+  const ports = portsIn(country);
+  return (
+    <>
+      <PageHero
+        title={s.h1}
+        crumbs={[
+          { label: "Itineraries", href: "/itineraries" },
+          { label: countryName(country), href: `/itineraries/${country}` },
+        ]}
+      />
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 lg:grid-cols-[1fr_320px]">
+        <article>
+          <Prose>{countryIntro(country)}</Prose>
+          {ports.map((p) => (
+            <section key={p} className="mt-12">
+              <div className="mb-4 flex items-end justify-between">
+                <h2 className="font-display text-2xl font-bold text-sea-900">Blue Cruise from {portName(p)}</h2>
+                <Link href={`/itineraries/${country}/${p}`} className="text-sm font-semibold text-sea-700 hover:underline">
+                  {portName(p)} routes →
+                </Link>
+              </div>
+              <div className="grid gap-4 sm:grid-cols-2">
+                {routesIn(country, p).map((r) => <RouteCard key={r.slug} route={r} />)}
+              </div>
+            </section>
+          ))}
+        </article>
+        <aside className="lg:sticky lg:top-24 lg:self-start">
+          <QuoteCta interest={`Blue cruise in ${countryName(country)}`} />
+        </aside>
+      </div>
+    </>
+  );
+}

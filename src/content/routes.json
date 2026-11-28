@@ -1,0 +1,1742 @@
+[
+ {
+  "slug": "from-dubrovnik-to-dubrovnik",
+  "country": "croatia",
+  "port": "dubrovnik",
+  "startPort": "Dubrovnik",
+  "endPort": "Dubrovnik",
+  "via": null,
+  "nights": 7,
+  "roundTrip": true,
+  "name": "Dubrovnik Round Trip",
+  "h1": "Dubrovnik Round Trip Blue Cruise",
+  "seoTitle": "Dubrovnik Round Trip Blue Cruise | 7-Night Gulet Route",
+  "seoDescription": "Embarking on a round-trip gulet cruise from Dubrovnik delivers an enchanting Adriatic expedition across the southern Dalmatian coast, where ancient…",
+  "originalTitle": "From Dubrovnik to Dubrovnik Route for 7 Night 8 Days",
+  "intro": "Embarking on a round-trip gulet cruise from Dubrovnik delivers an enchanting Adriatic expedition across the southern Dalmatian coast, where ancient medieval strongholds seamlessly blend with lush island national parks and crystalline island bays. Setting sail from the shadow of Dubrovnik’s iconic city walls, this 7-night, 8-day itinerary glides through the peaceful Elafiti archipelago, explores the dense pine forests and saltwater lakes of Mljet National Park, wanders the fortified medieval streets of Korčula, and discovers the secluded, vineyard-draped coves of Pelješac and Lastovo, offering a perfect harmony of UNESCO World Heritage history, tranquil bay swimming, and authentic coastal dining.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Dubrovnik Harbour (Gruž) to Šipan Island",
+    "text": "Board your gulet at Dubrovnik Harbour (Gruž) around 15:30. Following a warm welcome from the captain and crew, complete embarkation formalities and set sail into the peaceful Elafiti Archipelago. Drop anchor in the quiet bay of Šipanska Luka on Šipan Island for your first afternoon swim and an initial dinner on board surrounded by olive groves and citrus orchards."
+   },
+   {
+    "day": 2,
+    "title": "Šipan Island to Mljet National Park (Pomena / Polače)",
+    "text": "Cruise west toward Mljet Island, renowned as the greenest island in the Adriatic. Drop anchor near Pomena or Polače on the island's western tip to spend the afternoon exploring Mljet National Park, cycling around its twin saltwater lakes, and visiting the 12th-century Benedictine monastery on St. Mary Islet before a quiet evening in the bay."
+   },
+   {
+    "day": 3,
+    "title": "Mljet Island to Korčula Island (Korčula Town)",
+    "text": "Sail toward Korčula Island, widely celebrated as the birthplace of Marco Polo. Enjoy a morning swim stop in a secluded cove along the island's coastline before mooring near Korčula Town in the afternoon to explore its fortified medieval walls, narrow fishbone alleyways, and charming seaside wine bars."
+   },
+   {
+    "day": 4,
+    "title": "Korčula Island to Pelješac Peninsula (Lovište or Trstenik)",
+    "text": "Cross over to the rugged Pelješac Peninsula, famous for its steep coastal vineyards and renowned red wines like Plavac Mali. Drop anchor in the calm, sheltered bay of Lovište or Trstenik for an afternoon of swimming, paddleboarding, and an optional wine-tasting excursion at a local hillside winery."
+   },
+   {
+    "day": 5,
+    "title": "Pelješac Peninsula to Lastovo Island (Pasadur or Zaklopatica)",
+    "text": "Head south toward the remote and tranquil island of Lastovo, a protected nature park known for its pristine waters and historic chimneys (fumari). Spend a relaxed afternoon swimming in the mirror-still bays of Pasadur or Zaklopatica, followed by a seafood dinner at a seaside family taverna or on board."
+   },
+   {
+    "day": 6,
+    "title": "Lastovo Island to Lopud Island (Elafiti Archipelago)",
+    "text": "Begin the return journey toward the Elafiti Archipelago, enjoying a scenic open-water cruise. Stop at Lopud Island for an afternoon swim along the sandy shores of Šunj Beach, followed by an evening stroll through Lopud’s car-free village promenade lined with stone villas and subtropical gardens."
+   },
+   {
+    "day": 7,
+    "title": "Lokrum Island & Dubrovnik Harbour (Gruž)",
+    "text": "Enjoy your final full day of cruising as you make your way toward Dubrovnik, stopping for a swim at Lokrum Island, famous for its lush botanical gardens and peacocks. In the late afternoon, sail past the magnificent Old Town city walls of Dubrovnik for breathtaking photo opportunities before entering Gruž Harbour for a final dinner on board and an evening strolling the famous Stradun."
+   },
+   {
+    "day": 8,
+    "title": "Dubrovnik Harbour",
+    "text": "Savor a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Dubrovnik Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-dubrovnik-to-split",
+  "country": "croatia",
+  "port": "dubrovnik",
+  "startPort": "Dubrovnik",
+  "endPort": "Split",
+  "via": null,
+  "nights": 7,
+  "roundTrip": false,
+  "name": "Dubrovnik to Split",
+  "h1": "Dubrovnik to Split Blue Cruise",
+  "seoTitle": "Dubrovnik to Split Blue Cruise | 7-Night One-Way Gulet Route",
+  "seoDescription": "Exploring the breathtaking southern coast of Croatia on a one-way gulet cruise from Dubrovnik to Split unveils a flawless passage through the…",
+  "originalTitle": "From Dubrovnik to Split on One Way Route for 7 Night 8 Days",
+  "intro": "Exploring the breathtaking southern coast of Croatia on a one-way gulet cruise from Dubrovnik to Split unveils a flawless passage through the Adriatic’s most renowned islands and historic Venetian strongholds. Departing from the ancient stone walls of Dubrovnik, this 7-night, 8-day itinerary sails past the tranquil Elafiti archipelago, explores the lush pine-clad forests and twin saltwater lakes of Mljet National Park, wanders the medieval fortified streets of Korčula, and glides through the glamourous harbors and turquoise lagoons of Hvar and the Pakleni Islands before concluding beneath the ancient Roman arches of Diocletian’s Palace in Split.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Dubrovnik Harbour (Gruž) to Šipan Island",
+    "text": "Board your gulet at Dubrovnik Harbour (Gruž) around 15:30. Following a warm welcome from the captain and crew, complete embarkation formalities and set sail into the peaceful Elafiti Archipelago. Drop anchor in the quiet harbor of Šipanska Luka on Šipan Island for your first afternoon swim in glass-clear waters and a relaxing initial dinner on board surrounded by citrus groves."
+   },
+   {
+    "day": 2,
+    "title": "Šipan Island to Mljet National Park (Pomena / Polače)",
+    "text": "Cruise west toward Mljet Island, known as the greenest island in the Adriatic. Drop anchor near Pomena or Polače on the island's western tip to spend the afternoon exploring Mljet National Park, cycling around its twin saltwater lakes, and visiting the 12th-century Benedictine monastery on St. Mary Islet before a quiet overnight stay in the bay."
+   },
+   {
+    "day": 3,
+    "title": "Mljet Island to Korčula Island (Korčula Town)",
+    "text": "Sail toward Korčula Island, celebrated as the birthplace of Marco Polo. Enjoy a morning swim stop in a secluded cove along the island's indented coastline before mooring near Korčula Town in the afternoon to explore its fortified medieval walls, narrow fishbone alleyways, and charming seaside wine bars."
+   },
+   {
+    "day": 4,
+    "title": "Korčula Island to Hvar Island (Jelsa or Vrboska)",
+    "text": "Cross over toward the northern coast of Hvar Island, dropping anchor along the way in a quiet cove for lunch, swimming, and paddleboarding. In the afternoon, cruise to the tranquil, picture-postcard stone towns of Jelsa or Vrboska—often called \"Little Venice\" for its charming stone bridges—for a relaxed evening anchorage."
+   },
+   {
+    "day": 5,
+    "title": "Pakleni Islands & Hvar Town",
+    "text": "Cruise around the western tip of Hvar to the translucent turquoise lagoons of the Pakleni Islands for a day of snorkeling, swimming, and water sports in crystal-clear bays. In the late afternoon, take a tender into historic Hvar Town to walk its marble plazas, hike up to the hilltop Fortica Fortress for panoramic views, and enjoy its world-famous seaside promenade."
+   },
+   {
+    "day": 6,
+    "title": "Hvar Island to Brač Island (Zlatni Rat & Bol)",
+    "text": "Head toward Brač Island to visit Bol and its iconic golden pebble beach, Zlatni Rat (Golden Horn), famous for changing its shape with the sea currents. Spend a relaxing afternoon swimming and taking part in water activities along the shore, followed by an evening anchored in a quiet pine-scented cove like Bobovišća or Milna."
+   },
+   {
+    "day": 7,
+    "title": "Brač Island (Milna) to Šolta Island & Split Harbour",
+    "text": "Enjoy your final full day of cruising with a morning swim stop in the crystal-clear waters of Šolta Island near Maslinica or Nečujam Bay. In the late afternoon, cruise across the Brač Channel into Split Harbour, taking in panoramic views of Diocletian's Palace from the water, followed by a final dinner on board and an evening strolling the vibrant Riva promenade."
+   },
+   {
+    "day": 8,
+    "title": "Split Harbour",
+    "text": "Savor a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Split Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-split-to-dubrovnik",
+  "country": "croatia",
+  "port": "split",
+  "startPort": "Split",
+  "endPort": "Dubrovnik",
+  "via": null,
+  "nights": 7,
+  "roundTrip": false,
+  "name": "Split to Dubrovnik",
+  "h1": "Split to Dubrovnik Blue Cruise",
+  "seoTitle": "Split to Dubrovnik Blue Cruise | 7-Night One-Way Gulet Route",
+  "seoDescription": "Traversing the crystalline waters of the Adriatic from Split to Dubrovnik offers an extraordinary journey through southern Dalmatia's most iconic…",
+  "originalTitle": "From Split to Dubrovnik on One Way Route for 7 Night 8 Days",
+  "intro": "Traversing the crystalline waters of the Adriatic from Split to Dubrovnik offers an extraordinary journey through southern Dalmatia's most iconic islands, historic Venetian ports, and emerald coastal landscapes. Setting out from the ancient waterfront of Split, this 7-night, 8-day itinerary sails past the famous golden shores of Brač, glides through the vibrant harbors and secluded lagoons of Hvar and the Pakleni archipelago, explores the lush national park forests of Mljet, and wanders the medieval stone alleys of Korčula before making a grand final arrival beneath the towering UNESCO-listed city walls of Dubrovnik.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Split to Brač Island (Milna or Bobovišća)",
+    "text": "Board your gulet at Split harbor around 15:30. Following a warm welcome from the captain and crew, complete embarkation formalities and set sail across the Brač Channel toward Brač Island. Drop anchor in the sheltered cove of Bobovišća or near Milna for your first afternoon swim and a peaceful initial dinner on board anchored beneath coastal pine hills."
+   },
+   {
+    "day": 2,
+    "title": "Brač (Zlatni Rat) & Hvar Island (Jelsa or Vrboska)",
+    "text": "Cruise along the southern shore of Brač to visit Bol and its famous golden pebble beach, Zlatni Rat (Golden Horn), for a morning swim stop. In the afternoon, cross over to the northern coast of Hvar Island to explore the tranquil stone towns of Jelsa or Vrboska, followed by an evening anchorage in a quiet pine-scented bay."
+   },
+   {
+    "day": 3,
+    "title": "Hvar Town & Pakleni Islands",
+    "text": "Sail toward the vibrant town of Hvar, stopping first at the translucent turquoise lagoons of the Pakleni Islands for swimming, snorkeling, and paddleboarding. In the late afternoon, head into historic Hvar Town to walk its marble plazas, hike up to the hilltop Fortica Fortress for panoramic views, and enjoy its lively seaside promenade."
+   },
+   {
+    "day": 4,
+    "title": "Korčula Island (Korčula Town)",
+    "text": "Cruise south toward Korčula Island, widely celebrated as the birthplace of Marco Polo. Drop anchor in a secluded cove along the island's coastline for lunch and swimming before mooring near Korčula Town to explore its fortified medieval walls, narrow fishbone alleyways, and charming seaside wine bars."
+   },
+   {
+    "day": 5,
+    "title": "Mljet Island (National Park & Pomena)",
+    "text": "Head toward the greenest of the Adriatic islands, Mljet. Anchor near Pomena or Polače on the western tip of the island to explore Mljet National Park, where you can walk or cycle around two saltwater lakes and visit the 12th-century Benedictine monastery on St. Mary Islet before a quiet evening in the bay."
+   },
+   {
+    "day": 6,
+    "title": "Šipan Island (Elafiti Archipelago) & Lopud",
+    "text": "Sail into the tranquil Elafiti Island archipelago, stopping at Lopud Island for a swim along the sandy shores of Šunj Beach. In the afternoon, cruise to Šipan Island, the largest of the Elafitis, to anchor in the peaceful harbor of Šipanska Luka or Suđurađ, surrounded by historic citrus groves and aristocratic summer palaces."
+   },
+   {
+    "day": 7,
+    "title": "Lokrum Island & Dubrovnik Harbour (Gruž)",
+    "text": "Enjoy your final full day of cruising as you make your way toward Dubrovnik, stopping for a swim at Lokrum Island, famous for its lush botanical gardens and peacocks. In the late afternoon, sail past the magnificent Old Town city walls of Dubrovnik before entering Gruž Harbour for a final dinner on board and an evening strolling the famous Stradun."
+   },
+   {
+    "day": 8,
+    "title": "Dubrovnik Harbour",
+    "text": "Savor a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Dubrovnik Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-split-to-split",
+  "country": "croatia",
+  "port": "split",
+  "startPort": "Split",
+  "endPort": "Split",
+  "via": null,
+  "nights": 7,
+  "roundTrip": true,
+  "name": "Split Round Trip",
+  "h1": "Split Round Trip Blue Cruise",
+  "seoTitle": "Split Round Trip Blue Cruise | 7-Night Gulet Route",
+  "seoDescription": "Navigating a round-trip gulet itinerary from Split delivers a magnificent Dalmatian coastal voyage, weaving through Croatia’s most celebrated…",
+  "originalTitle": "From Split to Splitn Route for 7 Night 8 Days",
+  "intro": "Navigating a round-trip gulet itinerary from Split delivers a magnificent Dalmatian coastal voyage, weaving through Croatia’s most celebrated Adriatic islands, dramatic pine-clad coastlines, and ancient Venetian harbor towns. Setting out from the shadow of Diocletian’s Palace in Split, this 7-night, 8-day route glides across sun-drenched waters to explore the chic marble streets of Hvar, the secluded turquoise lagoons of Pakleni Islands, the dramatic golden shores of Brač, the quiet vineyard coves of Vis, and the lush emerald forests of Korčula, offering an ideal blend of UNESCO heritage sites, crystalline bay swimming, and authentic seaside dining.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Split to Brač Island (Milna or Bobovišća)",
+    "text": "Board your gulet at Split harbor around 15:30. Following a warm welcome from the captain and crew, complete embarkation formalities and set sail across the Brač Channel toward Brač Island. Drop anchor in the sheltered cove of Bobovišća or the historic village of Milna for your first afternoon swim and an initial dinner on board beneath coastal pine hills."
+   },
+   {
+    "day": 2,
+    "title": "Brač (Zlatni Rat) & Hvar Island (Jelsa or Vrboska)",
+    "text": "Cruise along the southern shore of Brač to visit Bol and its famous golden pebble beach, Zlatni Rat (Golden Horn), for a morning swim stop. In the afternoon, cross over to the northern coast of Hvar Island to explore the charming, tranquil towns of Jelsa or Vrboska—often called \"Little Venice\" for its narrow stone bridges—followed by an evening anchorage in a quiet bay."
+   },
+   {
+    "day": 3,
+    "title": "Hvar Town & Pakleni Islands",
+    "text": "Sail toward the vibrant town of Hvar, stopping first at the turquoise lagoons of the Pakleni Islands for swimming, snorkeling, and paddleboarding in crystal-clear bays. In the late afternoon, take a water taxi into Hvar Town to walk its marble plazas, visit the hilltop Fortica Fortress for sweeping island views, and experience its world-famous seaside atmosphere."
+   },
+   {
+    "day": 4,
+    "title": "Vis Island & Komiža",
+    "text": "Head west toward the remote island of Vis, a former military island known for its untouched natural beauty and organic vineyards. Stop for a swim in the translucent waters of Stiniva Cove—framed by towering stone cliffs—before anchoring near the traditional fishing village of Komiža or Vis Town for dinner and an overnight stay."
+   },
+   {
+    "day": 5,
+    "title": "Biševo (Blue Cave) & Korčula Island",
+    "text": "Take an early morning excursion to the neighboring islet of Biševo to experience the mesmerizing ethereal blue light inside the famous Blue Cave (Modra Špilja). Afterward, set sail toward Korčula Island, dropping anchor near Korčula Town—the alleged birthplace of Marco Polo—to explore its medieval stone walls, narrow fishbone alleyways, and seaside wine bars."
+   },
+   {
+    "day": 6,
+    "title": "Šćedro Island & Pakleni Coves",
+    "text": "Begin the return journey northward, stopping at the peaceful, uninhabited island of Šćedro for a secluded morning swim in its deep pine-scented bays. Continue toward the southern bays of Hvar or the Pakleni archipelago for a relaxed afternoon of water sports and a tranquil evening anchored under the stars."
+   },
+   {
+    "day": 7,
+    "title": "Šolta Island (Nečujam or Maslinica) & Split Harbour",
+    "text": "Enjoy your final full day of cruising as you head toward Šolta Island, dropping anchor in the crystal-clear waters of Nečujam or the picturesque bay of Maslinica, home to a restored 18th-century castle. In the late afternoon, cruise back into Split Harbour, taking in views of the ancient Diocletian's Palace from the water, followed by a final dinner on board and an evening strolling the vibrant Riva promenade."
+   },
+   {
+    "day": 8,
+    "title": "Split Harbour",
+    "text": "Savor a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Split Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-kos-to-north-dodecanese-and-return-to-kos",
+  "country": "greece",
+  "port": "kos",
+  "startPort": "Kos",
+  "endPort": "Kos",
+  "via": "North Dodecanese",
+  "nights": 7,
+  "roundTrip": true,
+  "name": "Kos to North Dodecanese and Back",
+  "h1": "Kos to North Dodecanese and Back Blue Cruise",
+  "seoTitle": "Kos to North Dodecanese Blue Cruise | 7-Night Round Trip",
+  "seoDescription": "Navigating a round-trip gulet cruise from Kos through the North Dodecanese archipelago opens up a serene Greek island-hopping voyage rich in Aegean…",
+  "originalTitle": "From Kos to North Dodecanese Islands and return to Kos for 7 Night 8 Days",
+  "intro": "Navigating a round-trip gulet cruise from Kos through the North Dodecanese archipelago opens up a serene Greek island-hopping voyage rich in Aegean mythology, spiritual heritage, and dramatic island landscapes. Setting sail from the ancient harbor of Kos, this 7-night, 8-day itinerary sails north to explore the sacred hilltops of Patmos, the turquoise lagoons of Lipsi and Marathi, the colorful neoclassical harbor of Leros, and the quiet, sponge-diving heritage of Kalymnos, offering an unhurried blend of secluded bay swimming, authentic Greek tavernas, and captivating ancient ruins.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Kos Harbour to Pserimos Island",
+    "text": "Board your gulet at Kos harbor around 15:30. Following a warm welcome from the captain and crew, complete embarkation formalities and set sail on a short cruise toward the quiet neighboring island of Pserimos. Enjoy your first afternoon swim in clear turquoise waters and your initial dinner on board in a peaceful cove."
+   },
+   {
+    "day": 2,
+    "title": "Leros Island (Xirokampos & Panteli Bay)",
+    "text": "Cruise north toward Leros Island, stopping at Xirokampos for a morning swim in its crystal-clear bay. In the afternoon, head to Panteli Bay, framed by traditional windmills and a medieval hilltop castle, providing a picturesque setting for an evening stroll and a seafood dinner by the shore."
+   },
+   {
+    "day": 3,
+    "title": "Patmos Island (Skala & Chora)",
+    "text": "Sail toward the sacred island of Patmos, renowned for its spiritual history and striking architecture. Spend the afternoon taking an optional excursion up to the hilltop village of Chora to explore the Monastery of Saint John the Theologian and the Cave of the Apocalypse, followed by a quiet evening anchored in Skala harbor or a nearby cove."
+   },
+   {
+    "day": 4,
+    "title": "Lipsi Island & Aspronisi",
+    "text": "Cruise to the Lipsi island cluster, stopping first at the tiny uninhabited islet of Aspronisi, famous for its dazzling white pebble beach and translucent turquoise waters. In the afternoon, move to Lipsi's main harbor to wander its whitewashed alleys, taste local seafood, and enjoy an overnight stay in the bay."
+   },
+   {
+    "day": 5,
+    "title": "Arki & Marathi Islets",
+    "text": "Head toward the tranquil, off-the-beaten-path islets of Arki and Marathi. Spend a relaxed day swimming, snorkeling, and paddleboarding in secluded, mirror-still coves, followed by a quiet dinner on board or at a cozy family-run taverna right on the sand."
+   },
+   {
+    "day": 6,
+    "title": "Kalymnos Island & Vathys Fjord",
+    "text": "Sail south toward Kalymnos, an island world-famous for its long sponge-diving tradition and dramatic limestone cliffs. Drop anchor in the hidden fjord of Vathys, a lush green valley cutting through steep rocks, perfect for an afternoon swim and a peaceful night anchored in the fjord."
+   },
+   {
+    "day": 7,
+    "title": "Plati Islet, Lambi Beach & Kos Harbour",
+    "text": "Enjoy your final full day of cruising with a morning swim stop at the tiny islet of Plati and the sandy shores of Lambi near Kos. In the late afternoon, cruise back into historic Kos Harbour, taking in views of the Castle of the Knights, followed by a final dinner on board and an evening strolling the vibrant harbor promenade."
+   },
+   {
+    "day": 8,
+    "title": "Kos Harbour",
+    "text": "Savor a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Kos Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-kos-to-rhodes",
+  "country": "greece",
+  "port": "kos",
+  "startPort": "Kos",
+  "endPort": "Rhodes",
+  "via": null,
+  "nights": 7,
+  "roundTrip": false,
+  "name": "Kos to Rhodes",
+  "h1": "Kos to Rhodes Blue Cruise",
+  "seoTitle": "Kos to Rhodes Blue Cruise | 7-Night One-Way Gulet Route",
+  "seoDescription": "Island hopping one-way from Kos to Rhodes unveils a magnificent voyage through the heart of the South Dodecanese archipelago, seamlessly connecting…",
+  "originalTitle": "From Kos to Rhodes on One Way Route for 7 Night 8 Days",
+  "intro": "Island hopping one-way from Kos to Rhodes unveils a magnificent voyage through the heart of the South Dodecanese archipelago, seamlessly connecting ancient Greek heritage, dramatic volcanic landscapes, and iconic neoclassical harbors. Setting sail from the historic port of Kos, this 7-night, 8-day itinerary journeys past the cliffside sponge-diving villages of Kalymnos, explores the active volcanic crater of Nisyros, drops anchor in the unspoiled coves of Tilos, and sweeps past the breathtaking amphitheater bay of Symi before making a grand final arrival at the UNESCO-listed medieval city of Rhodes.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Kos Harbour to Pserimos Island",
+    "text": "Board your gulet at Kos harbor around 15:30. Following a warm welcome from the captain and crew, complete embarkation formalities and set sail on a brief cruise to the nearby island of Pserimos. Enjoy your first afternoon swim in clear turquoise waters and a quiet initial dinner on board anchored in a peaceful bay."
+   },
+   {
+    "day": 2,
+    "title": "Kalymnos Island & Vathys Fjord",
+    "text": "Cruise toward Kalymnos, an island famed for its rich sponge-diving history and dramatic limestone cliffs. Drop anchor in the stunning natural fjord of Vathys, a deep green inlet cutting through steep rock walls, offering perfect conditions for swimming, kayaking, and an overnight stay."
+   },
+   {
+    "day": 3,
+    "title": "Nisyros Island & Gyali Islet",
+    "text": "Sail south to Nisyros, stopping en route at the tiny pumice-stone islet of Gyali for a refreshing morning swim. Upon arriving in Nisyros, take an optional land tour up to Mandraki village and walk inside the massive active volcanic crater of Stephanos, followed by dinner in a coastal taverna or on board."
+   },
+   {
+    "day": 4,
+    "title": "Tilos Island & Livadia Bay",
+    "text": "Head toward the peaceful, untouched island of Tilos. Drop anchor in Livadia Bay for a relaxed day of swimming, snorkeling, and paddleboarding in crystal-clear waters. Spend the evening wandering along the tranquil waterfront or dining at an authentic seaside taverna."
+   },
+   {
+    "day": 5,
+    "title": "Symi Island (Panormitis & St. George Bay)",
+    "text": "Cruise toward Symi Island, stopping first at St. George Bay, framed by dramatic 300-meter sheer cliffs plunging into brilliant turquoise waters. In the afternoon, head to Panormitis Bay on the island's southern tip to visit the historic 18th-century Monastery of Archangel Michael and enjoy a quiet overnight anchorage."
+   },
+   {
+    "day": 6,
+    "title": "Symi Town (Gialos) & Chalki Island",
+    "text": "Sail into Symi Harbour (Gialos), world-renowned for its pastel-colored neoclassical mansions rising up the hillsides. After exploring the picturesque town, cruise west to the tiny, charming island of Chalki to swim in Nimporio Bay and enjoy an unhurried coastal evening."
+   },
+   {
+    "day": 7,
+    "title": "Anthony Quinn Bay, Kalithea Springs & Rhodes Harbour",
+    "text": "Enjoy your final full day of cruising as you reach Rhodes Island, making swim stops at the famous emerald waters of Anthony Quinn Bay and the historic seaside spa cove of Kalithea Springs. In the late afternoon, cruise into Mandraki Harbour in Rhodes, taking in views of the medieval fortress walls, followed by a final dinner on board and an evening strolling the ancient Old Town."
+   },
+   {
+    "day": 8,
+    "title": "Rhodes Harbour",
+    "text": "Savor a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Rhodes Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-rhodes-to-kos",
+  "country": "greece",
+  "port": "rhodes",
+  "startPort": "Rhodes",
+  "endPort": "Kos",
+  "via": null,
+  "nights": 7,
+  "roundTrip": false,
+  "name": "Rhodes to Kos",
+  "h1": "Rhodes to Kos Blue Cruise",
+  "seoTitle": "Rhodes to Kos Blue Cruise | 7-Night One-Way Gulet Route",
+  "seoDescription": "Cruising northbound one-way from Rhodes to Kos delivers a captivating Aegean voyage through the sun-drenched islands of the South Dodecanese, where…",
+  "originalTitle": "From Rhodes to Kos on One Way Route for 7 Night 8 Days",
+  "intro": "Cruising northbound one-way from Rhodes to Kos delivers a captivating Aegean voyage through the sun-drenched islands of the South Dodecanese, where medieval fortress heritage meets dramatic volcanic landscapes and serene island bays. Departing from the ancient walls of Rhodes' Mandraki Harbour, this 7-night, 8-day itinerary explores the pastel neoclassical amphitheater of Symi, the quiet pebble coves of Tilos, the active volcanic crater of Nisyros, and the hidden fjords of Kalymnos before concluding in historic Kos—the legendary birthplace of Hippocrates.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Rhodes Harbour to Kalithea Springs or Anthony Quinn Bay",
+    "text": "Board your gulet at Mandraki Harbour in Rhodes around 15:30. Following a warm welcome from the captain and crew, complete embarkation formalities and set sail on a short cruise along the coast to Anthony Quinn Bay or Kalithea Springs. Enjoy your first afternoon swim in translucent emerald waters and a peaceful initial dinner on board."
+   },
+   {
+    "day": 2,
+    "title": "Symi Island (Panormitis Bay & Symi Town)",
+    "text": "Set sail toward Symi Island, stopping first at Panormitis Bay on the southern tip to visit the historic 18th-century Monastery of Archangel Michael. In the afternoon, cruise around to Symi Harbour (Gialos), world-famous for its pastel-painted neoclassical mansions rising dramatically above the sea."
+   },
+   {
+    "day": 3,
+    "title": "St. George Bay (Symi) & Tilos Island",
+    "text": "Begin the day with a morning swim stop at St. George Bay, framed by breathtaking 300-meter sheer cliffs dropping into crystal-clear turquoise waters. In the afternoon, cruise west to the quiet, unspoiled island of Tilos to anchor in Livadia Bay for water activities and a relaxing evening by the shore."
+   },
+   {
+    "day": 4,
+    "title": "Nisyros Island & Gyali Islet",
+    "text": "Sail toward Nisyros, making a morning swim stop at the tiny pumice-stone islet of Gyali. Upon arriving in Nisyros, take an optional land tour up to Mandraki village and walk inside the massive active volcanic crater of Stephanos, followed by dinner on board or at a seaside Greek taverna."
+   },
+   {
+    "day": 5,
+    "title": "Chalki Island & Nimporio",
+    "text": "Head toward the peaceful island of Chalki, known for its crystal-clear bays and traditional Aegean charm. Spend a relaxed afternoon swimming, paddleboarding, and snorkeling in Nimporio Bay, followed by an evening stroll through the picturesque waterfront village."
+   },
+   {
+    "day": 6,
+    "title": "Kalymnos Island & Vathys Fjord",
+    "text": "Cruise north toward Kalymnos, an island world-renowned for its rich sponge-diving history and dramatic limestone cliffs. Drop anchor in the stunning natural fjord of Vathys, a deep green inlet cutting through steep rock walls, providing an ideal setting for an evening anchorage."
+   },
+   {
+    "day": 7,
+    "title": "Pserimos Island, Lambi Beach & Kos Harbour",
+    "text": "Enjoy your final full day of cruising with swim stops at the quiet beaches of Pserimos Island and Lambi Beach near Kos. In the late afternoon, cruise into historic Kos Harbour, taking in views of the Castle of the Knights, followed by a final dinner on board and an evening exploring the vibrant marina promenade."
+   },
+   {
+    "day": 8,
+    "title": "Kos Harbour",
+    "text": "Savor a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Kos Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-rhodes-to-rhodes",
+  "country": "greece",
+  "port": "rhodes",
+  "startPort": "Rhodes",
+  "endPort": "Rhodes",
+  "via": null,
+  "nights": 7,
+  "roundTrip": true,
+  "name": "Rhodes Round Trip",
+  "h1": "Rhodes Round Trip Blue Cruise",
+  "seoTitle": "Rhodes Round Trip Blue Cruise | 7-Night Gulet Route",
+  "seoDescription": "Gliding on a round-trip gulet cruise from Rhodes opens up an extraordinary voyage across the sun-drenched islands of the South Dodecanese, where…",
+  "originalTitle": "From Rhodes to Rhodes on Route for 7 Night 8 Days",
+  "intro": "Gliding on a round-trip gulet cruise from Rhodes opens up an extraordinary voyage across the sun-drenched islands of the South Dodecanese, where ancient medieval history seamlessly meets tranquil Aegean bays and dramatic volcanic landscapes. Setting sail from the iconic Mandraki Harbour in Rhodes, this 7-night, 8-day itinerary sails through the turquoise waters to discover the colorful neoclassical amphitheater harbor of Symi, the active volcanic crater of Nisyros, the peaceful, unspoiled coves of Tilos and Chalki, and the emerald waters of Anthony Quinn Bay, offering a perfect harmony of island hopping, authentic seaside tavernas, and serene bay anchorages.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Rhodes Harbour to Kalithea Springs or Anthony Quinn Bay",
+    "text": "Board your gulet at Mandraki Harbour in Rhodes around 15:30. Following a warm welcome from the captain and crew, complete embarkation formalities and set sail on a short cruise along the coast to Anthony Quinn Bay or Kalithea Springs. Enjoy your first afternoon swim in translucent emerald waters and a peaceful initial dinner on board."
+   },
+   {
+    "day": 2,
+    "title": "Symi Island (Panormitis Bay & St. George Bay)",
+    "text": "Set sail toward Symi Island, dropping anchor first in Panormitis Bay on the southern tip to visit the historic 18th-century Monastery of Archangel Michael. In the afternoon, cruise to the breathtaking St. George Bay—framed by 300-meter sheer cliffs plunging into turquoise waters—for a memorable swim and an overnight anchorage."
+   },
+   {
+    "day": 3,
+    "title": "Symi Town (Gialos) & Nisyros Island",
+    "text": "Sail into Symi Harbour (Gialos), world-famous for its pastel-painted neoclassical mansions rising like an amphitheater above the sea. After exploring the charming alleyways, head west to the volcanic island of Nisyros for an optional land tour up to the active caldera crater of Stephanos and the whitewashed village of Mandraki."
+   },
+   {
+    "day": 4,
+    "title": "Gyali Islet & Tilos Island",
+    "text": "Cruise toward the peaceful, untouched island of Tilos, stopping en route at the tiny pumice-stone islet of Gyali for a refreshing morning swim. Drop anchor in Livadia Bay on Tilos for a relaxed afternoon of swimming, paddleboarding, and a quiet evening by the shore."
+   },
+   {
+    "day": 5,
+    "title": "Chalki Island & Nimporio",
+    "text": "Head toward the serene island of Chalki, known for its crystal-clear bays and traditional Aegean architecture. Spend an unhurried afternoon swimming and snorkeling in Nimporio Bay, followed by an evening stroll along the picturesque waterfront promenade or dining at a seaside taverna."
+   },
+   {
+    "day": 6,
+    "title": "Alimia Island & Skalia Bay",
+    "text": "Sail toward the uninhabited islet of Alimia, famous for its crystal-clear natural harbor, deserted coastal village, and WWII historical ruins. Enjoy a tranquil day of snorkeling, kayaking, and relaxation in total seclusion, followed by a quiet evening anchored under the stars."
+   },
+   {
+    "day": 7,
+    "title": "Lindos (Rhodes) & Rhodes Harbour",
+    "text": "Begin your return journey along the eastern coast of Rhodes, stopping at Lindos to view its majestic ancient Acropolis perched high above the whitewashed village and St. Paul’s Bay. In the late afternoon, cruise back into Mandraki Harbour in Rhodes, taking in views of the medieval fortress walls, followed by a final dinner on board and an evening strolling the ancient Old Town."
+   },
+   {
+    "day": 8,
+    "title": "Rhodes Harbour",
+    "text": "Savor a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Rhodes Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-bodrum-to-bozburun",
+  "country": "turkey",
+  "port": "bodrum",
+  "startPort": "Bodrum",
+  "endPort": "Bozburun",
+  "via": null,
+  "nights": 7,
+  "roundTrip": false,
+  "name": "Bodrum to Bozburun",
+  "h1": "Bodrum to Bozburun Blue Cruise",
+  "seoTitle": "Bodrum to Bozburun Blue Cruise | 7-Night One-Way Gulet Route",
+  "seoDescription": "Embarking on a one-way gulet cruise from Bodrum to Bozburun blends dramatic coastal landscapes with peaceful, pristine anchorages. Starting from the…",
+  "originalTitle": "From Bodrum to Bozburun on One Way Route for 7 Night 8 Days",
+  "intro": "Embarking on a one-way gulet cruise from Bodrum to Bozburun blends dramatic coastal landscapes with peaceful, pristine anchorages. Starting from the vibrant harbor of Bodrum, this route takes you through the turquoise waters of the Datça Peninsula before rounding Knidos into the sheltered, serene gulfs of Hisarönü and Bozburun, offering an ideal mix of ancient history, secluded swimming coves, and authentic seaside villages.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Bodrum to Orak Island",
+    "text": "Board your gulet at Bodrum harbor around 15:30. After a quick safety briefing and departure formalities, set sail for nearby Orak Island, famous for its sparkling, crystal-clear turquoise waters and steep drop-off reefs. Enjoy your first swim and dinner on board in this tranquil anchorage."
+   },
+   {
+    "day": 2,
+    "title": "Knidos Ancient City & Palamutbükü",
+    "text": "Cruise toward the tip of the Datça Peninsula to visit Knidos, where the Aegean and Mediterranean seas meet. Explore the sprawling ancient harbor, amphitheater, and ruins, then anchor at Palamutbükü for lunch, swimming along its long pebble beach, and a relaxing evening."
+   },
+   {
+    "day": 3,
+    "title": "Datça Town & Kargı Bay",
+    "text": "Head toward the charming town of Datça. Stroll through the cobblestone streets of Old Datça (Eski Datça) lined with bougainvillea and stone houses, pick up local almonds and honey, and later drop anchor in peaceful Kargı Bay for afternoon swimming and night anchorage."
+   },
+   {
+    "day": 4,
+    "title": "Bencik Bay & Çubucak",
+    "text": "Sail into the narrow inlet of Bencik Bay in the Gulf of Hisarönü, where pine forests drop straight into the sea. This fjord-like cove offers calm waters perfect for paddleboarding, canoeing, and swimming, followed by an evening anchored in nearby Çubucak or İnbükü Bay."
+   },
+   {
+    "day": 5,
+    "title": "Orhaniye (Kızkumu) & Selimiye",
+    "text": "Head deeper into Hisarönü Gulf to Orhaniye, famous for the unique Kızkumu reddish sandbar that allows you to \"walk on water.\" Later in the afternoon, cruise to the picturesque fishing village of Selimiye to explore its boutique shops, waterside cafes, and quiet bay."
+   },
+   {
+    "day": 6,
+    "title": "Dirsekbükü & Adatepe",
+    "text": "Anchor at Dirsekbükü, a renowned natural harbor that provides sheltered, glassy-clear waters ideal for early morning swimming and watersports. Spend the afternoon taking in the scenic rugged hills of Adatepe and relaxed coastal coves."
+   },
+   {
+    "day": 7,
+    "title": "Bozukkale (Loryma) & Söğüt",
+    "text": "Visit Bozukkale Bay, home to the impressive ancient citadel walls of Loryma overlooking the entrance of the bay. After exploring the ruins and enjoying lunch, sail toward Söğüt Bay to enjoy the gentle sea breeze, crystal waters, and a quiet final dinner on board."
+   },
+   {
+    "day": 8,
+    "title": "Bozburun Harbour",
+    "text": "Enjoy a final morning breakfast and a quick swim before making the short cruise into Bozburun Harbour, famous for its traditional wooden gulet shipyards. Disembarkation takes place around 09:00–10:00 AM with unforgettable memories."
+   }
+  ]
+ },
+ {
+  "slug": "from-bodrum-to-fethiye",
+  "country": "turkey",
+  "port": "bodrum",
+  "startPort": "Bodrum",
+  "endPort": "Fethiye",
+  "via": null,
+  "nights": 7,
+  "roundTrip": false,
+  "name": "Bodrum to Fethiye",
+  "h1": "Bodrum to Fethiye Blue Cruise",
+  "seoTitle": "Bodrum to Fethiye Blue Cruise | 7-Night One-Way Gulet Route",
+  "seoDescription": "Sailing one-way from Bodrum to Fethiye offers an extraordinary journey across the heart of the Turkish Riviera, seamlessly weaving together ancient…",
+  "originalTitle": "From Bodrum to Fethiye on One Way Route for 7 Night 8 Days",
+  "intro": "Sailing one-way from Bodrum to Fethiye offers an extraordinary journey across the heart of the Turkish Riviera, seamlessly weaving together ancient Mediterranean history, secluded turquoise bays, and dramatic coastal topography. Departing from Bodrum’s iconic harbor, this 7-night, 8-day itinerary sails past the historic ruins of Knidos, sweeps through the pine-covered gulfs of Hisarönü and Göcek, and glides past the famous Lycian rock tombs before concluding in vibrant Fethiye, making it the ultimate voyage for avid swimmers, history lovers, and coast-cruising enthusiasts alike.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Bodrum to Orak Island",
+    "text": "Board your gulet at Bodrum harbor around 15:30. After a welcome briefing from the captain and crew, set sail for Orak Island, famous for its brilliant turquoise, glass-like waters and underwater drop-offs. Enjoy an evening swim and your first dinner on board anchored under the stars."
+   },
+   {
+    "day": 2,
+    "title": "Knidos Ancient City & Datça",
+    "text": "Cruise across the gulf to the tip of the Datça Peninsula to explore Knidos, an ancient Greek city where the Aegean meets the Mediterranean. After discovering its ancient theater and harbor ruins, sail toward Datça Town or Kargı Bay for afternoon swimming, local shopping, and a peaceful night anchorage."
+   },
+   {
+    "day": 3,
+    "title": "Dirsekbükü & Bozburun",
+    "text": "Sail into the sheltered Gulf of Hisarönü, stopping first at Dirsekbükü, a natural harbor with crystal-clear waters perfect for morning snorkeling. In the afternoon, cruise toward Bozburun, renowned for its traditional wooden gulet shipyards and relaxed coastal atmosphere."
+   },
+   {
+    "day": 4,
+    "title": "Bozukkale (Loryma) & Serçe Harbour",
+    "text": "Head south toward Bozukkale, site of the ancient city of Loryma, featuring ancient citadel walls guarding the bay's mouth. After lunch, continue to Serçe Harbour, a historically significant cove where medieval shipwrecks were discovered, offering deep, calm waters for an overnight stay."
+   },
+   {
+    "day": 5,
+    "title": "Ekincik Bay & Dalyan (Caunos)",
+    "text": "Anchor in Ekincik Bay, the ideal gateway for an optional riverboat excursion up the Dalyan Delta. Voyage past ancient Lycian cliff tombs, visit the ruins of Caunos, and experience the famous mud baths before returning to the gulet for a quiet evening in the bay."
+   },
+   {
+    "day": 6,
+    "title": "Göcek Bays (Tersane Island & Cleopatra’s Bath)",
+    "text": "Cross the Gulf of Fethiye into the world-famous Göcek islands. Swim among the submerged Roman ruins at Sunken Bath (Cleopatra’s Bay) and anchor at historical Tersane Island, where ancient Byzantine shipyards line the shore."
+   },
+   {
+    "day": 7,
+    "title": "Yassıca Islands, Red Island (Kızılada) & Fethiye Harbour",
+    "text": "Spend your final full day exploring the tiny islets and natural lagoons of the Yassıca Group, followed by a swim stop at Red Island. In the late afternoon, sail into Fethiye Harbour to view the ancient Lycian rock tombs carved into the cliffs, enjoying your final dinner on board."
+   },
+   {
+    "day": 8,
+    "title": "Fethiye Harbour",
+    "text": "Savor a final breakfast on board with the crew. Disembarkation takes place in Fethiye Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-bodrum-to-gocek",
+  "country": "turkey",
+  "port": "bodrum",
+  "startPort": "Bodrum",
+  "endPort": "Göcek",
+  "via": null,
+  "nights": 7,
+  "roundTrip": false,
+  "name": "Bodrum to Göcek",
+  "h1": "Bodrum to Göcek Blue Cruise",
+  "seoTitle": "Bodrum to Göcek Blue Cruise | 7-Night One-Way Gulet Route",
+  "seoDescription": "Sailing one-way from Bodrum to Göcek presents a captivating journey across the southwestern coastline of Turkey, combining dramatic headlands,…",
+  "originalTitle": "From Bodrum to Gocek on One Way Route for 7 Night 8 Days",
+  "intro": "Sailing one-way from Bodrum to Göcek presents a captivating journey across the southwestern coastline of Turkey, combining dramatic headlands, ancient maritime history, and some of the quietest turquoise bays in the Aegean and Mediterranean seas. Departing from the lively harbor of Bodrum, this 7-night, 8-day itinerary rounds the Datça Peninsula to visit ancient ruins, sails through the sheltered coves of the Hisarönü and Bozburun gulfs, passes the historic shores of Ekincik, and culminates amidst the world-famous, pine-fringed islands of Göcek, offering an ideal blend of open-sea sailing and tranquil island anchorage.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Bodrum to Orak Island",
+    "text": "Board your gulet at Bodrum harbor around 15:30. Following welcome drinks and a brief orientation, set sail for Orak Island, renowned for its crystal-clear turquoise waters and steep underwater drop-offs. Enjoy an afternoon swim and your first dinner on board in this peaceful bay."
+   },
+   {
+    "day": 2,
+    "title": "Knidos Ancient City & Datça",
+    "text": "Cruise across the gulf to the tip of the Datça Peninsula to explore Knidos, an ancient coastal city positioned right where the Aegean and Mediterranean seas converge. After visiting its ancient harbor and theater, sail toward Datça Town or Kargı Bay for afternoon swimming, local honey and almond shopping, and an overnight anchorage."
+   },
+   {
+    "day": 3,
+    "title": "Dirsekbükü & Bozburun",
+    "text": "Sail into the Gulf of Hisarönü, stopping first at Dirsekbükü, a sheltered natural harbor with glass-like waters ideal for morning swimming and snorkeling. In the afternoon, cruise toward the quiet fishing village of Bozburun, famous worldwide for its traditional wooden gulet shipyards."
+   },
+   {
+    "day": 4,
+    "title": "Bozukkale (Loryma) & Serçe Harbour",
+    "text": "Head south toward Bozukkale, site of the ancient city of Loryma, where Hellenistic citadel walls still guard the entrance to the bay. After lunch, continue to Serçe Harbour, a well-protected cove historic for its Byzantine glass shipwreck discoveries, offering calm waters for dinner and an overnight stay."
+   },
+   {
+    "day": 5,
+    "title": "Ekincik Bay & Dalyan (Caunos)",
+    "text": "Drop anchor in Ekincik Bay, the starting point for an optional local riverboat tour up the reed-lined Dalyan Delta. Sail past the towering Lycian rock tombs carved into the cliffside, explore the ancient city of Caunos, and return to the gulet for a relaxing evening in the bay."
+   },
+   {
+    "day": 6,
+    "title": "Entrance to Göcek Gulf (Tersane Island & Cleopatra’s Sunken Bath)",
+    "text": "Cross the Gulf of Fethiye into the protected archipelago of Göcek. Spend the afternoon swimming over submerged Roman ruins at Cleopatra’s Bath (Hamam Bay) and anchor at Tersane Island, the largest island in the gulf, rich with ancient Byzantine shipyard ruins."
+   },
+   {
+    "day": 7,
+    "title": "Yassıca Islands, Bedri Rahmi Bay & Göcek Harbour",
+    "text": "Spend your final full day cruising between the tiny islets and natural lagoons of the Yassıca Group and Bedri Rahmi Bay, named after the famous Turkish painter who painted a fish on a rock here in 1951. In the late afternoon, cruise into Göcek Harbour for a final dinner on board and a stroll along its luxury marina promenade."
+   },
+   {
+    "day": 8,
+    "title": "Göcek Harbour",
+    "text": "Enjoy a final breakfast on board with the crew. Disembarkation takes place at Göcek Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-bodrum-to-gokova-and-return-to-bodrum",
+  "country": "turkey",
+  "port": "bodrum",
+  "startPort": "Bodrum",
+  "endPort": "Bodrum",
+  "via": "Gulf of Gökova",
+  "nights": 7,
+  "roundTrip": true,
+  "name": "Bodrum to Gulf of Gökova and Back",
+  "h1": "Bodrum to Gulf of Gökova and Back Blue Cruise",
+  "seoTitle": "Bodrum to Gulf of Gökova Blue Cruise | 7-Night Round Trip",
+  "seoDescription": "Exploring the Gulf of Gökova on a round-trip gulet cruise from Bodrum delivers the ultimate Aegean sailing experience, combining lush pine-clad…",
+  "originalTitle": "From Bodrum to Bodrumn Route for 7 Night 8 Days",
+  "intro": "Exploring the Gulf of Gökova on a round-trip gulet cruise from Bodrum delivers the ultimate Aegean sailing experience, combining lush pine-clad mountains, sheltered turquoise bays, and legendary swimming spots. Departing from Bodrum’s historic harbor, this classic 7-night, 8-day itinerary meanders east through the serene coves of Seven Islands, Cleopatra’s golden-sand beach, and the dramatic fjord-like inlets of Tuzla and English Harbour, offering an ideal balance of secluded anchorages, water activities, and relaxing maritime heritage before returning to Bodrum.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Bodrum to Orak Island",
+    "text": "Board your gulet at Bodrum harbor around 15:30. After welcome drinks and a brief overview of the itinerary, set sail for Orak Island, renowned for its vivid, crystal-clear turquoise waters and dramatic underwater drop-offs. Enjoy your first evening swim and dinner on board in this tranquil bay."
+   },
+   {
+    "day": 2,
+    "title": "Cökertme & Yedi Adalar (Seven Islands)",
+    "text": "Cruise early towards Çökertme Bay, a charming pine-fringed fishing village that inspired famous Turkish folk songs. After lunch and a swim stop, continue sailing toward the Yedi Adalar (Seven Islands) region, a sprawling cluster of small islets surrounded by coral-like reefs, perfect for snorkeling and an overnight anchorage."
+   },
+   {
+    "day": 3,
+    "title": "Longoz Bay & Tuzla Bay",
+    "text": "Spend the morning exploring Longoz Bay, a lush haven where deep pine forests run straight down to the sea. Enjoy a walk along the shore or paddle through the calm waters before moving to Tuzla Bay in the afternoon for swimming, relaxation, and a peaceful evening under the stars."
+   },
+   {
+    "day": 4,
+    "title": "Sedir Island (Cleopatra Beach) & English Harbour",
+    "text": "Sail to Sedir Island (Ancient Cedrae), famous for its unique golden seashell sand and ancient Roman ruins. Legend holds that Mark Antony imported this special sand specifically for Cleopatra. In the late afternoon, drop anchor in English Harbour (İngiliz Limanı), a deeply sheltered cove where British torpedo boats hid during World War II."
+   },
+   {
+    "day": 5,
+    "title": "Karacasöğüt & Löngöz",
+    "text": "Head toward Karacasöğüt, a quiet coastal village surrounded by thick pine woods, offering easy access to nearby waterfall trails or local countryside visits. Enjoy lunch and afternoon water activities before settling into a nearby secluded cove for a quiet night on the water."
+   },
+   {
+    "day": 6,
+    "title": "Ballısu & Kisebükü (Alakışla) Bay",
+    "text": "Begin your return journey along the northern coast of the gulf, stopping at Ballısu Bay for a refreshing morning swim. Continue to Kisebükü Bay, named after its ancient Byzantine church ruins (Alakışla) along the beach, providing an exceptional setting for sunset views and dinner."
+   },
+   {
+    "day": 7,
+    "title": "Pabuç Burnu, Yalıçiftlik & Bodrum Harbour",
+    "text": "Enjoy a final day of cruising with swim stops at Pabuç Burnu and Yalıçiftlik’s pristine coves. In the late afternoon, cruise back into Bodrum Harbour to take in views of the majestic St. Peter’s Castle from the water, followed by a final dinner on board and an evening exploring Bodrum’s lively nightlife or marina."
+   },
+   {
+    "day": 8,
+    "title": "Bodrum Harbour",
+    "text": "Enjoy a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Bodrum Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-bodrum-to-marmaris",
+  "country": "turkey",
+  "port": "bodrum",
+  "startPort": "Bodrum",
+  "endPort": "Marmaris",
+  "via": null,
+  "nights": 7,
+  "roundTrip": false,
+  "name": "Bodrum to Marmaris",
+  "h1": "Bodrum to Marmaris Blue Cruise",
+  "seoTitle": "Bodrum to Marmaris Blue Cruise | 7-Night One-Way Gulet Route",
+  "seoDescription": "Sailing one-way from Bodrum to Marmaris offers a breathtaking journey along the rugged Carian coast, blending iconic ancient ruins, pristine…",
+  "originalTitle": "From Bodrum to Marmaris on One Way Route for 7 Night 8 Days",
+  "intro": "Sailing one-way from Bodrum to Marmaris offers a breathtaking journey along the rugged Carian coast, blending iconic ancient ruins, pristine Mediterranean waters, and pine-scented fjords. Departing from the lively harbor of Bodrum, this 7-night, 8-day itinerary rounds the historic Datça Peninsula, sweeps through the sheltered coves of the Hisarönü and Bozburun gulfs, and traces ancient naval routes past imposing citadels and secluded anchorages before making a grand final entrance into the vibrant bay of Marmaris.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Bodrum to Orak Island",
+    "text": "Board your gulet at Bodrum harbor around 15:30. Following welcome drinks and a safety briefing, set sail for Orak Island, famous for its vivid turquoise waters and dramatic underwater drop-offs. Enjoy your first afternoon swim and dinner on board in this peaceful anchorage."
+   },
+   {
+    "day": 2,
+    "title": "Knidos Ancient City & Palamutbükü",
+    "text": "Cruise across the gulf to the tip of the Datça Peninsula to visit Knidos, an ancient coastal city located where the Aegean and Mediterranean seas meet. After exploring its sea-facing amphitheater and ruins, sail to Palamutbükü for lunch, swimming along its expansive pebble beach, and an overnight stay."
+   },
+   {
+    "day": 3,
+    "title": "Datça Town & Bencik Bay",
+    "text": "Head toward Datça Town to stroll through Old Datça (Eski Datça), known for its narrow stone alleyways and local crafts. In the afternoon, cruise into the narrow, fjord-like inlet of Bencik Bay in the Gulf of Hisarönü, where pine forests drop straight into calm, glassy waters."
+   },
+   {
+    "day": 4,
+    "title": "Orhaniye (Kızkumu) & Selimiye",
+    "text": "Sail deeper into the Hisarönü Gulf to Orhaniye, famous for the natural Kızkumu sandbar that lets visitors walk out into the middle of the bay. Later, anchor near Selimiye, a picturesque village offering waterside cafes, local boutiques, and tranquil sea views for the evening."
+   },
+   {
+    "day": 5,
+    "title": "Dirsekbükü & Bozburun",
+    "text": "Drop anchor at Dirsekbükü, a protected natural harbor ideal for early morning swimming, snorkeling, and paddleboarding. In the afternoon, cruise toward the quiet fishing town of Bozburun, famous for its centuries-old tradition of building handcrafted wooden gulets."
+   },
+   {
+    "day": 6,
+    "title": "Bozukkale (Loryma) & Serçe Harbour",
+    "text": "Head south toward Bozukkale, site of the ancient city of Loryma, where massive Hellenistic citadel walls still guard the entrance to the bay. After lunch, sail to Serçe Harbour, a deeply sheltered cove historic for its medieval glass shipwreck discoveries, offering peaceful waters for the night."
+   },
+   {
+    "day": 7,
+    "title": "Kadırga Bay, Kumlubük & Marmaris Harbour",
+    "text": "Spend your final full day cruising toward the Bay of Marmaris. Enjoy swim stops at the crystal-clear waters of Kadırga Bay and Kumlubük. In the late afternoon, sail into Marmaris Harbour, taking in views of Marmaris Castle before enjoying a final dinner on board and exploring the harbor promenade."
+   },
+   {
+    "day": 8,
+    "title": "Marmaris Harbour",
+    "text": "Savor a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Marmaris Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-bodrum-to-north-dodecanese-and-return-to-bodrum",
+  "country": "turkey",
+  "port": "bodrum",
+  "startPort": "Bodrum",
+  "endPort": "Bodrum",
+  "via": "North Dodecanese",
+  "nights": 7,
+  "roundTrip": true,
+  "name": "Bodrum to North Dodecanese and Back",
+  "h1": "Bodrum to North Dodecanese and Back Blue Cruise",
+  "seoTitle": "Bodrum to North Dodecanese Blue Cruise | 7-Night Round Trip",
+  "seoDescription": "Embarking on a round-trip North Dodecanese gulet cruise from Bodrum delivers a remarkable cross-border Aegean voyage, combining vibrant Turkish…",
+  "originalTitle": "From Bodrum to North Dodecanese Islands and return to Bodrum Route for 7 Night 8 Days",
+  "intro": "Embarking on a round-trip North Dodecanese gulet cruise from Bodrum delivers a remarkable cross-border Aegean voyage, combining vibrant Turkish coastal hubs with the tranquil beauty, rich mythology, and distinct architecture of Greece’s northern Dodecanese archipelago. Setting sail from Bodrum’s historic harbor, this 7-night, 8-day itinerary hops across the border to explore the sacred island of Patmos, the pristine fjord-like coves of Lipsi and Marathi, the colorful neoclassical harbor of Leros, and the ancient heritage of Kos, seamlessly balancing secluded bay swimming, authentic Greek island tavernas, and captivating ancient history.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Bodrum Harbour",
+    "text": "Board your gulet at Bodrum harbor around 15:30. Spend the afternoon settling into your cabins, completing customs formalities, and meeting the captain and crew. Enjoy dinner on board in Bodrum Harbour, taking in views of the illuminated St. Peter’s Castle or enjoying an evening walk through the vibrant waterfront."
+   },
+   {
+    "day": 2,
+    "title": "Bodrum to Kos Island & Leros",
+    "text": "Set sail early across the Aegean to Kos Island to clear Greek entry customs. After a short walk near the ancient Agora or Hippocrates' Tree, cruise north toward Leros Island. Drop anchor in the secluded bay of Xirokampos or Panteli for an afternoon swim, enjoying views of the hilltop medieval castle guarding the harbor."
+   },
+   {
+    "day": 3,
+    "title": "Patmos Island",
+    "text": "Sail toward the sacred island of Patmos, renowned for its spiritual heritage and dramatic landscape. Spend the afternoon taking an optional excursion up to the hilltop Chora to visit the Monastery of Saint John the Theologian and the Cave of the Apocalypse, followed by a peaceful evening anchored in Skala harbor or a nearby quiet cove."
+   },
+   {
+    "day": 4,
+    "title": "Lipsi Island & Aspronisi",
+    "text": "Cruise to the Lipsi island cluster, stopping first at the tiny uninhabited islet of Aspronisi, famous for its striking white pebble beaches and brilliant turquoise waters. In the afternoon, head to Lipsi's main harbor to stroll through its whitewashed village, taste local seafood, and enjoy an overnight stay in the bay."
+   },
+   {
+    "day": 5,
+    "title": "Arki & Marathi Islets",
+    "text": "Head toward the tiny, peaceful islets of Arki and Marathi, off-the-beaten-path paradises with crystal-clear waters and tranquil coves. Spend the day swimming, paddleboarding, and snorkeling, followed by a relaxed dinner on board or at a cozy seaside taverna right on the beach."
+   },
+   {
+    "day": 6,
+    "title": "Kalymnos Island & Pserimos",
+    "text": "Sail south toward Kalymnos, world-famous for its long tradition of sea sponge diving and dramatic limestone cliffs. Enjoy a swim stop at the quiet island of Pserimos before cruising into Vathys or Pothia on Kalymnos, where you can explore local sponge workshops and charming coastal alleyways."
+   },
+   {
+    "day": 7,
+    "title": "Karaincir, Akvaryum Bay & Bodrum Harbour",
+    "text": "Cross back into Turkish waters to complete re-entry formalities, followed by swim stops at the pristine waters of Karaincir or Akvaryum (Aquarium) Bay near Bodrum. In the late afternoon, cruise back into Bodrum Harbour for a final dinner on board and a celebration of your Aegean voyage."
+   },
+   {
+    "day": 8,
+    "title": "Bodrum Harbour",
+    "text": "Savor a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Bodrum Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-bozburun-to-bodrum",
+  "country": "turkey",
+  "port": "bozburun",
+  "startPort": "Bozburun",
+  "endPort": "Bodrum",
+  "via": null,
+  "nights": 7,
+  "roundTrip": false,
+  "name": "Bozburun to Bodrum",
+  "h1": "Bozburun to Bodrum Blue Cruise",
+  "seoTitle": "Bozburun to Bodrum Blue Cruise | 7-Night One-Way Gulet Route",
+  "seoDescription": "Embarking on a one-way gulet cruise from Bozburun to Bodrum offers a magnificent voyage along the southwestern Turkish coastline, tracing pristine…",
+  "originalTitle": "From Bozburun to Bodrum on One Way Route for 7 Night 8 Days",
+  "intro": "Embarking on a one-way gulet cruise from Bozburun to Bodrum offers a magnificent voyage along the southwestern Turkish coastline, tracing pristine coves, ancient naval history, and pine-clad peninsulas. Departing from the quiet, traditional gulet-building hub of Bozburun, this 7-night, 8-day itinerary sails out of the sheltered Hisarönü Gulf, rounds the dramatic Datça Peninsula via ancient Knidos, and crosses into the crystal-clear turquoise bays of the Aegean before concluding beneath the landmark St. Peter’s Castle in Bodrum, delivering an exceptional blend of secluded swimming spots, historic exploration, and scenic coastal navigation.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Bozburun Harbour to Dirsekbükü",
+    "text": "Board your gulet at Bozburun harbor around 15:30. Following a welcome briefing and departure formalities, set sail for nearby Dirsekbükü, a famous natural harbor renowned for its calm, glass-like waters. Enjoy your first afternoon swim, paddleboarding, and dinner on board in this tranquil bay."
+   },
+   {
+    "day": 2,
+    "title": "Selimiye & Orhaniye (Kızkumu)",
+    "text": "Sail deeper into the Hisarönü Gulf toward the charming fishing village of Selimiye to explore its waterfront promenade and artisan shops. In the afternoon, cruise to Orhaniye Bay to see the unique Kızkumu reddish sandbar that extends into the middle of the sea, followed by an evening anchored under pine-covered hills."
+   },
+   {
+    "day": 3,
+    "title": "Bencik Bay & Datça Peninsula",
+    "text": "Cruise toward Bencik Bay, a narrow, fjord-like inlet where pine forests plunge directly into the sea, providing ideal conditions for morning swimming and kayaking. Later in the day, head toward Datça Town or Kargı Bay to stroll through Old Datça's cobblestone streets and enjoy a peaceful night anchorage."
+   },
+   {
+    "day": 4,
+    "title": "Palamutbükü & Knidos Ancient City",
+    "text": "Sail along the southern shore of the Datça Peninsula, stopping at Palamutbükü for a swim along its long pebble beach and lunch on board. In the late afternoon, reach the tip of the peninsula to visit ancient Knidos, exploring its sea-facing amphitheater and twin harbors where the Aegean and Mediterranean seas meet."
+   },
+   {
+    "day": 5,
+    "title": "Kara Ada (Black Island) & Poyraz Bay",
+    "text": "Cross the Gulf of Gökova toward the Bodrum Peninsula, dropping anchor at Kara Ada (Black Island). Spend the afternoon swimming in the vibrant turquoise waters of Poyraz Bay or visiting the island's natural mineral springs and mud baths before settling into a nearby secluded cove for the evening."
+   },
+   {
+    "day": 6,
+    "title": "Orak Island & Kisebükü (Alakışla) Bay",
+    "text": "Spend the morning at Orak Island, world-famous among divers and swimmers for its brilliant crystal-clear waters and steep underwater drop-offs. In the afternoon, cruise to Kisebükü Bay, named after the ancient Byzantine church ruins right by the beach, offering a perfect backdrop for a scenic sunset and dinner on board."
+   },
+   {
+    "day": 7,
+    "title": "Yalıçiftlik, Akvaryum Bay & Bodrum Harbour",
+    "text": "Enjoy your final full day of sailing with swim stops at Yalıçiftlik and the translucent waters of Akvaryum (Aquarium) Bay. In the late afternoon, cruise into Bodrum Harbour, taking in views of the imposing Castle of St. Peter from the water, followed by a final dinner on board and an evening exploring Bodrum’s lively marina."
+   },
+   {
+    "day": 8,
+    "title": "Bodrum Harbour",
+    "text": "Enjoy a final breakfast on board with your crew and fellow guests. Disembarkation takes place at Bodrum Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-bozburun-to-bozburun",
+  "country": "turkey",
+  "port": "bozburun",
+  "startPort": "Bozburun",
+  "endPort": "Bozburun",
+  "via": null,
+  "nights": 7,
+  "roundTrip": true,
+  "name": "Bozburun Round Trip",
+  "h1": "Bozburun Round Trip Blue Cruise",
+  "seoTitle": "Bozburun Round Trip Blue Cruise | 7-Night Gulet Route",
+  "seoDescription": "Sailing on a round-trip gulet cruise from Bozburun offers an intimate journey through the tranquil, sheltered gulfs of Hisarönü and Yeşilova, widely…",
+  "originalTitle": "From Bozburun to Bozburun Route for 7 Night 8 Days",
+  "intro": "Sailing on a round-trip gulet cruise from Bozburun offers an intimate journey through the tranquil, sheltered gulfs of Hisarönü and Yeşilova, widely celebrated for their pine-clad hills, crystal-clear waters, and authentic coastal villages. Departing from Bozburun—the heart of Turkey's traditional wooden gulet craftsmanship—this 7-night, 8-day itinerary explores iconic natural wonders like the Kızkumu sandbar in Orhaniye, the historic fortress ruins of Loryma in Bozukkale, the fjord-like waters of Bencik Bay, and the peaceful fishing hamlets of Selimiye and Söğüt, creating an unhurried escape focused on pristine swimming, secluded anchorages, and genuine Aegean hospitality.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Bozburun Harbour to Dirsekbükü",
+    "text": "Board your gulet at Bozburun harbor around 15:30. Following welcome drinks and a brief orientation, set sail for nearby Dirsekbükü, a deeply sheltered natural harbor renowned for its calm, glass-like waters. Enjoy your first evening swim and dinner on board in this peaceful bay."
+   },
+   {
+    "day": 2,
+    "title": "Bencik Bay & Çubucak",
+    "text": "Cruise north into the narrow, fjord-like inlet of Bencik Bay in the Gulf of Hisarönü, where dense pine forests plunge straight into the sea. Spend the morning swimming and paddleboarding in its mirror-still waters before heading to Çubucak or İnbükü Bay for a relaxed afternoon and overnight stay under the stars."
+   },
+   {
+    "day": 3,
+    "title": "Orhaniye (Kızkumu) & Selimiye",
+    "text": "Sail deeper into the gulf toward Orhaniye, famous for the unique reddish Kızkumu sandbar that allows visitors to walk out into the middle of the bay. In the afternoon, cruise to the picturesque village of Selimiye to wander its charming waterfront promenade, visit local artisan shops, and enjoy dinner on board."
+   },
+   {
+    "day": 4,
+    "title": "Datça Peninsula (Kargı Bay or Datça Town)",
+    "text": "Head toward the eastern shore of the Datça Peninsula. Drop anchor at Kargı Bay for a morning swim in its crystal-clear turquoise waters. You can spend the afternoon exploring Old Datça (Eski Datça) with its cobblestone alleyways, bougainvillea, and stone architecture, followed by a quiet night anchored in a nearby cove."
+   },
+   {
+    "day": 5,
+    "title": "Adatepe & Bozukkale (Loryma)",
+    "text": "Cruise south around the rugged Carian headlands, stopping at Adatepe for lunch and a refreshing swim stop. In the late afternoon, reach Bozukkale (ancient Loryma), where massive Hellenistic citadel walls guard the bay's entrance, providing a dramatic setting for sunset views and an overnight anchorage."
+   },
+   {
+    "day": 6,
+    "title": "Serçe Harbour & Söğüt Bay",
+    "text": "Sail to Serçe Harbour, a well-protected natural cove historically famous for the discovery of medieval glass shipwrecks. After a swim stop in its deep blue waters, continue toward Söğüt Bay, a tranquil haven known for its gentle sea breeze, glass-like sea, and relaxed, slow-paced coastal atmosphere."
+   },
+   {
+    "day": 7,
+    "title": "Yeşilova Gulf, Aquarium Bay & Bozburun Harbour",
+    "text": "Spend your final full day exploring the pristine islets and secret coves of the Yeşilova Gulf, with swim stops at Aquarium Bay and coastal reefs. In the late afternoon, cruise back into Bozburun Harbour to enjoy a final dinner on board and a stroll through the village's waterfront tavernas and craft shops."
+   },
+   {
+    "day": 8,
+    "title": "Bozburun Harbour",
+    "text": "Enjoy a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Bozburun Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-bozburun-to-fethiye",
+  "country": "turkey",
+  "port": "bozburun",
+  "startPort": "Bozburun",
+  "endPort": "Fethiye",
+  "via": null,
+  "nights": 7,
+  "roundTrip": false,
+  "name": "Bozburun to Fethiye",
+  "h1": "Bozburun to Fethiye Blue Cruise",
+  "seoTitle": "Bozburun to Fethiye Blue Cruise | 7-Night One-Way Gulet Route",
+  "seoDescription": "Sailing one-way from Bozburun to Fethiye offers an breathtaking journey connecting the tranquil, pine-fringed gulfs of Caria with the dramatic…",
+  "originalTitle": "From Bozburun to Fethiye on One Way Route for 7 Night 8 Days",
+  "intro": "Sailing one-way from Bozburun to Fethiye offers an breathtaking journey connecting the tranquil, pine-fringed gulfs of Caria with the dramatic turquoise coastline and ancient Lycian heritage of the Mediterranean. Departing from Bozburun—world-renowned for its traditional wooden gulet shipyards—this 7-night, 8-day itinerary navigates through historic harbors like Bozukkale and Serçe, passes the reed-lined delta of Dalyan with its iconic cliffside tombs, and explores the legendary pine-covered islands and sunken Roman ruins of Göcek before concluding beneath the spectacular ancient rock tombs of Fethiye.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Bozburun Harbour to Dirsekbükü",
+    "text": "Board your gulet at Bozburun harbor around 15:30. Following a welcome briefing and crew introduction, set sail for nearby Dirsekbükü, a sheltered natural bay famous for its crystal-clear, calm waters. Enjoy an afternoon swim and your first dinner on board anchored in this peaceful haven."
+   },
+   {
+    "day": 2,
+    "title": "Bozukkale (Loryma) & Serçe Harbour",
+    "text": "Cruise south along the rugged Carian peninsula toward Bozukkale, site of ancient Loryma, where Hellenistic fortress walls still overlook the entrance to the bay. After lunch and a swim stop, continue to Serçe Harbour, a deeply protected natural cove historic for its medieval glass shipwreck discoveries, offering ideal waters for an overnight stay."
+   },
+   {
+    "day": 3,
+    "title": "Kadırga Bay & Ekincik Bay",
+    "text": "Sail toward Ekincik Bay, making a refreshing swim stop along the way in the clear waters of Kadırga Bay. Drop anchor in Ekincik for the evening, enjoying the pine-scented mountain backdrop and tranquil sea breezes."
+   },
+   {
+    "day": 4,
+    "title": "Dalyan Delta (Caunos) Excursion & Semizce Bay",
+    "text": "Spend the day anchored in Ekincik with the option to take a local riverboat excursion up the Dalyan Delta. Glide past ancient Lycian rock tombs carved into high cliffs, visit the ruins of Caunos, and experience the famous mud baths. Return to the gulet in the late afternoon and anchor in nearby Semizce Bay for a quiet dinner."
+   },
+   {
+    "day": 5,
+    "title": "Entrance to Göcek Gulf (Tersane Island & Cleopatra’s Bath)",
+    "text": "Cross the Gulf of Fethiye into the protected archipelago of Göcek. Spend the afternoon swimming over submerged Roman ruins at Cleopatra’s Sunken Bath (Hamam Bay) and anchor at historic Tersane Island, home to ancient Byzantine shipyard ruins lining the shore."
+   },
+   {
+    "day": 6,
+    "title": "Yassıca Islands & Bedri Rahmi Bay",
+    "text": "Spend your day exploring the turquoise lagoons of the Yassıca Islands, perfect for snorkeling and paddleboarding. Later, move to Bedri Rahmi Bay, named after the famed Turkish painter who decorated a rock here with a fish motif in 1951, where pine trees dip right into the clear sea."
+   },
+   {
+    "day": 7,
+    "title": "Red Island (Kızılada) & Fethiye Harbour",
+    "text": "Enjoy your final full day of cruising with a morning swim stop at Red Island (Kızılada). In the late afternoon, cruise into Fethiye Harbour, taking in views of the ancient Lycian tomb of Amyntas carved into the cliff face, followed by a final dinner on board and an evening strolling Fethiye’s lively Old Town (Paspatur)."
+   },
+   {
+    "day": 8,
+    "title": "Fethiye Harbour",
+    "text": "Savor a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Fethiye Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-bozburun-to-gocek",
+  "country": "turkey",
+  "port": "bozburun",
+  "startPort": "Bozburun",
+  "endPort": "Göcek",
+  "via": null,
+  "nights": 7,
+  "roundTrip": false,
+  "name": "Bozburun to Göcek",
+  "h1": "Bozburun to Göcek Blue Cruise",
+  "seoTitle": "Bozburun to Göcek Blue Cruise | 7-Night One-Way Gulet Route",
+  "seoDescription": "Sailing one-way from Bozburun to Göcek offers an extraordinary voyage through the heart of the Turkish Riviera, seamlessly connecting the calm,…",
+  "originalTitle": "From Bozburun to Gocek on One Way Route for 7 Night 8 Days",
+  "intro": "Sailing one-way from Bozburun to Göcek offers an extraordinary voyage through the heart of the Turkish Riviera, seamlessly connecting the calm, pine-fringed gulfs of the Carian coast with the world-famous island archipelago of Göcek. Departing from Bozburun—the birthplace of traditional Turkish wooden gulets—this 7-night, 8-day itinerary navigates past the ancient citadel ruins of Bozukkale, deep glass-clear harbors, the reed-lined Dalyan river delta with its towering Lycian rock tombs, and the sunken Roman baths of the Mediterranean, providing an ideal blend of pristine bay swimming, historic exploration, and relaxed island cruising.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Bozburun Harbour to Dirsekbükü",
+    "text": "Board your gulet at Bozburun harbor around 15:30. Following a welcome briefing from the captain and crew, set sail for nearby Dirsekbükü, a sheltered natural harbor famous for its glass-like turquoise waters. Enjoy your first afternoon swim, paddleboarding, and dinner on board in this peaceful bay."
+   },
+   {
+    "day": 2,
+    "title": "Bozukkale (Loryma) & Serçe Harbour",
+    "text": "Cruise south along the rugged Carian headlands to Bozukkale (ancient Loryma), where massive Hellenistic citadel walls still guard the entrance to the bay. After lunch and an afternoon swim, continue to Serçe Harbour, a deeply protected natural cove historic for its medieval glass shipwreck discoveries, offering calm waters for an overnight stay."
+   },
+   {
+    "day": 3,
+    "title": "Kadırga Bay & Ekincik Bay",
+    "text": "Sail east toward Ekincik Bay, stopping along the way for a refreshing swim and lunch in the clear, open waters of Kadırga Bay. Drop anchor in Ekincik for the evening, surrounded by dramatic pine-covered mountains and quiet coastal scenery."
+   },
+   {
+    "day": 4,
+    "title": "Dalyan Delta (Caunos) Excursion & Semizce Bay",
+    "text": "Spend the day anchored in Ekincik Bay with the option to take a local riverboat tour through the reed-lined Dalyan Delta. Voyage past the ancient Lycian cliff tombs, explore the ruins of Caunos, and return to the gulet in the late afternoon to cruise into nearby Semizce Bay for a quiet night on the water."
+   },
+   {
+    "day": 5,
+    "title": "Entrance to Göcek Gulf (Tersane Island & Cleopatra’s Sunken Bath)",
+    "text": "Cross the Gulf of Fethiye into the protected islands of Göcek. Spend the afternoon swimming over submerged Roman bath ruins at Cleopatra’s Bay (Hamam Bay) and anchor near historic Tersane Island, where ancient Byzantine shipyard ruins line the shore."
+   },
+   {
+    "day": 6,
+    "title": "Yassıca Islands & Bedri Rahmi Bay",
+    "text": "Spend your day exploring the tiny islets and shallow turquoise lagoons of the Yassıca Islands, perfect for snorkeling and watersports. Later, cruise to Bedri Rahmi Bay, famous for the fish painting on a rock by the celebrated Turkish artist in 1951, where pine trees drop straight into the clear sea."
+   },
+   {
+    "day": 7,
+    "title": "Göcek Bays (Sarsala Bay & Göcek Harbour)",
+    "text": "Enjoy your final full day of cruising through the pristine pine-scented coves of Sarsala or Boynuzbükü. In the late afternoon, cruise into Göcek Harbour to take in views of the luxury yachts, enjoy a final dinner on board, and take a evening stroll along the marina promenade."
+   },
+   {
+    "day": 8,
+    "title": "Göcek Harbour",
+    "text": "Enjoy a final breakfast on board with your crew and fellow guests. Disembarkation takes place at Göcek Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-bozburun-to-marmaris",
+  "country": "turkey",
+  "port": "bozburun",
+  "startPort": "Bozburun",
+  "endPort": "Marmaris",
+  "via": null,
+  "nights": 7,
+  "roundTrip": false,
+  "name": "Bozburun to Marmaris",
+  "h1": "Bozburun to Marmaris Blue Cruise",
+  "seoTitle": "Bozburun to Marmaris Blue Cruise | 7-Night One-Way Gulet Route",
+  "seoDescription": "Embarking on a one-way gulet cruise from Bozburun to Marmaris unveils a captivating voyage through the pristine gulfs and rugged headlands of the…",
+  "originalTitle": "From Bozburun to Marmaris on One Way Route for 7 Night 8 Days",
+  "intro": "Embarking on a one-way gulet cruise from Bozburun to Marmaris unveils a captivating voyage through the pristine gulfs and rugged headlands of the Carian coast. Departing from Bozburun—the heart of Turkey’s traditional wooden gulet craftsmanship—this 7-night, 8-day itinerary navigates the crystal-clear waters of the Hisarönü Gulf, rounds dramatic coastal promontories guarded by ancient Hellenistic citadels, and traces secluded pine-fringed coves and fishing hamlets before making a grand final entrance into the vibrant, sheltered bay of Marmaris.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Bozburun Harbour to Dirsekbükü",
+    "text": "Board your gulet at Bozburun harbor around 15:30. Following a warm welcome from the crew and a quick safety briefing, set sail for nearby Dirsekbükü, a sheltered natural harbor famous for its glass-like turquoise waters. Enjoy an afternoon swim, paddleboarding, and your first dinner on board in this calm bay."
+   },
+   {
+    "day": 2,
+    "title": "Selimiye & Orhaniye (Kızkumu)",
+    "text": "Head deeper into the Hisarönü Gulf toward the picturesque village of Selimiye to wander its charming waterfront promenade and boutique shops. In the afternoon, cruise to Orhaniye Bay to marvel at the unique Kızkumu reddish sandbar that extends into the middle of the sea, followed by a peaceful evening anchored beneath pine-covered hills."
+   },
+   {
+    "day": 3,
+    "title": "Bencik Bay & Çubucak",
+    "text": "Cruise into the narrow, fjord-like inlet of Bencik Bay, where dense pine forests plunge directly into the sea. Spend the morning swimming in its mirror-still waters before heading to Çubucak or İnbükü Bay for a relaxed afternoon of water activities and a quiet night under the stars."
+   },
+   {
+    "day": 4,
+    "title": "Datça Peninsula (Kargı Bay or Datça Town)",
+    "text": "Cross toward the eastern shore of the Datça Peninsula, dropping anchor at Kargı Bay for a refreshing swim in its crystal-clear sea. Spend the afternoon exploring Old Datça (Eski Datça) with its cobblestone alleyways, bougainvillea, and classic stone architecture, returning to the gulet for dinner in a quiet cove."
+   },
+   {
+    "day": 5,
+    "title": "Adatepe & Bozukkale (Loryma)",
+    "text": "Navigate south around the rugged headlands, stopping at Adatepe for lunch and an afternoon swim. In the late afternoon, reach Bozukkale (ancient Loryma), where massive Hellenistic citadel walls still guard the entrance to the bay, providing a breathtaking backdrop for sunset views and overnight anchorage."
+   },
+   {
+    "day": 6,
+    "title": "Serçe Harbour & Söğüt Bay",
+    "text": "Cruise to Serçe Harbour, a well-protected natural cove historically renowned for the discovery of medieval glass shipwrecks. After a swim stop in its deep blue waters, continue toward Söğüt Bay, a tranquil haven famous for its gentle sea breezes, crystal waters, and slow-paced coastal atmosphere."
+   },
+   {
+    "day": 7,
+    "title": "Kadırga Bay, Kumlubük & Marmaris Harbour",
+    "text": "Spend your final full day cruising toward the Bay of Marmaris, enjoying refreshing swim stops at Kadırga Bay and Kumlubük. In the late afternoon, cruise into Marmaris Harbour, taking in views of Marmaris Castle before enjoying a final dinner on board and an evening exploring the bustling marina promenade."
+   },
+   {
+    "day": 8,
+    "title": "Marmaris Harbour",
+    "text": "Enjoy a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Marmaris Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-bozburun-to-south-dodecanese-and-return-to-bozburun",
+  "country": "turkey",
+  "port": "bozburun",
+  "startPort": "Bozburun",
+  "endPort": "Bozburun",
+  "via": "South Dodecanese",
+  "nights": 7,
+  "roundTrip": true,
+  "name": "Bozburun to South Dodecanese and Back",
+  "h1": "Bozburun to South Dodecanese and Back Blue Cruise",
+  "seoTitle": "Bozburun to South Dodecanese Blue Cruise | 7-Night Round Trip",
+  "seoDescription": "Exploring the South Dodecanese islands on a round-trip gulet cruise from Bozburun delivers an exceptional cross-border Aegean voyage, combining the…",
+  "originalTitle": "From Bozburun to South Dodecanese Islands and return to Bozburun 7 Night 8 Days",
+  "intro": "Exploring the South Dodecanese islands on a round-trip gulet cruise from Bozburun delivers an exceptional cross-border Aegean voyage, combining the quiet charm of Turkey's Carian coast with the vibrant history and neoclassical architecture of Greece. Setting sail from Bozburun—celebrated worldwide for its traditional wooden boatbuilding heritage—this 7-night, 8-day itinerary glides across the turquoise border to discover the dramatic pastel-colored harbor of Symi, the active volcanic crater of Nisyros, the pristine waters of Tilos, and the sacred history of Kos, offering a seamless blend of island hopping, authentic tavernas, and tranquil bay anchorages.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Bozburun Harbour to Dirsekbükü",
+    "text": "Board your gulet at Bozburun harbor around 15:30. After a warm welcome from the captain and crew, set sail for nearby Dirsekbükü, a sheltered natural bay famous for its glassy, crystal-clear waters. Enjoy your first afternoon swim and dinner on board anchored in this tranquil haven."
+   },
+   {
+    "day": 2,
+    "title": "Bozburun to Symi Island (Panormitis & St. George Bay)",
+    "text": "Cruise early across the border to Symi Island to complete Greek entry customs. Stop for a swim in the breathtaking St. George Bay, surrounded by 300-meter sheer cliffs dropping into turquoise waters, before anchoring in Panormitis Bay to visit the historic 18th-century Monastery of Archangel Michael."
+   },
+   {
+    "day": 3,
+    "title": "Symi Town (Gialos) & Nisyros Island",
+    "text": "Sail into Symi Harbour (Gialos), famous for its pastel-painted neoclassical mansions rising like an amphitheater above the sea. After exploring the town's charming alleyways, head to the volcanic island of Nisyros for an optional land tour up to the active caldera crater of Stephanos and the whitewashed village of Mandraki."
+   },
+   {
+    "day": 4,
+    "title": "Tilos Island & Livadia Bay",
+    "text": "Head west toward the peaceful, unspoiled island of Tilos. Drop anchor in Livadia Bay for a relaxing day of swimming, snorkeling, and paddleboarding in crystal-clear waters. Spend the evening strolling along the waterfront village or dining at a seaside Greek taverna."
+   },
+   {
+    "day": 5,
+    "title": "Kos Island & Gyali",
+    "text": "Cruise toward Kos Island, stopping along the way at the tiny pumice-stone islet of Gyali for a morning swim. Arrive in Kos Town in the afternoon to discover the ancient Agora, the Castle of the Knights, and Hippocrates' Tree, enjoying an evening in the vibrant harbor town."
+   },
+   {
+    "day": 6,
+    "title": "Datça Peninsula & Bozukkale (Turkey)",
+    "text": "Cross back into Turkish waters toward the Datça Peninsula to complete re-entry formalities. Enjoy an afternoon swim at Kargı Bay or Palamutbükü before sailing south to Bozukkale (ancient Loryma), where Hellenistic fortress walls guard the bay's entrance, providing a dramatic sunset setting."
+   },
+   {
+    "day": 7,
+    "title": "Serçe Harbour, Söğüt Bay & Bozburun Harbour",
+    "text": "Spend your final full day exploring the clear waters of Serçe Harbour—famous for medieval shipwreck discoveries—and the calm waters of Söğüt Bay. In the late afternoon, cruise back into Bozburun Harbour to enjoy a final dinner on board and a walk through the village waterfront."
+   },
+   {
+    "day": 8,
+    "title": "Bozburun Harbour",
+    "text": "Enjoy a final breakfast on board with your crew and fellow guests. Disembarkation takes place at Bozburun Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-fethiye-to-bodrum",
+  "country": "turkey",
+  "port": "fethiye",
+  "startPort": "Fethiye",
+  "endPort": "Bodrum",
+  "via": null,
+  "nights": 7,
+  "roundTrip": false,
+  "name": "Fethiye to Bodrum",
+  "h1": "Fethiye to Bodrum Blue Cruise",
+  "seoTitle": "Fethiye to Bodrum Blue Cruise | 7-Night One-Way Gulet Route",
+  "seoDescription": "Crossing the turquoise waters from Fethiye to Bodrum charts a magnificent voyage across the southwestern shores of Turkey, connecting ancient Lycian…",
+  "originalTitle": "From Fethiye to Bodrum on One Way Route for 7 Night 8 Days",
+  "intro": "Crossing the turquoise waters from Fethiye to Bodrum charts a magnificent voyage across the southwestern shores of Turkey, connecting ancient Lycian marvels with the rugged beauty of the Carian coast. Departing from Fethiye's historic harbor, this 7-night, 8-day itinerary sails through the pine-scented island labyrinths of Göcek, glides past the reed-lined Dalyan delta and its dramatic cliffside tombs, rounds the ancient naval port of Knidos, and sweeps into secluded Aegean coves before making a grand arrival beneath the historic Castle of St. Peter in Bodrum.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Fethiye Harbour to Samanlık Bay",
+    "text": "Board your gulet at Fethiye harbor around 15:30. Following a warm welcome from the crew and a safety briefing, make a short cruise to nearby Samanlık Bay or Boncuklu Bay for your first afternoon swim in clear turquoise waters and a peaceful initial dinner on board."
+   },
+   {
+    "day": 2,
+    "title": "Göcek Bays (Yassıca Islands & Cleopatra’s Bath)",
+    "text": "Cruise across the Gulf of Fethiye into the protected Göcek archipelago. Spend the morning swimming among the shallow turquoise lagoons of the Yassıca Islands, then head south to Cleopatra’s Sunken Bath (Hamam Bay) to snorkel over submerged Roman ruins before anchoring for the night surrounded by pine trees."
+   },
+   {
+    "day": 3,
+    "title": "Ekincik Bay & Dalyan (Caunos) Excursion",
+    "text": "Sail west toward Ekincik Bay, the ideal base for an optional riverboat tour through the reed-lined Dalyan Delta. Glide past towering Lycian rock tombs carved into high cliffs, visit the ancient ruins of Caunos, and return to the gulet for a quiet evening anchored in the bay."
+   },
+   {
+    "day": 4,
+    "title": "Serçe Harbour & Bozukkale (Loryma)",
+    "text": "Head toward the Carian peninsula, stopping first at Serçe Harbour—a deeply sheltered cove historic for medieval glass shipwreck discoveries. In the afternoon, cruise to Bozukkale (ancient Loryma), where massive Hellenistic citadel walls guard the bay's entrance, providing a dramatic backdrop for sunset and dinner."
+   },
+   {
+    "day": 5,
+    "title": "Datça Peninsula & Palamutbükü",
+    "text": "Navigate around the Datça Peninsula, making a swim stop at Kargı Bay or Datça Town to explore Old Datça's cobblestone streets and local stone architecture. Continue to Palamutbükü in the afternoon for swimming along its sprawling pebble beach and an overnight anchorage."
+   },
+   {
+    "day": 6,
+    "title": "Knidos Ancient City & Orak Island",
+    "text": "Visit the famous ancient city of Knidos at the tip of the peninsula, exploring its sea-facing amphitheater right where the Mediterranean meets the Aegean. In the afternoon, cross toward the Bodrum Peninsula to anchor at Orak Island, world-renowned for its brilliant, glass-like turquoise waters and steep drop-offs."
+   },
+   {
+    "day": 7,
+    "title": "Akvaryum Bay, Poyraz Bay & Bodrum Harbour",
+    "text": "Spend your final full day cruising the pristine waters near Bodrum, enjoying swim stops at Poyraz Bay on Kara Ada (Black Island) and translucent Akvaryum (Aquarium) Bay. In the late afternoon, sail into Bodrum Harbour to take in views of the illuminated Castle of St. Peter, followed by a final dinner on board and a stroll along the vibrant marina."
+   },
+   {
+    "day": 8,
+    "title": "Bodrum Harbour",
+    "text": "Enjoy a final breakfast on board with your crew and fellow guests. Disembarkation takes place at Bodrum Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-fethiye-to-bozburun",
+  "country": "turkey",
+  "port": "fethiye",
+  "startPort": "Fethiye",
+  "endPort": "Bozburun",
+  "via": null,
+  "nights": 7,
+  "roundTrip": false,
+  "name": "Fethiye to Bozburun",
+  "h1": "Fethiye to Bozburun Blue Cruise",
+  "seoTitle": "Fethiye to Bozburun Blue Cruise | 7-Night One-Way Gulet Route",
+  "seoDescription": "Navigating one-way from Fethiye to Bozburun presents a mesmerising passage across the heart of the Turkish Riviera, seamlessly bridging ancient…",
+  "originalTitle": "From Fethiye to Bozburun on One Way Route for 7 Night 8 Days",
+  "intro": "Navigating one-way from Fethiye to Bozburun presents a mesmerising passage across the heart of the Turkish Riviera, seamlessly bridging ancient Lycian wonderlands with the tranquil, pine-cloaked gulfs of the Carian coast. Setting off from Fethiye's historic harbor, this 7-night, 8-day itinerary weaves through the secluded island lagoons of Göcek, traces the reed-lined delta of Dalyan past dramatic cliffside tombs, and rounds rugged headlands guarded by ancient citadels before making a scenic arrival in Bozburun—world-famous for its traditional wooden gulet craftsmanship.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Fethiye Harbour to Samanlık Bay",
+    "text": "Board your gulet at Fethiye harbor around 15:30. Following welcome drinks and a safety briefing, make a short cruise out to nearby Samanlık Bay or Boncuklu Bay. Enjoy your first afternoon swim in clear turquoise waters and your first dinner on board anchored beneath pine-covered hills."
+   },
+   {
+    "day": 2,
+    "title": "Göcek Islands (Yassıca Islands & Bedri Rahmi Bay)",
+    "text": "Cruise across the Gulf of Fethiye into the protected Göcek archipelago. Spend the morning swimming and paddleboarding among the shallow, crystal-clear lagoons of the Yassıca Islands, then anchor at Bedri Rahmi Bay—famous for the fish motif painted on a rock by the celebrated Turkish artist in 1951—for an afternoon swim and overnight stay."
+   },
+   {
+    "day": 3,
+    "title": "Sunken Bath (Cleopatra's Bay) & Tersane Island",
+    "text": "Explore the southern reaches of Göcek, stopping first at Cleopatra’s Sunken Bath (Hamam Bay) to swim over ancient Roman bath ruins submerged just below the surface. In the afternoon, cruise to historic Tersane Island, the largest island in the gulf, featuring fascinating Byzantine shipyard ruins along the shoreline."
+   },
+   {
+    "day": 4,
+    "title": "Ekincik Bay & Dalyan (Caunos) Excursion",
+    "text": "Sail west toward Ekincik Bay, an ideal gateway for an optional local riverboat tour up the reed-lined Dalyan Delta. Glide past towering Lycian rock tombs carved high into the cliffside, explore the ancient city ruins of Caunos, and return to the gulet for a peaceful evening anchored in the bay."
+   },
+   {
+    "day": 5,
+    "title": "Kadırga Bay & Serçe Harbour",
+    "text": "Head toward the Carian coast, making a refreshing swim stop along the way in the translucent waters of Kadırga Bay. In the afternoon, cruise south to Serçe Harbour, a deeply protected natural cove famous for medieval glass shipwreck discoveries, providing extremely calm waters for an overnight anchorage."
+   },
+   {
+    "day": 6,
+    "title": "Bozukkale (Loryma) & Söğüt Bay",
+    "text": "Visit Bozukkale Bay, site of ancient Loryma, where massive Hellenistic citadel walls still stand guard over the entrance of the bay. After exploring the ruins and enjoying lunch on board, sail toward Söğüt Bay to take in the gentle sea breeze, glass-like waters, and a quiet coastal evening."
+   },
+   {
+    "day": 7,
+    "title": "Dirsekbükü, Yeşilova Gulf & Bozburun Harbour",
+    "text": "Spend your final full day exploring the pristine waters of Dirsekbükü, a renowned natural harbor ideal for morning snorkeling and watersports. In the late afternoon, make the short cruise into Bozburun Harbour, where you can admire handcrafted wooden gulets in their native shipyards, followed by a final dinner on board."
+   },
+   {
+    "day": 8,
+    "title": "Bozburun Harbour",
+    "text": "Enjoy a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Bozburun Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-fethiye-to-gocek",
+  "country": "turkey",
+  "port": "fethiye",
+  "startPort": "Fethiye",
+  "endPort": "Göcek",
+  "via": null,
+  "nights": 7,
+  "roundTrip": false,
+  "name": "Fethiye to Göcek",
+  "h1": "Fethiye to Göcek Blue Cruise",
+  "seoTitle": "Fethiye to Göcek Blue Cruise | 7-Night One-Way Gulet Route",
+  "seoDescription": "Cruising from Fethiye to Göcek opens up a idyllic coastal passage through the protected waters of the Fethiye Gulf and its famed island archipelago.…",
+  "originalTitle": "From Fethiye to Gocek on One Way Route for 7 Night 8 Days",
+  "intro": "Cruising from Fethiye to Göcek opens up a idyllic coastal passage through the protected waters of the Fethiye Gulf and its famed island archipelago. Departing from Fethiye's bustling harbor, this 7-night, 8-day itinerary explores legendary Lycian ruins, pine-carpeted coves, and secluded island lagoons, tracing historic sites like St. Nicholas Island and Cleopatra’s Sunken Bath before winding through the tranquil, glass-clear bays of Göcek—a world-renowned haven for sailors and luxury gulet charters.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Fethiye Harbour to Samanlık Bay",
+    "text": "Board your gulet at Fethiye harbor around 15:30. Following a warm welcome from the captain and crew, set sail on a short cruise to nearby Samanlık Bay or Boncuklu Bay. Enjoy your first afternoon swim in clear turquoise waters and a peaceful initial dinner on board beneath pine-fringed hills."
+   },
+   {
+    "day": 2,
+    "title": "Ölüdeniz, Butterfly Valley & St. Nicholas Island (Gemiler)",
+    "text": "Set off early toward the dramatic cliffs of Butterfly Valley for a morning swim stop and breakfast. Next, cruise near the lagoon of Ölüdeniz before anchoring at St. Nicholas Island (Gemiler Island). Explore the ancient Byzantine church ruins and climb to the island's summit for a breathtaking sunset over the Mediterranean."
+   },
+   {
+    "day": 3,
+    "title": "Cold Water Bay & Ag Limanı",
+    "text": "Begin the morning at Cold Water Bay, famous for its icy fresh mountain springs bubbling up into the warm sea. In the afternoon, cross the southern mouth of the gulf to anchor at Ag Limanı, a quiet, sheltered double cove perfect for swimming, hiking to nearby ancient ruins, and an overnight stay."
+   },
+   {
+    "day": 4,
+    "title": "Entrance to Göcek Gulf (Cleopatra’s Bath & Wall Bay)",
+    "text": "Sail into the protected Göcek archipelago, dropping anchor at Cleopatra’s Sunken Bath (Hamam Bay). Spend the afternoon swimming and snorkeling over submerged Roman ruins, followed by a short move to neighboring Wall Bay for a peaceful dinner surrounded by dense pine forests."
+   },
+   {
+    "day": 5,
+    "title": "Tersane Island & Bedri Rahmi Bay",
+    "text": "Visit historic Tersane Island, the largest island in the gulf, to explore ancient Byzantine shipyard ruins along the shoreline. In the afternoon, cruise to Bedri Rahmi Bay, named after the famous Turkish painter who decorated a rock here with a fish motif in 1951, where pine trees dip directly into the turquoise sea."
+   },
+   {
+    "day": 6,
+    "title": "Yassıca Islands & Sarsala Bay",
+    "text": "Spend your morning swimming, paddleboarding, and snorkeling among the tiny islets and shallow turquoise lagoons of the Yassıca Island group. Later in the day, move to Sarsala Bay, a picturesque pine-covered cove offering calm, crystal-clear waters for an afternoon swim and an overnight anchorage."
+   },
+   {
+    "day": 7,
+    "title": "Boynuzbükü, Gocek Bays & Göcek Harbour",
+    "text": "Enjoy your final full day cruising between the serene coves of Boynuzbükü and Göcek's inner bays. In the late afternoon, cruise into Göcek Harbour to take in views of the luxury yachts, enjoy a final dinner on board, and take a evening stroll along the marina promenade."
+   },
+   {
+    "day": 8,
+    "title": "Göcek Harbour",
+    "text": "Savor a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Göcek Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-fethiye-to-kas-kalkan-kekova-and-return-to-fethiye",
+  "country": "turkey",
+  "port": "fethiye",
+  "startPort": "Fethiye",
+  "endPort": "Fethiye",
+  "via": "Kaş, Kalkan & Kekova",
+  "nights": 7,
+  "roundTrip": true,
+  "name": "Fethiye to Kaş, Kalkan & Kekova and Back",
+  "h1": "Fethiye to Kaş, Kalkan & Kekova and Back Blue Cruise",
+  "seoTitle": "Fethiye to Kaş, Kalkan & Kekova Blue Cruise | 7-Night Round Trip",
+  "seoDescription": "Journeying on a round-trip gulet cruise from Fethiye toward Kaş, Kalkan, and Kekova unveils a magnificent voyage through the heart of ancient Lycia,…",
+  "originalTitle": "From Fehiye to Kas Kalkan Kekova and return to Fethiye for 7 Night 8 Days",
+  "intro": "Journeying on a round-trip gulet cruise from Fethiye toward Kaş, Kalkan, and Kekova unveils a magnificent voyage through the heart of ancient Lycia, where dramatic coastal mountains meet sunken ruins and glass-clear waters. Setting off from Fethiye’s lively harbor, this 7-night, 8-day itinerary sails east past the iconic cliffs of Butterfly Valley and Gemiler Island, crosses open coastal stretches to the whitewashed hillside town of Kalkan and the charming streets of Kaş, and explores the magical sunken city of Simena in Kekova before returning through tranquil Mediterranean coves to Fethiye.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Fethiye Harbour to Samanlık Bay or Gemiler Island",
+    "text": "Board your gulet at Fethiye harbor around 15:30. Following welcome drinks and a safety briefing, set sail toward Samanlık Bay or Gemiler (St. Nicholas) Island. Enjoy an afternoon swim in clear turquoise waters, explore ancient Byzantine church ruins on the island, and watch the sunset before your first dinner on board."
+   },
+   {
+    "day": 2,
+    "title": "Butterfly Valley, Ölüdeniz & Kalkan",
+    "text": "Cruise early past the dramatic cliffs of Butterfly Valley for a morning swim and breakfast. Enjoy a brief view of the famous Ölüdeniz lagoon before making the open-water passage toward Kalkan. Drop anchor in a quiet bay near Kalkan for an evening swim, with an optional visit to the charming, whitewashed hillside village."
+   },
+   {
+    "day": 3,
+    "title": "Kaş & İnönü Bay",
+    "text": "Sail toward the vibrant coastal town of Kaş, stopping first at İnönü Bay for a refreshing swim in its secluded, crystal-clear cove. Arrive in Kaş Harbour in the afternoon to wander its bougainvillea-draped cobblestone streets, visit the ancient Antiphellos theater, and explore local artisan shops before anchoring nearby for the night."
+   },
+   {
+    "day": 4,
+    "title": "Kekova Region, Sunken City & Simena (Kaleköy)",
+    "text": "Enter the magical Kekova region, cruising slowly past the underwater ruins of the Sunken City of Simena (destroyed by an earthquake in the 2nd century). Anchor near Kaleköy (ancient Simena) to hike up to the Byzantine castle for panoramic views over sarcophagi rising from the sea, followed by a quiet night anchored in Üçağız or Gökkaya Bay."
+   },
+   {
+    "day": 5,
+    "title": "Gökkaya Bay, Tersane Bay & Üçağız",
+    "text": "Spend a relaxed day exploring the protected coves of the Kekova archipelago. Visit Tersane Bay to swim among ancient submerged ruins, paddleboard through calm turquoise inlets in Gökkaya Bay, and enjoy water sports surrounded by historic Lycian landscapes."
+   },
+   {
+    "day": 6,
+    "title": "Demre (Myra) & Firnaz Bay (Kalkan)",
+    "text": "Begin the return journey west, offering an optional morning trip to Demre to visit the ancient rock tombs of Myra and the Church of St. Nicholas. Sail past the dramatic headlands back toward Kalkan, dropping anchor at Firnaz Bay for an afternoon swim and a peaceful night under the stars."
+   },
+   {
+    "day": 7,
+    "title": "Cold Water Bay, Tarzan Bay & Fethiye Harbour",
+    "text": "Cruise toward the Gulf of Fethiye, stopping at Cold Water Bay to experience freshwater mountain springs bubbling into the sea, followed by a final swim stop at Tarzan Bay. In the late afternoon, cruise back into Fethiye Harbour to enjoy a final dinner on board and an evening strolling through Paspatur (Old Town)."
+   },
+   {
+    "day": 8,
+    "title": "Fethiye Harbour",
+    "text": "Savor a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Fethiye Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-fethiye-to-marmaris",
+  "country": "turkey",
+  "port": "fethiye",
+  "startPort": "Fethiye",
+  "endPort": "Marmaris",
+  "via": null,
+  "nights": 7,
+  "roundTrip": false,
+  "name": "Fethiye to Marmaris",
+  "h1": "Fethiye to Marmaris Blue Cruise",
+  "seoTitle": "Fethiye to Marmaris Blue Cruise | 7-Night One-Way Gulet Route",
+  "seoDescription": "Tracing a scenic path westward from Fethiye to Marmaris offers an unforgettable voyage along Turkey's Turquoise Coast, connecting ancient Lycian…",
+  "originalTitle": "From Fethiye to Marmaris on One Way Route for 7 Night 8 Days",
+  "intro": "Tracing a scenic path westward from Fethiye to Marmaris offers an unforgettable voyage along Turkey's Turquoise Coast, connecting ancient Lycian wonders with the pine-scented fjords of the Carian region. Departing from Fethiye’s lively harbor, this 7-night, 8-day itinerary weaves through the secluded island lagoons of Göcek, glides past the reed-lined Dalyan Delta with its towering cliffside tombs, and rounds dramatic coastal headlands guarded by historic ruins before making a grand arrival in the sheltered bay of Marmaris.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Fethiye Harbour to Samanlık Bay",
+    "text": "Board your gulet at Fethiye harbor around 15:30. Following a warm welcome from the captain and crew, set sail on a brief cruise to nearby Samanlık Bay or Boncuklu Bay. Enjoy your first afternoon swim in glass-clear turquoise waters and a relaxing initial dinner on board anchored beneath pine-covered hills."
+   },
+   {
+    "day": 2,
+    "title": "Göcek Islands (Yassıca Islands & Bedri Rahmi Bay)",
+    "text": "Cruise across the Gulf of Fethiye into the protected Göcek archipelago. Spend the morning swimming and paddleboarding among the shallow turquoise lagoons of the Yassıca Islands, then anchor at Bedri Rahmi Bay—famous for the fish motif painted on a rock by the celebrated Turkish artist in 1951—for an afternoon swim and overnight stay."
+   },
+   {
+    "day": 3,
+    "title": "Sunken Bath (Cleopatra’s Bay) & Tersane Island",
+    "text": "Explore the southern bays of Göcek, stopping first at Cleopatra’s Sunken Bath (Hamam Bay) to snorkel over submerged Roman ruins. In the afternoon, cruise to historic Tersane Island, the largest island in the gulf, where ancient Byzantine shipyard ruins line the shoreline."
+   },
+   {
+    "day": 4,
+    "title": "Ekincik Bay & Dalyan (Caunos) Excursion",
+    "text": "Sail west toward Ekincik Bay, the ideal base for an optional local riverboat tour up the reed-lined Dalyan Delta. Glide past towering Lycian rock tombs carved high into the cliffside, explore the ancient city ruins of Caunos, and return to the gulet for a peaceful evening anchored in the bay."
+   },
+   {
+    "day": 5,
+    "title": "Kadırga Bay & Serçe Harbour",
+    "text": "Head toward the Carian coast, making a refreshing swim stop along the way in the translucent waters of Kadırga Bay. In the afternoon, cruise to Serçe Harbour, a deeply protected natural cove historic for its medieval glass shipwreck discoveries, providing exceptionally calm waters for an overnight anchorage."
+   },
+   {
+    "day": 6,
+    "title": "Bozukkale (Loryma) & Kumlubük",
+    "text": "Visit Bozukkale Bay, site of ancient Loryma, where massive Hellenistic citadel walls still stand guard over the entrance of the bay. After exploring the ruins and enjoying lunch on board, sail north toward Kumlubük Bay to enjoy a relaxed afternoon of swimming and a quiet evening by the shore."
+   },
+   {
+    "day": 7,
+    "title": "Paradise Island (Cennet Adası), Turunç & Marmaris Harbour",
+    "text": "Enjoy your final full day of cruising with swim stops at Turunç Bay and the crystal-clear waters surrounding Paradise Island (Cennet Adası). In the late afternoon, cruise into Marmaris Harbour, taking in views of Marmaris Castle before enjoying a final dinner on board and a stroll along the marina promenade."
+   },
+   {
+    "day": 8,
+    "title": "Marmaris Harbour",
+    "text": "Savor a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Marmaris Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-marmaris-to-bodrum",
+  "country": "turkey",
+  "port": "marmaris",
+  "startPort": "Marmaris",
+  "endPort": "Bodrum",
+  "via": null,
+  "nights": 7,
+  "roundTrip": false,
+  "name": "Marmaris to Bodrum",
+  "h1": "Marmaris to Bodrum Blue Cruise",
+  "seoTitle": "Marmaris to Bodrum Blue Cruise | 7-Night One-Way Gulet Route",
+  "seoDescription": "Departing from the bustling bay of Marmaris to the vibrant harbor of Bodrum opens up an extraordinary coastal journey across the Carian peninsula,…",
+  "originalTitle": "From Marmaris to Bodrum on One Way Route for 7 Night 8 Days",
+  "intro": "Departing from the bustling bay of Marmaris to the vibrant harbor of Bodrum opens up an extraordinary coastal journey across the Carian peninsula, where pine-carpeted fjords transition into dramatic Aegean headlands. This 7-night, 8-day itinerary navigates through deeply sheltered natural coves, passes historic Hellenistic fortresses and sunken wrecks, sweeps around the ancient naval port of Knidos, and explores secluded turquoise bays before arriving beneath the iconic Castle of St. Peter in Bodrum.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Marmaris Harbour to Kadırga Bay",
+    "text": "Board your gulet at Marmaris harbor around 15:30. Following a warm welcome from the crew and a safety briefing, set sail on a short cruise out of the bay to nearby Kadırga Bay. Enjoy your first afternoon swim in translucent waters and a quiet initial dinner on board beneath coastal hills."
+   },
+   {
+    "day": 2,
+    "title": "Serçe Harbour & Bozukkale (Loryma)",
+    "text": "Cruise south along the rugged Carian coast to Serçe Harbour, a well-protected cove historic for its medieval glass shipwreck discoveries. In the afternoon, continue to Bozukkale (ancient Loryma) to explore the massive Hellenistic citadel walls guarding the entrance of the bay, followed by a scenic sunset and dinner on board."
+   },
+   {
+    "day": 3,
+    "title": "Dirsekbükü & Bozburun",
+    "text": "Sail into the Gulf of Hisarönü, stopping first at Dirsekbükü, a natural harbor with glass-clear waters perfect for morning snorkeling and paddleboarding. In the afternoon, cruise toward the peaceful coastal town of Bozburun, renowned worldwide for its traditional wooden gulet shipyards."
+   },
+   {
+    "day": 4,
+    "title": "Selimiye & Bencik Bay",
+    "text": "Head deeper into the gulf toward Selimiye to wander its picturesque waterfront promenade and local artisan shops. Later, cruise into the narrow, fjord-like inlet of Bencik Bay, where dense pine forests plunge straight into mirror-still waters, providing an ideal anchorage for the night."
+   },
+   {
+    "day": 5,
+    "title": "Datça Town & Palamutbükü",
+    "text": "Navigate along the Datça Peninsula, dropping anchor near Datça Town to explore Old Datça's cobblestone streets, bougainvillea, and classic stone architecture. Continue to Palamutbükü in the afternoon for swimming along its sprawling pebble beach and a peaceful night under the stars."
+   },
+   {
+    "day": 6,
+    "title": "Knidos Ancient City & Orak Island",
+    "text": "Visit ancient Knidos at the western tip of the peninsula, exploring its sea-facing amphitheater right where the Mediterranean meets the Aegean. In the afternoon, cross toward the Bodrum Peninsula to anchor at Orak Island, world-famous for its brilliant turquoise waters and steep underwater drop-offs."
+   },
+   {
+    "day": 7,
+    "title": "Poyraz Bay, Akvaryum Bay & Bodrum Harbour",
+    "text": "Enjoy your final full day of cruising near Bodrum, with swim stops at Poyraz Bay on Kara Ada (Black Island) and the crystal-clear waters of Akvaryum (Aquarium) Bay. In the late afternoon, cruise into Bodrum Harbour, taking in views of the illuminated Castle of St. Peter, followed by a final dinner on board and an evening strolling the marina."
+   },
+   {
+    "day": 8,
+    "title": "Bodrum Harbour",
+    "text": "Savor a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Bodrum Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-marmaris-to-bozburun",
+  "country": "turkey",
+  "port": "marmaris",
+  "startPort": "Marmaris",
+  "endPort": "Bozburun",
+  "via": null,
+  "nights": 7,
+  "roundTrip": false,
+  "name": "Marmaris to Bozburun",
+  "h1": "Marmaris to Bozburun Blue Cruise",
+  "seoTitle": "Marmaris to Bozburun Blue Cruise | 7-Night One-Way Gulet Route",
+  "seoDescription": "Winding through the deeply indented coastline from Marmaris to Bozburun offers an intimate passage across the serene gulfs and pine-clad headlands of…",
+  "originalTitle": "From Marmaris to Bozburun on One Way Route for 7 Night 8 Days",
+  "intro": "Winding through the deeply indented coastline from Marmaris to Bozburun offers an intimate passage across the serene gulfs and pine-clad headlands of the Carian shore. Departing from the lively bay of Marmaris, this 7-night, 8-day itinerary explores historic naval coves like Serçe and Bozukkale, sweeps into the fjord-like waters of Bencik and the sheltered havens of Orhaniye and Selimiye, and traces quiet fishing hamlets before making a peaceful arrival in Bozburun—the celebrated heartland of traditional Turkish wooden boatbuilding.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Marmaris Harbour to Kadırga Bay",
+    "text": "Board your gulet at Marmaris harbor around 15:30. Following a welcome briefing and introduction to the crew, set sail on a short cruise out of the bay to nearby Kadırga Bay or Kumlubük. Enjoy your first afternoon swim in glass-clear waters and a relaxing initial dinner on board anchored beneath coastal hills."
+   },
+   {
+    "day": 2,
+    "title": "Serçe Harbour & Bozukkale (Loryma)",
+    "text": "Cruise south along the Carian peninsula to Serçe Harbour, a deeply protected natural cove historically famous for the discovery of medieval glass shipwrecks. In the afternoon, continue to Bozukkale (ancient Loryma) to explore the massive Hellenistic citadel walls guarding the entrance of the bay, followed by a dramatic sunset and dinner on board."
+   },
+   {
+    "day": 3,
+    "title": "Söğüt Bay & Adatepe",
+    "text": "Sail toward Söğüt Bay, a peaceful haven known for its gentle sea breeze, translucent sea, and relaxed coastal atmosphere. After a swim stop and lunch, continue around the headland to Adatepe or a nearby secluded cove in the Yeşilova Gulf for an afternoon of water sports and a quiet overnight stay."
+   },
+   {
+    "day": 4,
+    "title": "Dirsekbükü & Bencik Bay",
+    "text": "Drop anchor in Dirsekbükü, a renowned natural harbor ideal for early morning swimming, snorkeling, and paddleboarding in mirror-still waters. In the afternoon, cruise into the narrow, fjord-like inlet of Bencik Bay, where dense pine forests plunge straight into the sea, providing a tranquil setting for the evening."
+   },
+   {
+    "day": 5,
+    "title": "Orhaniye (Kızkumu) & Selimiye",
+    "text": "Navigate deeper into the Hisarönü Gulf to Orhaniye, famous for the unique reddish Kızkumu sandbar that allows visitors to walk far out into the middle of the bay. Later, cruise to the picturesque village of Selimiye to wander its charming waterfront promenade, browse local artisan shops, and enjoy dinner on board."
+   },
+   {
+    "day": 6,
+    "title": "Datça Peninsula (Kargı Bay or Datça Town)",
+    "text": "Cross toward the eastern shore of the Datça Peninsula. Drop anchor at Kargı Bay for a refreshing swim in its crystal-clear turquoise waters. Spend the afternoon exploring Old Datça (Eski Datça) with its cobblestone alleyways, bougainvillea, and traditional stone architecture before returning to the gulet for an overnight anchorage in a nearby bay."
+   },
+   {
+    "day": 7,
+    "title": "Aquarium Bay, Yeşilova Gulf & Bozburun Harbour",
+    "text": "Spend your final full day exploring the pristine islets and secret coves of the Yeşilova Gulf, enjoying swim stops at Aquarium Bay. In the late afternoon, make the short cruise into Bozburun Harbour to take in views of the traditional wooden gulet shipyards, followed by a final dinner on board and a stroll through the village promenade."
+   },
+   {
+    "day": 8,
+    "title": "Bozburun Harbour",
+    "text": "Savor a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Bozburun Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-marmaris-to-fethiye",
+  "country": "turkey",
+  "port": "marmaris",
+  "startPort": "Marmaris",
+  "endPort": "Fethiye",
+  "via": null,
+  "nights": 7,
+  "roundTrip": false,
+  "name": "Marmaris to Fethiye",
+  "h1": "Marmaris to Fethiye Blue Cruise",
+  "seoTitle": "Marmaris to Fethiye Blue Cruise | 7-Night One-Way Gulet Route",
+  "seoDescription": "Charting a course eastward from Marmaris to Fethiye unveils an unforgettable voyage across the heart of the Turquoise Coast, connecting the pine-clad…",
+  "originalTitle": "From Marmaris to Fethiye on One Way Route for 7 Night 8 Days",
+  "intro": "Charting a course eastward from Marmaris to Fethiye unveils an unforgettable voyage across the heart of the Turquoise Coast, connecting the pine-clad fjords of Caria with the ancient Lycian wonders of the Mediterranean. Departing from Marmaris’s expansive bay, this 7-night, 8-day itinerary navigates past historic naval harbors like Serçe and Bozukkale, sails past the reed-lined Dalyan Delta with its dramatic cliffside tombs, and winds through the secluded, glass-clear island lagoons of Göcek before concluding beneath the ancient rock tombs of Fethiye.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Marmaris Harbour to Kadırga Bay",
+    "text": "Board your gulet at Marmaris harbor around 15:30. Following a warm welcome from the crew and a brief safety overview, set sail on a short cruise out of the bay to nearby Kadırga Bay. Enjoy an afternoon swim in translucent waters and your first dinner on board anchored beneath pine-covered hills."
+   },
+   {
+    "day": 2,
+    "title": "Kumlubük & Serçe Harbour",
+    "text": "Cruise south toward Kumlubük for a refreshing morning swim and breakfast by the shore. In the afternoon, continue along the rugged coastline to Serçe Harbour, a deeply protected natural cove famous for medieval glass shipwreck discoveries, offering extremely calm waters for an overnight anchorage."
+   },
+   {
+    "day": 3,
+    "title": "Bozukkale (Loryma) & Ekincik Bay",
+    "text": "Visit Bozukkale Bay, site of ancient Loryma, where massive Hellenistic citadel walls still guard the entrance to the harbor. After exploring the ruins and enjoying lunch on board, make the open-water crossing toward Ekincik Bay for a peaceful evening surrounded by dramatic mountain scenery."
+   },
+   {
+    "day": 4,
+    "title": "Dalyan Delta (Caunos) Excursion & Semizce Bay",
+    "text": "Spend the day anchored in Ekincik with the option to take a local riverboat tour through the reed-lined Dalyan Delta. Glide past ancient Lycian rock tombs carved high into the cliffs, visit the ruins of Caunos, and return to the gulet in the late afternoon to cruise into nearby Semizce Bay for a quiet night on the water."
+   },
+   {
+    "day": 5,
+    "title": "Entrance to Göcek Gulf (Tersane Island & Cleopatra’s Bath)",
+    "text": "Cross into the protected archipelago of Göcek. Spend the afternoon swimming over submerged Roman bath ruins at Cleopatra’s Sunken Bath (Hamam Bay) and anchor near historic Tersane Island, where ancient Byzantine shipyard ruins line the shore."
+   },
+   {
+    "day": 6,
+    "title": "Yassıca Islands & Bedri Rahmi Bay",
+    "text": "Spend your morning exploring the shallow, crystal-clear turquoise lagoons of the Yassıca Islands, ideal for snorkeling and paddleboarding. Later, move to Bedri Rahmi Bay—named after the famous Turkish painter who decorated a rock here with a fish motif in 1951—where pine trees plunge directly into the clear sea."
+   },
+   {
+    "day": 7,
+    "title": "Red Island (Kızılada) & Fethiye Harbour",
+    "text": "Enjoy your final full day of cruising with a morning swim stop at Red Island (Kızılada). In the late afternoon, cruise into Fethiye Harbour, taking in views of the ancient Lycian tomb of Amyntas carved into the cliffside, followed by a final dinner on board and an evening strolling Fethiye’s Old Town (Paspatur)."
+   },
+   {
+    "day": 8,
+    "title": "Fethiye Harbour",
+    "text": "Savor a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Fethiye Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-marmaris-to-marmaris",
+  "country": "turkey",
+  "port": "marmaris",
+  "startPort": "Marmaris",
+  "endPort": "Marmaris",
+  "via": null,
+  "nights": 7,
+  "roundTrip": true,
+  "name": "Marmaris Round Trip",
+  "h1": "Marmaris Round Trip Blue Cruise",
+  "seoTitle": "Marmaris Round Trip Blue Cruise | 7-Night Gulet Route",
+  "seoDescription": "Cruising on a round-trip gulet itinerary from Marmaris through the Gulf of Hisarönü offers a captivating voyage into some of Turkey’s most pristine,…",
+  "originalTitle": "From Marmaris to Marmaris Route for 7 Night 8 Days",
+  "intro": "Cruising on a round-trip gulet itinerary from Marmaris through the Gulf of Hisarönü offers a captivating voyage into some of Turkey’s most pristine, mountain-backed waters and sheltered coastal havens. Setting out from the lively port of Marmaris, this 7-night, 8-day route navigates past ancient Hellenistic fortresses and historic shipwreck coves before sweeping into the fjord-like inlets of Bencik, the unique sandbar of Orhaniye, and the picturesque seaside hamlets of Selimiye and Bozburun, seamlessly blending peaceful bay swimming, rich maritime history, and slow-paced coastal charm.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Marmaris Harbour to Kadırga Bay",
+    "text": "Board your gulet at Marmaris harbor around 15:30. Following a warm welcome from the crew and a brief safety orientation, set sail on a short cruise out of the main bay to nearby Kadırga Bay. Enjoy your first afternoon swim in translucent waters and a quiet initial dinner on board beneath coastal pine hills."
+   },
+   {
+    "day": 2,
+    "title": "Serçe Harbour & Bozukkale (Loryma)",
+    "text": "Cruise south along the rugged Carian peninsula to Serçe Harbour, a deeply protected natural cove historic for the discovery of medieval glass shipwrecks. In the afternoon, continue to Bozukkale (ancient Loryma) to explore the massive Hellenistic citadel walls guarding the entrance of the bay, followed by a dramatic sunset and dinner on board."
+   },
+   {
+    "day": 3,
+    "title": "Dirsekbükü & Bozburun",
+    "text": "Sail around the headland into the Gulf of Hisarönü, stopping first at Dirsekbükü, a sheltered natural harbor with glass-clear waters ideal for morning swimming and snorkeling. In the afternoon, cruise toward the peaceful coastal town of Bozburun, renowned worldwide for its traditional wooden gulet shipyards."
+   },
+   {
+    "day": 4,
+    "title": "Bencik Bay & Çubucak",
+    "text": "Cruise into the narrow, fjord-like inlet of Bencik Bay, where dense pine forests plunge straight into mirror-still waters. Spend the morning swimming and paddleboarding in its calm inlet before heading to Çubucak or İnbükü Bay for a relaxed afternoon of water activities and an overnight stay under the stars."
+   },
+   {
+    "day": 5,
+    "title": "Orhaniye (Kızkumu) & Selimiye",
+    "text": "Navigate deeper into the gulf to Orhaniye, famous for the unique reddish Kızkumu sandbar that allows visitors to walk far out into the middle of the bay. Later, cruise to the picturesque village of Selimiye to wander its charming waterfront promenade, browse local artisan shops, and enjoy dinner on board."
+   },
+   {
+    "day": 6,
+    "title": "Datça Peninsula (Kargı Bay or Datça Town)",
+    "text": "Cross toward the eastern shore of the Datça Peninsula, dropping anchor at Kargı Bay for a refreshing swim in its crystal-clear turquoise waters. Spend the afternoon exploring Old Datça (Eski Datça) with its cobblestone alleyways, bougainvillea, and traditional stone architecture before returning to the gulet for an overnight anchorage in a quiet cove."
+   },
+   {
+    "day": 7,
+    "title": "Kumlubük, Paradise Island (Cennet Adası) & Marmaris Harbour",
+    "text": "Begin your return journey toward the Bay of Marmaris, enjoying swim stops at Kumlubük and the clear waters surrounding Paradise Island (Cennet Adası). In the late afternoon, cruise back into Marmaris Harbour to take in views of Marmaris Castle, followed by a final dinner on board and a stroll along the vibrant marina promenade."
+   },
+   {
+    "day": 8,
+    "title": "Marmaris Harbour",
+    "text": "Savor a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Marmaris Harbour around 09:00–10:00 AM."
+   }
+  ]
+ },
+ {
+  "slug": "from-marmaris-to-south-dodecanese-and-return-to-marmaris",
+  "country": "turkey",
+  "port": "marmaris",
+  "startPort": "Marmaris",
+  "endPort": "Marmaris",
+  "via": "South Dodecanese",
+  "nights": 7,
+  "roundTrip": true,
+  "name": "Marmaris to South Dodecanese and Back",
+  "h1": "Marmaris to South Dodecanese and Back Blue Cruise",
+  "seoTitle": "Marmaris to South Dodecanese Blue Cruise | 7-Night Round Trip",
+  "seoDescription": "Embarking on a round-trip South Dodecanese gulet cruise from Marmaris delivers a grand cross-border Aegean adventure, perfectly combining the…",
+  "originalTitle": "From Marmaris to South Dodecanese Islands and return to Marmaris for 7 Night 8 Days",
+  "intro": "Embarking on a round-trip South Dodecanese gulet cruise from Marmaris delivers a grand cross-border Aegean adventure, perfectly combining the pine-covered bays of Turkey with the medieval grandeur, ancient history, and vibrant harbors of the Greek Islands. Setting sail from Marmaris’s expansive bay, this 7-night, 8-day itinerary crosses the border to explore the UNESCO World Heritage Old Town of Rhodes, the stunning neoclassical amphitheater harbor of Symi, the active volcanic caldera of Nisyros, and peaceful secluded coves along the Carian coast, offering a seamless blend of cultural discovery, island hopping, and crystal-clear swimming spots.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Marmaris Harbour to Kadırga Bay",
+    "text": "Board your gulet at Marmaris harbor around 15:30. Following a warm welcome from the captain and crew, complete harbor departure formalities and set sail on a short cruise out of the main bay to nearby Kadırga Bay. Enjoy an afternoon swim in translucent waters and your first dinner on board anchored under pine-covered hills."
+   },
+   {
+    "day": 2,
+    "title": "Rhodes Island (Mandraki Harbour & Old Town)",
+    "text": "Cruise across the border to Rhodes, the largest of the Dodecanese islands, to clear Greek customs at historic Mandraki Harbour. Spend the afternoon exploring the medieval Old Town of Rhodes, strolling along the Street of the Knights, visiting the Palace of the Grand Master, and experiencing the vibrant atmosphere of the ancient walled city."
+   },
+   {
+    "day": 3,
+    "title": "Lindos (Rhodes) & Panormitis (Symi)",
+    "text": "Sail along the eastern coast of Rhodes to view the majestic Acropolis of Lindos perched high above a whitewashed village. Enjoy a swim stop in St. Paul’s Bay before setting sail toward Symi Island, dropping anchor in Panormitis Bay to visit the historic 18th-century Monastery of Archangel Michael for an overnight stay."
+   },
+   {
+    "day": 4,
+    "title": "Symi Town (Gialos) & St. George Bay",
+    "text": "Cruise around Symi Island to St. George Bay, framed by dramatic 300-meter sheer cliffs dropping into turquoise waters, for a memorable swim stop and lunch. In the afternoon, sail into Symi Harbour (Gialos), world-famous for its pastel-painted neoclassical mansions rising above the sea."
+   },
+   {
+    "day": 5,
+    "title": "Nisyros Island & Gyali",
+    "text": "Head west toward the volcanic island of Nisyros, stopping at the small pumice-stone islet of Gyali for a refreshing morning swim. Upon arriving in Nisyros, take an optional land excursion up to Mandraki village and walk inside the massive active crater of Stephanos before enjoying dinner on board or at a seaside taverna."
+   },
+   {
+    "day": 6,
+    "title": "Datça Peninsula & Bozukkale (Turkey)",
+    "text": "Cross back into Turkish waters toward the Datça Peninsula to complete re-entry customs formalities. Enjoy an afternoon swim in the clear waters of Kargı Bay or Palamutbükü before sailing south to Bozukkale (ancient Loryma), where massive Hellenistic citadel walls guard the bay's entrance, providing a breathtaking backdrop for sunset and dinner."
+   },
+   {
+    "day": 7,
+    "title": "Kumlubük, Paradise Island (Cennet Adası) & Marmaris Harbour",
+    "text": "Begin your return journey toward the Bay of Marmaris, enjoying swim stops at Kumlubük and the clear waters surrounding Paradise Island (Cennet Adası). In the late afternoon, cruise back into Marmaris Harbour to take in views of Marmaris Castle, followed by a final dinner on board and an evening strolling the marina promenade."
+   },
+   {
+    "day": 8,
+    "title": "Marmaris Harbour",
+    "text": "Savor a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Marmaris Harbour around 09:00–10:00 AM."
+   }
+  ]
+ }
+]

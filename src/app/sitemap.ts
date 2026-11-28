@@ -1,0 +1,17 @@
+import type { MetadataRoute } from "next";
+import { countries, placeHref, places, portsIn, routeHref, routes } from "@/lib/content";
+import { site } from "@/lib/site";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const paths = [
+    "/",
+    "/itineraries",
+    ...countries.map((c) => `/itineraries/${c.slug}`),
+    ...countries.flatMap((c) => portsIn(c.slug).map((p) => `/itineraries/${c.slug}/${p}`)),
+    ...routes.map(routeHref),
+    "/places-to-visit",
+    ...countries.map((c) => `/places-to-visit/${c.slug}`),
+    ...places.filter((p) => !p.isCountry).map(placeHref),
+  ];
+  return paths.map((p) => ({ url: site.url + p }));
+}

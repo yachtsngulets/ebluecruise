@@ -1,0 +1,63 @@
+import routesData from "@/content/routes.json";
+import placesData from "@/content/places.json";
+import countryIntros from "@/content/itinerary-countries.json";
+
+export type RouteDay = { day: number; title: string; text: string };
+export type Route = {
+  slug: string;
+  country: string;
+  port: string;
+  startPort: string;
+  endPort: string;
+  via: string | null;
+  nights: number;
+  roundTrip: boolean;
+  name: string;
+  h1: string;
+  seoTitle: string;
+  seoDescription: string;
+  intro: string;
+  days: RouteDay[];
+};
+export type Place = {
+  slug: string;
+  country: string;
+  isCountry: boolean;
+  name: string;
+  h1: string;
+  seoTitle: string;
+  seoDescription: string;
+  body: string;
+  faq: { q: string; a: string }[];
+};
+
+export const routes = routesData as Route[];
+export const places = placesData as Place[];
+
+export const countries = [
+  { slug: "turkey", name: "Turkey" },
+  { slug: "greece", name: "Greece" },
+  { slug: "croatia", name: "Croatia" },
+] as const;
+
+const PORT_NAMES: Record<string, string> = { gocek: "Göcek" };
+export const portName = (p: string) => PORT_NAMES[p] ?? p.charAt(0).toUpperCase() + p.slice(1);
+export const countryName = (c: string) => countries.find((x) => x.slug === c)?.name ?? c;
+
+export const countryIntro = (c: string) => (countryIntros as Record<string, string>)[c] ?? "";
+
+export const routesIn = (country: string, port?: string) =>
+  routes.filter((r) => r.country === country && (!port || r.port === port));
+
+export const portsIn = (country: string) => [...new Set(routesIn(country).map((r) => r.port))];
+
+export const routeHref = (r: Route) => `/itineraries/${r.country}/${r.port}/${r.slug}`;
+
+export const getRoute = (country: string, port: string, slug: string) =>
+  routes.find((r) => r.country === country && r.port === port && r.slug === slug);
+
+export const placeHref = (p: Place) => (p.isCountry ? `/places-to-visit/${p.country}` : `/places-to-visit/${p.country}/${p.slug}`);
+export const placesIn = (country: string) => places.filter((p) => p.country === country && !p.isCountry);
+export const getCountryPlace = (country: string) => places.find((p) => p.isCountry && p.country === country);
+export const getPlace = (country: string, slug: string) =>
+  places.find((p) => !p.isCountry && p.country === country && p.slug === slug);
