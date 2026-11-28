@@ -62,7 +62,7 @@ export function CategoryPage({ slug }: { slug: string }) {
             <div className="mt-5 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {g.items.map((y, i) => <YachtCard key={y.slug} yacht={y} index={i} />)}
             </div>
-            {gi === 0 && byCountry.length > 1 && <div className="mt-12"><NewsletterBox source={`category-${slug}`} /></div>}
+            {gi === 0 && byCountry.length > 1 && <div className="mt-12 grid items-stretch gap-6 lg:grid-cols-[1fr_360px]"><NewsletterBox source={`category-${slug}`} /><BrokerCard compact /></div>}
           </section>
         ))}
 
@@ -78,10 +78,12 @@ export function CategoryPage({ slug }: { slug: string }) {
           </div>
         )}
 
-        <div className="mt-14 grid gap-8 lg:grid-cols-[1fr_360px]">
-          {byCountry.length <= 1 ? <NewsletterBox source={`category-${slug}`} /> : <div />}
-          <BrokerCard compact />
-        </div>
+        {byCountry.length <= 1 && (
+          <div className="mt-14 grid items-stretch gap-6 lg:grid-cols-[1fr_360px]">
+            <NewsletterBox source={`category-${slug}`} />
+            <BrokerCard compact />
+          </div>
+        )}
       </div>
     </>
   );
