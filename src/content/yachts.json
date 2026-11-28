@@ -245,12 +245,20 @@
     "port": "fethiye",
     "cabins": 5,
     "cabinsLabel": "5",
-    "lengthM": null,
+    "lengthM": 37.0,
     "guests": 10,
     "type": "Gulet",
     "source": "https://drive.google.com/drive/folders/14FdAo2BtegtnjgJIPimVs05lJ8xoYn15?usp=share_link",
     "slug": "luce-del-mare",
-    "images": []
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2025/12/luce-del-mare-gulet.webp",
+      "https://miryaguletcharter.com/wp-content/uploads/2025/12/gulet-luce-del-mare.webp",
+      "https://miryaguletcharter.com/wp-content/uploads/2025/12/luxury-yacht-Turkey.webp",
+      "https://miryaguletcharter.com/wp-content/uploads/2025/12/Turkish-gulets.webp",
+      "https://miryaguletcharter.com/wp-content/uploads/2025/12/gulet-boats-Turkey.webp"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/luce-del-mare/",
+    "summary": "Luce Del Mare is a 37m modern gulet based in Fethiye, offering flexible private cruises from several ports."
   },
   {
     "name": "Dea Del Mare",
@@ -258,12 +266,20 @@
     "port": "bodrum",
     "cabins": 5,
     "cabinsLabel": "5",
-    "lengthM": null,
+    "lengthM": 28.0,
     "guests": 10,
     "type": "Gulet",
     "source": "https://drive.google.com/drive/folders/1JkJUkCtfG-71AymmnQgy6bm99-fHvLsN?usp=share_link",
     "slug": "dea-del-mare",
-    "images": []
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2022/04/F9NTnU8g-scaled.jpeg",
+      "https://miryaguletcharter.com/wp-content/uploads/2022/04/Sqbc_tHs-scaled.jpeg",
+      "https://miryaguletcharter.com/wp-content/uploads/2022/04/Y-ZUQ5uP.jpeg",
+      "https://miryaguletcharter.com/wp-content/uploads/2022/04/KxiBpJDF.jpeg",
+      "https://miryaguletcharter.com/wp-content/uploads/2022/04/Fema-nvo.jpeg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/dea-del-mare/",
+    "summary": "Dea Del Mare gulet is 28 meters in length with 5 cabins (2 master, 2 double, 1 twin) for up to 10 guests."
   },
   {
     "name": "Wicked Felina",
@@ -441,12 +457,20 @@
     "port": "marmaris",
     "cabins": 6,
     "cabinsLabel": "6",
-    "lengthM": null,
+    "lengthM": 32.0,
     "guests": 12,
     "type": "Gulet",
     "source": "https://drive.google.com/drive/folders/154coR8Nf98kFdhXLrxGgJlrpGsLSxjdB?usp=share_link",
     "slug": "prenses-esila",
-    "images": []
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2021/12/Presnses-Esila-Gulet-5.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2021/12/Presnses-Esila-Gulet-4.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2021/12/Presnses-Esila-Gulet-3.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2021/12/Presnses-Esila-Gulet14.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2021/12/Presnses-Esila-Gulet-13.jpg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/prenses-esila/",
+    "summary": "Prenses Esila is a 32m luxury gulet in Marmaris with 6 en-suite cabins for 12 guests and 5 crew."
   },
   {
     "name": "Prenses Bugce",
@@ -480,7 +504,15 @@
     "type": "Gulet",
     "source": "https://drive.google.com/drive/folders/1vW3tLU06e7HIW4UWA5VB3jzRnPcw3ESR?usp=share_link",
     "slug": "salamander",
-    "images": []
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2026/07/salamander-gulet-photo1.webp",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/07/salamander-gulet-photo2.webp",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/07/salamander-gulet-photo3.webp",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/07/salamander-gulet-photo4.webp",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/07/salamander-gulet-photo5.webp"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/classic-turkish-gulet-salamander/",
+    "summary": "Salamander is a classic Turkish gulet in Bodrum with 6 cabins for 12 guests."
   },
   {
     "name": "Uluçinar",
@@ -530,12 +562,20 @@
     "port": "bodrum",
     "cabins": 6,
     "cabinsLabel": "6",
-    "lengthM": null,
+    "lengthM": 30.0,
     "guests": 12,
-    "type": "Gulet",
+    "type": "Trawler",
     "source": "https://drive.google.com/drive/folders/1A9nhE70z2ya6vlKpek4khyeXi6rIzgde?usp=share_link",
     "slug": "calm-down",
-    "images": []
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-calm-down-1.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-calm-down-2.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-calm-down-3.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-calm-down-4.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-calm-down-5.jpg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/trawler-calm-down/",
+    "summary": "Calm Down is a 30 m trawler yacht in Bodrum with 6 cabins for 12 guests and a crew of 6."
   },
   {
     "name": "Kora Ege",
@@ -551,17 +591,25 @@
     "images": []
   },
   {
-    "name": "Carpe Diem 5",
+    "name": "Carpe Diem V",
     "country": "turkey",
     "port": "bodrum",
     "cabins": 6,
     "cabinsLabel": "6",
-    "lengthM": null,
+    "lengthM": 47.0,
     "guests": 12,
     "type": "Gulet",
     "source": "https://www.albatrosyachting.com/yat/carpediem-5/",
     "slug": "carpe-diem-5",
-    "images": []
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/carpe-diem-v-gulet-1.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/carpe-diem-v-gulet-2.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/carpe-diem-v-gulet-3.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/carpe-diem-v-gulet-4.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/carpe-diem-v-gulet-5.jpg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/carpe-diem-v-gulet/",
+    "summary": "Carpe Diem V is a 47 m gulet in Bodrum with 6 cabins for 12 guests and a crew of 7."
   },
   {
     "name": "Queen Of Makri",
@@ -699,12 +747,20 @@
     "port": "marmaris",
     "cabins": 6,
     "cabinsLabel": "6",
-    "lengthM": null,
+    "lengthM": 39.2,
     "guests": 12,
     "type": "Motoryacht",
     "source": "https://akasiayachting.com/deep-water-motor-yacht",
     "slug": "deep-water",
-    "images": []
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/motor-yacht-deep-water-1.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/motor-yacht-deep-water-2.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/motor-yacht-deep-water-3.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/motor-yacht-deep-water-4.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/motor-yacht-deep-water-5.jpg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/motor-yacht-deep-water/",
+    "summary": "Deep Water is a 39.2 m motor yacht in Marmaris with 6 cabins for 12 guests and a crew of 7."
   },
   {
     "name": "Berrak Su",
