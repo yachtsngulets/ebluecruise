@@ -29,6 +29,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/faq",
     "/blog",
     ...posts.map(postHref),
+    "/booking-conditions",
+    "/privacy-policy",
+    "/cookie-policy",
+    "/sitemap",
   ];
   return paths.map((p) => ({ url: site.url + p }));
 }
