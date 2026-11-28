@@ -9,7 +9,7 @@ import { NewsletterBox } from "@/components/NewsletterBox";
 import { RouteCard } from "@/components/RouteCard";
 import { TrustBar } from "@/components/TrustBar";
 import { YachtCard } from "@/components/YachtCard";
-import { countryName, getPlace, placeHref, places, routes, yachtsNear } from "@/lib/content";
+import { countryName, getPlace, placeHref, places, placesIn, routes, yachtsNear } from "@/lib/content";
 
 export function generateStaticParams() {
   return places.filter((p) => !p.isCountry).map((p) => ({ country: p.country, place: p.slug }));
@@ -32,9 +32,13 @@ export default async function PlacePage({ params }: P) {
   const intro = p.body.split(/\n## /)[0].trim();
   const needle = p.name.toLowerCase();
   const related = routes
-    .filter((r) => r.port === p.slug || r.intro.toLowerCase().includes(needle) || r.days.some((d) => d.title.toLowerCase().includes(needle)))
+    .filter((r) => r.port === p.slug || r.slug.includes(p.slug) || r.intro.toLowerCase().includes(needle) || r.days.some((d) => d.title.toLowerCase().includes(needle)))
     .slice(0, 4);
-  const boats = yachtsNear(country, p.slug, 3);
+  // Places without their own fleet show boats from the nearest base; each place starts at a different boat.
+  const base = ({ gokova: "bodrum", kas: "fethiye", bozburun: "marmaris" } as Record<string, string>)[p.slug] ?? p.slug;
+  const near = yachtsNear(country, base, 12);
+  const offset = (placesIn(country).findIndex((x) => x.slug === p.slug) % 4) * 3;
+  const boats = [...near.slice(offset), ...near.slice(0, offset)].slice(0, 3);
   const half = Math.ceil(p.faq.length / 2);
 
   const Section = ({ f }: { f: { q: string; a: string } }) => {
