@@ -55,19 +55,6 @@
     "images": []
   },
   {
-    "name": "Mio Vento",
-    "country": "turkey",
-    "port": "marmaris",
-    "cabins": 4,
-    "cabinsLabel": "4",
-    "lengthM": null,
-    "guests": 8,
-    "type": "Gulet",
-    "source": "https://mioventogulet.com",
-    "slug": "mio-vento",
-    "images": []
-  },
-  {
     "name": "Blu Dream",
     "country": "turkey",
     "port": "marmaris",
@@ -204,19 +191,6 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/golden-joy-gulet/",
     "summary": "Golden Joy Gulet: Comfortable 20m boat with 1 master and 3 double cabins for up to 8 guests. Ideal for families or small groups"
-  },
-  {
-    "name": "Grand Sailor",
-    "country": "turkey",
-    "port": "marmaris",
-    "cabins": 4,
-    "cabinsLabel": "4",
-    "lengthM": null,
-    "guests": 8,
-    "type": "Gulet",
-    "source": "https://www.goldenyachting.com/tr/gulet-grand-sailor",
-    "slug": "grand-sailor",
-    "images": []
   },
   {
     "name": "Optimist",
@@ -578,19 +552,6 @@
     "summary": "Calm Down is a 30 m trawler yacht in Bodrum with 6 cabins for 12 guests and a crew of 6."
   },
   {
-    "name": "Kora Ege",
-    "country": "turkey",
-    "port": "marmaris",
-    "cabins": 6,
-    "cabinsLabel": "6",
-    "lengthM": null,
-    "guests": 12,
-    "type": "Gulet",
-    "source": "https://www.goldenyachting.com/tr/gulet-koray-ege",
-    "slug": "kora-ege",
-    "images": []
-  },
-  {
     "name": "Carpe Diem V",
     "country": "turkey",
     "port": "bodrum",
@@ -945,19 +906,6 @@
     "summary": "Charter Uğur, a 32 m gulet in Marmaris with 7 cabins for 14 guests and a crew of 5."
   },
   {
-    "name": "Notus",
-    "country": "turkey",
-    "port": "bodrum",
-    "cabins": 7,
-    "cabinsLabel": "7",
-    "lengthM": null,
-    "guests": 14,
-    "type": "Gulet",
-    "source": "https://barbarosyachting.com/yachts/301?reservationType=LONG_TERM",
-    "slug": "notus",
-    "images": []
-  },
-  {
     "name": "Kaptan Mehmet Buğra",
     "country": "turkey",
     "port": "marmaris",
@@ -1166,19 +1114,6 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/fortuna-gulet/",
     "summary": "Fortuna gulet features 7 guest cabins, spacious deck areas and modern amenities. Ideal for private cruise holidays."
-  },
-  {
-    "name": "Nemesis",
-    "country": "turkey",
-    "port": "bodrum",
-    "cabins": 8,
-    "cabinsLabel": "8",
-    "lengthM": null,
-    "guests": 16,
-    "type": "Gulet",
-    "source": "https://barbarosyachting.com/tr/yatlar/nemesis",
-    "slug": "nemesis",
-    "images": []
   },
   {
     "name": "Oguzbey",
