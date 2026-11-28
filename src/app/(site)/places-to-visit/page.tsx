@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
+import { NewsletterBrokerRow } from "@/components/NewsletterBrokerRow";
 import { PlaceCard } from "@/components/PlaceCard";
-import { countries, placesIn } from "@/lib/content";
+import { YachtCard } from "@/components/YachtCard";
+import { countries, placesIn, yachts } from "@/lib/content";
+
+const crewed = (y: (typeof yachts)[number]) => y.category !== "bareboat" && y.category !== "catamaran";
 
 export const metadata: Metadata = {
   title: "Places to Visit in the Mediterranean on a Blue Cruise",
@@ -44,8 +48,12 @@ export default function PlacesPage() {
             </tbody>
           </table>
         </div>
-        {countries.map((c) => {
+        <NewsletterBrokerRow source="places-to-visit" className="mt-14" />
+        {countries.map((c, ci) => {
           const list = placesIn(c.slug);
+          // Different boats per country, spread over the luxury order so each row mixes sizes.
+          const fleet = yachts.filter((y) => y.country === c.slug && crewed(y) && y.images.length);
+          const boats = [0, 1, 2].map((k) => fleet[Math.floor((k * fleet.length) / 3)]).filter(Boolean);
           return (
             <section key={c.slug} className="mt-14">
               <div className="mb-5 flex items-end justify-between">
@@ -57,6 +65,16 @@ export default function PlacesPage() {
               ) : (
                 <p className="text-slate-600">Destination guides coming soon.</p>
               )}
+              {boats.length > 0 && (
+                <div className="mt-8 rounded-2xl bg-cream-100 p-6">
+                  <div className="mb-5 flex flex-wrap items-end justify-between gap-2">
+                    <h3 className="font-display text-2xl font-bold text-sea-900">Yachts for a blue cruise in {c.name}</h3>
+                    <Link href={`/all-boats?country=${c.slug}`} className="text-sm font-semibold text-sea-700 hover:underline">All {fleet.length} {c.name} yachts →</Link>
+                  </div>
+                  <div className="grid gap-5 md:grid-cols-3">{boats.map((y, i) => <YachtCard key={y.slug} yacht={y} index={i} />)}</div>
+                </div>
+              )}
+              {ci === 1 && <NewsletterBrokerRow source="places-to-visit-mid" className="mt-14" />}
             </section>
           );
         })}
