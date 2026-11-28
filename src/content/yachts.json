@@ -161,7 +161,7 @@
     "guests": 8,
     "type": "Trawler",
     "source": "https://www.goldenyachting.com/tr/trawler-golden-story",
-    "slug": "golden-stroy",
+    "slug": "golden-story",
     "images": [
       "https://miryaguletcharter.com/wp-content/uploads/2026/01/luxury-yacht-golden-story.jpg",
       "https://miryaguletcharter.com/wp-content/uploads/2026/01/golden-story-turkey.jpg",
@@ -335,7 +335,7 @@
     "guests": 12,
     "type": "Motor Yacht",
     "source": "https://navigayachting.com/en/boats/sanref-2/",
-    "slug": "sunref",
+    "slug": "sanref-falcon-115",
     "images": [
       "https://yachtsngulets.com/wp-content/uploads/2025/06/Sanref-Drone02-1024x575-1.jpg",
       "https://yachtsngulets.com/wp-content/uploads/2025/06/Sanref-Falcon-115-3-768x512-1.jpg",
@@ -617,7 +617,7 @@
     "guests": 12,
     "type": "Gulet",
     "source": "https://www.albatrosyachting.com/yat/carpediem-5/",
-    "slug": "carpe-diem-5",
+    "slug": "carpe-diem-v",
     "images": [
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/carpe-diem-v-gulet-1.jpg",
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/carpe-diem-v-gulet-2.jpg",
@@ -726,7 +726,7 @@
     "guests": 12,
     "type": "Motor Yacht",
     "source": "https://akasiayachting.com/ariela-yacht",
-    "slug": "arielle",
+    "slug": "ariela",
     "images": [
       "https://yachtsngulets.com/wp-content/uploads/2025/06/ariela-aerial-image-2-1-1.jpg",
       "https://yachtsngulets.com/wp-content/uploads/2025/06/ariela-aerial-image-5-1-1.jpg",
@@ -1003,7 +1003,7 @@
     "guests": 16,
     "type": "Gulet",
     "source": "https://drive.google.com/drive/folders/1P1tzx2SYK7r7r7w4xRuTb3F4zom4asU7?usp=share_link",
-    "slug": "kmb",
+    "slug": "kaptan-mehmet-bugra",
     "images": [
       "https://miryaguletcharter.com/wp-content/uploads/2025/12/aft-photo-of-the-kmb.jpg",
       "https://miryaguletcharter.com/wp-content/uploads/2025/12/new-style-aft-deck-on-mehmet-bugra.jpeg",
@@ -1068,7 +1068,7 @@
     "guests": 16,
     "type": "Gulet",
     "source": "https://www.goldenyachting.com/tr/gulet-queen-of-salmakis",
-    "slug": "queen-salmakis",
+    "slug": "queen-of-salmakis",
     "images": [
       "https://miryaguletcharter.com/wp-content/uploads/2022/10/queen-of-salmakis-gulet-photo1.jpg",
       "https://miryaguletcharter.com/wp-content/uploads/2022/10/queen-of-salmakis-gulet-photo2.jpg",
