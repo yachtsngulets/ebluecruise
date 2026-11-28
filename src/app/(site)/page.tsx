@@ -3,13 +3,14 @@ import { BrokerCard } from "@/components/BrokerCard";
 import { NewsletterBox } from "@/components/NewsletterBox";
 import { RouteCard } from "@/components/RouteCard";
 import { TrustBar } from "@/components/TrustBar";
-import { YachtArt } from "@/components/YachtArt";
+import Image from "next/image";
 import { YachtCard } from "@/components/YachtCard";
 import { routes, yachts } from "@/lib/content";
 
-const featuredYachts = ["gazella", "bella-mare", "queen-of-makri", "king-of-the-sea", "aegean-schatz", "cataleya"]
+const featuredYachts = ["gazella", "bella-mare", "queen-of-makri", "sema-tuana", "good-life", "maia"]
   .map((s) => yachts.find((y) => y.slug === s))
   .filter((y) => y !== undefined);
+const heroPhoto = yachts.find((y) => y.slug === "bella-mare")!.images[0];
 const featuredRoutes = ["from-bodrum-to-gokova-and-return-to-bodrum", "from-marmaris-to-fethiye", "from-fethiye-to-kas-kalkan-kekova-and-return-to-fethiye", "from-split-to-dubrovnik"]
   .map((s) => routes.find((r) => r.slug === s))
   .filter((r) => r !== undefined);
@@ -72,7 +73,7 @@ export default function HomePage() {
     <>
       {/* Hero */}
       <section className="relative overflow-hidden bg-sea-900 text-white">
-        <YachtArt variant={1} className="absolute inset-0 h-full w-full opacity-60" />
+        <Image src={heroPhoto} alt="Bella Mare gulet on a private blue cruise in Turkey" fill priority sizes="100vw" className="object-cover" />
         <div className="absolute inset-0 bg-gradient-to-b from-sea-950/70 via-sea-900/40 to-sea-950/80" />
         <div className="relative mx-auto max-w-5xl px-4 py-28 text-center sm:py-36">
           <p className="font-display text-2xl italic text-sun-400 sm:text-3xl">Sail the Blue, Live the Dream</p>

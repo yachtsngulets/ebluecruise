@@ -11,8 +11,9 @@ export const site = {
     licence: "11615",
   },
   broker: {
-    name: "Barış",
-    title: "Your Yacht Charter Broker",
+    name: "Barış Erdemir",
+    firstName: "Barış",
+    title: "Senior Yacht Charter Broker",
     photo: "/broker.jpg",
     languages: "English, Turkish",
   },

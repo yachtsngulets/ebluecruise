@@ -1,18 +1,35 @@
+import Image from "next/image";
 import Link from "next/link";
-import { BedDouble, Ruler, Users, Anchor } from "lucide-react";
+import { BedDouble, Ruler, Users, Anchor, Images } from "lucide-react";
 import { YachtArt } from "@/components/YachtArt";
-import { portName, type Yacht } from "@/lib/content";
+import { portName, yachtHref, type Yacht } from "@/lib/content";
 
 export function YachtCard({ yacht, index = 0 }: { yacht: Yacht; index?: number }) {
-  const href = `/get-a-quote?interest=${encodeURIComponent(`${yacht.type} ${yacht.name} (${portName(yacht.port)})`)}`;
+  const href = yachtHref(yacht);
+  const photo = yacht.images[0];
   return (
     <div className="group overflow-hidden rounded-2xl border border-sea-100 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg">
-      <div className="relative aspect-[5/3]">
-        <YachtArt variant={index} className="h-full w-full" />
+      <Link href={href} className="relative block aspect-[5/3] overflow-hidden bg-sea-100">
+        {photo ? (
+          <Image
+            src={photo}
+            alt={`${yacht.name} ${yacht.type.toLowerCase()} for blue cruise charter in ${portName(yacht.port)}`}
+            fill
+            sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+            className="object-cover transition duration-500 group-hover:scale-105"
+          />
+        ) : (
+          <YachtArt variant={index} className="h-full w-full" />
+        )}
         <span className="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-sea-900">{yacht.type}</span>
-      </div>
+        {yacht.images.length > 1 && (
+          <span className="absolute bottom-3 right-3 flex items-center gap-1 rounded-full bg-sea-950/70 px-2.5 py-1 text-xs font-semibold text-white">
+            <Images size={14} /> {yacht.images.length}
+          </span>
+        )}
+      </Link>
       <div className="p-5">
-        <p className="font-display text-xl font-bold text-sea-900">{yacht.name}</p>
+        <Link href={href} className="font-display text-xl font-bold text-sea-900 hover:text-sea-700">{yacht.name}</Link>
         <ul className="mt-3 grid grid-cols-2 gap-2 text-sm text-slate-600">
           <li className="flex items-center gap-1.5"><BedDouble size={16} className="text-sea-500" /> {yacht.cabinsLabel} cabins</li>
           {yacht.guests && <li className="flex items-center gap-1.5"><Users size={16} className="text-sea-500" /> {yacht.guests} guests</li>}
@@ -20,7 +37,7 @@ export function YachtCard({ yacht, index = 0 }: { yacht: Yacht; index?: number }
           <li className="flex items-center gap-1.5"><Anchor size={16} className="text-sea-500" /> {portName(yacht.port)}</li>
         </ul>
         <Link href={href} className="mt-4 block rounded-full bg-sea-700 py-2 text-center text-sm font-bold text-white transition group-hover:bg-coral-500">
-          Check Availability & Price
+          View Yacht & Check Availability
         </Link>
       </div>
     </div>

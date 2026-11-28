@@ -28,7 +28,7 @@ export function BrokerCard({ compact = false }: { compact?: boolean }) {
         <p className="flex items-center gap-2 text-slate-600"><Languages size={16} className="text-sea-500" /> {b.languages}</p>
         <div className="grid gap-2 pt-1">
           <Link href="/get-a-quote" className="rounded-full bg-sun-400 py-2 text-center font-bold uppercase text-sea-950 hover:bg-sun-500">
-            Ask {b.name} for a Quote
+            Ask {b.firstName} for a Quote
           </Link>
           {site.whatsapp && (
             <a href={`https://wa.me/${site.whatsapp}`} className="flex items-center justify-center gap-2 rounded-full bg-[#25D366] py-2 font-bold text-white">

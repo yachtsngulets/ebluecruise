@@ -1,0 +1,161 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { Anchor, BedDouble, CheckCircle2, MessageCircle, Ruler, Ship, Users } from "lucide-react";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { BrokerCard } from "@/components/BrokerCard";
+import { NewsletterBox } from "@/components/NewsletterBox";
+import { RouteCard } from "@/components/RouteCard";
+import { TrustBar } from "@/components/TrustBar";
+import { YachtArt } from "@/components/YachtArt";
+import { YachtCard } from "@/components/YachtCard";
+import { countryName, getYacht, portName, routesIn, yachtHref, yachts, yachtsNear } from "@/lib/content";
+import { site } from "@/lib/site";
+
+export function generateStaticParams() {
+  return yachts.map((y) => ({ slug: y.slug }));
+}
+
+type P = PageProps<"/all-boats/[slug]">;
+
+export async function generateMetadata({ params }: P): Promise<Metadata> {
+  const { slug } = await params;
+  const y = getYacht(slug);
+  if (!y) return {};
+  const where = `${portName(y.port)}, ${countryName(y.country)}`;
+  const size = [y.lengthM && `${y.lengthM} m`, `${y.cabinsLabel} cabins`, y.guests && `${y.guests} guests`].filter(Boolean).join(", ");
+  return {
+    title: { absolute: `${y.name} ${y.type} Charter in ${portName(y.port)} | Blue Cruise | ebluecruise` },
+    description: `Charter ${y.name}, a ${y.type.toLowerCase()} based in ${where} (${size}). See photos, ask for this week's availability and the best price for your blue cruise.`,
+    alternates: { canonical: yachtHref(y) },
+    openGraph: y.images[0] ? { images: [y.images[0]] } : undefined,
+  };
+}
+
+const included = [
+  "Professional captain and crew",
+  "Fuel for a standard cruising programme",
+  "Bed linen and towels, daily cabin cleaning",
+  "Snorkelling gear and kayak or SUP (most boats)",
+];
+
+export default async function YachtPage({ params }: P) {
+  const { slug } = await params;
+  const y = getYacht(slug);
+  if (!y) notFound();
+  const where = portName(y.port);
+  const interest = `${y.type} ${y.name} (${where})`;
+  const quote = `/get-a-quote?interest=${encodeURIComponent(interest)}`;
+  const wa = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(`Hello ${site.broker.firstName}, I am interested in ${y.name} (${where}). Is it available?`)}`;
+  const similar = yachtsNear(y.country, y.port, 7).filter((o) => o.slug !== y.slug).slice(0, 3);
+  const routes = routesIn(y.country, y.port).slice(0, 3);
+  const [main, ...thumbs] = y.images;
+
+  const facts = [
+    { icon: Ship, label: "Type", value: y.type },
+    { icon: BedDouble, label: "Cabins", value: y.cabinsLabel },
+    y.guests && { icon: Users, label: "Guests", value: String(y.guests) },
+    y.lengthM && { icon: Ruler, label: "Length", value: `${y.lengthM} m` },
+    { icon: Anchor, label: "Home port", value: `${where}, ${countryName(y.country)}` },
+  ].filter(Boolean) as { icon: typeof Ship; label: string; value: string }[];
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name: `${y.name} ${y.type}`,
+    description: y.summary ?? `${y.type} for private blue cruise charter in ${where}.`,
+    image: y.images,
+    brand: { "@type": "Organization", name: site.name },
+    url: site.url + yachtHref(y),
+  };
+
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <section className="bg-gradient-to-b from-sea-900 to-sea-700 text-white">
+        <div className="mx-auto max-w-6xl px-4 pb-10 pt-8">
+          <Breadcrumbs items={[{ label: "All Boats", href: "/all-boats" }, { label: y.name, href: yachtHref(y) }]} />
+          <div className="mt-4 flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <p className="text-sm font-semibold uppercase tracking-wider text-sun-400">{y.type} · {where}, {countryName(y.country)}</p>
+              <h1 className="mt-1 font-display text-4xl font-bold sm:text-5xl">{y.name}</h1>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              <Link href={quote} className="rounded-full bg-sun-400 px-6 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">Check Availability</Link>
+              <a href={wa} className="flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-3 font-bold text-white"><MessageCircle size={18} /> WhatsApp</a>
+            </div>
+          </div>
+
+          <div className="mt-6 grid gap-2 overflow-hidden rounded-2xl md:grid-cols-4 md:grid-rows-2">
+            <div className="relative aspect-[16/10] md:col-span-2 md:row-span-2 md:aspect-auto md:min-h-[420px]">
+              {main ? (
+                <Image src={main} alt={`${y.name} ${y.type.toLowerCase()} in ${where}`} fill priority sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
+              ) : (
+                <YachtArt className="h-full w-full" />
+              )}
+            </div>
+            {thumbs.slice(0, 4).map((src, i) => (
+              <div key={src} className="relative hidden aspect-[4/3] md:block">
+                <Image src={src} alt={`${y.name} photo ${i + 2}`} fill sizes="25vw" className="object-cover" />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+      <TrustBar />
+
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 lg:grid-cols-[1fr_360px]">
+        <div className="space-y-10">
+          <section>
+            <h2 className="font-display text-3xl font-bold text-sea-900">At a glance</h2>
+            <dl className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
+              {facts.map((f) => (
+                <div key={f.label} className="rounded-xl border border-sea-100 bg-white p-4">
+                  <dt className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-500"><f.icon size={16} className="text-sea-500" /> {f.label}</dt>
+                  <dd className="mt-1 text-lg font-bold text-sea-900">{f.value}</dd>
+                </div>
+              ))}
+            </dl>
+            <div className="prose-ebc mt-6">
+              {y.summary && <p>{y.summary}</p>}
+              <p>
+                {y.name} sails from {where} on private blue cruise charters. Choose a classic week along the coast, a shorter
+                3 or 4 night escape, or tell us your own idea and the captain will shape the route around your group.
+                Prices change with the season and the number of guests, so we always confirm the current rate and free
+                weeks for you personally.
+              </p>
+            </div>
+          </section>
+
+          <section className="rounded-2xl bg-cream-100 p-6">
+            <h2 className="font-display text-2xl font-bold text-sea-900">Usually included in a private charter</h2>
+            <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+              {included.map((t) => <li key={t} className="flex gap-2 text-slate-700"><CheckCircle2 size={18} className="mt-0.5 shrink-0 text-sea-500" /> {t}</li>)}
+            </ul>
+            <p className="mt-4 text-sm text-slate-600">Food and drinks, port fees and extras depend on the package. We list everything clearly in your offer.</p>
+          </section>
+
+          <NewsletterBox source={`yacht-${y.slug}`} />
+
+          {routes.length > 0 && (
+            <section>
+              <h2 className="font-display text-3xl font-bold text-sea-900">Popular routes from {where}</h2>
+              <div className="mt-5 grid gap-5 sm:grid-cols-2">{routes.map((r) => <RouteCard key={r.slug} route={r} />)}</div>
+            </section>
+          )}
+
+          {similar.length > 0 && (
+            <section>
+              <h2 className="font-display text-3xl font-bold text-sea-900">Similar yachts</h2>
+              <div className="mt-5 grid gap-5 sm:grid-cols-2 xl:grid-cols-3">{similar.map((o, i) => <YachtCard key={o.slug} yacht={o} index={i} />)}</div>
+            </section>
+          )}
+        </div>
+        <aside className="lg:sticky lg:top-24 lg:self-start">
+          <BrokerCard />
+        </aside>
+      </div>
+    </>
+  );
+}
