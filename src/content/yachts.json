@@ -750,12 +750,20 @@
     "port": "bodrum",
     "cabins": 6,
     "cabinsLabel": "6",
-    "lengthM": null,
+    "lengthM": 30.0,
     "guests": 12,
     "type": "Gulet",
     "source": "https://www.goldenyachting.com/tr/gulet-gul-sultan",
     "slug": "gul-sultan",
-    "images": []
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2026/01/gs-g-photo-2.jpeg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/01/gs-g-photo-3.jpeg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/01/gs-g-photo-4.jpeg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/01/gs-g-photo-5.jpeg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/01/gs-g-photo-6.jpeg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/gul-sultan/",
+    "summary": "Gul Sultan is a 30m gulet in Bodrum with a flybridge jacuzzi, 6 cabins for 12 guests and 5 crew."
   },
   {
     "name": "Freedom",
@@ -763,12 +771,20 @@
     "port": "bodrum",
     "cabins": 6,
     "cabinsLabel": "6",
-    "lengthM": null,
+    "lengthM": 32.0,
     "guests": 12,
     "type": "Gulet",
     "source": "https://www.goldenyachting.com/tr/gulet-freedom",
     "slug": "freedom",
-    "images": []
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2026/01/fd-g-photo-1.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/01/fd-g-photo-2.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/01/fd-g-photo-5.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/01/fd-g-photo-3.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/01/fd-g-photo-4.jpg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/freedom/",
+    "summary": "Freedom is a 32m gulet in Bodrum, refitted in 2023 with a flybridge jacuzzi, 6 cabins for 12 guests and 5 crew."
   },
   {
     "name": "Sema Tuana",
@@ -837,12 +853,20 @@
     "port": "bodrum",
     "cabins": 7,
     "cabinsLabel": "7",
-    "lengthM": null,
+    "lengthM": 44.0,
     "guests": 14,
     "type": "Gulet",
     "source": "https://www.goldenyachting.com/tr/gulet-esma-sultan",
     "slug": "esma-sultan",
-    "images": []
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2025/12/photo-50-esma-.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2025/12/photo-51-esma.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2025/12/esma-sultan-_-gilet.webp",
+      "https://miryaguletcharter.com/wp-content/uploads/2025/12/photo-61-esma.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2025/12/photo-60-esma.jpg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/esma-sultan-yacht-2/",
+    "summary": "Esma Sultan is a 44m gulet in Bodrum with 7 cabins for 14 guests, refitted in 2018."
   },
   {
     "name": "Ugur 2005",
@@ -878,17 +902,25 @@
     "images": []
   },
   {
-    "name": "KMB",
+    "name": "Kaptan Mehmet Buğra",
     "country": "turkey",
     "port": "marmaris",
     "cabins": 8,
     "cabinsLabel": "8",
-    "lengthM": null,
+    "lengthM": 34.0,
     "guests": 16,
     "type": "Gulet",
     "source": "https://drive.google.com/drive/folders/1P1tzx2SYK7r7r7w4xRuTb3F4zom4asU7?usp=share_link",
     "slug": "kmb",
-    "images": []
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2021/12/Kaptan-Mehmet-Bu%C4%9Fra-Gulet-16.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2025/12/aft-photo-of-the-kmb.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2025/12/new-style-aft-deck-on-mehmet-bugra.jpeg",
+      "https://miryaguletcharter.com/wp-content/uploads/2025/12/sunbeds-on-deck-.jpeg",
+      "https://miryaguletcharter.com/wp-content/uploads/2023/05/kaptan-mehmet-bugra-gulet.jpg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/kaptan-mehmet-bugra/",
+    "summary": "Kaptan Mehmet Buğra is a 34m gulet in Marmaris with 8 cabins and a crew of 7."
   },
   {
     "name": "Ada Deniz",
@@ -933,17 +965,25 @@
     "summary": "Queen of Rtt gulet is 32 meters in length and comprises of 8 cabins (6 double, 2 triple) to accommodate up to 18 guests."
   },
   {
-    "name": "Queen Salmakis",
+    "name": "Queen of Salmakis",
     "country": "turkey",
     "port": "bodrum",
     "cabins": 8,
     "cabinsLabel": "8",
-    "lengthM": null,
+    "lengthM": 39.0,
     "guests": 16,
     "type": "Gulet",
     "source": "https://www.goldenyachting.com/tr/gulet-queen-of-salmakis",
     "slug": "queen-salmakis",
-    "images": []
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2022/10/queen-of-salmakis-gulet-photo1.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2022/10/queen-of-salmakis-gulet-photo2.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2022/10/queen-of-salmakis-gulet-photo3.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2022/10/queen-of-salmakis-gulet-photo4.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2022/10/queen-of-salmakis-gulet-photo6.jpg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/queen-of-salmakis/",
+    "summary": "Queen of Salmakis gulet is 39 meters in length and comprises 8 cabins to accommodate up to 16 guests. Bodrum, Turkey"
   },
   {
     "name": "Lycian Queen",
@@ -993,12 +1033,20 @@
     "port": "marmaris",
     "cabins": 8,
     "cabinsLabel": "8",
-    "lengthM": null,
+    "lengthM": 32.0,
     "guests": 16,
     "type": "Gulet",
     "source": "https://www.goldenyachting.com/tr/gulet-vesta-1-sevil",
     "slug": "vesta-1-sevil",
-    "images": []
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2022/11/vesta-1-sevil-gulet-photo10.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2022/11/vesta-1-sevil-gulet-photo11.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2022/11/vesta-1-sevil-gulet-photo36.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2022/11/vesta-1-sevil-gulet-photo32.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2022/11/vesta-1-sevil-gulet-photo47.jpg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/vesta-1-sevil/",
+    "summary": "Vesta 1 Sevil gulet is 32 meters in length and comprises of 8 cabins (4 double, 4 triple) to accommodate up to 16 guests."
   },
   {
     "name": "Sun World 8",
@@ -1111,7 +1159,7 @@
     "images": []
   },
   {
-    "name": "King Of The Sea",
+    "name": "King of the Sea",
     "country": "turkey",
     "port": "marmaris",
     "cabins": null,
@@ -1121,7 +1169,15 @@
     "type": "Gulet",
     "source": "https://akasiayachting.com/king-of-the-sea",
     "slug": "king-of-the-sea",
-    "images": []
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2025/10/king-of-the-sea-photo-3.webp",
+      "https://miryaguletcharter.com/wp-content/uploads/2025/10/king-of-the-sea-yacht.webp",
+      "https://miryaguletcharter.com/wp-content/uploads/2025/10/Yacht-king-of-the-sea-photo-1.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2025/10/Yacht-king-of-the-sea-photo-8.webp",
+      "https://miryaguletcharter.com/wp-content/uploads/2025/10/Yacht-king-of-the-sea-photo-9.webp"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/king-of-the-sea/",
+    "summary": "King of the Sea is a 2024-built 50m motorsailer with 10 cabins for up to 22 guests."
   },
   {
     "name": "De Love",

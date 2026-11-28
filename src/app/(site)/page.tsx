@@ -7,7 +7,7 @@ import Image from "next/image";
 import { YachtCard } from "@/components/YachtCard";
 import { routes, yachts } from "@/lib/content";
 
-const featuredYachts = ["gazella", "bella-mare", "queen-of-makri", "sema-tuana", "good-life", "maia"]
+const featuredYachts = ["gazella", "bella-mare", "queen-of-makri", "king-of-the-sea", "good-life", "maia"]
   .map((s) => yachts.find((y) => y.slug === s))
   .filter((y) => y !== undefined);
 const heroPhoto = yachts.find((y) => y.slug === "bella-mare")!.images[0];
