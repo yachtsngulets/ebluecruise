@@ -81,7 +81,11 @@ export type Yacht = {
   miryaUrl?: string;
 };
 // Boats with real photos first, so lists look alive.
-export const yachts = (yachtsData as Yacht[]).toSorted((a, b) => Number(b.images.length > 0) - Number(a.images.length > 0));
+// Most luxurious first: boats with photos, then longest, then most cabins.
+const yachtSize = (y: Yacht) => y.lengthM ?? (y.cabins ?? (parseInt(y.cabinsLabel, 10) || 0)) * 4;
+export const byLuxury = (a: Yacht, b: Yacht) =>
+  Number(b.images.length > 0) - Number(a.images.length > 0) || yachtSize(b) - yachtSize(a) || (b.cabins ?? 0) - (a.cabins ?? 0);
+export const yachts = (yachtsData as Yacht[]).toSorted(byLuxury);
 export const getYacht = (slug: string) => yachts.find((y) => y.slug === slug);
 export const yachtHref = (y: Yacht) => `/all-boats/${y.slug}`;
 
@@ -90,9 +94,10 @@ export function yachtsNear(country: string, port?: string, limit = 6) {
   const inCountry = yachts.filter((y) => y.country === country);
   const atPort = port ? inCountry.filter((y) => y.port === port) : [];
   const rest = inCountry.filter((y) => !atPort.includes(y));
-  // Prefer a spread of sizes so the visitor sees options
+  // Same port first, luxury order inside (yachts is pre-sorted); boats with photos before those without.
+  // Then prefer a spread of sizes so the visitor sees options.
   const hasPhoto = (y: Yacht) => Number(y.images.length > 0);
-  const pick = [...atPort, ...rest].sort((a, b) => hasPhoto(b) - hasPhoto(a) || (b.cabins ?? 10) - (a.cabins ?? 10));
+  const pick = [...atPort, ...rest].toSorted((a, b) => hasPhoto(b) - hasPhoto(a));
   const out: Yacht[] = [];
   for (const y of pick) if (out.length < limit && !out.some((o) => o.cabinsLabel === y.cabinsLabel && out.length < 3)) out.push(y);
   for (const y of pick) if (out.length < limit && !out.includes(y)) out.push(y);

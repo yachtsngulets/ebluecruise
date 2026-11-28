@@ -16,11 +16,7 @@ export function categoryMetadata(slug: string): Metadata {
 
 export function CategoryPage({ slug }: { slug: string }) {
   const c = getCategory(slug)!;
-  // Most luxurious first: boats with photos, then longest, then most cabins
-  const size = (y: (typeof yachts)[number]) => y.lengthM ?? (y.cabins ?? (parseInt(y.cabinsLabel, 10) || 0)) * 4;
-  const list = yachts
-    .filter((y) => y.category === slug)
-    .toSorted((a, b) => Number(b.images.length > 0) - Number(a.images.length > 0) || size(b) - size(a) || (b.cabins ?? 0) - (a.cabins ?? 0));
+  const list = yachts.filter((y) => y.category === slug); // already sorted most luxurious first
   const byCountry = ["turkey", "greece", "croatia"].map((k) => ({ k, items: list.filter((y) => y.country === k) })).filter((g) => g.items.length);
   return (
     <>
