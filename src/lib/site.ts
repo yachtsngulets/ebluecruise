@@ -1,0 +1,84 @@
+export const site = {
+  name: "ebluecruise.com",
+  url: "https://ebluecruise.com",
+  since: 2011,
+  email: "info@ebluecruise.com",
+  // TODO: real phone / WhatsApp number from Barış
+  whatsapp: "",
+};
+
+export type NavItem = { label: string; href: string; children?: NavItem[] };
+
+// "Get A Quote" is rendered separately as the centred highlighted button.
+export const navLeft: NavItem[] = [
+  { label: "Home", href: "/" },
+  { label: "All Boats", href: "/all-boats" },
+  { label: "Cabin Charter", href: "/cabin-charter" },
+  { label: "3 Nights Charter", href: "/3-nights-charter" },
+];
+
+export const navRight: NavItem[] = [
+  {
+    label: "Itineraries",
+    href: "/itineraries",
+    children: [
+      { label: "Turkey", href: "/itineraries/turkey" },
+      { label: "Greece", href: "/itineraries/greece" },
+      { label: "Croatia", href: "/itineraries/croatia" },
+    ],
+  },
+  { label: "Land Tours", href: "/land-tours" },
+  {
+    label: "Places to Visit",
+    href: "/places-to-visit",
+    children: [
+      { label: "Turkey", href: "/places-to-visit/turkey" },
+      { label: "Greece", href: "/places-to-visit/greece" },
+      { label: "Croatia", href: "/places-to-visit/croatia" },
+    ],
+  },
+];
+
+export const footerColumns: { title: string; links: NavItem[] }[] = [
+  {
+    title: "Charter",
+    links: [
+      { label: "All Boats", href: "/all-boats" },
+      { label: "Cabin Charter", href: "/cabin-charter" },
+      { label: "3 Nights Charter", href: "/3-nights-charter" },
+      { label: "Last Minute Deals", href: "/last-minute-deals" },
+      { label: "Get A Quote", href: "/get-a-quote" },
+    ],
+  },
+  {
+    title: "Explore",
+    links: [
+      { label: "What is a Blue Cruise?", href: "/what-is-a-blue-cruise" },
+      { label: "Blue Cruise in Turkey", href: "/itineraries/turkey" },
+      { label: "Itineraries", href: "/itineraries" },
+      { label: "Places to Visit", href: "/places-to-visit" },
+      { label: "Land Tours", href: "/land-tours" },
+    ],
+  },
+  {
+    title: "Company",
+    links: [
+      { label: "About Us", href: "/about-us" },
+      { label: "How to Charter", href: "/how-to-charter" },
+      { label: "Cooperation", href: "/cooperation" },
+      { label: "Testimonials", href: "/testimonials" },
+      { label: "Blog", href: "/blog" },
+      { label: "FAQ", href: "/faq" },
+    ],
+  },
+  {
+    title: "Legal",
+    links: [
+      { label: "Booking Conditions", href: "/booking-conditions" },
+      { label: "Privacy Policy", href: "/privacy-policy" },
+      { label: "Cookie Policy", href: "/cookie-policy" },
+      { label: "Sitemap", href: "/sitemap" },
+      { label: "Charter Portal Login", href: "/portal/login" },
+    ],
+  },
+];

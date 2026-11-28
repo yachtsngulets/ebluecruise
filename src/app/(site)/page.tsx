@@ -1,0 +1,212 @@
+import Link from "next/link";
+
+const why = [
+  {
+    title: "Best Rate Guaranteed",
+    text: "Enjoy premium charter service at guaranteed lowest market rates. You get the best price for your private blue cruise, guaranteed.",
+  },
+  {
+    title: "Sail & Stay Tours",
+    text: "Combine your blue cruise with guided land tour packages in Turkey and visit historical sites and cities.",
+  },
+  {
+    title: "End-to-End VIP Service",
+    text: "Private transfers and dedicated embarkation assistance. We manage every detail from your arrival to the boat.",
+  },
+  {
+    title: "Gourmet Dining On Board",
+    text: "Fine dining prepared daily with fresh local ingredients, customised to your group's taste and dietary needs.",
+  },
+];
+
+const collections = [
+  { title: "Large Capacity Boats", href: "/all-boats?collection=large-capacity" },
+  { title: "Jacuzzi on Deck", href: "/all-boats?collection=jacuzzi" },
+  { title: "2 Master Cabins", href: "/all-boats?collection=2-master-cabins" },
+  { title: "Awarded Boats", href: "/all-boats?collection=awarded" },
+];
+
+const countries = [
+  {
+    name: "Turkey",
+    href: "/itineraries/turkey",
+    text: "Quiet pine-fringed coves of the Turkish Riviera, from Bodrum and Bozburun to Marmaris, Göcek and Fethiye.",
+  },
+  {
+    name: "Greece",
+    href: "/itineraries/greece",
+    text: "Island hopping across the Dodecanese: Rhodes, Kos, Symi, Patmos and beyond.",
+  },
+  {
+    name: "Croatia",
+    href: "/itineraries/croatia",
+    text: "Historic fortresses and the Dalmatian islands between Split and Dubrovnik.",
+  },
+];
+
+function SectionTitle({ eyebrow, title }: { eyebrow?: string; title: string }) {
+  return (
+    <div className="mb-8 text-center">
+      {eyebrow && <p className="text-sm font-semibold uppercase tracking-widest text-coral-500">{eyebrow}</p>}
+      <h3 className="mt-2 font-display text-3xl font-bold text-sea-900 sm:text-4xl">{title}</h3>
+    </div>
+  );
+}
+
+export default function HomePage() {
+  return (
+    <>
+      {/* Hero */}
+      <section className="relative overflow-hidden bg-gradient-to-b from-sea-700 via-sea-500 to-sea-700 text-white">
+        <div className="mx-auto max-w-5xl px-4 py-28 text-center sm:py-36">
+          <p className="font-display text-2xl italic text-sun-400 sm:text-3xl">Sail the Blue, Live the Dream</p>
+          <h1 className="mt-4 font-display text-4xl font-bold leading-tight sm:text-6xl">
+            Blue Cruise Holidays in Turkey, Greece &amp; Croatia
+          </h1>
+          <p className="mx-auto mt-6 max-w-3xl text-lg text-white/90">
+            Escape into the blue waters of the Mediterranean with custom-designed gulet charters. Discover exclusive boat
+            holiday services across Turkey, Greece and Croatia, and save big with our handpicked last minute yacht charter
+            deals.
+          </p>
+          <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
+            <Link href="/all-boats" className="rounded-full bg-sun-400 px-8 py-3 font-bold uppercase tracking-wide text-sea-950 hover:bg-sun-500">
+              View Charter Boats
+            </Link>
+            <Link href="/get-a-quote" className="rounded-full border-2 border-white px-8 py-3 font-bold uppercase tracking-wide hover:bg-white hover:text-sea-900">
+              Inquire Now
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Last minute */}
+      <section className="bg-sun-400 py-6 text-center text-sea-950">
+        <h2 className="font-display text-2xl font-bold">
+          <Link href="/last-minute-deals" className="hover:underline">View Last Minute Deals →</Link>
+        </h2>
+      </section>
+
+      {/* Intro */}
+      <section className="mx-auto max-w-4xl px-4 py-16 text-center text-lg leading-relaxed">
+        <p>
+          Welcome to ebluecruise.com. We invite you to an unforgettable blue cruise holiday across the turquoise waters of
+          Turkey, Greece and Croatia. Since 2011, our team has delivered private yacht charters, cabin cruises, last minute
+          deals and curated land experiences across the Mediterranean. We inspect every yacht in our fleet personally, so we
+          only offer verified vessels that pass our strict quality standards.
+        </p>
+      </section>
+
+      {/* Why us */}
+      <section className="bg-white py-16">
+        <div className="mx-auto max-w-7xl px-4">
+          <SectionTitle eyebrow="Why ebluecruise.com?" title="Your Yacht Charter Brokers & Local Experts Since 2011" />
+          <p className="mx-auto mb-10 max-w-3xl text-center">
+            Every detail of your blue cruise is personally handled, from your arrival to hidden coves across the
+            Mediterranean.
+          </p>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {why.map((w) => (
+              <div key={w.title} className="rounded-xl border border-sea-100 bg-cream-50 p-6">
+                <p className="font-display text-xl font-bold text-sea-700">{w.title}</p>
+                <p className="mt-3 text-sm leading-relaxed">{w.text}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Yachts */}
+      <section className="py-16">
+        <div className="mx-auto max-w-7xl px-4">
+          <SectionTitle eyebrow="Tailored Charters in Turkey, Greece & Croatia" title="Hand-Picked Charter Yachts & Gulets" />
+          <p className="mx-auto max-w-3xl text-center">
+            Explore our fleet of inspected Turkish gulets, motor yachts, catamarans and bareboats. Choose between private or
+            shared charter options for your ideal voyage.
+          </p>
+          {/* Featured yachts from the CMS go here */}
+          <div className="mt-8 text-center">
+            <Link href="/all-boats" className="font-semibold text-sea-700 hover:underline">See all boats →</Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Collections */}
+      <section className="bg-white py-16">
+        <div className="mx-auto max-w-7xl px-4">
+          <SectionTitle title="Curated Collections for Every Blue Voyage" />
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {collections.map((c) => (
+              <Link key={c.href} href={c.href} className="rounded-xl bg-sea-900 p-8 text-center font-display text-xl font-bold text-white hover:bg-sea-700">
+                {c.title}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Routes */}
+      <section className="py-16">
+        <div className="mx-auto max-w-7xl px-4">
+          <SectionTitle eyebrow="Unforgettable Voyages" title="Blue Cruise Routes" />
+          <div className="grid gap-6 md:grid-cols-3">
+            {countries.map((c) => (
+              <Link key={c.name} href={c.href} className="rounded-xl border border-sea-100 bg-white p-6 shadow-sm hover:shadow-md">
+                <p className="font-display text-2xl font-bold text-sea-900">Blue Cruise in {c.name}</p>
+                <p className="mt-3 text-sm">{c.text}</p>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Personally handled */}
+      <section className="bg-sea-900 py-16 text-white">
+        <div className="mx-auto max-w-4xl px-4 text-center">
+          <h3 className="font-display text-3xl font-bold">Your Tour, Personally Handled</h3>
+          <p className="mt-4 text-white/85">
+            From your first inquiry until your final disembarkation, your dedicated charter manager stays in touch with you and
+            your captain. After booking you get your own private Charter Portal with your contract, itinerary and a live chat
+            with your broker and crew.
+          </p>
+          <Link href="/how-to-charter" className="mt-8 inline-block rounded-full bg-sun-400 px-8 py-3 font-bold uppercase text-sea-950">
+            How to Charter
+          </Link>
+        </div>
+      </section>
+
+      {/* Land tours */}
+      <section className="py-16">
+        <div className="mx-auto max-w-4xl px-4 text-center">
+          <h3 className="font-display text-3xl font-bold text-sea-900">Choose Your Land Tour Packages in Turkey</h3>
+          <p className="mt-4">Combine your blue cruise with guided tours to Ephesus, Cappadocia, Istanbul and more.</p>
+          <Link href="/land-tours" className="mt-6 inline-block font-semibold text-sea-700 hover:underline">Explore land tours →</Link>
+        </div>
+      </section>
+
+      {/* Testimonials + Blog placeholders */}
+      <section className="bg-white py-16">
+        <div className="mx-auto grid max-w-7xl gap-12 px-4 md:grid-cols-2">
+          <div>
+            <h3 className="font-display text-3xl font-bold text-sea-900">Latest Feedbacks</h3>
+            {/* Real guest reviews from the CMS go here */}
+            <Link href="/testimonials" className="mt-4 inline-block font-semibold text-sea-700 hover:underline">Read guest reviews →</Link>
+          </div>
+          <div>
+            <h3 className="font-display text-3xl font-bold text-sea-900">Good to Know</h3>
+            {/* Latest blog posts from the CMS go here */}
+            <Link href="/blog" className="mt-4 inline-block font-semibold text-sea-700 hover:underline">Visit the blog →</Link>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="bg-coral-500 py-14 text-center text-white">
+        <h3 className="font-display text-3xl font-bold">Ready to Sail?</h3>
+        <p className="mt-3">Contact ebluecruise.com today to lock in your blue cruise holiday.</p>
+        <Link href="/get-a-quote" className="mt-6 inline-block rounded-full bg-white px-8 py-3 font-bold uppercase text-coral-500">
+          Get A Quote
+        </Link>
+      </section>
+    </>
+  );
+}

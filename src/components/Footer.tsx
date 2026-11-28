@@ -1,0 +1,39 @@
+import Link from "next/link";
+import { footerColumns, site } from "@/lib/site";
+
+export function Footer() {
+  return (
+    <footer className="mt-auto bg-sea-950 text-white/80">
+      <div className="mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:grid-cols-2 lg:grid-cols-5">
+        <div>
+          <p className="font-display text-xl font-bold text-white">
+            e<span className="text-sun-400">blue</span>cruise.com
+          </p>
+          <p className="mt-3 text-sm">
+            Your yacht charter brokers and local experts since {site.since}. Blue cruise holidays in Turkey, Greece and Croatia.
+          </p>
+          <a href={`mailto:${site.email}`} className="mt-3 block text-sm text-sun-400">
+            {site.email}
+          </a>
+        </div>
+        {footerColumns.map((col) => (
+          <div key={col.title}>
+            <p className="mb-3 text-sm font-semibold uppercase tracking-wider text-white">{col.title}</p>
+            <ul className="space-y-2 text-sm">
+              {col.links.map((l) => (
+                <li key={l.href}>
+                  <Link href={l.href} className="hover:text-sun-400">
+                    {l.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+      <p className="border-t border-white/10 py-4 text-center text-xs text-white/50">
+        © {site.since}–2026 ebluecruise.com. All rights reserved.
+      </p>
+    </footer>
+  );
+}
