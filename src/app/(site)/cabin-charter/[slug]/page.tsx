@@ -34,6 +34,7 @@ export default async function CabinCruisePage({ params }: P) {
   if (!c) notFound();
   const boat = getYacht(c.heroYacht);
   const photos = boat ? (await getGallery(boat)).slice(0, 12) : [];
+  const hero = photos[cabinCruises.indexOf(c) % Math.max(photos.length, 1)];
   const interest = `Cabin Charter: ${c.title}`;
   const quote = (date?: string) => `/get-a-quote?interest=${encodeURIComponent(date ? `${interest}, departure ${date}.${cabinYear}` : interest)}`;
   const wa = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(`Hello ${site.broker.firstName}, I am interested in a cabin on the ${c.title} (${cabinYear}).`)}`;
@@ -62,7 +63,7 @@ export default async function CabinCruisePage({ params }: P) {
     <GalleryProvider images={photos} alt={`Example gulet for the ${c.title}`}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <section className="relative overflow-hidden bg-sea-900 text-white">
-        {photos[0] && <Image src={photos[0]} alt={`Gulet on the ${c.title}`} fill priority sizes="100vw" className="object-cover opacity-45" />}
+        {hero && <Image src={hero} alt={`Gulet on the ${c.title}`} fill priority sizes="100vw" className="object-cover opacity-45" />}
         <div className="absolute inset-0 bg-gradient-to-b from-sea-950/70 via-sea-900/50 to-sea-950/85" />
         <div className="relative mx-auto max-w-6xl px-4 py-14 sm:py-20">
           <Breadcrumbs items={[{ label: "Cabin Charter", href: "/cabin-charter" }, { label: c.title, href: cabinHref(c) }]} />

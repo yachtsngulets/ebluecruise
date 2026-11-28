@@ -2,10 +2,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { CalendarDays, MapPin, Moon } from "lucide-react";
 import { getYacht } from "@/lib/content";
-import { cabinHref, eur, fromPrice, prettyDate, type CabinCruise } from "@/lib/cabin-cruises";
+import { cabinCruises, cabinHref, eur, fromPrice, prettyDate, type CabinCruise } from "@/lib/cabin-cruises";
 
 export function CabinCruiseCard({ cruise }: { cruise: CabinCruise }) {
-  const photo = getYacht(cruise.heroYacht)?.images[0];
+  const imgs = getYacht(cruise.heroYacht)?.images ?? [];
+  const photo = imgs[cabinCruises.indexOf(cruise) % Math.max(imgs.length, 1)];
   return (
     <Link href={cabinHref(cruise)} className="group flex flex-col overflow-hidden rounded-2xl border border-sea-100 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg">
       <div className="relative aspect-[16/10] bg-sea-100">

@@ -223,7 +223,7 @@ export const cabinCruises: CabinCruise[] = [
     lateArrival: "Arriving after 18:00? Take a taxi to Kargıcak Bay and the crew will collect you by tender at no cost.",
     portCharge: 50,
     portChargeWhen: "paid when you book",
-    heroYacht: "gazella",
+    heroYacht: "boreas",
     intro:
       "Six nights on a traditional wooden gulet from Bodrum into the Gulf of Gökova, one of the greenest and quietest corners of the Turkish coast. Swim at Orak Island, walk on Cleopatra's golden beach and spend the nights in pine-fringed bays, with all meals cooked on board.",
     highlights: ["Orak Island and its clear water", "Cleopatra Island and ancient Kedrai", "English Harbour and Longoz", "All meals on board"],
@@ -263,7 +263,7 @@ export const cabinCruises: CabinCruise[] = [
     lateArrival: "Arriving after 18:00? Take a taxi to Adaköy Marina and the crew will collect you by tender at no cost.",
     portCharge: 50,
     portChargeWhen: "paid when you book",
-    heroYacht: "blu-dream",
+    heroYacht: "boreas",
     intro:
       "A week along the Turkish Riviera from Marmaris to the Gulf of Fethiye and back. Ekincik and the Dalyan river, Cleopatra's Bath in Göcek, Red Island and the islands of the Fethiye gulf, on a traditional gulet with full board.",
     highlights: ["Ekincik and the Dalyan river trip", "Cleopatra's Bath and the Göcek bays", "Fethiye Tuesday market", "All meals on board"],
@@ -301,7 +301,7 @@ export const cabinCruises: CabinCruise[] = [
     lateArrival: "Arriving after 18:00? Take a taxi to Kargıcak Bay and the crew will collect you by tender at no cost.",
     portCharge: 30,
     portChargeWhen: "paid when you book",
-    heroYacht: "golden-joy",
+    heroYacht: "boreas",
     intro:
       "The first half of the Gökova week as a short break. Three nights from Bodrum to Karacasöğüt near Marmaris, with Orak Island, Çökertme and the quiet bays of Tuzla and Ayın. Combine it with the return cruise for a full week.",
     highlights: ["Three nights, Saturday to Tuesday", "Orak Island and Çökertme", "Ends near Marmaris and Dalaman airport", "All meals on board"],
@@ -343,7 +343,7 @@ export const cabinCruises: CabinCruise[] = [
     disembark: "Friday by 12:00, Bodrum harbour",
     portCharge: 30,
     portChargeWhen: "paid when you book",
-    heroYacht: "optimist",
+    heroYacht: "boreas",
     intro:
       "The second half of the Gökova week. Board near Marmaris on Tuesday and cruise back to Bodrum via Cleopatra Island, English Harbour, Longoz and Black Island, three of the most memorable nights on the coast.",
     highlights: ["Three nights, Tuesday to Friday", "Cleopatra Island's golden beach", "Longoz and English Harbour", "All meals on board"],
@@ -384,7 +384,7 @@ export const cabinCruises: CabinCruise[] = [
     lateArrival: "Arriving after 18:00? Take a taxi to Adaköy Marina and the crew will collect you by tender at no cost.",
     portCharge: 30,
     portChargeWhen: "paid when you book",
-    heroYacht: "prenses-esila",
+    heroYacht: "boreas",
     intro:
       "A one way short cruise from Marmaris to Fethiye. Paradise Island, Ekincik and the Dalyan river, Cleopatra's Bath and Red Island in three relaxed nights, ending in Fethiye on market day.",
     highlights: ["Three nights, Saturday to Tuesday", "Dalyan river and Turtle Beach option", "Cleopatra's Bath in Göcek", "Ends near Dalaman airport"],
@@ -425,7 +425,7 @@ export const cabinCruises: CabinCruise[] = [
     disembark: "Friday by 12:00, Marmaris harbour",
     portCharge: 30,
     portChargeWhen: "paid when you book",
-    heroYacht: "luce-del-mare",
+    heroYacht: "boreas",
     intro:
       "The return half of the Fethiye week. Board in Fethiye on Tuesday and cruise the islands of the gulf, Göbün, Aşı Bay and Semizce back to Marmaris. The best value cabin cruise of the season.",
     highlights: ["Three nights, Tuesday to Friday", "Islands of the Fethiye gulf", "Quiet bays of Semizce and Kumlubük", "All meals on board"],
@@ -465,7 +465,7 @@ export const cabinCruises: CabinCruise[] = [
     aircon: "Up to 6 hours a day",
     portCharge: 150,
     portChargeWhen: "paid on board",
-    heroYacht: "aegean-schatz",
+    heroYacht: "boreas",
     intro:
       "Island hopping in the Greek Dodecanese, a short hop from Bodrum. From Kos you sail to the sponge-diving island of Kalymnos, Italian-styled Leros, sleepy Lipsi, holy Patmos and the remote islet of Levitha, with evenings in harbour towns and their tavernas.",
     highlights: ["Six Greek islands in one week", "Patmos, a UNESCO World Heritage site", "Evenings in harbour villages", "Easy to combine with a Bodrum holiday"],
@@ -510,7 +510,7 @@ export const cabinCruises: CabinCruise[] = [
     aircon: "Up to 6 hours a day",
     portCharge: 150,
     portChargeWhen: "paid on board",
-    heroYacht: "athena",
+    heroYacht: "boreas",
     intro:
       "A week around Rhodes and its small neighbours. Colourful Symi, the monastery of Panormitis, wild Tilos, tiny Chalki and Anthony Quinn Bay, with the medieval Old Town of Rhodes at the start and end of your cruise.",
     highlights: ["Rhodes Old Town, a UNESCO site", "Symi harbour and Panormitis monastery", "Tilos and Chalki", "Anthony Quinn Bay"],
@@ -555,7 +555,7 @@ export const cabinCruises: CabinCruise[] = [
     aircon: "Up to 6 hours a day",
     portCharge: 150,
     portChargeWhen: "paid on board",
-    heroYacht: "green-ray",
+    heroYacht: "boreas",
     intro:
       "Emerald water and green islands in the Ionian Sea. From Venetian Corfu you sail to the Blue Lagoon of Sivota, the castle town of Parga, the white beaches of Antipaxos and the olive groves of Paxos.",
     highlights: ["Blue Lagoon of Sivota", "Parga and its Venetian castle", "Voutoumi beach on Antipaxos", "Gaios and Lakka on Paxos"],
