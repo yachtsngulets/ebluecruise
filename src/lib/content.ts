@@ -103,3 +103,48 @@ export function yachtsNear(country: string, port?: string, limit = 6) {
   for (const y of pick) if (out.length < limit && !out.includes(y)) out.push(y);
   return out;
 }
+
+/** Ports without their own fleet borrow boats from the nearest base. */
+const nearestBase: Record<string, string> = { bozburun: "marmaris", gocek: "fethiye" };
+const crewed = (y: Yacht) => y.category !== "bareboat" && y.category !== "catamaran";
+const routeBoatCache = new Map<string, Map<string, Yacht[]>>();
+
+/**
+ * Boats to feature on a route page. Every route in a country gets its own boats, so pages do not repeat
+ * each other: boats from the route's home port are dealt out in turn (keeping a mix of sizes on each page),
+ * and routes whose port runs short are topped up with boats no other route uses yet.
+ */
+export function boatsForRoute(r: Route, perRoute = 3): Yacht[] {
+  let byRoute = routeBoatCache.get(r.country);
+  if (!byRoute) {
+    byRoute = new Map();
+    const fleet = yachts.filter((y) => y.country === r.country && crewed(y) && y.images.length > 0);
+    const base = (port: string) => nearestBase[port] ?? port;
+    const used = new Set<string>();
+    const countryRoutes = routesIn(r.country);
+    const ports = [...new Set(countryRoutes.map((x) => base(x.port)))];
+    for (const port of ports) {
+      const rs = countryRoutes.filter((x) => base(x.port) === port);
+      const local = fleet.filter((y) => base(y.port) === port);
+      rs.forEach((x, i) => {
+        const picks = local.filter((_, k) => k % rs.length === i).slice(0, perRoute);
+        picks.forEach((y) => used.add(y.slug));
+        byRoute!.set(x.slug, picks);
+      });
+    }
+    for (const x of countryRoutes) {
+      const picks = byRoute.get(x.slug)!;
+      for (const y of fleet) {
+        if (picks.length >= perRoute) break;
+        if (!used.has(y.slug)) {
+          picks.push(y);
+          used.add(y.slug);
+        }
+      }
+      // Fleet exhausted: fall back to the usual nearby boats.
+      for (const y of yachtsNear(x.country, x.port, perRoute * 3)) if (picks.length < perRoute && !picks.includes(y)) picks.push(y);
+    }
+    routeBoatCache.set(r.country, byRoute);
+  }
+  return byRoute.get(r.slug) ?? yachtsNear(r.country, r.port, perRoute);
+}

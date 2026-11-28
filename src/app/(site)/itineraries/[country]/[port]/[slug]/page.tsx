@@ -8,7 +8,7 @@ import { NewsletterBox } from "@/components/NewsletterBox";
 import { TrustBar } from "@/components/TrustBar";
 import { YachtCard } from "@/components/YachtCard";
 import { RouteCard } from "@/components/RouteCard";
-import { countryName, getRoute, portName, routeHref, routes, routesIn, yachtsNear } from "@/lib/content";
+import { boatsForRoute, countryName, getRoute, portName, routeHref, routes, routesIn } from "@/lib/content";
 import { site } from "@/lib/site";
 
 export function generateStaticParams() {
@@ -44,7 +44,7 @@ export default async function RoutePage({ params }: P) {
     provider: { "@type": "TravelAgency", name: site.name, url: site.url },
   };
 
-  const boats = yachtsNear(country, port, 3);
+  const boats = boatsForRoute(r);
   const quoteHref = `/get-a-quote?interest=${encodeURIComponent(r.h1)}`;
   const facts = [
     { Icon: Moon, label: "Duration", value: `${r.nights} nights / ${r.nights + 1} days` },
