@@ -14,6 +14,9 @@ export function categoryMetadata(slug: string): Metadata {
   return { title: { absolute: `${c.seoTitle} | ebluecruise` }, description: c.seoDescription, alternates: { canonical: c.path } };
 }
 
+/** Long country lists get a second newsletter and broker block after this many boats. */
+const SPLIT_AT = 18;
+
 export function CategoryPage({ slug }: { slug: string }) {
   const c = getCategory(slug)!;
   const list = yachts.filter((y) => y.category === slug); // already sorted most luxurious first
@@ -59,9 +62,14 @@ export function CategoryPage({ slug }: { slug: string }) {
             <h2 className="font-display text-3xl font-bold text-sea-900">
               {c.label} in {countryName(g.k)} <span className="text-lg font-normal text-slate-500">({g.items.length})</span>
             </h2>
-            <div className="mt-5 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {g.items.map((y, i) => <YachtCard key={y.slug} yacht={y} index={i} />)}
-            </div>
+            {(g.items.length > SPLIT_AT + 6 ? [g.items.slice(0, SPLIT_AT), g.items.slice(SPLIT_AT)] : [g.items]).map((part, pi) => (
+              <div key={pi}>
+                {pi > 0 && <div className="mt-12 grid items-stretch gap-6 lg:grid-cols-[1fr_360px]"><NewsletterBox source={`category-${slug}-mid`} /><BrokerCard compact /></div>}
+                <div className={`${pi > 0 ? "mt-12" : "mt-5"} grid gap-6 sm:grid-cols-2 lg:grid-cols-3`}>
+                  {part.map((y, i) => <YachtCard key={y.slug} yacht={y} index={i + pi * SPLIT_AT} />)}
+                </div>
+              </div>
+            ))}
             {gi === 0 && byCountry.length > 1 && <div className="mt-12 grid items-stretch gap-6 lg:grid-cols-[1fr_360px]"><NewsletterBox source={`category-${slug}`} /><BrokerCard compact /></div>}
           </section>
         ))}
