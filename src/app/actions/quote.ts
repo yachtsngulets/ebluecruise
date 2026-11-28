@@ -1,0 +1,94 @@
+"use server";
+
+import { createAdminClient } from "@/lib/supabase/admin";
+import { site } from "@/lib/site";
+
+export type QuoteState =
+  | { status: "sent"; name: string }
+  | { status: "manual"; summary: string } // no backend yet: visitor finishes via WhatsApp or email
+  | { status: "error"; message: string; values: Record<string, string> }
+  | null;
+
+const str = (f: FormData, k: string, max = 500) => String(f.get(k) ?? "").trim().slice(0, max);
+const validDate = (s: string) => (/^\d{4}-\d{2}-\d{2}$/.test(s) ? s : null);
+
+export async function requestQuote(_prev: QuoteState, form: FormData): Promise<QuoteState> {
+  const v = {
+    name: str(form, "name", 120),
+    email: str(form, "email", 200).toLowerCase(),
+    phone: str(form, "phone", 40),
+    guests: str(form, "guests", 3),
+    dateFrom: str(form, "dateFrom", 10),
+    dateTo: str(form, "dateTo", 10),
+    flexible: form.get("flexible") ? "yes" : "",
+    destination: str(form, "destination", 60),
+    boatType: str(form, "boatType", 60),
+    budget: str(form, "budget", 60),
+    interest: str(form, "interest", 200),
+    message: str(form, "message", 3000),
+    sourcePage: str(form, "sourcePage", 200),
+  };
+  // Honeypot: real visitors never fill this hidden field
+  if (str(form, "website")) return { status: "sent", name: v.name };
+
+  if (!v.name) return { status: "error", message: "Please tell us your name.", values: v };
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email)) return { status: "error", message: "Please enter a valid email address.", values: v };
+  if (v.dateFrom && v.dateTo && v.dateTo < v.dateFrom) return { status: "error", message: "The end date is before the start date.", values: v };
+
+  const summary = [
+    `Name: ${v.name}`,
+    `Email: ${v.email}`,
+    v.phone && `Phone: ${v.phone}`,
+    v.interest && `Interested in: ${v.interest}`,
+    v.destination && `Destination: ${v.destination}`,
+    v.boatType && `Boat type: ${v.boatType}`,
+    (v.dateFrom || v.dateTo) && `Dates: ${v.dateFrom || "?"} to ${v.dateTo || "?"}${v.flexible ? " (flexible)" : ""}`,
+    v.guests && `Guests: ${v.guests}`,
+    v.budget && `Budget: ${v.budget}`,
+    v.message && `Message: ${v.message}`,
+  ]
+    .filter(Boolean)
+    .join("\n");
+
+  let saved = false;
+  const db = createAdminClient();
+  if (db) {
+    const { error } = await db.from("quote_requests").insert({
+      name: v.name,
+      email: v.email,
+      phone: v.phone || null,
+      guests: v.guests ? Number(v.guests) || null : null,
+      date_from: validDate(v.dateFrom),
+      date_to: validDate(v.dateTo),
+      flexible: Boolean(v.flexible),
+      destination: v.destination || null,
+      boat_type: v.boatType || null,
+      budget: v.budget || null,
+      interest: v.interest || null,
+      message: v.message || null,
+      source_page: v.sourcePage || null,
+    });
+    saved = !error;
+  }
+
+  let emailed = false;
+  const key = process.env.RESEND_API_KEY;
+  const to = process.env.QUOTE_NOTIFY_EMAIL || site.email;
+  if (key) {
+    const res = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+      body: JSON.stringify({
+        from: `ebluecruise.com <quotes@ebluecruise.com>`,
+        to: [to],
+        reply_to: v.email,
+        subject: `New quote request: ${v.name}${v.interest ? ` (${v.interest})` : ""}`,
+        text: summary,
+      }),
+    }).catch(() => null);
+    emailed = Boolean(res?.ok);
+  }
+
+  if (saved || emailed) return { status: "sent", name: v.name };
+  return { status: "manual", summary };
+}

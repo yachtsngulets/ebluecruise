@@ -17,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...boatCategories.map((c) => c.path),
     ...yachts.map(yachtHref),
     "/about-us",
+    "/get-a-quote",
   ];
   return paths.map((p) => ({ url: site.url + p }));
 }
