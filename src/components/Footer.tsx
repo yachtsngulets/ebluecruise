@@ -31,9 +31,12 @@ export function Footer() {
           </div>
         ))}
       </div>
-      <p className="border-t border-white/10 py-4 text-center text-xs text-white/50">
-        © {site.since}–2026 ebluecruise.com. All rights reserved.
-      </p>
+      <div className="border-t border-white/10 px-4 py-5 text-center text-xs leading-relaxed text-white/60">
+        <p>© {site.since}–2026 ebluecruise.com. All rights reserved.</p>
+        <p className="mt-1">
+          This website is owned by {site.legal.company} / {site.legal.agency} (licensed travel agency). Licence No: {site.legal.licence}
+        </p>
+      </div>
     </footer>
   );
 }

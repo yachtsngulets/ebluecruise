@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Mail, MessageCircle, Clock, Languages } from "lucide-react";
 import { site } from "@/lib/site";
@@ -8,9 +9,7 @@ export function BrokerCard({ compact = false }: { compact?: boolean }) {
     <div className="overflow-hidden rounded-2xl border border-sea-100 bg-white shadow-sm">
       <div className="bg-gradient-to-r from-sea-900 to-sea-700 p-5 text-white">
         <div className="flex items-center gap-4">
-          <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full border-2 border-sun-400 bg-sea-500 font-display text-2xl font-bold">
-            {b.name.charAt(0)}
-          </div>
+          <Image src={b.photo} alt={`${b.name}, yacht charter broker`} width={72} height={72} className="h-[72px] w-[72px] shrink-0 rounded-full border-2 border-sun-400 object-cover" />
           <div>
             <p className="text-xs font-semibold uppercase tracking-wider text-sun-400">{b.title}</p>
             <p className="font-display text-2xl font-bold">{b.name}</p>
@@ -33,7 +32,7 @@ export function BrokerCard({ compact = false }: { compact?: boolean }) {
           </Link>
           {site.whatsapp && (
             <a href={`https://wa.me/${site.whatsapp}`} className="flex items-center justify-center gap-2 rounded-full bg-[#25D366] py-2 font-bold text-white">
-              <MessageCircle size={16} /> WhatsApp
+              <MessageCircle size={16} /> WhatsApp {site.phone}
             </a>
           )}
           <a href={`mailto:${site.email}`} className="flex items-center justify-center gap-2 rounded-full border border-sea-100 py-2 font-semibold text-sea-700 hover:bg-sea-100">

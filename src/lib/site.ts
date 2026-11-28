@@ -3,13 +3,17 @@ export const site = {
   url: "https://ebluecruise.com",
   since: 2011,
   email: "info@ebluecruise.com",
-  // TODO: real phone / WhatsApp number from Barış (international format, digits only, e.g. "905321234567")
-  whatsapp: "",
+  phone: "+90 537 053 8416",
+  whatsapp: "905370538416", // wa.me format: digits only
+  legal: {
+    company: "Mirya Yatçılık Bilişim Tur. İth. İhr. San. ve Tic. Ltd. Şti.",
+    agency: "Mavi Gök Turizm Seyahat Acentesi",
+    licence: "11615",
+  },
   broker: {
     name: "Barış",
     title: "Your Yacht Charter Broker",
-    // TODO: photo from Barış -> /public/broker.jpg
-    photo: "",
+    photo: "/broker.jpg",
     languages: "English, Turkish",
   },
 };
