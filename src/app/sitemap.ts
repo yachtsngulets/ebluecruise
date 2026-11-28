@@ -3,6 +3,7 @@ import { countries, yachts, yachtHref, placeHref, places, portsIn, routeHref, ro
 import { site } from "@/lib/site";
 import { boatCategories } from "@/lib/categories";
 import { cabinCruises, cabinHref } from "@/lib/cabin-cruises";
+import { postHref, posts } from "@/lib/blog";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
@@ -22,6 +23,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/3-nights-charter",
     "/cabin-charter",
     ...cabinCruises.map(cabinHref),
+    "/how-to-charter",
+    "/cooperation",
+    "/testimonials",
+    "/faq",
+    "/blog",
+    ...posts.map(postHref),
   ];
   return paths.map((p) => ({ url: site.url + p }));
 }
