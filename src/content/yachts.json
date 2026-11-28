@@ -1663,7 +1663,7 @@
     "category": "motorsailer"
   },
   {
-    "name": "II Mare",
+    "name": "Il Mare",
     "country": "croatia",
     "port": "split",
     "cabins": 17,
@@ -1903,8 +1903,15 @@
     "type": "Motor Yacht",
     "source": "https://www.otiumyachts.com/motor-yacht/oriy",
     "slug": "oriy",
-    "images": [],
-    "category": "motor-yacht"
+    "images": [
+      "https://otiumyachts.com/wp-content/uploads/044_ORIY_EXT_09-optimized.jpg",
+      "https://otiumyachts.com/wp-content/uploads/043_ORIY_EXT_08-optimized.jpg",
+      "https://otiumyachts.com/wp-content/uploads/042_ORIY_EXT_07-optimized.jpg",
+      "https://otiumyachts.com/wp-content/uploads/ORIY_Exterior_30-scaled.webp",
+      "https://otiumyachts.com/wp-content/uploads/ORIY_Exterior_7-scaled.webp"
+    ],
+    "category": "motor-yacht",
+    "summary": "Oriy is a brand-new 50 m luxury motor yacht launched in 2026, with a steel hull, iroko wood decks and elegant interiors for Mediterranean cruising."
   },
   {
     "name": "Lotus",
