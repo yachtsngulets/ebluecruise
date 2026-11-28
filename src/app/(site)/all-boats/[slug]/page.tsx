@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Anchor, BedDouble, CheckCircle2, MessageCircle, Ruler, Ship, Users } from "lucide-react";
@@ -8,11 +7,12 @@ import { BrokerCard } from "@/components/BrokerCard";
 import { NewsletterBox } from "@/components/NewsletterBox";
 import { RouteCard } from "@/components/RouteCard";
 import { TrustBar } from "@/components/TrustBar";
-import { YachtArt } from "@/components/YachtArt";
+import { GalleryGrid, GalleryHero, GalleryProvider } from "@/components/YachtGallery";
 import { YachtCard } from "@/components/YachtCard";
 import { countryName, getYacht, portName, routesIn, yachtHref, yachts, yachtsNear } from "@/lib/content";
 import { site } from "@/lib/site";
 import { getCategory } from "@/lib/categories";
+import { getGallery } from "@/lib/gallery";
 
 export function generateStaticParams() {
   return yachts.map((y) => ({ slug: y.slug }));
@@ -59,7 +59,7 @@ export default async function YachtPage({ params }: P) {
   const wa = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(`Hello ${site.broker.firstName}, I am interested in ${y.name} (${where}). Is it available?`)}`;
   const similar = yachtsNear(y.country, y.port, 7).filter((o) => o.slug !== y.slug).slice(0, 3);
   const routes = routesIn(y.country, y.port).slice(0, 3);
-  const [main, ...thumbs] = y.images;
+  const photos = await getGallery(y);
   const selfSail = y.category === "bareboat" || y.category === "catamaran";
 
   const facts = [
@@ -75,13 +75,13 @@ export default async function YachtPage({ params }: P) {
     "@type": "Product",
     name: `${y.name} ${y.type}`,
     description: y.summary ?? `${y.type} for private blue cruise charter in ${where}.`,
-    image: y.images,
+    image: photos,
     brand: { "@type": "Organization", name: site.name },
     url: site.url + yachtHref(y),
   };
 
   return (
-    <>
+    <GalleryProvider images={photos} alt={`${y.name} ${y.type.toLowerCase()} in ${where}`}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <section className="bg-gradient-to-b from-sea-900 to-sea-700 text-white">
         <div className="mx-auto max-w-6xl px-4 pb-10 pt-8">
@@ -97,20 +97,7 @@ export default async function YachtPage({ params }: P) {
             </div>
           </div>
 
-          <div className="mt-6 grid gap-2 overflow-hidden rounded-2xl md:grid-cols-4 md:grid-rows-2">
-            <div className="relative aspect-[16/10] md:col-span-2 md:row-span-2 md:aspect-auto md:min-h-[420px]">
-              {main ? (
-                <Image src={main} alt={`${y.name} ${y.type.toLowerCase()} in ${where}`} fill priority sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
-              ) : (
-                <YachtArt className="h-full w-full" />
-              )}
-            </div>
-            {thumbs.slice(0, 4).map((src, i) => (
-              <div key={src} className="relative hidden aspect-[4/3] md:block">
-                <Image src={src} alt={`${y.name} photo ${i + 2}`} fill sizes="25vw" className="object-cover" />
-              </div>
-            ))}
-          </div>
+          <GalleryHero />
         </div>
       </section>
       <TrustBar />
@@ -146,6 +133,8 @@ export default async function YachtPage({ params }: P) {
             </div>
           </section>
 
+          <GalleryGrid />
+
           <section className="rounded-2xl bg-cream-100 p-6">
             <h2 className="font-display text-2xl font-bold text-sea-900">{selfSail ? "Usually included in a bareboat charter" : "Usually included in a private charter"}</h2>
             <ul className="mt-4 grid gap-2 sm:grid-cols-2">
@@ -174,6 +163,6 @@ export default async function YachtPage({ params }: P) {
           <BrokerCard />
         </aside>
       </div>
-    </>
+    </GalleryProvider>
   );
 }

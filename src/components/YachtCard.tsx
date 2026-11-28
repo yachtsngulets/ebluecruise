@@ -24,7 +24,7 @@ export function YachtCard({ yacht, index = 0 }: { yacht: Yacht; index?: number }
         <span className="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-sea-900">{yacht.type}</span>
         {yacht.images.length > 1 && (
           <span className="absolute bottom-3 right-3 flex items-center gap-1 rounded-full bg-sea-950/70 px-2.5 py-1 text-xs font-semibold text-white">
-            <Images size={14} /> {yacht.images.length}
+            <Images size={14} /> Gallery
           </span>
         )}
       </Link>
