@@ -571,7 +571,7 @@
     "cabinsLabel": "6",
     "lengthM": 36.0,
     "guests": 12,
-    "type": "Gulet",
+    "type": "Motorsailer",
     "source": "https://drive.google.com/drive/folders/173uEXdLGE1tg1VvJprqt_vNjSSlMpUrX?usp=share_link",
     "slug": "dolce-mare",
     "images": [
@@ -583,7 +583,7 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/dolce-mare-gulet/",
     "summary": "Dolce Mare gulet is 36 meters in length and comprises of 6 cabins to accommodate up to 12 guests. Bodrum, Turkey",
-    "category": "gulet"
+    "category": "motorsailer"
   },
   {
     "name": "Calm Down",
@@ -637,7 +637,7 @@
     "cabinsLabel": "6",
     "lengthM": 40.0,
     "guests": 12,
-    "type": "Gulet",
+    "type": "Motorsailer",
     "source": "https://www.goldenyachting.com/tr/gulet-queen-of-makri",
     "slug": "queen-of-makri",
     "images": [
@@ -649,7 +649,7 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/queen-of-makri-gulet/",
     "summary": "Charter Queen of Makri, a 40m luxury gulet launched in 2020. Sleeps 12 guests in 6 cabins with jacuzzi, flybridge and water toys.",
-    "category": "gulet"
+    "category": "motorsailer"
   },
   {
     "name": "La Bella Vita",
@@ -745,7 +745,7 @@
     "cabinsLabel": "6",
     "lengthM": 51.0,
     "guests": 12,
-    "type": "Gulet",
+    "type": "Motorsailer",
     "source": "https://akasiayachting.com/oguz-khan",
     "slug": "oguz-khan",
     "images": [
@@ -756,7 +756,7 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/oguz-khan-gulet/",
     "summary": "Charter Oğuz Khan, a new 51 m luxury motorsailer in Bodrum with 6 cabins for 12 guests and a crew of 10.",
-    "category": "gulet"
+    "category": "motorsailer"
   },
   {
     "name": "Meira",
@@ -766,7 +766,7 @@
     "cabinsLabel": "6",
     "lengthM": 55.0,
     "guests": 12,
-    "type": "Gulet",
+    "type": "Motorsailer",
     "source": "https://navigayachting.com/tr/boats/meira/",
     "slug": "meira",
     "images": [
@@ -778,7 +778,7 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/meira-gulet/",
     "summary": "Charter Meira, a 55 m gulet in Bodrum with 6 cabins for 12 guests and a crew of 10.",
-    "category": "gulet"
+    "category": "motorsailer"
   },
   {
     "name": "Deep Water",
@@ -916,7 +916,7 @@
     "cabinsLabel": "6",
     "lengthM": 49.9,
     "guests": 12,
-    "type": "Gulet",
+    "type": "Motorsailer",
     "source": "https://navigayachting.com/tr/boats/all-about-you-2/",
     "slug": "all-about-you-2",
     "images": [
@@ -927,7 +927,7 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/all-about-u-2-gulet/",
     "summary": "Charter All About U 2, a 49.9 m gulet in Marmaris with 6 cabins for 12 guests and a crew of 8.",
-    "category": "gulet"
+    "category": "motorsailer"
   },
   {
     "name": "Canariam",
@@ -937,7 +937,7 @@
     "cabinsLabel": "7",
     "lengthM": 37.0,
     "guests": 14,
-    "type": "Gulet",
+    "type": "Motorsailer",
     "source": "https://navigayachting.com/tr/boats/gulmaria/",
     "slug": "canariam",
     "images": [
@@ -948,7 +948,7 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/canaria-gulet/",
     "summary": "Charter Canaria, a 37 m gulet in Bodrum with 6 cabins for 14 guests and a crew of 6.",
-    "category": "gulet"
+    "category": "motorsailer"
   },
   {
     "name": "Esma Sultan",
@@ -1263,7 +1263,7 @@
     "cabinsLabel": "9–12",
     "lengthM": 50,
     "guests": null,
-    "type": "Gulet",
+    "type": "Motorsailer",
     "source": "https://akasiayachting.com/king-of-the-sea",
     "slug": "king-of-the-sea",
     "images": [
@@ -1275,7 +1275,7 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/king-of-the-sea/",
     "summary": "King of the Sea is a 2024-built 50m motorsailer with 10 cabins for up to 22 guests.",
-    "category": "gulet"
+    "category": "motorsailer"
   },
   {
     "name": "De Love",
@@ -1285,7 +1285,7 @@
     "cabinsLabel": "9–12",
     "lengthM": 50,
     "guests": null,
-    "type": "Gulet",
+    "type": "Motorsailer",
     "source": "https://www.goldenyachting.com/tr/gulet-de-love",
     "slug": "de-love",
     "images": [
@@ -1297,7 +1297,7 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/de-love-gulet/",
     "summary": "Charter De Love, a 50 m gulet in Marmaris with 7 cabins for 14 guests and a crew of 7.",
-    "category": "gulet"
+    "category": "motorsailer"
   },
   {
     "name": "Nevra Queen",
@@ -1691,7 +1691,7 @@
     "cabinsLabel": "6",
     "lengthM": 31,
     "guests": 12,
-    "type": "Motorsailer",
+    "type": "Gulet",
     "source": "https://www.otiumyachts.com/motor-sailer/libra",
     "slug": "libra",
     "images": [
@@ -1703,7 +1703,7 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/croatia/libra-gulet/",
     "summary": "Libra offers a warm and luxurious atmosphere that stands out in the Adriatic's motor sailer scene.",
-    "category": "motorsailer"
+    "category": "gulet"
   },
   {
     "name": "Tajna Mora",
@@ -1713,7 +1713,7 @@
     "cabinsLabel": "9",
     "lengthM": 34,
     "guests": 18,
-    "type": "Motorsailer",
+    "type": "Gulet",
     "source": "https://www.otiumyachts.com/motor-sailer/tajna-mora",
     "slug": "tajna-mora",
     "images": [
@@ -1725,7 +1725,7 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/croatia/tajna-mora-gulet/",
     "summary": "Tajna Mora is a superb option for a charter with a large group of friends or family.",
-    "category": "motorsailer"
+    "category": "gulet"
   },
   {
     "name": "Acapella",
@@ -1779,7 +1779,7 @@
     "cabinsLabel": "6",
     "lengthM": 28,
     "guests": 12,
-    "type": "Motorsailer",
+    "type": "Gulet",
     "source": "https://www.otiumyachts.com/motor-sailer/green-ray",
     "slug": "green-ray",
     "images": [
@@ -1791,7 +1791,7 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/croatia/green-ray-motorsailer/",
     "summary": "Green Ray is a motor sailer inspired by Croatia's maritime heritage and the design of traditional trabakul ships.",
-    "category": "motorsailer"
+    "category": "gulet"
   },
   {
     "name": "Omnia",
