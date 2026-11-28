@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { countries, yachts, yachtHref, placeHref, places, portsIn, routeHref, routes } from "@/lib/content";
 import { site } from "@/lib/site";
+import { boatCategories } from "@/lib/categories";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
@@ -13,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...countries.map((c) => `/places-to-visit/${c.slug}`),
     ...places.filter((p) => !p.isCountry).map(placeHref),
     "/all-boats",
+    ...boatCategories.map((c) => c.path),
     ...yachts.map(yachtHref),
     "/about-us",
   ];

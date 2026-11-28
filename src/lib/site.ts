@@ -31,7 +31,19 @@ export type NavItem = { label: string; href: string; children?: NavItem[] };
 // "Get A Quote" is rendered separately as the centred highlighted button.
 export const navLeft: NavItem[] = [
   { label: "Home", href: "/" },
-  { label: "All Boats", href: "/all-boats" },
+  {
+    label: "All Boats",
+    href: "/all-boats",
+    children: [
+      { label: "All Boats", href: "/all-boats" },
+      { label: "Gulets", href: "/gulet-charter" },
+      { label: "Motorsailers", href: "/motorsailer-charter" },
+      { label: "Motor Yachts", href: "/motor-yacht-charter" },
+      { label: "Trawlers", href: "/trawler-charter" },
+      { label: "Catamarans", href: "/catamaran-charter" },
+      { label: "Bareboats", href: "/bareboat-charter" },
+    ],
+  },
   { label: "Cabin Charter", href: "/cabin-charter" },
   { label: "3 Nights Charter", href: "/3-nights-charter" },
 ];
@@ -63,6 +75,10 @@ export const footerColumns: { title: string; links: NavItem[] }[] = [
     title: "Charter",
     links: [
       { label: "All Boats", href: "/all-boats" },
+      { label: "Gulet Charter", href: "/gulet-charter" },
+      { label: "Motorsailer Charter", href: "/motorsailer-charter" },
+      { label: "Motor Yacht Charter", href: "/motor-yacht-charter" },
+      { label: "Trawler Charter", href: "/trawler-charter" },
       { label: "Cabin Charter", href: "/cabin-charter" },
       { label: "3 Nights Charter", href: "/3-nights-charter" },
       { label: "Last Minute Deals", href: "/last-minute-deals" },

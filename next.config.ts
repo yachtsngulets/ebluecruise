@@ -4,7 +4,13 @@ const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
   images: {
-    remotePatterns: [{ protocol: "https", hostname: "miryaguletcharter.com", pathname: "/wp-content/uploads/**" }],
+    remotePatterns: [
+      { protocol: "https", hostname: "miryaguletcharter.com", pathname: "/wp-content/uploads/**" },
+      { protocol: "https", hostname: "yachtsngulets.com", pathname: "/wp-content/uploads/**" },
+      { protocol: "https", hostname: "foto.goldenyachting.com" },
+      { protocol: "https", hostname: "www.goldenyachting.com", pathname: "/img/**" },
+      { protocol: "https", hostname: "api.4uyachting.com", pathname: "/images/**" },
+    ],
   },
   partialPrefetching: true,
   turbopack: {

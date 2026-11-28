@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { YachtCard } from "@/components/YachtCard";
 import type { Yacht } from "@/lib/content";
+import { boatCategories } from "@/lib/categories";
 
 const COUNTRIES = [
   { slug: "turkey", name: "Turkey" },
@@ -20,8 +21,8 @@ export function BoatExplorer({ yachts, initialCountry }: { yachts: Yacht[]; init
 
   const inCountry = yachts.filter((y) => y.country === country);
   const ports = [...new Set(inCountry.map((y) => y.port))];
-  const types = [...new Set(inCountry.map((y) => y.type))];
-  const list = inCountry.filter((y) => (!port || y.port === port) && (!type || y.type === type) && minCabins(y) >= cabins);
+  const types = boatCategories.filter((c) => inCountry.some((y) => y.category === c.slug));
+  const list = inCountry.filter((y) => (!port || y.port === port) && (!type || y.category === type) && minCabins(y) >= cabins);
 
   const select = "rounded-full border border-sea-100 bg-white px-4 py-2 text-sm text-sea-900";
   return (
@@ -51,7 +52,7 @@ export function BoatExplorer({ yachts, initialCountry }: { yachts: Yacht[]; init
           </select>
           <select aria-label="Boat type" value={type} onChange={(e) => setType(e.target.value)} className={select}>
             <option value="">All boat types</option>
-            {types.map((t) => <option key={t} value={t}>{t}</option>)}
+            {types.map((t) => <option key={t.slug} value={t.slug}>{t.label}</option>)}
           </select>
           <span className="self-center text-sm text-slate-500">{list.length} yachts</span>
         </div>

@@ -76,6 +76,7 @@ export type Yacht = {
   type: string;
   source: string | null;
   images: string[];
+  category: string;
   summary?: string;
   miryaUrl?: string;
 };

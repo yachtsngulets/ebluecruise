@@ -5,7 +5,9 @@ import { BrokerCard } from "@/components/BrokerCard";
 import { NewsletterBox } from "@/components/NewsletterBox";
 import { PageHero } from "@/components/PageHero";
 import { TrustBar } from "@/components/TrustBar";
+import Link from "next/link";
 import { yachts } from "@/lib/content";
+import { boatCategories } from "@/lib/categories";
 
 export const metadata: Metadata = {
   title: "Gulet & Yacht Charter: All Boats in Turkey, Greece & Croatia",
@@ -30,6 +32,14 @@ export default function AllBoatsPage({ searchParams }: PageProps<"/all-boats">) 
       />
       <TrustBar />
       <div className="mx-auto max-w-6xl px-4 py-10">
+        <nav aria-label="Boat types" className="mb-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+          {boatCategories.map((c) => (
+            <Link key={c.slug} href={c.path} className="rounded-2xl border border-sea-100 bg-white p-4 text-center shadow-sm transition hover:-translate-y-0.5 hover:border-sea-500">
+              <span className="block font-display text-lg font-bold text-sea-900">{c.label}</span>
+              <span className="text-xs text-slate-500">{yachts.filter((y) => y.category === c.slug).length || "On request"}{yachts.some((y) => y.category === c.slug) ? " boats" : ""}</span>
+            </Link>
+          ))}
+        </nav>
         <Suspense fallback={<BoatExplorer yachts={yachts} initialCountry="turkey" />}>
           <Explorer searchParams={searchParams} />
         </Suspense>

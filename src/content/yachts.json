@@ -18,7 +18,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2023/07/DSCF2191.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/royal-rtt-gulet/",
-    "summary": "Royal Rtt gulet is 20 meters in length and comprises of 4 cabins to accommodate up to 8 guests. Fethiye, Turkey"
+    "summary": "Royal Rtt gulet is 20 meters in length and comprises of 4 cabins to accommodate up to 8 guests. Fethiye, Turkey",
+    "category": "gulet"
   },
   {
     "name": "Armonica",
@@ -39,7 +40,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/02/ga-photo-4.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/armonica-gulet/",
-    "summary": "Gulet Armonica: a chic, fully equipped 20 mt gulet perfect for a family holiday in Turkiye up to 6 pax. No flashy marketing, just pure quality"
+    "summary": "Gulet Armonica: a chic, fully equipped 20 mt gulet perfect for a family holiday in Turkiye up to 6 pax. No flashy marketing, just pure quality",
+    "category": "gulet"
   },
   {
     "name": "Desperado",
@@ -47,12 +49,20 @@
     "port": "bodrum",
     "cabins": 3,
     "cabinsLabel": "3",
-    "lengthM": null,
+    "lengthM": 23,
     "guests": 6,
     "type": "Gulet",
     "source": "https://www.gocekyachting.com/tr/kiralik-tekne/gulet-bodrum-desperado-12278",
     "slug": "desperado",
-    "images": []
+    "images": [
+      "https://api.4uyachting.com/images/yachtImages/846754_Desperado-1.jpeg",
+      "https://api.4uyachting.com/images/yachtImages/410156_Desperado-2.jpeg",
+      "https://api.4uyachting.com/images/yachtImages/267448_Desperado-3.jpeg",
+      "https://api.4uyachting.com/images/yachtImages/872618_Desperado-4.jpeg",
+      "https://api.4uyachting.com/images/yachtImages/004485_Desperado-5.jpeg"
+    ],
+    "summary": "Desperado is a 23 m custom-built gulet with 3 cabins (1 master, 2 double) for 6 guests and a crew of 3. Built in 1989 and refitted in 2004.",
+    "category": "gulet"
   },
   {
     "name": "Blu Dream",
@@ -73,7 +83,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2022/12/blu-dream-gulet-15.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/blu-dream-gulet/",
-    "summary": "Blu Dream gulet is 25 meters in length and comprises of 4 cabins to accommodate up to 8 guests. Marmaris, Turkey"
+    "summary": "Blu Dream gulet is 25 meters in length and comprises of 4 cabins to accommodate up to 8 guests. Marmaris, Turkey",
+    "category": "gulet"
   },
   {
     "name": "Maya",
@@ -94,7 +105,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/10/maya.jpeg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/maya-gulet/",
-    "summary": "Book 26m Maya Gulet for luxury blue voyages from Fethiye. 4 spacious cabins, friendly crew, and routes to Gocek Islands & blue lagoon"
+    "summary": "Book 26m Maya Gulet for luxury blue voyages from Fethiye. 4 spacious cabins, friendly crew, and routes to Gocek Islands & blue lagoon",
+    "category": "gulet"
   },
   {
     "name": "Eagle Eyes",
@@ -114,7 +126,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2025/10/eagle-eyes-boat.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/eagle-eyes-gulet/",
-    "summary": "Eagle Eyes Gulet is offering the best boutique cruises in Bodrum. Available for the best sailing regions."
+    "summary": "Eagle Eyes Gulet is offering the best boutique cruises in Bodrum. Available for the best sailing regions.",
+    "category": "gulet"
   },
   {
     "name": "Gazella",
@@ -135,20 +148,29 @@
       "https://miryaguletcharter.com/wp-content/uploads/2025/12/gg-gulet-photo-1.jpeg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/gazella-gulet/",
-    "summary": "Charter Gazella Gulet, a 25m luxury gulet refitted in 2022. Jacuzzi, 4 cabins for 8 guests, professional crew, ideal for Bodrum cruise"
+    "summary": "Charter Gazella Gulet, a 25m luxury gulet refitted in 2022. Jacuzzi, 4 cabins for 8 guests, professional crew, ideal for Bodrum cruise",
+    "category": "gulet"
   },
   {
-    "name": "Golden Stroy",
+    "name": "Golden Story",
     "country": "turkey",
     "port": "bodrum",
     "cabins": 4,
     "cabinsLabel": "4",
-    "lengthM": null,
+    "lengthM": 20,
     "guests": 8,
     "type": "Trawler",
     "source": "https://www.goldenyachting.com/tr/trawler-golden-story",
     "slug": "golden-stroy",
-    "images": []
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2026/01/luxury-yacht-golden-story.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/01/golden-story-turkey.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/01/golden-story-bodrum.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/01/golden-story-boat.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/01/trawler-boat-golden-story.jpg"
+    ],
+    "summary": "Golden Story is a 20 m trawler with 4 double cabins and flybridge living areas, for up to 8 guests.",
+    "category": "trawler"
   },
   {
     "name": "Golden Life",
@@ -169,7 +191,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/01/ggl-photo5.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/golden-life-gulet/",
-    "summary": "Well-maintained 20m gulet with 4 double cabins, professional crew, and fresh onboard meals. Ideal for small groups."
+    "summary": "Well-maintained 20m gulet with 4 double cabins, professional crew, and fresh onboard meals. Ideal for small groups.",
+    "category": "gulet"
   },
   {
     "name": "Golden Joy",
@@ -190,7 +213,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/01/gulet-vessel-golden-joy.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/golden-joy-gulet/",
-    "summary": "Golden Joy Gulet: Comfortable 20m boat with 1 master and 3 double cabins for up to 8 guests. Ideal for families or small groups"
+    "summary": "Golden Joy Gulet: Comfortable 20m boat with 1 master and 3 double cabins for up to 8 guests. Ideal for families or small groups",
+    "category": "gulet"
   },
   {
     "name": "Optimist",
@@ -211,7 +235,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/optimist-gulet-5.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/optimist-gulet/",
-    "summary": "Charter Optimist, a 24 m gulet in Bodrum with 4 cabins for 8 guests and a crew of 3."
+    "summary": "Charter Optimist, a 24 m gulet in Bodrum with 4 cabins for 8 guests and a crew of 3.",
+    "category": "gulet"
   },
   {
     "name": "Luce Del Mare",
@@ -232,7 +257,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2025/12/gulet-boats-Turkey.webp"
     ],
     "miryaUrl": "https://miryaguletcharter.com/luce-del-mare/",
-    "summary": "Luce Del Mare is a 37m modern gulet based in Fethiye, offering flexible private cruises from several ports."
+    "summary": "Luce Del Mare is a 37m modern gulet based in Fethiye, offering flexible private cruises from several ports.",
+    "category": "gulet"
   },
   {
     "name": "Dea Del Mare",
@@ -253,7 +279,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2022/04/Fema-nvo.jpeg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/dea-del-mare/",
-    "summary": "Dea Del Mare gulet is 28 meters in length with 5 cabins (2 master, 2 double, 1 twin) for up to 10 guests."
+    "summary": "Dea Del Mare gulet is 28 meters in length with 5 cabins (2 master, 2 double, 1 twin) for up to 10 guests.",
+    "category": "gulet"
   },
   {
     "name": "Wicked Felina",
@@ -273,7 +300,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2022/10/wicked-felina-gulet-photo7.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/wicked-felina-gulet/",
-    "summary": "Wicked Felina gulet is 34 meters in length and comprises of 6 cabins to accommodate up to 10 guests."
+    "summary": "Wicked Felina gulet is 34 meters in length and comprises of 6 cabins to accommodate up to 10 guests.",
+    "category": "gulet"
   },
   {
     "name": "Mehmet Ayaz",
@@ -294,20 +322,29 @@
       "https://miryaguletcharter.com/wp-content/uploads/2024/03/5.jpeg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/mehmet-ayaz-gulet/",
-    "summary": "Mehmet Ayaz Gulet is 24 meters in length and comprises of 5 cabins to accommodate up to 10 guests. Fethiye, Turkey"
+    "summary": "Mehmet Ayaz Gulet is 24 meters in length and comprises of 5 cabins to accommodate up to 10 guests. Fethiye, Turkey",
+    "category": "gulet"
   },
   {
-    "name": "Sunref",
+    "name": "Sanref Falcon 115",
     "country": "turkey",
     "port": "bodrum",
     "cabins": 5,
     "cabinsLabel": "5",
-    "lengthM": null,
-    "guests": 10,
-    "type": "Gulet",
+    "lengthM": 35,
+    "guests": 12,
+    "type": "Motor Yacht",
     "source": "https://navigayachting.com/en/boats/sanref-2/",
     "slug": "sunref",
-    "images": []
+    "images": [
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/Sanref-Drone02-1024x575-1.jpg",
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/Sanref-Falcon-115-3-768x512-1.jpg",
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/Sanref-Drone04-1024x575-1.jpg",
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/Sanref-Falcon-115-1-768x540-1.jpg",
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/Sanref-Kabin-1-3-768x512-1.jpg"
+    ],
+    "summary": "Sanref Falcon 115 is a 35 m motor yacht in Bodrum with 5 cabins for 12 guests and a crew of 5. Jet-ski, water-ski and snorkelling gear on board.",
+    "category": "motor-yacht"
   },
   {
     "name": "Ece Berrak",
@@ -328,7 +365,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/ece-berrak-gulet-5.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/ece-berrak-gulet/",
-    "summary": "Charter Ece Berrak, a 33 m gulet in Marmaris with 5 cabins for 10 guests and a crew of 5."
+    "summary": "Charter Ece Berrak, a 33 m gulet in Marmaris with 5 cabins for 10 guests and a crew of 5.",
+    "category": "gulet"
   },
   {
     "name": "Dragon Fly",
@@ -336,12 +374,20 @@
     "port": "bodrum",
     "cabins": 5,
     "cabinsLabel": "5",
-    "lengthM": null,
+    "lengthM": 39,
     "guests": 10,
     "type": "Gulet",
     "source": "https://www.goldenyachting.com/tr/gulet-dragon-fly",
     "slug": "dragon-fly",
-    "images": []
+    "images": [
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2022/10/21/goldenyachting_tekne-kiralama-dragon-fly-1-jpg-F0f.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2022/10/21/goldenyachting_tekne-kiralama-dragon-fly-2-jpg-4P5.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2022/10/21/goldenyachting_tekne-kiralama-dragon-fly-3-jpg-2OD.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2022/10/21/goldenyachting_tekne-kiralama-dragon-fly-4-jpg-yYW.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2022/10/21/goldenyachting_tekne-kiralama-dragon-fly-5-jpg-DTp.jpg"
+    ],
+    "summary": "Dragon Fly is a 39 m gulet in Bodrum with 5 air-conditioned en-suite cabins (1 master, 2 double, 2 twin) for 10 guests and wide deck and saloon areas.",
+    "category": "gulet"
   },
   {
     "name": "Lucky You",
@@ -362,7 +408,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2024/05/Lucky-You-Gulet-1.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/lucky-you-gulet/",
-    "summary": "Lucky You gulet is 37 meters in length and comprises of 5 cabins to accommodate up to 10 adults and 2 children. Bodrum, Turkey"
+    "summary": "Lucky You gulet is 37 meters in length and comprises of 5 cabins to accommodate up to 10 adults and 2 children. Bodrum, Turkey",
+    "category": "gulet"
   },
   {
     "name": "Derya Deniz",
@@ -382,7 +429,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2022/12/11-Derya-Deniz-Corridor-scaled-e1672228917281.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/derya-deniz-gulet/",
-    "summary": "Derya Deniz gulet is 24 meters in length and comprises of 5 cabins to accommodate up to 10 guests. Marmaris, Turkey"
+    "summary": "Derya Deniz gulet is 24 meters in length and comprises of 5 cabins to accommodate up to 10 guests. Marmaris, Turkey",
+    "category": "gulet"
   },
   {
     "name": "Babylon",
@@ -402,7 +450,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/babylon-gulet-4.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/babylon-gulet/",
-    "summary": "Charter Babylon, a 41 m gulet in Bodrum with 5 cabins for 12 guests and a crew of 6."
+    "summary": "Charter Babylon, a 41 m gulet in Bodrum with 5 cabins for 12 guests and a crew of 6.",
+    "category": "gulet"
   },
   {
     "name": "Bella Mare",
@@ -423,7 +472,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2024/05/Bellamare-2023-137.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/bella-mare-gulet/",
-    "summary": "Charter the 38m luxury gulet Bella Mare in Bodrum. Offers 6 cabins for 12 guests with 7 crew members."
+    "summary": "Charter the 38m luxury gulet Bella Mare in Bodrum. Offers 6 cabins for 12 guests with 7 crew members.",
+    "category": "gulet"
   },
   {
     "name": "Prenses Esila",
@@ -444,7 +494,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2021/12/Presnses-Esila-Gulet-13.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/prenses-esila/",
-    "summary": "Prenses Esila is a 32m luxury gulet in Marmaris with 6 en-suite cabins for 12 guests and 5 crew."
+    "summary": "Prenses Esila is a 32m luxury gulet in Marmaris with 6 en-suite cabins for 12 guests and 5 crew.",
+    "category": "gulet"
   },
   {
     "name": "Prenses Bugce",
@@ -465,7 +516,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2023/12/t9.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/prenses-bugce-gulet/",
-    "summary": "Charter the 31m gulet Prenses Bugce in Marmaris. Offers 6 cabins for 12 guests, 5 crew and rich water toys."
+    "summary": "Charter the 31m gulet Prenses Bugce in Marmaris. Offers 6 cabins for 12 guests, 5 crew and rich water toys.",
+    "category": "gulet"
   },
   {
     "name": "Salamander",
@@ -486,7 +538,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/07/salamander-gulet-photo5.webp"
     ],
     "miryaUrl": "https://miryaguletcharter.com/classic-turkish-gulet-salamander/",
-    "summary": "Salamander is a classic Turkish gulet in Bodrum with 6 cabins for 12 guests."
+    "summary": "Salamander is a classic Turkish gulet in Bodrum with 6 cabins for 12 guests.",
+    "category": "gulet"
   },
   {
     "name": "Uluçinar",
@@ -507,7 +560,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/07/ulucinar-gulet-photo-4.jpeg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/ulucinar-gulet/",
-    "summary": "Uluçınar Gulet, Bodrum style cruising with 6 spacious cabins, 4 professional crew and rich water sports equipment."
+    "summary": "Uluçınar Gulet, Bodrum style cruising with 6 spacious cabins, 4 professional crew and rich water sports equipment.",
+    "category": "gulet"
   },
   {
     "name": "Dolce Mare",
@@ -528,7 +582,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2022/11/Dolce-Mare-gulet_15-768x430-1.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/dolce-mare-gulet/",
-    "summary": "Dolce Mare gulet is 36 meters in length and comprises of 6 cabins to accommodate up to 12 guests. Bodrum, Turkey"
+    "summary": "Dolce Mare gulet is 36 meters in length and comprises of 6 cabins to accommodate up to 12 guests. Bodrum, Turkey",
+    "category": "gulet"
   },
   {
     "name": "Calm Down",
@@ -549,7 +604,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-calm-down-5.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/trawler-calm-down/",
-    "summary": "Calm Down is a 30 m trawler yacht in Bodrum with 6 cabins for 12 guests and a crew of 6."
+    "summary": "Calm Down is a 30 m trawler yacht in Bodrum with 6 cabins for 12 guests and a crew of 6.",
+    "category": "trawler"
   },
   {
     "name": "Carpe Diem V",
@@ -570,7 +626,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/carpe-diem-v-gulet-5.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/carpe-diem-v-gulet/",
-    "summary": "Carpe Diem V is a 47 m gulet in Bodrum with 6 cabins for 12 guests and a crew of 7."
+    "summary": "Carpe Diem V is a 47 m gulet in Bodrum with 6 cabins for 12 guests and a crew of 7.",
+    "category": "gulet"
   },
   {
     "name": "Queen Of Makri",
@@ -591,7 +648,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/qom-photo-4.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/queen-of-makri-gulet/",
-    "summary": "Charter Queen of Makri, a 40m luxury gulet launched in 2020. Sleeps 12 guests in 6 cabins with jacuzzi, flybridge and water toys."
+    "summary": "Charter Queen of Makri, a 40m luxury gulet launched in 2020. Sleeps 12 guests in 6 cabins with jacuzzi, flybridge and water toys.",
+    "category": "gulet"
   },
   {
     "name": "La Bella Vita",
@@ -612,20 +670,29 @@
       "https://miryaguletcharter.com/wp-content/uploads/2024/05/La-Bella-Vita-2023-146.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/la-bella-vita-gulet/",
-    "summary": "La Bella Vita gulet is 47 meters in length and comprises of 6 cabins to accommodate up to 12 guests. Gocek, Turkey"
+    "summary": "La Bella Vita gulet is 47 meters in length and comprises of 6 cabins to accommodate up to 12 guests. Gocek, Turkey",
+    "category": "gulet"
   },
   {
     "name": "Lycian Dream",
     "country": "turkey",
-    "port": "fethiye",
+    "port": "gocek",
     "cabins": 6,
     "cabinsLabel": "6",
-    "lengthM": null,
+    "lengthM": 26,
     "guests": 12,
     "type": "Trawler",
     "source": "https://www.goldenyachting.com/tr/trawler-lycian-dream",
     "slug": "lycian-dream",
-    "images": []
+    "images": [
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2025/01/26/goldenyachting_motor-yat-lycian-dream-1-jpg-6Br.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2025/01/26/goldenyachting_motor-yat-lycian-dream-2-jpg-31i.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2025/01/26/goldenyachting_motor-yat-lycian-dream-3-jpg-X8I.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2025/01/26/goldenyachting_motor-yat-lycian-dream-5-jpg-NSy.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2025/01/26/goldenyachting_motor-yat-lycian-dream-6-jpg-91J.jpg"
+    ],
+    "summary": "Lycian Dream is a 26 m trawler based in Göcek with 6 cabins for 12 guests, built with every comfort in mind for the Fethiye and Göcek bays.",
+    "category": "trawler"
   },
   {
     "name": "Coral",
@@ -646,20 +713,29 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/carpe-diem-coral-gulet-5.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/carpe-diem-coral-gulet/",
-    "summary": "Charter Coral, a 23.9 m gulet in Bodrum with 4 cabins for 8 guests and a crew of 4."
+    "summary": "Charter Coral, a 23.9 m gulet in Bodrum with 4 cabins for 8 guests and a crew of 4.",
+    "category": "gulet"
   },
   {
-    "name": "Arielle",
+    "name": "Ariela",
     "country": "turkey",
-    "port": "bodrum",
+    "port": "marmaris",
     "cabins": 6,
     "cabinsLabel": "6",
-    "lengthM": null,
+    "lengthM": 40,
     "guests": 12,
-    "type": "Gulet",
+    "type": "Motor Yacht",
     "source": "https://akasiayachting.com/ariela-yacht",
     "slug": "arielle",
-    "images": []
+    "images": [
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/ariela-aerial-image-2-1-1.jpg",
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/ariela-aerial-image-5-1-1.jpg",
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/ariela-aerial-image-4-1.jpg",
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/ariela-exterior-image-2-1-1-768x511-1.jpg",
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/ariela-vip-cabin-bathroom-image-1-1-768x512-1.jpg"
+    ],
+    "summary": "M/Y Ariela is a 40 m Italian-built luxury motor yacht in Marmaris with 6 cabins for 12 guests, a crew of 7 and a full set of water toys.",
+    "category": "motor-yacht"
   },
   {
     "name": "Oguz Khan",
@@ -679,7 +755,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/oguz-khan-gulet-4.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/oguz-khan-gulet/",
-    "summary": "Charter Oğuz Khan, a new 51 m luxury motorsailer in Bodrum with 6 cabins for 12 guests and a crew of 10."
+    "summary": "Charter Oğuz Khan, a new 51 m luxury motorsailer in Bodrum with 6 cabins for 12 guests and a crew of 10.",
+    "category": "gulet"
   },
   {
     "name": "Meira",
@@ -700,7 +777,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/meira-gulet-5.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/meira-gulet/",
-    "summary": "Charter Meira, a 55 m gulet in Bodrum with 6 cabins for 12 guests and a crew of 10."
+    "summary": "Charter Meira, a 55 m gulet in Bodrum with 6 cabins for 12 guests and a crew of 10.",
+    "category": "gulet"
   },
   {
     "name": "Deep Water",
@@ -710,7 +788,7 @@
     "cabinsLabel": "6",
     "lengthM": 39.2,
     "guests": 12,
-    "type": "Motoryacht",
+    "type": "Motor Yacht",
     "source": "https://akasiayachting.com/deep-water-motor-yacht",
     "slug": "deep-water",
     "images": [
@@ -721,7 +799,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/motor-yacht-deep-water-5.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/motor-yacht-deep-water/",
-    "summary": "Deep Water is a 39.2 m motor yacht in Marmaris with 6 cabins for 12 guests and a crew of 7."
+    "summary": "Deep Water is a 39.2 m motor yacht in Marmaris with 6 cabins for 12 guests and a crew of 7.",
+    "category": "motor-yacht"
   },
   {
     "name": "Berrak Su",
@@ -742,7 +821,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/berrak-su-gulet-5.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/berrak-su-gulet/",
-    "summary": "Charter Berrak Su, a 33 m gulet in Marmaris with 6 cabins for 12 guests and a crew of 5."
+    "summary": "Charter Berrak Su, a 33 m gulet in Marmaris with 6 cabins for 12 guests and a crew of 5.",
+    "category": "gulet"
   },
   {
     "name": "Diva Deniz",
@@ -759,7 +839,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2022/12/04-Diva-Deniz.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/diva-deniz-gulet/",
-    "summary": "Diva Deniz gulet is 29 meters in length and comprises of 6 cabins to accommodate up to 12 guests. Marmaris, Turkey"
+    "summary": "Diva Deniz gulet is 29 meters in length and comprises of 6 cabins to accommodate up to 12 guests. Marmaris, Turkey",
+    "category": "gulet"
   },
   {
     "name": "Gul Sultan",
@@ -780,7 +861,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/01/gs-g-photo-6.jpeg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/gul-sultan/",
-    "summary": "Gul Sultan is a 30m gulet in Bodrum with a flybridge jacuzzi, 6 cabins for 12 guests and 5 crew."
+    "summary": "Gul Sultan is a 30m gulet in Bodrum with a flybridge jacuzzi, 6 cabins for 12 guests and 5 crew.",
+    "category": "gulet"
   },
   {
     "name": "Freedom",
@@ -801,7 +883,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/01/fd-g-photo-4.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/freedom/",
-    "summary": "Freedom is a 32m gulet in Bodrum, refitted in 2023 with a flybridge jacuzzi, 6 cabins for 12 guests and 5 crew."
+    "summary": "Freedom is a 32m gulet in Bodrum, refitted in 2023 with a flybridge jacuzzi, 6 cabins for 12 guests and 5 crew.",
+    "category": "gulet"
   },
   {
     "name": "Sema Tuana",
@@ -822,7 +905,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/sema-tuana-gulet-5.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/sema-tuana-gulet/",
-    "summary": "Charter Sema Tuana, a 36 m deluxe gulet in Bodrum with 6 en-suite cabins for 12 guests, crew of 6 and water toys."
+    "summary": "Charter Sema Tuana, a 36 m deluxe gulet in Bodrum with 6 en-suite cabins for 12 guests, crew of 6 and water toys.",
+    "category": "gulet"
   },
   {
     "name": "All About You 2",
@@ -842,7 +926,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/all-about-u-2-gulet-4.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/all-about-u-2-gulet/",
-    "summary": "Charter All About U 2, a 49.9 m gulet in Marmaris with 6 cabins for 12 guests and a crew of 8."
+    "summary": "Charter All About U 2, a 49.9 m gulet in Marmaris with 6 cabins for 12 guests and a crew of 8.",
+    "category": "gulet"
   },
   {
     "name": "Canariam",
@@ -862,7 +947,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/canaria-gulet-4.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/canaria-gulet/",
-    "summary": "Charter Canaria, a 37 m gulet in Bodrum with 6 cabins for 14 guests and a crew of 6."
+    "summary": "Charter Canaria, a 37 m gulet in Bodrum with 6 cabins for 14 guests and a crew of 6.",
+    "category": "gulet"
   },
   {
     "name": "Esma Sultan",
@@ -883,7 +969,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2025/12/photo-60-esma.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/esma-sultan-yacht-2/",
-    "summary": "Esma Sultan is a 44m gulet in Bodrum with 7 cabins for 14 guests, refitted in 2018."
+    "summary": "Esma Sultan is a 44m gulet in Bodrum with 7 cabins for 14 guests, refitted in 2018.",
+    "category": "gulet"
   },
   {
     "name": "Ugur 2005",
@@ -903,7 +990,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/ugur-gulet-4.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/ugur-gulet/",
-    "summary": "Charter Uğur, a 32 m gulet in Marmaris with 7 cabins for 14 guests and a crew of 5."
+    "summary": "Charter Uğur, a 32 m gulet in Marmaris with 7 cabins for 14 guests and a crew of 5.",
+    "category": "gulet"
   },
   {
     "name": "Kaptan Mehmet Buğra",
@@ -923,7 +1011,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2023/05/kaptan-mehmet-bugra-gulet.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/kaptan-mehmet-bugra/",
-    "summary": "Kaptan Mehmet Buğra is a 34m gulet in Marmaris with 8 cabins and a crew of 7."
+    "summary": "Kaptan Mehmet Buğra is a 34m gulet in Marmaris with 8 cabins and a crew of 7.",
+    "category": "gulet"
   },
   {
     "name": "Ada Deniz",
@@ -944,7 +1033,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2022/11/deniz-felix-balina-gulet-photo5.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/ada-deniz-gulet/",
-    "summary": "Ada Deniz Gulet is 34 meters in length and comprises of 8 cabins to accommodate up to 18 guests."
+    "summary": "Ada Deniz Gulet is 34 meters in length and comprises of 8 cabins to accommodate up to 18 guests.",
+    "category": "gulet"
   },
   {
     "name": "Queen Of RTT",
@@ -965,7 +1055,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/05/new-photo-10.jpeg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/queen-of-rtt-gulet/",
-    "summary": "Queen of Rtt gulet is 32 meters in length and comprises of 8 cabins (6 double, 2 triple) to accommodate up to 18 guests."
+    "summary": "Queen of Rtt gulet is 32 meters in length and comprises of 8 cabins (6 double, 2 triple) to accommodate up to 18 guests.",
+    "category": "gulet"
   },
   {
     "name": "Queen of Salmakis",
@@ -986,7 +1077,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2022/10/queen-of-salmakis-gulet-photo6.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/queen-of-salmakis/",
-    "summary": "Queen of Salmakis gulet is 39 meters in length and comprises 8 cabins to accommodate up to 16 guests. Bodrum, Turkey"
+    "summary": "Queen of Salmakis gulet is 39 meters in length and comprises 8 cabins to accommodate up to 16 guests. Bodrum, Turkey",
+    "category": "gulet"
   },
   {
     "name": "Lycian Queen",
@@ -1007,7 +1099,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2025/10/LQ-photo-24.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/lycian-queen-gulet/",
-    "summary": "Lycian Queen is a 37m luxury gulet with 8 cabins for up to 18 guests, gourmet dining and exceptional crew service."
+    "summary": "Lycian Queen is a 37m luxury gulet with 8 cabins for up to 18 guests, gourmet dining and exceptional crew service.",
+    "category": "gulet"
   },
   {
     "name": "Gumus 1",
@@ -1028,7 +1121,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2022/11/gumus-1-gulet-foto-7.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/gumus-1-gulet/",
-    "summary": "Gumus 1 gulet is 32.5 meters in length and comprises of 8 cabins to accommodate up to 18 guests. Marmaris, Turkey"
+    "summary": "Gumus 1 gulet is 32.5 meters in length and comprises of 8 cabins to accommodate up to 18 guests. Marmaris, Turkey",
+    "category": "gulet"
   },
   {
     "name": "Vesta 1 Sevil",
@@ -1049,7 +1143,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2022/11/vesta-1-sevil-gulet-photo47.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/vesta-1-sevil/",
-    "summary": "Vesta 1 Sevil gulet is 32 meters in length and comprises of 8 cabins (4 double, 4 triple) to accommodate up to 16 guests."
+    "summary": "Vesta 1 Sevil gulet is 32 meters in length and comprises of 8 cabins (4 double, 4 triple) to accommodate up to 16 guests.",
+    "category": "gulet"
   },
   {
     "name": "Sun World 8",
@@ -1070,7 +1165,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2025/12/photo-sunwo8-2.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/sun-world-8-gulet/",
-    "summary": "Sunworld-8 is a 30 m gulet based in Bodrum, offering air-conditioned comfort for up to 19 guests."
+    "summary": "Sunworld-8 is a 30 m gulet based in Bodrum, offering air-conditioned comfort for up to 19 guests.",
+    "category": "gulet"
   },
   {
     "name": "Parss",
@@ -1091,7 +1187,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2025/12/deck-2.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/parss-gulet/",
-    "summary": "PARSS gulet offers 8 cabins for 17 guests, luxury comfort, water sports and great service. Based in Fethiye, available for all ports."
+    "summary": "PARSS gulet offers 8 cabins for 17 guests, luxury comfort, water sports and great service. Based in Fethiye, available for all ports.",
+    "category": "gulet"
   },
   {
     "name": "Fortuna",
@@ -1112,7 +1209,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/01/for-g-photo-2.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/fortuna-gulet/",
-    "summary": "Fortuna gulet features 7 guest cabins, spacious deck areas and modern amenities. Ideal for private cruise holidays."
+    "summary": "Fortuna gulet features 7 guest cabins, spacious deck areas and modern amenities. Ideal for private cruise holidays.",
+    "category": "gulet"
   },
   {
     "name": "Oguzbey",
@@ -1133,20 +1231,29 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/oguz-bey-gulet-5.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/oguz-bey-gulet/",
-    "summary": "Charter Oğuz Bey, a 35 m gulet in Bodrum with 8 cabins for 21 guests and a crew of 7."
+    "summary": "Charter Oğuz Bey, a 35 m gulet in Bodrum with 8 cabins for 21 guests and a crew of 7.",
+    "category": "gulet"
   },
   {
-    "name": "Kaya Guneri 3",
+    "name": "Kaya Güneri 3",
     "country": "turkey",
     "port": "bodrum",
     "cabins": 8,
     "cabinsLabel": "8",
-    "lengthM": null,
+    "lengthM": 29,
     "guests": 16,
     "type": "Gulet",
     "source": "https://www.goldenyachting.com/tr/kaya-guneri-3-gulet",
     "slug": "kaya-guneri-3",
-    "images": []
+    "images": [
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2020/01/13/goldenyachting_gulet-kaya-guneri-3-(1)-jpg-Fcc.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2020/01/13/goldenyachting_gulet-kaya-guneri-3-(2)-jpg-F2U.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2020/01/13/goldenyachting_gulet-kaya-guneri-3-(3)-jpg-U3F.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2020/01/13/goldenyachting_gulet-kaya-guneri-3-(4)-jpg-6Lp.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2020/01/13/goldenyachting_gulet-kaya-guneri-3-(5)-jpg-RrN.jpg"
+    ],
+    "summary": "Kaya Güneri 3 is a 29 m gulet in Bodrum with 8 air-conditioned cabins for 16 guests.",
+    "category": "gulet"
   },
   {
     "name": "King of the Sea",
@@ -1167,7 +1274,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2025/10/Yacht-king-of-the-sea-photo-9.webp"
     ],
     "miryaUrl": "https://miryaguletcharter.com/king-of-the-sea/",
-    "summary": "King of the Sea is a 2024-built 50m motorsailer with 10 cabins for up to 22 guests."
+    "summary": "King of the Sea is a 2024-built 50m motorsailer with 10 cabins for up to 22 guests.",
+    "category": "gulet"
   },
   {
     "name": "De Love",
@@ -1188,7 +1296,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/de-love-gulet-5.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/de-love-gulet/",
-    "summary": "Charter De Love, a 50 m gulet in Marmaris with 7 cabins for 14 guests and a crew of 7."
+    "summary": "Charter De Love, a 50 m gulet in Marmaris with 7 cabins for 14 guests and a crew of 7.",
+    "category": "gulet"
   },
   {
     "name": "Nevra Queen",
@@ -1209,7 +1318,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2024/05/Nevra-Queen-2023-2.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/nevra-queen-gulet/",
-    "summary": "Nevra Queen gulet is 40 meters in length and comprises of 10 cabins to accommodate up to 20 guests. Bodrum, Turkey"
+    "summary": "Nevra Queen gulet is 40 meters in length and comprises of 10 cabins to accommodate up to 20 guests. Bodrum, Turkey",
+    "category": "gulet"
   },
   {
     "name": "Elara 1",
@@ -1230,7 +1340,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2022/11/elara-1-gulet-turkey-photos6.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/elara-1-gulet/",
-    "summary": "Elara 1 is a 42 m gulet with 12 cabins for up to 24 guests, offering amazing cruises in Turkey and Greece."
+    "summary": "Elara 1 is a 42 m gulet with 12 cabins for up to 24 guests, offering amazing cruises in Turkey and Greece.",
+    "category": "gulet"
   },
   {
     "name": "Love Boat",
@@ -1251,7 +1362,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2022/11/gulet-love-boat-turkey-photos33.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/love-boat-gulet/",
-    "summary": "Love Boat is a 36-guest gulet in Bodrum with 16 cabins. Available for the Greek Islands."
+    "summary": "Love Boat is a 36-guest gulet in Bodrum with 16 cabins. Available for the Greek Islands.",
+    "category": "gulet"
   },
   {
     "name": "Boreas",
@@ -1272,7 +1384,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/boreas-gulet-5.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/boreas-gulet/",
-    "summary": "Charter Boreas, a 43 m gulet in Bodrum with 16 cabins for 36 guests and a crew of 8."
+    "summary": "Charter Boreas, a 43 m gulet in Bodrum with 16 cabins for 36 guests and a crew of 8.",
+    "category": "gulet"
   },
   {
     "name": "Tersane 8",
@@ -1293,7 +1406,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2022/11/tersane-8-gulet-turkey-photo13.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/tersane-8-gulet/",
-    "summary": "Tersane 8 gulet is 44 meters in length and comprises of 14 cabins to accommodate up to 32 guests. Fethiye, Turkey"
+    "summary": "Tersane 8 gulet is 44 meters in length and comprises of 14 cabins to accommodate up to 32 guests. Fethiye, Turkey",
+    "category": "gulet"
   },
   {
     "name": "Mar & Mar",
@@ -1306,7 +1420,8 @@
     "type": "Gulet",
     "source": "https://akasiayachting.com/mar-mar",
     "slug": "mar-mar",
-    "images": []
+    "images": [],
+    "category": "gulet"
   },
   {
     "name": "Aegean Schatz",
@@ -1319,7 +1434,8 @@
     "type": "Gulet",
     "source": "https://www.goldenyachting.com/tr/gulet-aegean-schatz",
     "slug": "aegean-schatz",
-    "images": []
+    "images": [],
+    "category": "gulet"
   },
   {
     "name": "Athena",
@@ -1340,7 +1456,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/athena-a-gulet-5.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/athena-a-gulet/",
-    "summary": "Charter Athena A, a 32 m gulet in Kos with 8 cabins for 16 guests and a crew of 4."
+    "summary": "Charter Athena A, a 32 m gulet in Kos with 8 cabins for 16 guests and a crew of 4.",
+    "category": "gulet"
   },
   {
     "name": "Good Life",
@@ -1360,7 +1477,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/good-life-gulet-4.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/good-life-gulet/",
-    "summary": "Charter Good Life, a 39 m gulet in Rhodes with 5 cabins for 10 guests."
+    "summary": "Charter Good Life, a 39 m gulet in Rhodes with 5 cabins for 10 guests.",
+    "category": "gulet"
   },
   {
     "name": "Virtuosso",
@@ -1380,7 +1498,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2026/11/virtuoso-gulet-4.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/virtuoso-gulet/",
-    "summary": "Charter Virtuoso, a 35 m gulet with 6 cabins for 12 guests and a crew of 6."
+    "summary": "Charter Virtuoso, a 35 m gulet with 6 cabins for 12 guests and a crew of 6.",
+    "category": "gulet"
   },
   {
     "name": "Opal Adriatic",
@@ -1390,10 +1509,11 @@
     "cabinsLabel": "3",
     "lengthM": 23,
     "guests": 6,
-    "type": "Motoryacht",
+    "type": "Motor Yacht",
     "source": "https://www.mastercharter.com/en/yacht/luxury-motor-yacht-opal-adriatic/188",
     "slug": "opal-adriatic",
-    "images": []
+    "images": [],
+    "category": "motor-yacht"
   },
   {
     "name": "Cataleya",
@@ -1406,7 +1526,8 @@
     "type": "Motorsailer",
     "source": "https://www.mastercharter.com/en/yacht/gulet-motor-sailer-cataleya/90",
     "slug": "cataleya",
-    "images": []
+    "images": [],
+    "category": "motorsailer"
   },
   {
     "name": "Gallant",
@@ -1416,10 +1537,11 @@
     "cabinsLabel": "5",
     "lengthM": 31,
     "guests": 10,
-    "type": "Motoryacht",
+    "type": "Motor Yacht",
     "source": "https://www.mastercharter.com/en/yacht/luxury-motor-yacht-gallant/94",
     "slug": "gallant",
-    "images": []
+    "images": [],
+    "category": "motor-yacht"
   },
   {
     "name": "Romanca",
@@ -1432,7 +1554,8 @@
     "type": "Motorsailer",
     "source": "https://www.mastercharter.com/en/yacht/gulet-motor-sailer-romanca/91",
     "slug": "romanca",
-    "images": []
+    "images": [],
+    "category": "motorsailer"
   },
   {
     "name": "Morning Star",
@@ -1445,7 +1568,8 @@
     "type": "Motorsailer",
     "source": "https://www.mastercharter.com/en/yacht/gulet-motor-sailer-morning-star/92",
     "slug": "morning-star",
-    "images": []
+    "images": [],
+    "category": "motorsailer"
   },
   {
     "name": "Allure",
@@ -1458,7 +1582,8 @@
     "type": "Motorsailer",
     "source": "https://www.mastercharter.com/en/yacht/gulet-motor-sailer-allure/95",
     "slug": "allure",
-    "images": []
+    "images": [],
+    "category": "motorsailer"
   },
   {
     "name": "Pacha",
@@ -1471,7 +1596,8 @@
     "type": "Motorsailer",
     "source": "https://www.mastercharter.com/en/yacht/gulet-motor-sailer-pacha/97",
     "slug": "pacha",
-    "images": []
+    "images": [],
+    "category": "motorsailer"
   },
   {
     "name": "Fortuna",
@@ -1484,7 +1610,8 @@
     "type": "Motorsailer",
     "source": "https://www.mastercharter.com/en/yacht/gulet-motor-sailer-fortuna/96",
     "slug": "fortuna-croatia",
-    "images": []
+    "images": [],
+    "category": "motorsailer"
   },
   {
     "name": "Altair",
@@ -1497,7 +1624,8 @@
     "type": "Motorsailer",
     "source": "https://www.mastercharter.com/en/yacht/gulet-motor-sailer-altair/93",
     "slug": "altair",
-    "images": []
+    "images": [],
+    "category": "motorsailer"
   },
   {
     "name": "II Mare",
@@ -1510,7 +1638,8 @@
     "type": "Small Cruise Ship",
     "source": "https://www.mastercharter.com/en/yacht/small-cruise-ship-il-mare/246",
     "slug": "ii-mare",
-    "images": []
+    "images": [],
+    "category": "motor-yacht"
   },
   {
     "name": "Love Story",
@@ -1523,7 +1652,8 @@
     "type": "Sailing Yacht",
     "source": "https://www.mastercharter.com/en/yacht/luxury-sailing-yacht-love-story/99",
     "slug": "love-story",
-    "images": []
+    "images": [],
+    "category": "motorsailer"
   },
   {
     "name": "Rara Avis",
@@ -1536,7 +1666,8 @@
     "type": "Sailing Yacht",
     "source": "https://www.mastercharter.com/en/yacht/luxury-sailing-yacht-rara-avis/98",
     "slug": "rara-avis",
-    "images": []
+    "images": [],
+    "category": "motorsailer"
   },
   {
     "name": "Navilux",
@@ -1549,7 +1680,8 @@
     "type": "Motorsailer",
     "source": "https://www.otiumyachts.com/luxury-motor-sailer/navilux",
     "slug": "navilux",
-    "images": []
+    "images": [],
+    "category": "motorsailer"
   },
   {
     "name": "Libra",
@@ -1570,7 +1702,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2025/12/2.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/croatia/libra-gulet/",
-    "summary": "Libra offers a warm and luxurious atmosphere that stands out in the Adriatic's motor sailer scene."
+    "summary": "Libra offers a warm and luxurious atmosphere that stands out in the Adriatic's motor sailer scene.",
+    "category": "motorsailer"
   },
   {
     "name": "Tajna Mora",
@@ -1591,7 +1724,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2025/12/10_Tajna_Mora_ext.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/croatia/tajna-mora-gulet/",
-    "summary": "Tajna Mora is a superb option for a charter with a large group of friends or family."
+    "summary": "Tajna Mora is a superb option for a charter with a large group of friends or family.",
+    "category": "motorsailer"
   },
   {
     "name": "Acapella",
@@ -1612,7 +1746,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2025/12/03_Acapella_air.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/croatia/acapella-yacht/",
-    "summary": "ACAPELLA is a 49m yacht with elegant design, accommodating 12 guests in five spacious cabins."
+    "summary": "ACAPELLA is a 49m yacht with elegant design, accommodating 12 guests in five spacious cabins.",
+    "category": "motorsailer"
   },
   {
     "name": "Son De Mar",
@@ -1633,7 +1768,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2025/12/SON-DE-MAR-07.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/croatia/son-de-mar-motorsailer/",
-    "summary": "Son de Mar is a 45-meter yacht designed for guests who appreciate space, privacy and refined comfort."
+    "summary": "Son de Mar is a 45-meter yacht designed for guests who appreciate space, privacy and refined comfort.",
+    "category": "motorsailer"
   },
   {
     "name": "Green Ray",
@@ -1654,7 +1790,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2025/12/GREEN-RAY_35.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/croatia/green-ray-motorsailer/",
-    "summary": "Green Ray is a motor sailer inspired by Croatia's maritime heritage and the design of traditional trabakul ships."
+    "summary": "Green Ray is a motor sailer inspired by Croatia's maritime heritage and the design of traditional trabakul ships.",
+    "category": "motorsailer"
   },
   {
     "name": "Omnia",
@@ -1674,7 +1811,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2025/12/OMNIA_02.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/croatia/omnia-yacht/",
-    "summary": "OMNIA is a 46m yacht with elegant design, perfect for luxury sailing in Croatia and the Mediterranean."
+    "summary": "OMNIA is a 46m yacht with elegant design, perfect for luxury sailing in Croatia and the Mediterranean.",
+    "category": "motorsailer"
   },
   {
     "name": "Maia",
@@ -1684,7 +1822,7 @@
     "cabinsLabel": "6",
     "lengthM": 53,
     "guests": 12,
-    "type": "Motoryacht",
+    "type": "Motor Yacht",
     "source": "https://www.otiumyachts.com/motor-yacht/maia",
     "slug": "maia",
     "images": [
@@ -1695,7 +1833,8 @@
       "https://miryaguletcharter.com/wp-content/uploads/2025/12/MAIA_37_lifestyle_.jpg"
     ],
     "miryaUrl": "https://miryaguletcharter.com/croatia/maia-yacht/",
-    "summary": "MAIA is a 53m motor yacht launched in 2025, with six elegant cabins and A++ service."
+    "summary": "MAIA is a 53m motor yacht launched in 2025, with six elegant cabins and A++ service.",
+    "category": "motor-yacht"
   },
   {
     "name": "Oriy",
@@ -1705,10 +1844,11 @@
     "cabinsLabel": "6",
     "lengthM": 50,
     "guests": 12,
-    "type": "Motoryacht",
+    "type": "Motor Yacht",
     "source": "https://www.otiumyachts.com/motor-yacht/oriy",
     "slug": "oriy",
-    "images": []
+    "images": [],
+    "category": "motor-yacht"
   },
   {
     "name": "Lotus",
@@ -1721,6 +1861,267 @@
     "type": "Motorsailer",
     "source": "https://www.otiumyachts.com/motor-sailer/lotus",
     "slug": "lotus",
-    "images": []
+    "images": [],
+    "category": "motorsailer"
+  },
+  {
+    "slug": "golden-glory",
+    "name": "Golden Glory",
+    "country": "turkey",
+    "port": "bodrum",
+    "cabins": 6,
+    "lengthM": 24,
+    "guests": 12,
+    "type": "Gulet",
+    "summary": "Golden Glory is a classic 24 m Bodrum gulet with 6 double cabins for 12 guests. Every cabin has air-conditioning and a private bathroom, and the saloon has a bar, TV and music system.",
+    "images": [
+      "https://www.goldenyachting.com/img/golden/glory-01.jpg",
+      "https://www.goldenyachting.com/img/golden/glory-02.jpg",
+      "https://www.goldenyachting.com/img/golden/glory-03.jpg",
+      "https://www.goldenyachting.com/img/golden/glory-04.jpg",
+      "https://www.goldenyachting.com/img/golden/glory-05.jpg"
+    ],
+    "cabinsLabel": "6",
+    "source": null,
+    "category": "gulet"
+  },
+  {
+    "slug": "go",
+    "name": "GO",
+    "country": "turkey",
+    "port": "bodrum",
+    "cabins": 5,
+    "lengthM": 35,
+    "guests": 10,
+    "type": "Motor Yacht",
+    "summary": "GO is a 35 m motor yacht built in 2022, based in Bodrum, with 5 cabins for 10 guests, a crew of 5 and jet-ski, water-skis and wakeboard on board.",
+    "images": [
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/DJI_0086-1024x575-1.jpg",
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/DJI_0324-1024x575-1.jpg",
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/DJI_0123-1024x575-1.jpg",
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/DJI_0119-1024x575-1.jpg",
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/PSU0612-768x513-1.jpg"
+    ],
+    "cabinsLabel": "5",
+    "source": null,
+    "category": "motor-yacht"
+  },
+  {
+    "slug": "rem",
+    "name": "REM",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 5,
+    "lengthM": 34,
+    "guests": 10,
+    "type": "Motor Yacht",
+    "summary": "REM is a 34 m motor yacht launched in 2015, based in Marmaris, with 5 cabins for 10 guests, a crew of 6, a seabob, paddle boards and a swimming platform.",
+    "images": [
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/REM-Motor-Yacht-35m-Turkey-Motor-Yacht-Charter-1.jpg",
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/REM-Motor-Yacht-35m-Turkey-Motor-Yacht-Charter-2.jpg",
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/REM-Motor-Yacht-35m-Turkey-Motor-Yacht-Charter-3.jpg",
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/REM-Motor-Yacht-35m-Turkey-Motor-Yacht-Charter-4.jpg",
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/REM-Motor-Yacht-35m-Turkey-Motor-Yacht-Charter-5.jpg"
+    ],
+    "cabinsLabel": "5",
+    "source": null,
+    "category": "motor-yacht"
+  },
+  {
+    "slug": "maske-3",
+    "name": "Maske 3",
+    "country": "turkey",
+    "port": "gocek",
+    "cabins": 3,
+    "lengthM": 20,
+    "guests": 7,
+    "type": "Trawler",
+    "summary": "Maske 3 is a 20 m trawler in Göcek with 3 cabins (1 master, 1 double, 1 triple) for 7 guests and a crew of 3. Kayak, paddleboard and water-ski on board.",
+    "images": [
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/maske-3-trawler-photo1.jpg",
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/maske-3-trawler-photo2.jpg",
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/maske-3-trawler-photo3.jpg",
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/maske-3-trawler-photo6-768x461-1.jpg",
+      "https://yachtsngulets.com/wp-content/uploads/2025/06/maske-3-trawler-photo38-768x461-1.jpg"
+    ],
+    "cabinsLabel": "3",
+    "source": null,
+    "category": "trawler"
+  },
+  {
+    "slug": "junior-simay",
+    "name": "Junior Simay",
+    "country": "turkey",
+    "port": "fethiye",
+    "cabins": 3,
+    "lengthM": 21,
+    "guests": 8,
+    "type": "Trawler",
+    "summary": "Junior Simay is a 21 m trawler in Fethiye with 3 cabins for 8 guests and a crew of 3.",
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-junior-simay-1.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-junior-simay-2.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-junior-simay-3.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-junior-simay-4.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-junior-simay-5.jpg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/trawler-junior-simay/",
+    "cabinsLabel": "3",
+    "source": null,
+    "category": "trawler"
+  },
+  {
+    "slug": "oggusto",
+    "name": "Oggusto",
+    "country": "turkey",
+    "port": "fethiye",
+    "cabins": 4,
+    "lengthM": 22,
+    "guests": 8,
+    "type": "Trawler",
+    "summary": "Oggusto is a 22 m trawler in Fethiye with 4 cabins for 8 guests and a crew of 4.",
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-oggusto-1.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-oggusto-2.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-oggusto-3.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-oggusto-4.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-oggusto-5.jpg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/trawler-oggusto/",
+    "cabinsLabel": "4",
+    "source": null,
+    "category": "trawler"
+  },
+  {
+    "slug": "compass",
+    "name": "Compass",
+    "country": "turkey",
+    "port": "fethiye",
+    "cabins": 4,
+    "lengthM": 23,
+    "guests": 8,
+    "type": "Trawler",
+    "summary": "Compass is a 23 m trawler in Fethiye with 4 cabins for 8 guests and a crew of 4.",
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-compass-1.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-compass-2.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-compass-3.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-compass-4.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-compass-5.jpg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/trawler-compass/",
+    "cabinsLabel": "4",
+    "source": null,
+    "category": "trawler"
+  },
+  {
+    "slug": "floki",
+    "name": "Floki",
+    "country": "turkey",
+    "port": "fethiye",
+    "cabins": 4,
+    "lengthM": 24,
+    "guests": 9,
+    "type": "Trawler",
+    "summary": "Floki is a 24 m trawler in Fethiye with 4 cabins for 9 guests.",
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-floki-1.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-floki-2.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-floki-3.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-floki-4.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-floki-5.jpg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/trawler-floki/",
+    "cabinsLabel": "4",
+    "source": null,
+    "category": "trawler"
+  },
+  {
+    "slug": "simay-f",
+    "name": "Simay F",
+    "country": "turkey",
+    "port": "fethiye",
+    "cabins": 4,
+    "lengthM": 26,
+    "guests": 8,
+    "type": "Trawler",
+    "summary": "Simay F is a 26 m trawler in Fethiye with 4 cabins for 8 guests and a crew of 4.",
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-simay-f-1.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-simay-f-2.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-simay-f-3.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-simay-f-4.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-simay-f-5.jpg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/trawler-simay-f/",
+    "cabinsLabel": "4",
+    "source": null,
+    "category": "trawler"
+  },
+  {
+    "slug": "almila",
+    "name": "Almila",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 5,
+    "lengthM": 26,
+    "guests": 11,
+    "type": "Trawler",
+    "summary": "Almila is a 26 m trawler in Marmaris with 5 cabins for 11 guests and a crew of 5.",
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-almila-1.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-almila-2.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-almila-3.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-almila-4.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-almila-5.jpg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/trawler-almila/",
+    "cabinsLabel": "5",
+    "source": null,
+    "category": "trawler"
+  },
+  {
+    "slug": "simay-m",
+    "name": "Simay M",
+    "country": "turkey",
+    "port": "fethiye",
+    "cabins": 5,
+    "lengthM": 26,
+    "guests": 10,
+    "type": "Trawler",
+    "summary": "Simay M is a 26 m trawler in Fethiye with 5 cabins for 10 guests and a crew of 4.",
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-simay-m-1.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-simay-m-2.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-simay-m-3.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-simay-m-4.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-simay-m-5.jpg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/trawler-simay-m/",
+    "cabinsLabel": "5",
+    "source": null,
+    "category": "trawler"
+  },
+  {
+    "slug": "simay-s",
+    "name": "Simay S",
+    "country": "turkey",
+    "port": "fethiye",
+    "cabins": 5,
+    "lengthM": 26,
+    "guests": 10,
+    "type": "Trawler",
+    "summary": "Simay S is a 26 m trawler in Fethiye with 5 cabins for 10 guests and a crew of 4.",
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-simay-s-1.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-simay-s-2.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-simay-s-3.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-simay-s-4.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-simay-s-5.jpg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/trawler-simay-s/",
+    "cabinsLabel": "5",
+    "source": null,
+    "category": "trawler"
   }
 ]

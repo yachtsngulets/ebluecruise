@@ -12,6 +12,7 @@ import { YachtArt } from "@/components/YachtArt";
 import { YachtCard } from "@/components/YachtCard";
 import { countryName, getYacht, portName, routesIn, yachtHref, yachts, yachtsNear } from "@/lib/content";
 import { site } from "@/lib/site";
+import { getCategory } from "@/lib/categories";
 
 export function generateStaticParams() {
   return yachts.map((y) => ({ slug: y.slug }));
@@ -45,6 +46,7 @@ export default async function YachtPage({ params }: P) {
   const y = getYacht(slug);
   if (!y) notFound();
   const where = portName(y.port);
+  const cat = getCategory(y.category)!;
   const interest = `${y.type} ${y.name} (${where})`;
   const quote = `/get-a-quote?interest=${encodeURIComponent(interest)}`;
   const wa = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(`Hello ${site.broker.firstName}, I am interested in ${y.name} (${where}). Is it available?`)}`;
@@ -75,7 +77,7 @@ export default async function YachtPage({ params }: P) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <section className="bg-gradient-to-b from-sea-900 to-sea-700 text-white">
         <div className="mx-auto max-w-6xl px-4 pb-10 pt-8">
-          <Breadcrumbs items={[{ label: "All Boats", href: "/all-boats" }, { label: y.name, href: yachtHref(y) }]} />
+          <Breadcrumbs items={[{ label: "All Boats", href: "/all-boats" }, { label: cat.label, href: cat.path }, { label: y.name, href: yachtHref(y) }]} />
           <div className="mt-4 flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="text-sm font-semibold uppercase tracking-wider text-sun-400">{y.type} · {where}, {countryName(y.country)}</p>

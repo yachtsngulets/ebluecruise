@@ -19,7 +19,26 @@ for line in open(tsv, encoding="utf-8"):
         m = re.search(r"(\d+(?:[.,]\d+)?)\s?(?:m\b|mt\b|meters|-meter)", desc)
         if m:
             y["lengthM"] = float(m.group(1).replace(",", "."))
+# Extra boats and photos from other partner sites (scripts/content/extra_yachts.json)
+extra_file = os.path.join(os.path.dirname(tsv), "extra_yachts.json")
+for e in (json.load(open(extra_file)) if os.path.exists(extra_file) else []):
+    e = dict(e)
+    if "mirya" in e:  # mirya trawler photos follow a fixed naming pattern
+        n = e.pop("mirya")
+        e["images"] = [f"{BASE}/wp-content/uploads/2026/11/{n}-{i}.jpg" for i in range(1, 6)]
+        e["miryaUrl"] = f"{BASE}/{n}/"
+    if e.pop("update", False):
+        by[e["slug"]].update(e)
+    elif e["slug"] not in by:
+        e.setdefault("cabinsLabel", str(e["cabins"]))
+        e.setdefault("source", None)
+        yachts.append(e); by[e["slug"]] = e
+# One category per boat: wooden = Gulet, modern sailing = Motorsailer, big fibreglass = Motor Yacht
+CATEGORY = {"Gulet": "gulet", "Motorsailer": "motorsailer", "Sailing Yacht": "motorsailer", "Motoryacht": "motor-yacht",
+            "Motor Yacht": "motor-yacht", "Small Cruise Ship": "motor-yacht", "Trawler": "trawler", "Catamaran": "catamaran", "Bareboat": "bareboat"}
 for y in yachts:
     y.setdefault("images", [])
+    if y["type"] == "Motoryacht": y["type"] = "Motor Yacht"
+    y["category"] = CATEGORY[y["type"]]
 json.dump(yachts, open(path, "w"), ensure_ascii=False, indent=2)
 print(sum(1 for y in yachts if y["images"]), "with photos")
