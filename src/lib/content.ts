@@ -61,3 +61,32 @@ export const placesIn = (country: string) => places.filter((p) => p.country === 
 export const getCountryPlace = (country: string) => places.find((p) => p.isCountry && p.country === country);
 export const getPlace = (country: string, slug: string) =>
   places.find((p) => !p.isCountry && p.country === country && p.slug === slug);
+
+import yachtsData from "@/content/yachts.json";
+
+export type Yacht = {
+  slug: string;
+  name: string;
+  country: string;
+  port: string;
+  cabins: number | null;
+  cabinsLabel: string;
+  lengthM: number | null;
+  guests: number | null;
+  type: string;
+  source: string | null;
+};
+export const yachts = yachtsData as Yacht[];
+
+/** Yachts for a place or route: same port first, then same country. */
+export function yachtsNear(country: string, port?: string, limit = 6) {
+  const inCountry = yachts.filter((y) => y.country === country);
+  const atPort = port ? inCountry.filter((y) => y.port === port) : [];
+  const rest = inCountry.filter((y) => !atPort.includes(y));
+  // Prefer a spread of sizes so the visitor sees options
+  const pick = [...atPort, ...rest].sort((a, b) => (b.cabins ?? 10) - (a.cabins ?? 10));
+  const out: Yacht[] = [];
+  for (const y of pick) if (out.length < limit && !out.some((o) => o.cabinsLabel === y.cabinsLabel && out.length < 3)) out.push(y);
+  for (const y of pick) if (out.length < limit && !out.includes(y)) out.push(y);
+  return out;
+}

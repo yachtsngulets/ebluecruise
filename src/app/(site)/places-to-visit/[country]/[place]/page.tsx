@@ -1,12 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { BrokerCard } from "@/components/BrokerCard";
 import { FaqJsonLd } from "@/components/FaqJsonLd";
-import { PageHero } from "@/components/PageHero";
-import { Prose } from "@/components/Prose";
-import { QuoteCta } from "@/components/QuoteCta";
+import { InfoTiles, anchorId, tileFor } from "@/components/InfoTiles";
+import { NewsletterBox } from "@/components/NewsletterBox";
 import { RouteCard } from "@/components/RouteCard";
-import { countryName, getPlace, placeHref, places, routes } from "@/lib/content";
+import { TrustBar } from "@/components/TrustBar";
+import { YachtCard } from "@/components/YachtCard";
+import { countryName, getPlace, placeHref, places, routes, yachtsNear } from "@/lib/content";
 
 export function generateStaticParams() {
   return places.filter((p) => !p.isCountry).map((p) => ({ country: p.country, place: p.slug }));
@@ -25,34 +28,88 @@ export default async function PlacePage({ params }: P) {
   const { country, place } = await params;
   const p = getPlace(country, place);
   if (!p) notFound();
+
+  const intro = p.body.split(/\n## /)[0].trim();
   const needle = p.name.toLowerCase();
   const related = routes
     .filter((r) => r.port === p.slug || r.intro.toLowerCase().includes(needle) || r.days.some((d) => d.title.toLowerCase().includes(needle)))
     .slice(0, 4);
+  const boats = yachtsNear(country, p.slug, 3);
+  const half = Math.ceil(p.faq.length / 2);
+
+  const Section = ({ f }: { f: { q: string; a: string } }) => {
+    const { Icon, label } = tileFor(f.q);
+    return (
+      <section id={anchorId(f.q)} className="scroll-mt-24 rounded-2xl border border-sea-100 bg-white p-6 shadow-sm">
+        <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-coral-500">
+          <Icon size={16} /> {label}
+        </p>
+        <h2 className="mt-1 font-display text-2xl font-bold text-sea-900">{f.q}</h2>
+        <p className="mt-3 leading-relaxed text-slate-700">{f.a}</p>
+      </section>
+    );
+  };
+
   return (
     <>
       <FaqJsonLd faq={p.faq} />
-      <PageHero
-        title={p.h1}
-        crumbs={[
-          { label: "Places to Visit", href: "/places-to-visit" },
-          { label: countryName(country), href: `/places-to-visit/${country}` },
-          { label: p.name, href: placeHref(p) },
-        ]}
-      />
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 lg:grid-cols-[1fr_320px]">
-        <article><Prose>{p.body}</Prose></article>
+      <section className="bg-gradient-to-br from-sea-950 via-sea-900 to-sea-700 text-white">
+        <div className="mx-auto max-w-6xl px-4 pb-12 pt-10">
+          <Breadcrumbs
+            items={[
+              { label: "Places to Visit", href: "/places-to-visit" },
+              { label: countryName(country), href: `/places-to-visit/${country}` },
+              { label: p.name, href: placeHref(p) },
+            ]}
+          />
+          <div className="mt-6 grid gap-8 lg:grid-cols-[1fr_340px] lg:items-end">
+            <div>
+              <p className="text-sm font-bold uppercase tracking-widest text-sun-400">Blue cruise destination · {countryName(country)}</p>
+              <h1 className="mt-2 font-display text-4xl font-bold leading-tight sm:text-5xl">{p.h1}</h1>
+              <p className="mt-4 max-w-2xl text-lg text-white/85">{intro}</p>
+            </div>
+            <div className="flex flex-col gap-3">
+              <Link href={`/get-a-quote?interest=${encodeURIComponent(`Blue cruise to ${p.name}`)}`} className="rounded-full bg-sun-400 py-3 text-center font-bold uppercase text-sea-950 hover:bg-sun-500">
+                Plan My {p.name} Cruise
+              </Link>
+              <a href="#yachts" className="rounded-full border-2 border-white py-3 text-center font-bold uppercase hover:bg-white hover:text-sea-900">
+                See Available Yachts
+              </a>
+            </div>
+          </div>
+          <p className="mb-3 mt-10 text-sm font-semibold text-white/70">{p.name} at a glance. Tap a box to jump to the details.</p>
+          <InfoTiles items={p.faq} />
+        </div>
+      </section>
+      <TrustBar />
+
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 lg:grid-cols-[1fr_340px]">
+        <div className="space-y-6">
+          {p.faq.slice(0, half).map((f) => <Section key={f.q} f={f} />)}
+          <NewsletterBox source={`place:${p.slug}`} />
+          {p.faq.slice(half).map((f) => <Section key={f.q} f={f} />)}
+        </div>
         <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
-          <QuoteCta interest={`Blue cruise to ${p.name}`} title={`Visit ${p.name} by gulet`} />
-          <Link href={`/places-to-visit/${country}`} className="block text-sm font-semibold text-sea-700 hover:underline">
-            ← More places in {countryName(country)}
-          </Link>
+          <BrokerCard />
         </aside>
       </div>
+
+      <section id="yachts" className="scroll-mt-20 bg-cream-100 py-14">
+        <div className="mx-auto max-w-6xl px-4">
+          <p className="text-sm font-bold uppercase tracking-widest text-coral-500">Charter from {countryName(country)}</p>
+          <h2 className="mt-1 font-display text-3xl font-bold text-sea-900">Yachts to Explore {p.name}</h2>
+          <p className="mt-2 max-w-2xl text-slate-600">Hand-picked, personally inspected boats that sail these waters. Ask for this week&apos;s availability and price.</p>
+          <div className="mt-8 grid gap-6 md:grid-cols-3">{boats.map((y, i) => <YachtCard key={y.slug} yacht={y} index={i} />)}</div>
+          <div className="mt-6 text-center">
+            <Link href={`/all-boats?country=${country}`} className="font-semibold text-sea-700 hover:underline">See all {countryName(country)} yachts →</Link>
+          </div>
+        </div>
+      </section>
+
       {related.length > 0 && (
-        <section className="bg-white py-14">
+        <section className="py-14">
           <div className="mx-auto max-w-6xl px-4">
-            <h2 className="mb-6 font-display text-2xl font-bold text-sea-900">Blue Cruise Routes Visiting {p.name}</h2>
+            <h2 className="mb-6 font-display text-3xl font-bold text-sea-900">Blue Cruise Routes Visiting {p.name}</h2>
             <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">{related.map((r) => <RouteCard key={r.slug} route={r} />)}</div>
           </div>
         </section>

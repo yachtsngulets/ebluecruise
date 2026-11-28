@@ -51,7 +51,7 @@ for (country, place), f in SRC.items():
     for sec in re.split(r'\n(?=## )', rest):
         if sec.startswith('## ') and '?' in sec.split('\n',1)[0]:
             q, _, a = sec[3:].partition('\n')
-            a = re.sub(r'\s+', ' ', a).strip()
+            a = re.sub(r'\s+', ' ', a.replace('*', '')).strip()
             if a: faq.append({'q': q.strip(), 'a': a})
     slug = place or country
     name = (place or country).title()

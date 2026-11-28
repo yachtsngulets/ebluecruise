@@ -3,9 +3,23 @@ export const site = {
   url: "https://ebluecruise.com",
   since: 2011,
   email: "info@ebluecruise.com",
-  // TODO: real phone / WhatsApp number from Barış
+  // TODO: real phone / WhatsApp number from Barış (international format, digits only, e.g. "905321234567")
   whatsapp: "",
+  broker: {
+    name: "Barış",
+    title: "Your Yacht Charter Broker",
+    // TODO: photo from Barış -> /public/broker.jpg
+    photo: "",
+    languages: "English, Turkish",
+  },
 };
+
+export const trustPoints = [
+  { title: "Since 2011", text: "15 seasons of blue cruises" },
+  { title: "Inspected yachts", text: "Every boat personally checked" },
+  { title: "Reply in 24 hours", text: "Hand-picked options, fast" },
+  { title: "Best rate guarantee", text: "Direct, transparent pricing" },
+];
 
 export type NavItem = { label: string; href: string; children?: NavItem[] };
 

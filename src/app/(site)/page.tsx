@@ -1,4 +1,18 @@
 import Link from "next/link";
+import { BrokerCard } from "@/components/BrokerCard";
+import { NewsletterBox } from "@/components/NewsletterBox";
+import { RouteCard } from "@/components/RouteCard";
+import { TrustBar } from "@/components/TrustBar";
+import { YachtArt } from "@/components/YachtArt";
+import { YachtCard } from "@/components/YachtCard";
+import { routes, yachts } from "@/lib/content";
+
+const featuredYachts = ["gazella", "bella-mare", "queen-of-makri", "king-of-the-sea", "aegean-schatz", "cataleya"]
+  .map((s) => yachts.find((y) => y.slug === s))
+  .filter((y) => y !== undefined);
+const featuredRoutes = ["from-bodrum-to-gokova-and-return-to-bodrum", "from-marmaris-to-fethiye", "from-fethiye-to-kas-kalkan-kekova-and-return-to-fethiye", "from-split-to-dubrovnik"]
+  .map((s) => routes.find((r) => r.slug === s))
+  .filter((r) => r !== undefined);
 
 const why = [
   {
@@ -57,8 +71,10 @@ export default function HomePage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-sea-700 via-sea-500 to-sea-700 text-white">
-        <div className="mx-auto max-w-5xl px-4 py-28 text-center sm:py-36">
+      <section className="relative overflow-hidden bg-sea-900 text-white">
+        <YachtArt variant={1} className="absolute inset-0 h-full w-full opacity-60" />
+        <div className="absolute inset-0 bg-gradient-to-b from-sea-950/70 via-sea-900/40 to-sea-950/80" />
+        <div className="relative mx-auto max-w-5xl px-4 py-28 text-center sm:py-36">
           <p className="font-display text-2xl italic text-sun-400 sm:text-3xl">Sail the Blue, Live the Dream</p>
           <h1 className="mt-4 font-display text-4xl font-bold leading-tight sm:text-6xl">
             Blue Cruise Holidays in Turkey, Greece &amp; Croatia
@@ -78,6 +94,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <TrustBar dark />
 
       {/* Last minute */}
       <section className="bg-sun-400 py-6 text-center text-sea-950">
@@ -123,7 +141,9 @@ export default function HomePage() {
             Explore our fleet of inspected Turkish gulets, motor yachts, catamarans and bareboats. Choose between private or
             shared charter options for your ideal voyage.
           </p>
-          {/* Featured yachts from the CMS go here */}
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {featuredYachts.map((y, i) => <YachtCard key={y.slug} yacht={y} index={i} />)}
+          </div>
           <div className="mt-8 text-center">
             <Link href="/all-boats" className="font-semibold text-sea-700 hover:underline">See all boats →</Link>
           </div>
@@ -156,6 +176,9 @@ export default function HomePage() {
               </Link>
             ))}
           </div>
+          <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+            {featuredRoutes.map((r) => <RouteCard key={r.slug} route={r} />)}
+          </div>
         </div>
       </section>
 
@@ -180,6 +203,13 @@ export default function HomePage() {
           <h3 className="font-display text-3xl font-bold text-sea-900">Choose Your Land Tour Packages in Turkey</h3>
           <p className="mt-4">Combine your blue cruise with guided tours to Ephesus, Cappadocia, Istanbul and more.</p>
           <Link href="/land-tours" className="mt-6 inline-block font-semibold text-sea-700 hover:underline">Explore land tours →</Link>
+        </div>
+      </section>
+
+      <section className="py-16">
+        <div className="mx-auto grid max-w-6xl gap-8 px-4 lg:grid-cols-[1fr_360px] lg:items-center">
+          <NewsletterBox source="home" />
+          <BrokerCard compact />
         </div>
       </section>
 
