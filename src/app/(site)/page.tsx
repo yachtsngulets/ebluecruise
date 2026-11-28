@@ -1,4 +1,7 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+import { FaqJsonLd } from "@/components/FaqJsonLd";
+import { site } from "@/lib/site";
 import { BrokerCard } from "@/components/BrokerCard";
 import { NewsletterBox } from "@/components/NewsletterBox";
 import { RouteCard } from "@/components/RouteCard";
@@ -59,11 +62,46 @@ const countries = [
   },
 ];
 
+export const metadata: Metadata = {
+  title: { absolute: "Blue Cruise in Turkey, Greece & Croatia | Gulet Charter Since 2011 | ebluecruise" },
+  description:
+    "Plan your blue cruise in Turkey, Greece or Croatia with a local broker. Private gulets and yachts, cabin charters from €520 and 3 night cruises. Personal offers within 24 hours.",
+  alternates: { canonical: "/" },
+  openGraph: { images: [heroPhoto] },
+};
+
+const homeFaq = [
+  { q: "How much does a blue cruise cost?", a: "A cabin on a shared gulet starts at about €520 per person for 3 nights and €940 per person for 6 nights in Turkey. A private gulet for a group usually costs from €5,000 to over €50,000 a week, depending on the size of the boat and the month." },
+  { q: "When is the best time for a blue cruise in Turkey?", a: "The season runs from April to November. June and September offer warm water and fewer boats, July and August are the warmest and busiest months, and May and October are ideal for short, quiet cruises." },
+  { q: "What is included in a gulet charter?", a: "A private charter includes the boat, captain and crew, fuel for a normal cruising programme, bed linen and towels. Food and drinks are added as a package or paid on board. A cabin charter in Turkey includes full board." },
+  { q: "Where does a blue cruise start?", a: "In Turkey the main ports are Bodrum, Marmaris, Göcek and Fethiye. In Greece cruises start from Kos, Rhodes and Corfu, and in Croatia from Split and Dubrovnik." },
+  { q: "Can we choose our own route?", a: "On a private charter, yes. The captain shapes the route around your wishes and the weather. Cabin charters follow a fixed weekly route." },
+];
+
+const orgLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TravelAgency",
+      "@id": `${site.url}/#agency`,
+      name: site.name,
+      url: site.url,
+      email: site.email,
+      telephone: site.phone,
+      foundingDate: "2011",
+      image: heroPhoto,
+      areaServed: ["Turkey", "Greece", "Croatia"],
+      founder: { "@type": "Person", name: site.broker.name },
+    },
+    { "@type": "WebSite", "@id": `${site.url}/#website`, name: site.name, url: site.url, publisher: { "@id": `${site.url}/#agency` } },
+  ],
+};
+
 function SectionTitle({ eyebrow, title }: { eyebrow?: string; title: string }) {
   return (
     <div className="mb-8 text-center">
       {eyebrow && <p className="text-sm font-semibold uppercase tracking-widest text-coral-500">{eyebrow}</p>}
-      <h3 className="mt-2 font-display text-3xl font-bold text-sea-900 sm:text-4xl">{title}</h3>
+      <h2 className="mt-2 font-display text-3xl font-bold text-sea-900 sm:text-4xl">{title}</h2>
     </div>
   );
 }
@@ -71,6 +109,8 @@ function SectionTitle({ eyebrow, title }: { eyebrow?: string; title: string }) {
 export default function HomePage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgLd) }} />
+      <FaqJsonLd faq={homeFaq} />
       {/* Hero */}
       <section className="relative overflow-hidden bg-sea-900 text-white">
         <Image src={heroPhoto} alt="Bella Mare gulet on a private blue cruise in Turkey" fill priority sizes="100vw" className="object-cover" />
@@ -100,9 +140,9 @@ export default function HomePage() {
 
       {/* Last minute */}
       <section className="bg-sun-400 py-6 text-center text-sea-950">
-        <h2 className="font-display text-2xl font-bold">
-          <Link href="/last-minute-deals" className="hover:underline">View Last Minute Deals →</Link>
-        </h2>
+        <p className="font-display text-2xl font-bold">
+          <Link href="/cabin-charter" className="hover:underline">2027 Cabin Charter Prices Are Out →</Link>
+        </p>
       </section>
 
       {/* Intro */}
@@ -186,7 +226,7 @@ export default function HomePage() {
       {/* Personally handled */}
       <section className="bg-sea-900 py-16 text-white">
         <div className="mx-auto max-w-4xl px-4 text-center">
-          <h3 className="font-display text-3xl font-bold">Your Tour, Personally Handled</h3>
+          <h2 className="font-display text-3xl font-bold">Your Tour, Personally Handled</h2>
           <p className="mt-4 text-white/85">
             From your first inquiry until your final disembarkation, your dedicated charter manager stays in touch with you and
             your captain. After booking you get your own private Charter Portal with your contract, itinerary and a live chat
@@ -201,7 +241,7 @@ export default function HomePage() {
       {/* Land tours */}
       <section className="py-16">
         <div className="mx-auto max-w-4xl px-4 text-center">
-          <h3 className="font-display text-3xl font-bold text-sea-900">Choose Your Land Tour Packages in Turkey</h3>
+          <h2 className="font-display text-3xl font-bold text-sea-900">Choose Your Land Tour Packages in Turkey</h2>
           <p className="mt-4">Combine your blue cruise with guided tours to Ephesus, Cappadocia, Istanbul and more.</p>
           <Link href="/land-tours" className="mt-6 inline-block font-semibold text-sea-700 hover:underline">Explore land tours →</Link>
         </div>
@@ -214,25 +254,47 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Testimonials + Blog placeholders */}
+      {/* Blue cruise guide + FAQ */}
       <section className="bg-white py-16">
-        <div className="mx-auto grid max-w-7xl gap-12 px-4 md:grid-cols-2">
-          <div>
-            <h3 className="font-display text-3xl font-bold text-sea-900">Latest Feedbacks</h3>
-            {/* Real guest reviews from the CMS go here */}
-            <Link href="/testimonials" className="mt-4 inline-block font-semibold text-sea-700 hover:underline">Read guest reviews →</Link>
+        <div className="mx-auto grid max-w-7xl gap-12 px-4 lg:grid-cols-2">
+          <div className="prose-ebc">
+            <h2 className="font-display text-3xl font-bold text-sea-900">What is a blue cruise?</h2>
+            <p>
+              A blue cruise is a holiday on a traditional wooden gulet or a modern yacht, sailing from bay to bay along the
+              coast. Each day you swim in clear turquoise water, eat fresh meals cooked by the crew and spend the night at anchor
+              in a quiet cove. The name comes from the Turkish &quot;Mavi Yolculuk&quot;, made famous by writers who sailed the
+              Aegean coast in the 1950s.
+            </p>
+            <h2 className="mt-8 font-display text-3xl font-bold text-sea-900">Blue cruise in Turkey</h2>
+            <p>
+              Turkey is the home of the blue cruise. The most popular routes start in <Link href="/itineraries/turkey/bodrum">Bodrum</Link>,{" "}
+              <Link href="/itineraries/turkey/marmaris">Marmaris</Link>, Göcek and{" "}
+              <Link href="/itineraries/turkey/fethiye">Fethiye</Link>, and lead to the Gulf of Gökova, the 12 Islands, Kekova and the
+              Lycian coast. The season runs from April to November, with the warmest sea from July to September.
+            </p>
+            <p>
+              You can charter a <Link href="/gulet-charter">private gulet</Link> for your own group, book a single cabin on a{" "}
+              <Link href="/cabin-charter">cabin charter</Link>, or take a short <Link href="/3-nights-charter">3 nights cruise</Link> in
+              spring and autumn. We have arranged blue cruise holidays in Turkey, Greece and Croatia since 2011.
+            </p>
           </div>
           <div>
-            <h3 className="font-display text-3xl font-bold text-sea-900">Good to Know</h3>
-            {/* Latest blog posts from the CMS go here */}
-            <Link href="/blog" className="mt-4 inline-block font-semibold text-sea-700 hover:underline">Visit the blog →</Link>
+            <h2 className="font-display text-3xl font-bold text-sea-900">Blue cruise questions</h2>
+            <div className="mt-5 space-y-3">
+              {homeFaq.map((f) => (
+                <details key={f.q} className="rounded-xl border border-sea-100 bg-cream-50 p-4">
+                  <summary className="cursor-pointer font-bold text-sea-900">{f.q}</summary>
+                  <p className="mt-2 text-slate-700">{f.a}</p>
+                </details>
+              ))}
+            </div>
           </div>
         </div>
       </section>
 
       {/* CTA */}
       <section className="bg-coral-500 py-14 text-center text-white">
-        <h3 className="font-display text-3xl font-bold">Ready to Sail?</h3>
+        <h2 className="font-display text-3xl font-bold">Ready to Sail?</h2>
         <p className="mt-3">Contact ebluecruise.com today to lock in your blue cruise holiday.</p>
         <Link href="/get-a-quote" className="mt-6 inline-block rounded-full bg-white px-8 py-3 font-bold uppercase text-coral-500">
           Get A Quote
