@@ -542,7 +542,7 @@
     "category": "gulet"
   },
   {
-    "name": "Uluçinar",
+    "name": "Uluçınar",
     "country": "turkey",
     "port": "bodrum",
     "cabins": 6,
@@ -738,7 +738,7 @@
     "category": "motor-yacht"
   },
   {
-    "name": "Oguz Khan",
+    "name": "Oğuz Khan",
     "country": "turkey",
     "port": "bodrum",
     "cabins": 6,
@@ -973,7 +973,7 @@
     "category": "gulet"
   },
   {
-    "name": "Ugur 2005",
+    "name": "Uğur",
     "country": "turkey",
     "port": "marmaris",
     "cabins": 7,
@@ -1213,7 +1213,7 @@
     "category": "gulet"
   },
   {
-    "name": "Oguzbey",
+    "name": "Oğuz Bey",
     "country": "turkey",
     "port": "bodrum",
     "cabins": 8,
@@ -1452,7 +1452,7 @@
     "summary": "Aegean Schatz is a 32 m gulet based in Kos with 5 comfortable cabins for up to 10 guests."
   },
   {
-    "name": "Athena",
+    "name": "Athena A",
     "country": "greece",
     "port": "rhodes",
     "cabins": 8,
@@ -1495,7 +1495,7 @@
     "category": "gulet"
   },
   {
-    "name": "Virtuosso",
+    "name": "Virtuoso",
     "country": "greece",
     "port": "kos",
     "cabins": 6,
@@ -1764,7 +1764,7 @@
     "category": "motorsailer"
   },
   {
-    "name": "Son De Mar",
+    "name": "Son de Mar",
     "country": "croatia",
     "port": "split",
     "cabins": 6,

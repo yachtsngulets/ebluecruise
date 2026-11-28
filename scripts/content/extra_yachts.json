@@ -23,7 +23,7 @@
  {"slug": "de-love", "update": true, "type": "Motorsailer"},
  {"slug": "canariam", "update": true, "type": "Motorsailer"},
  {"slug": "queen-of-makri", "update": true, "type": "Motorsailer"},
- {"slug": "oguz-khan", "update": true, "type": "Motorsailer"},
+ {"slug": "oguz-khan", "update": true, "type": "Motorsailer", "name": "Oğuz Khan"},
  {"slug": "all-about-you-2", "update": true, "type": "Motorsailer"},
  {"slug": "king-of-the-sea", "update": true, "type": "Motorsailer"},
  {"slug": "libra", "update": true, "type": "Gulet"},
@@ -48,6 +48,11 @@
  {"slug": "parss", "update": true, "lengthM": 34},
  {"slug": "fortuna", "update": true, "lengthM": 28},
  {"slug": "salamander", "update": true, "lengthM": 30},
- {"slug": "ulucinar", "update": true, "lengthM": 25.5},
- {"slug": "eagle-eyes", "update": true, "lengthM": 20}
+ {"slug": "ulucinar", "update": true, "lengthM": 25.5, "name": "Uluçınar"},
+ {"slug": "eagle-eyes", "update": true, "lengthM": 20},
+ {"slug": "virtuosso", "update": true, "name": "Virtuoso"},
+ {"slug": "son-de-mar", "update": true, "name": "Son de Mar"},
+ {"slug": "athena", "update": true, "name": "Athena A"},
+ {"slug": "oguzbey", "update": true, "name": "Oğuz Bey"},
+ {"slug": "ugur-2005", "update": true, "name": "Uğur"}
 ]
