@@ -10,6 +10,7 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "foto.goldenyachting.com" },
       { protocol: "https", hostname: "www.goldenyachting.com", pathname: "/img/**" },
       { protocol: "https", hostname: "api.4uyachting.com", pathname: "/images/**" },
+      { protocol: "https", hostname: "akasiayachting.com", pathname: "/wp-content/uploads/**" },
     ],
   },
   partialPrefetching: true,

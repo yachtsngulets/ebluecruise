@@ -1413,29 +1413,43 @@
     "name": "Mar & Mar",
     "country": "greece",
     "port": "rhodes",
-    "cabins": 4,
-    "cabinsLabel": "4",
-    "lengthM": null,
-    "guests": 8,
+    "cabins": 3,
+    "cabinsLabel": "3",
+    "lengthM": 24,
+    "guests": 6,
     "type": "Gulet",
     "source": "https://akasiayachting.com/mar-mar",
     "slug": "mar-mar",
-    "images": [],
-    "category": "gulet"
+    "images": [
+      "https://akasiayachting.com/wp-content/uploads/images/akasiayachting.com/2024/05/mar-mar-master-04-1440-960.jpg",
+      "https://akasiayachting.com/wp-content/uploads/images/akasiayachting.com/2024/05/mar-mar-11-1440-960.jpg",
+      "https://akasiayachting.com/wp-content/uploads/images/akasiayachting.com/2024/05/mar-mar-02-1440-960.jpg",
+      "https://akasiayachting.com/wp-content/uploads/images/akasiayachting.com/2024/05/mar-mar-06-1440-960.jpg",
+      "https://akasiayachting.com/wp-content/uploads/images/akasiayachting.com/2024/05/mar-mar-13-1440-960.jpg"
+    ],
+    "category": "gulet",
+    "summary": "Mar & Mar is an elegant 24 m classic gulet, built in 1994 and fully refitted in 2021, with 3 comfortable cabins for up to 6 guests."
   },
   {
     "name": "Aegean Schatz",
     "country": "greece",
-    "port": "rhodes",
+    "port": "kos",
     "cabins": 5,
     "cabinsLabel": "5",
-    "lengthM": null,
+    "lengthM": 32,
     "guests": 10,
     "type": "Gulet",
     "source": "https://www.goldenyachting.com/tr/gulet-aegean-schatz",
     "slug": "aegean-schatz",
-    "images": [],
-    "category": "gulet"
+    "images": [
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2024/02/09/goldenyachting_aegean-schatz-gulet-jpg-89e.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2024/02/09/goldenyachting_aegean-schatz-gulet-(2)-jpg-zLU.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2024/02/09/goldenyachting_aegean-schatz-gulet-(1)-jpg-1T2.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2024/02/09/goldenyachting_aegean-schatz-gulet-(3)-jpg-cw1.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2024/02/09/goldenyachting_aegean-schatz-gulet-(5)-jpg-4dF.jpg"
+    ],
+    "category": "gulet",
+    "summary": "Aegean Schatz is a 32 m gulet based in Kos with 5 comfortable cabins for up to 10 guests."
   },
   {
     "name": "Athena",
