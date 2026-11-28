@@ -63,9 +63,9 @@ const countries = [
 ];
 
 export const metadata: Metadata = {
-  title: { absolute: "Blue Cruise in Turkey, Greece & Croatia | Gulet Charter Since 2011 | ebluecruise" },
+  title: { absolute: "Blue Cruise in Turkey, Greece & Croatia | eBlueCruise" },
   description:
-    "Plan your blue cruise in Turkey, Greece or Croatia with a local broker. Private gulets and yachts, cabin charters from €520 and 3 night cruises. Personal offers within 24 hours.",
+    "Gulet charter since 2011. Plan your blue cruise in Turkey, Greece or Croatia with a local broker: private gulets, cabin charters from €520 and 3 night cruises.",
   alternates: { canonical: "/" },
   openGraph: { images: [heroPhoto] },
 };
