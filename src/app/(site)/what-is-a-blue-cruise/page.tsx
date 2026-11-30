@@ -113,6 +113,9 @@ export default function WhatIsABlueCruisePage() {
               <em> Mavi Yolculuk</em>, the Blue Voyage. Today the boats are comfortable gulets with private cabins, en-suite bathrooms and air
               conditioning, but the spirit is the same: slow days at sea, good food and good company.
             </p>
+            <p>
+              Ready to choose your boat and dates? Start planning your <Link href="/">blue cruise in Turkey, Greece or Croatia</Link> with us.
+            </p>
           </section>
 
           <section>

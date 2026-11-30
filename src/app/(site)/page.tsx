@@ -263,7 +263,8 @@ export default function HomePage() {
               A blue cruise is a holiday on a traditional wooden gulet or a modern yacht, sailing from bay to bay along the
               coast. Each day you swim in clear turquoise water, eat fresh meals cooked by the crew and spend the night at anchor
               in a quiet cove. The name comes from the Turkish &quot;Mavi Yolculuk&quot;, made famous by writers who sailed the
-              Aegean coast in the 1950s.
+              Aegean coast in the 1950s. Read our full guide:{" "}
+              <Link href="/what-is-a-blue-cruise">what is a blue cruise and how it works</Link>.
             </p>
             <h2 className="mt-8 font-display text-3xl font-bold text-sea-900">Blue cruise in Turkey</h2>
             <p>

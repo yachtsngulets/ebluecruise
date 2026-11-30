@@ -10,6 +10,7 @@ import { YachtCard } from "@/components/YachtCard";
 import { RouteCard } from "@/components/RouteCard";
 import { boatsForRoute, countryName, getRoute, portName, routeHref, routes, routesIn } from "@/lib/content";
 import { site } from "@/lib/site";
+import routeMaps from "@/content/route-maps.json";
 
 export function generateStaticParams() {
   return routes.map((r) => ({ country: r.country, port: r.port, slug: r.slug }));
@@ -45,6 +46,7 @@ export default async function RoutePage({ params }: P) {
   };
 
   const boats = boatsForRoute(r);
+  const hasMap = (routeMaps as string[]).includes(r.slug);
   const quoteHref = `/get-a-quote?interest=${encodeURIComponent(r.h1)}`;
   const facts = [
     { Icon: Moon, label: "Duration", value: `${r.nights} nights / ${r.nights + 1} days` },
@@ -78,13 +80,19 @@ export default async function RoutePage({ params }: P) {
               { label: r.name, href: routeHref(r) },
             ]}
           />
-          <div className="mt-6 grid gap-8 lg:grid-cols-[1fr_320px] lg:items-end">
+          <div className={`mt-6 grid gap-8 ${hasMap ? "lg:grid-cols-[1fr_440px]" : "lg:grid-cols-[1fr_320px]"} lg:items-end`}>
             <div>
               <p className="text-sm font-bold uppercase tracking-widest text-sun-400">Blue cruise itinerary · {countryName(country)}</p>
               <h1 className="mt-2 font-display text-4xl font-bold leading-tight sm:text-5xl">{r.h1}</h1>
               <p className="mt-4 max-w-2xl text-lg text-white/85">{r.intro}</p>
             </div>
             <div className="flex flex-col gap-3">
+              {hasMap && (
+                <a href={`/maps/${r.slug}.svg`} target="_blank" className="mb-2 block overflow-hidden rounded-2xl border-4 border-white/15 shadow-2xl" title="Open the route map">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={`/maps/${r.slug}.svg`} alt={`Route map: ${r.name}`} width={720} height={540} className="block h-auto w-full" />
+                </a>
+              )}
               <Link href={quoteHref} className="rounded-full bg-sun-400 py-3 text-center font-bold uppercase text-sea-950 hover:bg-sun-500">
                 Get a Quote for This Route
               </Link>
