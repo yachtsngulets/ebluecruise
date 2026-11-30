@@ -44,7 +44,7 @@ def frame(stops):
     # width/height in "km-ish" units; pad and fit to W:H
     w = (max(lons) - min(lons)) * k; h = max(lats) - min(lats)
     w, h = max(w, 0.12), max(h, 0.09)
-    w *= 1.25; h *= 1.3
+    w *= 1.45; h *= 1.35
     if w / h < W / H: w = h * W / H
     else: h = w * H / W
     cx = (max(lons) + min(lons)) / 2; cy = clat
@@ -53,8 +53,9 @@ def frame(stops):
 def main(slugs):
     os.makedirs(os.path.join(ROOT, "public/maps"), exist_ok=True)
     for slug in slugs:
-        stops = ROUTES[slug]
-        x0, y0, x1, y1 = frame(stops)
+        path_keys = [k.lstrip("~") for k in ROUTES[slug]]
+        stops = [k for k in ROUTES[slug] if not k.startswith("~")]
+        x0, y0, x1, y1 = frame(path_keys)
         bbox = box(x0 - .3, y0 - .3, x1 + .3, y1 + .3)
         land = load_land(bbox)
         pl = prep(land.buffer(0.0012))
@@ -94,9 +95,10 @@ def main(slugs):
             path = []; c = t
             while c is not None: path.append(c); c = came.get(c)
             return path[::-1]
-        cells = [snap(PLACES[k][1], PLACES[k][0]) for k in stops]
+        path_cells = [snap(PLACES[k][1], PLACES[k][0]) for k in path_keys]
+        cells = [c for k, c in zip(ROUTES[slug], path_cells) if not k.startswith("~")]
         pts = []
-        for a, b in zip(cells, cells[1:]):
+        for a, b in zip(path_cells, path_cells[1:]):
             seg = astar(a, b) if a != b else [a]
             pts.extend(seg if not pts else seg[1:])
         # smooth: keep every 3rd point, chaikin twice
@@ -129,26 +131,50 @@ def main(slugs):
                f'<path d="{route_d}" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>',
                f'<path d="{route_d}" fill="none" stroke="#f26b4f" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round" stroke-linejoin="round"/>']
         boxes = [(x - 16, y - 16, x + 16, y + 16) for x, y, _ in marks.values()]
-        def free(bx):
-            if bx[0] < 2 or bx[2] > W - 2 or bx[1] < 2 or bx[3] > H - 16: return False
-            return not any(bx[0] < o[2] and bx[2] > o[0] and bx[1] < o[3] and bx[3] > o[1] for o in boxes)
-        labels = []
+        boxes.append((4, H - 42, 180, H))  # brand tag
+        route_pts = P[::4]
+        def cost(bx):
+            c = 0
+            if bx[0] < 4 or bx[2] > W - 4 or bx[1] < 4 or bx[3] > H - 4: c += 10000
+            c += 3000 * sum(1 for o in boxes if bx[0] < o[2] and bx[2] > o[0] and bx[1] < o[3] and bx[3] > o[1])
+            # keep clear of other markers so a name is never read as the wrong stop
+            c += 400 * sum(1 for (mx, my, _) in marks.values() if (mx, my) != (cur[0], cur[1]) and bx[0] - 34 < mx < bx[2] + 34 and bx[1] - 26 < my < bx[3] + 26)
+            c += 4 * sum(1 for (px_, py_) in route_pts if bx[0] - 3 < px_ < bx[2] + 3 and bx[1] - 3 < py_ < bx[3] + 3)
+            return c
+        labels = []; dots = []
         for k, (x, y, days) in marks.items():
+            cur = (x, y)
             label = PLACES[k][2]
             first = days[0] == 0 or days[-1] == len(stops) - 1
             r = 15 if first else 13
-            out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{"#0b2a4a" if first else "#1f6fa8"}" stroke="#fff" stroke-width="2.5"/>')
+            dots.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{"#0b2a4a" if first else "#1f6fa8"}" stroke="#fff" stroke-width="2.5"/>')
             num = "⚓" if first else ",".join(str(d) for d in days)
-            out.append(f'<text x="{x:.1f}" y="{y + 4:.1f}" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#fff">{num}</text>')
+            dots.append(f'<text x="{x:.1f}" y="{y + 4:.1f}" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#fff">{num}</text>')
             tw = len(label) * 10.6 + 22
-            cands = [(x + 19, y - 15), (x - 19 - tw, y - 15), (x - tw / 2, y - 50), (x - tw / 2, y + 20),
-                     (x + 14, y - 46), (x - 14 - tw, y - 46), (x + 14, y + 16), (x - 14 - tw, y + 16)]
-            pick = next((c for c in cands if free((c[0], c[1], c[0] + tw, c[1] + 30))), cands[0])
+            cands = []
+            for d in (0, 12, 26, 44, 64):
+                cands += [(x + 19 + d, y - 15), (x - 19 - d - tw, y - 15), (x - tw / 2, y - 50 - d), (x - tw / 2, y + 20 + d),
+                          (x + 14 + d, y - 46 - d), (x - 14 - d - tw, y - 46 - d), (x + 14 + d, y + 16 + d), (x - 14 - d - tw, y + 16 + d)]
+            # small penalty for distance so the label stays near its marker
+            pick = min(cands, key=lambda c: cost((c[0], c[1], c[0] + tw, c[1] + 30)) + 1.5 * max(0.0, c[0] - x - 20, x - (c[0] + tw) - 20) + 1.5 * max(0.0, abs(c[1] + 15 - y) - 16))
             boxes.append((pick[0], pick[1], pick[0] + tw, pick[1] + 30))
             fill = "#f26b4f" if first else "#0b2a4a"
+            # leader line when the name sits away from its marker
+            nx = min(max(x, pick[0]), pick[0] + tw); ny = min(max(y, pick[1]), pick[1] + 30)
+            if math.hypot(nx - x, ny - y) > 24:
+                labels.append(f'<line x1="{x:.1f}" y1="{y:.1f}" x2="{nx:.1f}" y2="{ny:.1f}" stroke="#fff" stroke-width="4" stroke-linecap="round"/>'
+                              f'<line x1="{x:.1f}" y1="{y:.1f}" x2="{nx:.1f}" y2="{ny:.1f}" stroke="{fill}" stroke-width="2" stroke-linecap="round"/>')
             labels.append(f'<rect x="{pick[0]:.1f}" y="{pick[1]:.1f}" width="{tw:.1f}" height="30" rx="15" fill="{fill}" opacity=".92"/>'
                           f'<text x="{pick[0] + tw / 2:.1f}" y="{pick[1] + 21:.1f}" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="17.5" font-weight="600" fill="#fff">{label}</text>')
+        # watermark: faint brand across the middle (under the labels) and a clear tag bottom-left
+        wm = (f'<text x="{W / 2}" y="{H / 2}" text-anchor="middle" dominant-baseline="middle" transform="rotate(-18 {W / 2} {H / 2})" '
+              f'font-family="Georgia,serif" font-size="64" font-weight="700" fill="#0b2a4a" opacity=".07">ebluecruise.com</text>')
+        out.append(wm)
         out.extend(labels)
+        out.extend(dots)
+        out.append(f'<rect x="8" y="{H - 38}" width="168" height="30" rx="15" fill="#0b2a4a" opacity=".9"/>'
+                   f'<text x="92" y="{H - 18}" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#fff">'
+                   f'e<tspan fill="#f6c343">blue</tspan>cruise<tspan font-size="12" font-weight="400">.com</tspan></text>')
         out.append(f'<text x="{W - 6}" y="{H - 6}" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#33536f" opacity=".8">Coastline: GSHHG</text>')
         out.append("</svg>")
         open(os.path.join(ROOT, f"public/maps/{slug}.svg"), "w").write("\n".join(out))

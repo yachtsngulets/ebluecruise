@@ -10,8 +10,8 @@
   "Kadırga Bay"
  ],
  "serce": [
-  36.587,
-  28.053,
+  36.585,
+  28.055,
   "Serçe Harbour"
  ],
  "bozukkale": [
@@ -55,8 +55,378 @@
   "Kumlubük"
  ],
  "cennet": [
-  36.823,
-  28.262,
+  36.82,
+  28.29,
   "Paradise Island"
+ ],
+ "bodrum": [
+  37.0341,
+  27.4242,
+  "Bodrum"
+ ],
+ "knidos": [
+  36.6872,
+  27.3733,
+  "Knidos"
+ ],
+ "palamutbuku": [
+  36.6745,
+  27.5036,
+  "Palamutbükü"
+ ],
+ "cubucak": [
+  36.8013,
+  28.0965,
+  "Çubucak"
+ ],
+ "sogut": [
+  36.6615,
+  28.1034,
+  "Söğüt"
+ ],
+ "ekincik": [
+  36.82,
+  28.55,
+  "Ekincik"
+ ],
+ "tersane": [
+  36.6684,
+  28.918,
+  "Tersane Island"
+ ],
+ "fethiye": [
+  36.6251,
+  29.0998,
+  "Fethiye"
+ ],
+ "gocek": [
+  36.7494,
+  28.925,
+  "Göcek"
+ ],
+ "sarsala": [
+  36.6361,
+  28.8808,
+  "Sarsala Bay"
+ ],
+ "cokertme": [
+  37.0193,
+  27.8147,
+  "Çökertme"
+ ],
+ "karacasogut": [
+  36.9418,
+  28.1866,
+  "Karacasöğüt"
+ ],
+ "kisebuku": [
+  36.9969,
+  27.65,
+  "Kisebükü"
+ ],
+ "karaada": [
+  36.9774,
+  27.463,
+  "Kara Ada"
+ ],
+ "akvaryum": [
+  37.0066,
+  27.3834,
+  "Aquarium Bay"
+ ],
+ "gemiler": [
+  36.5533,
+  29.0699,
+  "Gemiler Island"
+ ],
+ "kalkan": [
+  36.2653,
+  29.4153,
+  "Kalkan"
+ ],
+ "kas": [
+  36.2061,
+  29.6286,
+  "Kaş"
+ ],
+ "kalekoy": [
+  36.1904,
+  29.8616,
+  "Kekova"
+ ],
+ "ucagiz": [
+  36.1981,
+  29.848,
+  "Üçağız"
+ ],
+ "yesilova": [
+  36.6853,
+  28.0579,
+  "Yeşilova Gulf"
+ ],
+ "kos": [
+  36.8917,
+  27.3025,
+  "Kos"
+ ],
+ "pserimos": [
+  36.9396,
+  27.1401,
+  "Pserimos"
+ ],
+ "xirokampos": [
+  37.1494,
+  26.8464,
+  "Leros"
+ ],
+ "patmos": [
+  37.3247,
+  26.5382,
+  "Patmos"
+ ],
+ "lipsi": [
+  37.3015,
+  26.7554,
+  "Lipsi"
+ ],
+ "arki": [
+  37.3868,
+  26.7341,
+  "Arki"
+ ],
+ "nisyros": [
+  36.589,
+  27.1692,
+  "Nisyros"
+ ],
+ "tilos": [
+  36.415,
+  27.4047,
+  "Tilos"
+ ],
+ "panormitis": [
+  36.5484,
+  27.8467,
+  "Panormitis"
+ ],
+ "symi": [
+  36.6167,
+  27.8349,
+  "Symi"
+ ],
+ "kallithea": [
+  36.3783,
+  28.2387,
+  "Kallithea"
+ ],
+ "aqbay": [
+  36.3224,
+  28.2102,
+  "Anthony Quinn Bay"
+ ],
+ "alimia": [
+  36.265,
+  27.7115,
+  "Alimia"
+ ],
+ "lindos": [
+  36.0916,
+  28.0855,
+  "Lindos"
+ ],
+ "gruz": [
+  42.6584,
+  18.0887,
+  "Dubrovnik"
+ ],
+ "sipan": [
+  42.728,
+  17.8629,
+  "Šipan"
+ ],
+ "pomena": [
+  42.7871,
+  17.3445,
+  "Mljet"
+ ],
+ "korcula": [
+  42.9438,
+  16.9135,
+  "Korčula"
+ ],
+ "pasadur": [
+  42.7665,
+  16.8226,
+  "Lastovo"
+ ],
+ "lopud": [
+  42.6859,
+  17.9508,
+  "Lopud"
+ ],
+ "lokrum": [
+  42.6276,
+  18.1207,
+  "Lokrum"
+ ],
+ "split": [
+  43.5026,
+  16.4308,
+  "Split"
+ ],
+ "bol": [
+  43.2794,
+  16.6201,
+  "Bol"
+ ],
+ "hvar": [
+  43.1739,
+  16.5565,
+  "Hvar"
+ ],
+ "jelsa": [
+  43.1612,
+  16.6927,
+  "Jelsa"
+ ],
+ "komiza": [
+  43.0446,
+  16.0905,
+  "Vis"
+ ],
+ "scedro": [
+  43.0894,
+  16.7023,
+  "Šćedro"
+ ],
+ "maslinica": [
+  43.3991,
+  16.2066,
+  "Šolta"
+ ],
+ "necujam": [
+  43.3827,
+  16.3241,
+  "Šolta"
+ ],
+ "orak": [
+  37.003,
+  27.735,
+  "Orak Island"
+ ],
+ "yaliciftlik": [
+  37.037,
+  27.556,
+  "Yalıçiftlik"
+ ],
+ "boynuzbuku": [
+  36.683,
+  28.886,
+  "Boynuzbükü"
+ ],
+ "vathy": [
+  36.976,
+  27.024,
+  "Kalymnos"
+ ],
+ "rhodes": [
+  36.4495,
+  28.2265,
+  "Rhodes"
+ ],
+ "karaincir": [
+  36.995,
+  27.3,
+  "Karaincir"
+ ],
+ "kargi": [
+  36.712,
+  27.66,
+  "Kargı Bay"
+ ],
+ "adatepe": [
+  36.655,
+  28.03,
+  "Adatepe"
+ ],
+ "yassica": [
+  36.69,
+  28.905,
+  "Yassıca Islands"
+ ],
+ "kizilada": [
+  36.583,
+  29.03,
+  "Red Island"
+ ],
+ "bedrirahmi": [
+  36.665,
+  28.895,
+  "Bedri Rahmi Bay"
+ ],
+ "longoz": [
+  36.93,
+  28.1,
+  "Longoz Bay"
+ ],
+ "ingiliz": [
+  36.99,
+  28.16,
+  "English Harbour"
+ ],
+ "samanlik": [
+  36.64,
+  29.04,
+  "Samanlık Bay"
+ ],
+ "soguksu": [
+  36.56,
+  29.05,
+  "Cold Water Bay"
+ ],
+ "aga": [
+  36.6,
+  29.02,
+  "Ağa Limanı"
+ ],
+ "duvar": [
+  36.66,
+  28.88,
+  "Wall Bay"
+ ],
+ "firnaz": [
+  36.25,
+  29.39,
+  "Firnaz Bay"
+ ],
+ "semizce": [
+  36.72,
+  28.82,
+  "Semizce Bay"
+ ],
+ "plati": [
+  36.83,
+  27.18,
+  "Plati"
+ ],
+ "chalki": [
+  36.224,
+  27.614,
+  "Chalki"
+ ],
+ "trstenik": [
+  42.914,
+  17.4,
+  "Pelješac"
+ ],
+ "milna": [
+  43.327,
+  16.448,
+  "Milna"
+ ],
+ "prasonisi": [
+  35.87,
+  27.76,
+  "Prasonisi"
  ]
 }
