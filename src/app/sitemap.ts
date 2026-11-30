@@ -24,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/cabin-charter",
     ...cabinCruises.map(cabinHref),
     "/how-to-charter",
+    "/what-is-a-blue-cruise",
     "/cooperation",
     "/testimonials",
     "/faq",
