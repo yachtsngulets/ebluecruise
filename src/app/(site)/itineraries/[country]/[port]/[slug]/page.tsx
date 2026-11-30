@@ -46,7 +46,9 @@ export default async function RoutePage({ params }: P) {
   };
 
   const boats = boatsForRoute(r);
-  const hasMap = (routeMaps as string[]).includes(r.slug);
+  const mapVersion = (routeMaps as Record<string, string>)[r.slug];
+  const hasMap = Boolean(mapVersion);
+  const mapSrc = `/maps/${r.slug}.svg?v=${mapVersion}`;
   const quoteHref = `/get-a-quote?interest=${encodeURIComponent(r.h1)}`;
   const facts = [
     { Icon: Moon, label: "Duration", value: `${r.nights} nights / ${r.nights + 1} days` },
@@ -88,9 +90,9 @@ export default async function RoutePage({ params }: P) {
             </div>
             <div className="flex flex-col gap-3">
               {hasMap && (
-                <a href={`/maps/${r.slug}.svg`} target="_blank" className="mb-2 block overflow-hidden rounded-2xl border-4 border-white/15 shadow-2xl" title="Open the route map">
+                <a href={mapSrc} target="_blank" className="mb-2 block overflow-hidden rounded-2xl border-4 border-white/15 shadow-2xl" title="Open the route map">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={`/maps/${r.slug}.svg`} alt={`Route map: ${r.name}`} width={720} height={540} className="block h-auto w-full" />
+                  <img src={mapSrc} alt={`Route map: ${r.name}`} width={720} height={540} className="block h-auto w-full" />
                 </a>
               )}
               <Link href={quoteHref} className="rounded-full bg-sun-400 py-3 text-center font-bold uppercase text-sea-950 hover:bg-sun-500">

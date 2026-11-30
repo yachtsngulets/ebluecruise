@@ -182,5 +182,7 @@ def main(slugs):
 
 if __name__ == "__main__":
     main(sys.argv[1:] or list(ROUTES))
-    done = sorted(f[:-4] for f in os.listdir(os.path.join(ROOT, "public/maps")) if f.endswith(".svg"))
+    import hashlib  # slug -> content hash, used as ?v= so browsers never show an old map
+    d = os.path.join(ROOT, "public/maps")
+    done = {f[:-4]: hashlib.md5(open(os.path.join(d, f), "rb").read()).hexdigest()[:8] for f in sorted(os.listdir(d)) if f.endswith(".svg")}
     json.dump(done, open(os.path.join(ROOT, "src/content/route-maps.json"), "w"), indent=1)
