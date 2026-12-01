@@ -58,7 +58,6 @@ export const navRight: NavItem[] = [
       { label: "Croatia", href: "/itineraries/croatia" },
     ],
   },
-  { label: "Land Tours", href: "/land-tours" },
   {
     label: "Places to Visit",
     href: "/places-to-visit",
@@ -91,8 +90,7 @@ export const footerColumns: { title: string; links: NavItem[] }[] = [
       { label: "Blue Cruise in Turkey", href: "/itineraries/turkey" },
       { label: "Itineraries", href: "/itineraries" },
       { label: "Places to Visit", href: "/places-to-visit" },
-      { label: "Land Tours", href: "/land-tours" },
-    ],
+        ],
   },
   {
     title: "Company",

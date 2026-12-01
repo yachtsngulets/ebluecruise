@@ -243,15 +243,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Land tours */}
-      <section className="py-16">
-        <div className="mx-auto max-w-4xl px-4 text-center">
-          <h2 className="font-display text-3xl font-bold text-sea-900">Choose Your Land Tour Packages in Turkey</h2>
-          <p className="mt-4">Combine your blue cruise with guided tours to Ephesus, Cappadocia, Istanbul and more.</p>
-          <Link href="/land-tours" className="mt-6 inline-block font-semibold text-sea-700 hover:underline">Explore land tours →</Link>
-        </div>
-      </section>
-
       <section className="py-16">
         <div className="mx-auto grid max-w-6xl gap-8 px-4 lg:grid-cols-[1fr_360px] lg:items-center">
           <NewsletterBox source="home" />
