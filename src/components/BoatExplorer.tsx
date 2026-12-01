@@ -13,20 +13,23 @@ const COUNTRIES = [
 const cap = (s: string) => (s === "gocek" ? "Göcek" : s.charAt(0).toUpperCase() + s.slice(1));
 const minCabins = (y: Yacht) => (y.cabins ?? parseInt(y.cabinsLabel, 10)) || 0;
 
-export function BoatExplorer({ yachts, initialCountry }: { yachts: Yacht[]; initialCountry: string }) {
-  const [country, setCountry] = useState(initialCountry);
-  const [port, setPort] = useState("");
+type Initial = { country: string; port?: string; type?: string; guests?: number };
+
+export function BoatExplorer({ yachts, initial }: { yachts: Yacht[]; initial: Initial }) {
+  const [country, setCountry] = useState(initial.country);
+  const [port, setPort] = useState(initial.port ?? "");
   const [cabins, setCabins] = useState(0);
-  const [type, setType] = useState("");
+  const [guests, setGuests] = useState(initial.guests ?? 0);
+  const [type, setType] = useState(initial.type ?? "");
 
   const inCountry = yachts.filter((y) => y.country === country);
   const ports = [...new Set(inCountry.map((y) => y.port))];
   const types = boatCategories.filter((c) => inCountry.some((y) => y.category === c.slug));
-  const list = inCountry.filter((y) => (!port || y.port === port) && (!type || y.category === type) && minCabins(y) >= cabins);
+  const list = inCountry.filter((y) => (!port || y.port === port) && (!type || y.category === type) && minCabins(y) >= cabins && (y.guests ?? 0) >= guests);
 
   const select = "rounded-full border border-sea-100 bg-white px-4 py-2 text-sm text-sea-900";
   return (
-    <div>
+    <div id="boats" className="scroll-mt-20">
       <div className="sticky top-16 z-20 -mx-4 bg-cream-50/95 px-4 py-4 backdrop-blur">
         <div role="tablist" className="flex gap-2">
           {COUNTRIES.map((c) => (
@@ -49,6 +52,10 @@ export function BoatExplorer({ yachts, initialCountry }: { yachts: Yacht[]; init
           <select aria-label="Cabins" value={cabins} onChange={(e) => setCabins(Number(e.target.value))} className={select}>
             <option value={0}>Any cabins</option>
             {[3, 4, 5, 6, 7, 8, 9].map((n) => <option key={n} value={n}>{n}+ cabins</option>)}
+          </select>
+          <select aria-label="Guests" value={guests} onChange={(e) => setGuests(Number(e.target.value))} className={select}>
+            <option value={0}>Any guests</option>
+            {[2, 4, 6, 8, 10, 12, 16].map((n) => <option key={n} value={n}>{n}+ guests</option>)}
           </select>
           <select aria-label="Boat type" value={type} onChange={(e) => setType(e.target.value)} className={select}>
             <option value="">All boat types</option>

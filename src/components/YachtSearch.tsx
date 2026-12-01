@@ -1,0 +1,75 @@
+"use client";
+
+import { useRouter } from "next/navigation";
+import { useState } from "react";
+import type { Yacht } from "@/lib/content";
+import { boatCategories } from "@/lib/categories";
+
+const COUNTRY_NAMES: Record<string, string> = { turkey: "Turkey", greece: "Greece", croatia: "Croatia" };
+const cap = (s: string) => (s === "gocek" ? "Göcek" : s.charAt(0).toUpperCase() + s.slice(1));
+const GUESTS = [2, 4, 6, 8, 10, 12, 16];
+
+export function YachtSearch({ yachts }: { yachts: Yacht[] }) {
+  const router = useRouter();
+  const [where, setWhere] = useState("turkey");
+  const [type, setType] = useState("");
+  const [guests, setGuests] = useState(0);
+
+  const countries = Object.keys(COUNTRY_NAMES).filter((c) => yachts.some((y) => y.country === c));
+  const [country, port = ""] = where.split(":");
+  const pool = yachts.filter((y) => y.country === country && (!port || y.port === port));
+  const types = boatCategories.filter((c) => pool.some((y) => y.category === c.slug));
+  const count = pool.filter((y) => (!type || y.category === type) && (y.guests ?? 0) >= guests).length;
+
+  const submit = (e: React.FormEvent) => {
+    e.preventDefault();
+    const q = new URLSearchParams({ country });
+    if (port) q.set("port", port);
+    if (type) q.set("type", type);
+    if (guests) q.set("guests", String(guests));
+    router.push(`/all-boats?${q}#boats`);
+  };
+
+  const field = "w-full appearance-none rounded-xl border border-sea-100 bg-white px-4 py-3 text-base font-semibold text-sea-900 focus:border-sea-500 focus:outline-none";
+  const label = "mb-1 block text-xs font-bold uppercase tracking-wider text-slate-500";
+  return (
+    <form
+      onSubmit={submit}
+      role="search"
+      aria-label="Find a yacht"
+      className="mx-auto grid max-w-4xl grid-cols-2 gap-3 rounded-3xl bg-white/95 p-4 text-left text-sea-900 shadow-2xl backdrop-blur sm:grid-cols-[1.3fr_1fr_1fr_auto] sm:items-end sm:p-5"
+    >
+      <label className="col-span-2 sm:col-span-1">
+        <span className={label}>Destination</span>
+        <select value={where} onChange={(e) => { setWhere(e.target.value); setType(""); }} className={field}>
+          {countries.map((c) => {
+            const ports = [...new Set(yachts.filter((y) => y.country === c).map((y) => y.port))];
+            return (
+              <optgroup key={c} label={COUNTRY_NAMES[c]}>
+                <option value={c}>All of {COUNTRY_NAMES[c]}</option>
+                {ports.map((p) => <option key={p} value={`${c}:${p}`}>{cap(p)}</option>)}
+              </optgroup>
+            );
+          })}
+        </select>
+      </label>
+      <label>
+        <span className={label}>Boat type</span>
+        <select value={type} onChange={(e) => setType(e.target.value)} className={field}>
+          <option value="">Any boat</option>
+          {types.map((t) => <option key={t.slug} value={t.slug}>{t.label}</option>)}
+        </select>
+      </label>
+      <label>
+        <span className={label}>Guests</span>
+        <select value={guests} onChange={(e) => setGuests(Number(e.target.value))} className={field}>
+          <option value={0}>Any number</option>
+          {GUESTS.map((n) => <option key={n} value={n}>{n}+ guests</option>)}
+        </select>
+      </label>
+      <button type="submit" className="col-span-2 rounded-xl sm:col-span-1 bg-coral-500 px-7 py-3 text-base font-bold uppercase tracking-wide text-white transition hover:brightness-95">
+        Search{count ? ` ${count} boats` : ""}
+      </button>
+    </form>
+  );
+}

@@ -8,6 +8,7 @@ import { RouteCard } from "@/components/RouteCard";
 import { TrustBar } from "@/components/TrustBar";
 import Image from "next/image";
 import { YachtCard } from "@/components/YachtCard";
+import { YachtSearch } from "@/components/YachtSearch";
 import { routes, yachts } from "@/lib/content";
 
 const featuredYachts = ["gazella", "bella-mare", "queen-of-makri", "king-of-the-sea", "good-life", "maia"]
@@ -115,17 +116,20 @@ export default function HomePage() {
       <section className="relative overflow-hidden bg-sea-900 text-white">
         <Image src={heroPhoto} alt="Bella Mare gulet on a private blue cruise in Turkey" fill priority sizes="100vw" className="object-cover" />
         <div className="absolute inset-0 bg-gradient-to-b from-sea-950/70 via-sea-900/40 to-sea-950/80" />
-        <div className="relative mx-auto max-w-5xl px-4 py-28 text-center sm:py-36">
+        <div className="relative mx-auto max-w-5xl px-4 pb-14 pt-12 text-center sm:pb-20 sm:pt-28">
           <p className="font-display text-2xl italic text-sun-400 sm:text-3xl">Sail the Blue, Live the Dream</p>
           <h1 className="mt-4 font-display text-4xl font-bold leading-tight sm:text-6xl">
             Blue Cruise Holidays in Turkey, Greece &amp; Croatia
           </h1>
-          <p className="mx-auto mt-6 max-w-3xl text-lg text-white/90">
+          <p className="mx-auto mt-6 hidden max-w-3xl text-lg text-white/90 sm:block">
             Escape into the blue waters of the Mediterranean with custom-designed gulet charters. Discover exclusive boat
             holiday services across Turkey, Greece and Croatia, and save big with our handpicked last minute yacht charter
             deals.
           </p>
-          <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
+          <div className="mt-8 sm:mt-10">
+            <YachtSearch yachts={yachts} />
+          </div>
+          <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
             <Link href="/all-boats" className="rounded-full bg-sun-400 px-8 py-3 font-bold uppercase tracking-wide text-sea-950 hover:bg-sun-500">
               View Charter Boats
             </Link>

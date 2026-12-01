@@ -17,9 +17,12 @@ export const metadata: Metadata = {
 };
 
 async function Explorer({ searchParams }: { searchParams: PageProps<"/all-boats">["searchParams"] }) {
-  const { country } = await searchParams;
+  const { country, port, type, guests } = await searchParams;
   const c = typeof country === "string" && ["turkey", "greece", "croatia"].includes(country) ? country : "turkey";
-  return <BoatExplorer yachts={yachts} initialCountry={c} />;
+  const p = typeof port === "string" && yachts.some((y) => y.country === c && y.port === port) ? port : undefined;
+  const t = typeof type === "string" && boatCategories.some((b) => b.slug === type) ? type : undefined;
+  const g = typeof guests === "string" ? Math.max(0, parseInt(guests, 10) || 0) : 0;
+  return <BoatExplorer key={`${c}-${p}-${t}-${g}`} yachts={yachts} initial={{ country: c, port: p, type: t, guests: g }} />;
 }
 
 export default function AllBoatsPage({ searchParams }: PageProps<"/all-boats">) {
@@ -40,7 +43,7 @@ export default function AllBoatsPage({ searchParams }: PageProps<"/all-boats">) 
             </Link>
           ))}
         </nav>
-        <Suspense fallback={<BoatExplorer yachts={yachts} initialCountry="turkey" />}>
+        <Suspense fallback={<BoatExplorer yachts={yachts} initial={{ country: "turkey" }} />}>
           <Explorer searchParams={searchParams} />
         </Suspense>
         <div className="mt-14 grid gap-8 lg:grid-cols-[1fr_360px]">
