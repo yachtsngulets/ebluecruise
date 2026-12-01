@@ -375,37 +375,6 @@
   "from": 2100,
   "source": "golden"
  },
- "derya-deniz": {
-  "unit": "day",
-  "rows": [
-   {
-    "label": "May",
-    "price": 2000
-   },
-   {
-    "label": "June",
-    "price": 2000
-   },
-   {
-    "label": "July",
-    "price": 2500
-   },
-   {
-    "label": "August",
-    "price": 2500
-   },
-   {
-    "label": "September",
-    "price": 2000
-   },
-   {
-    "label": "October",
-    "price": 1750
-   }
-  ],
-  "from": 1750,
-  "source": "golden"
- },
  "lucky-you": {
   "unit": "day",
   "rows": [

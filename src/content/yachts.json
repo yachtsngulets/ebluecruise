@@ -412,27 +412,6 @@
     "category": "gulet"
   },
   {
-    "name": "Derya Deniz",
-    "country": "turkey",
-    "port": "marmaris",
-    "cabins": 5,
-    "cabinsLabel": "5",
-    "lengthM": 24.0,
-    "guests": 10,
-    "type": "Gulet",
-    "source": "https://www.goldenyachting.com/tr/gulet-derya-deniz",
-    "slug": "derya-deniz",
-    "images": [
-      "https://miryaguletcharter.com/wp-content/uploads/2022/12/01-Derya-Deniz-scaled-e1672229067418.jpg",
-      "https://miryaguletcharter.com/wp-content/uploads/2022/12/07-Derya-Deniz-Aft-Deck-e1672228992289.jpg",
-      "https://miryaguletcharter.com/wp-content/uploads/2022/12/08-Derya-Deniz-Saloon-1-scaled-e1672228978992.jpg",
-      "https://miryaguletcharter.com/wp-content/uploads/2022/12/11-Derya-Deniz-Corridor-scaled-e1672228917281.jpg"
-    ],
-    "miryaUrl": "https://miryaguletcharter.com/derya-deniz-gulet/",
-    "summary": "Derya Deniz gulet is 24 meters in length and comprises of 5 cabins to accommodate up to 10 guests. Marmaris, Turkey",
-    "category": "gulet"
-  },
-  {
     "name": "Babylon",
     "country": "turkey",
     "port": "bodrum",

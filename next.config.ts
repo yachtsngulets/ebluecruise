@@ -39,6 +39,7 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       // Page removed at Barış's request; send old links and search results to the boat list.
+      { source: "/all-boats/derya-deniz", destination: "/all-boats", statusCode: 301 },
       { source: "/last-minute-deals", destination: "/all-boats", statusCode: 301 },
       { source: "/last-minute-deals/:path*", destination: "/all-boats", statusCode: 301 },
     ];
