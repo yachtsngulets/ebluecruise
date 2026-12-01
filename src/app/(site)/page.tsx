@@ -75,7 +75,7 @@ export const metadata: Metadata = {
 const homeFaq = [
   { q: "How much does a blue cruise cost?", a: "A cabin on a shared gulet starts at about €520 per person for 3 nights and €940 per person for 6 nights in Turkey. A private gulet for a group usually costs from €5,000 to over €50,000 a week, depending on the size of the boat and the month." },
   { q: "When is the best time for a blue cruise in Turkey?", a: "The season runs from April to November. June and September offer warm water and fewer boats, July and August are the warmest and busiest months, and May and October are ideal for short, quiet cruises." },
-  { q: "What is included in a gulet charter?", a: "A private charter includes the boat, captain and crew, fuel for a normal cruising programme, bed linen and towels. Food and drinks are added as a package or paid on board. A cabin charter in Turkey includes full board." },
+  { q: "What is included in a gulet charter?", a: "A private charter includes the boat, captain and crew. On most gulets in Turkey cruising fuel and port fees are included too. On motor yachts, bareboats, catamarans and some larger gulets, and on every yacht in Greece and Croatia, fuel and port fees are extra and paid from an APA. Food and drinks are added as a package or paid on board. A cabin charter in Turkey includes full board." },
   { q: "Where does a blue cruise start?", a: "In Turkey the main ports are Bodrum, Marmaris, Göcek and Fethiye. In Greece cruises start from Kos, Rhodes and Corfu, and in Croatia from Split and Dubrovnik." },
   { q: "Can we choose our own route?", a: "On a private charter, yes. The captain shapes the route around your wishes and the weather. Cabin charters follow a fixed weekly route." },
 ];

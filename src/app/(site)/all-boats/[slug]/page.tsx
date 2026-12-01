@@ -14,7 +14,7 @@ import { site } from "@/lib/site";
 import { getCategory } from "@/lib/categories";
 import { getGallery } from "@/lib/gallery";
 import { PriceBox } from "@/components/PriceBox";
-import { getTerms } from "@/lib/charter-terms";
+import { getTerms, type CharterTerms } from "@/lib/charter-terms";
 import { fromLabel, getPrice } from "@/lib/prices";
 
 export function generateStaticParams() {
@@ -44,12 +44,22 @@ const includedBareboat = [
   "Optional skipper, hostess or cook on request",
 ];
 
-const included = [
-  "Professional captain and crew",
-  "Fuel for a standard cruising programme",
-  "Bed linen and towels, daily cabin cleaning",
-  "Snorkelling gear and kayak or SUP (most boats)",
-];
+const includedFor = (t: CharterTerms) =>
+  [
+    "Professional captain and crew",
+    t.fuel && (t.fuelNote ? t.fuelNote.charAt(0).toUpperCase() + t.fuelNote.slice(1) : "Fuel for a standard cruising programme"),
+    t.port && "Port fees in Turkey",
+    "Bed linen and towels, daily cabin cleaning",
+    "Snorkelling gear and kayak or SUP (most boats)",
+  ].filter((x): x is string => Boolean(x));
+
+const extraFor = (t: CharterTerms, selfSail: boolean) => {
+  const items = selfSail
+    ? ["fuel", "marina fees", "transit log", "final cleaning"]
+    : [t.fuel ? (t.fuelNote ? "fuel above that" : null) : "cruising fuel", !t.port && "port and marina fees", "food and drinks"].filter(Boolean);
+  const list = items.length > 1 ? `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}` : String(items[0]);
+  return `${list.charAt(0).toUpperCase() + list.slice(1)} are extra${t.apa ? ", paid from the APA" : ""}.`;
+};
 
 export default async function YachtPage({ params }: P) {
   const { slug } = await params;
@@ -151,11 +161,19 @@ export default async function YachtPage({ params }: P) {
           <GalleryGrid />
 
           <section className="rounded-2xl bg-cream-100 p-6">
-            <h2 className="font-display text-2xl font-bold text-sea-900">{selfSail ? "Usually included in a bareboat charter" : "Usually included in a private charter"}</h2>
+            <h2 className="font-display text-2xl font-bold text-sea-900">{selfSail ? `Included in a bareboat charter of ${y.name}` : `Included in a private charter of ${y.name}`}</h2>
             <ul className="mt-4 grid gap-2 sm:grid-cols-2">
-              {(selfSail ? includedBareboat : included).map((t) => <li key={t} className="flex gap-2 text-slate-700"><CheckCircle2 size={18} className="mt-0.5 shrink-0 text-sea-500" /> {t}</li>)}
+              {(selfSail ? includedBareboat : includedFor(terms)).map((t) => <li key={t} className="flex gap-2 text-slate-700"><CheckCircle2 size={18} className="mt-0.5 shrink-0 text-sea-500" /> {t}</li>)}
             </ul>
-            <p className="mt-4 text-sm text-slate-600">{selfSail ? "Fuel, marina fees, transit log and final cleaning are usually extra." : "Food and drinks, port fees and extras depend on the package."} We list everything clearly in your offer.</p>
+            <p className="mt-4 text-sm text-slate-600">
+              {extraFor(terms, selfSail)}{" "}
+              {terms.apa && (
+                <>
+                  <Link href="/what-is-apa" className="font-semibold text-sea-700 underline hover:text-coral-500">What is APA?</Link>{" "}
+                </>
+              )}
+              We list everything clearly in your offer.
+            </p>
           </section>
 
           <NewsletterBox source={`yacht-${y.slug}`} />
