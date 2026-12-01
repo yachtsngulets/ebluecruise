@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SidebarSearch } from "@/components/SidebarSearch";
 import Image from "next/image";
 import Link from "next/link";
 import { BedDouble, CheckCircle2, Users, Utensils, Wallet } from "lucide-react";
@@ -141,8 +142,11 @@ export default function CabinCharterPage() {
             </div>
           </section>
         </div>
-        <aside className="lg:sticky lg:top-24 lg:self-start">
-          <BrokerCard />
+        <aside className="space-y-6">
+          <SidebarSearch />
+          <div className="lg:sticky lg:top-24">
+            <BrokerCard />
+          </div>
         </aside>
       </div>
     </>

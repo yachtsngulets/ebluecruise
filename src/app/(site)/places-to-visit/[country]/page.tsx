@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SidebarSearch } from "@/components/SidebarSearch";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageHero } from "@/components/PageHero";
@@ -66,11 +67,14 @@ export default async function CountryPlacesPage({ params }: PageProps<"/places-t
             </>
           )}
         </article>
-        <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
+        <aside className="space-y-6">
+          <SidebarSearch country={country} />
+          <div className="space-y-6 lg:sticky lg:top-24">
           <BrokerCard />
           <Link href={`/itineraries/${country}`} className="block rounded-xl border border-sea-100 bg-white p-5 font-semibold text-sea-700 hover:shadow">
             See {n} blue cruise itineraries →
           </Link>
+          </div>
         </aside>
       </div>
       {boats.length > 0 && (

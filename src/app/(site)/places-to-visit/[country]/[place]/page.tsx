@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SidebarSearch } from "@/components/SidebarSearch";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -93,8 +94,11 @@ export default async function PlacePage({ params }: P) {
           <NewsletterBox source={`place:${p.slug}`} />
           {p.faq.slice(half).map((f) => <Section key={f.q} f={f} />)}
         </div>
-        <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
-          <BrokerCard />
+        <aside className="space-y-6">
+          <SidebarSearch country={country} />
+          <div className="lg:sticky lg:top-24">
+            <BrokerCard />
+          </div>
         </aside>
       </div>
 

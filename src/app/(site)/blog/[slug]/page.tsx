@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SidebarSearch } from "@/components/SidebarSearch";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { NewsletterBrokerRow } from "@/components/NewsletterBrokerRow";
@@ -43,7 +44,9 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
           </p>
           <Prose>{p.body}</Prose>
         </article>
-        <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
+        <aside className="space-y-6">
+          <SidebarSearch />
+          <div className="space-y-6 lg:sticky lg:top-24">
           <QuoteCta title="Ready to plan your cruise?" />
           <div className="rounded-xl border border-sea-100 bg-white p-5">
             <p className="font-bold text-sea-900">More from the blog</p>
@@ -56,6 +59,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
                 </li>
               ))}
             </ul>
+          </div>
           </div>
         </aside>
       </div>

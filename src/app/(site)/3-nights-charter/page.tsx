@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SidebarSearch } from "@/components/SidebarSearch";
 import Image from "next/image";
 import Link from "next/link";
 import { CalendarDays, Info, Sun, Wallet, Anchor, Clock, Sparkles, Users } from "lucide-react";
@@ -250,8 +251,11 @@ export default function ThreeNightsPage() {
             <Link href={quote} className="mt-5 inline-block rounded-full bg-sun-400 px-8 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">Get My 3 Night Offers</Link>
           </section>
         </div>
-        <aside className="lg:sticky lg:top-24 lg:self-start">
+        <aside className="space-y-6">
+          <SidebarSearch />
+          <div className="space-y-6 lg:sticky lg:top-24">
           <BrokerCard />
+          </div>
         </aside>
       </div>
     </>

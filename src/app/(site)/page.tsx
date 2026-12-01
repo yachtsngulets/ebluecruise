@@ -9,6 +9,7 @@ import { TrustBar } from "@/components/TrustBar";
 import Image from "next/image";
 import { YachtCard } from "@/components/YachtCard";
 import { YachtSearch } from "@/components/YachtSearch";
+import { searchBoats } from "@/components/SidebarSearch";
 import { routes, yachts } from "@/lib/content";
 
 const featuredYachts = ["gazella", "bella-mare", "queen-of-makri", "king-of-the-sea", "good-life", "maia"]
@@ -127,7 +128,7 @@ export default function HomePage() {
             deals.
           </p>
           <div className="mt-8 sm:mt-10">
-            <YachtSearch yachts={yachts} />
+            <YachtSearch yachts={searchBoats} />
           </div>
           <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
             <Link href="/all-boats" className="rounded-full bg-sun-400 px-8 py-3 font-bold uppercase tracking-wide text-sea-950 hover:bg-sun-500">

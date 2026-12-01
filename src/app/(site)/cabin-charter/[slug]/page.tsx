@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SidebarSearch } from "@/components/SidebarSearch";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -211,8 +212,11 @@ export default async function CabinCruisePage({ params }: P) {
             </section>
           )}
         </div>
-        <aside className="lg:sticky lg:top-24 lg:self-start">
-          <BrokerCard />
+        <aside className="space-y-6">
+          <SidebarSearch country={c.region.toLowerCase()} />
+          <div className="lg:sticky lg:top-24">
+            <BrokerCard />
+          </div>
         </aside>
       </div>
     </GalleryProvider>

@@ -2,16 +2,20 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import type { Yacht } from "@/lib/content";
 import { boatCategories } from "@/lib/categories";
+
+export type SearchBoat = { country: string; port: string; category: string; guests: number };
 
 const COUNTRY_NAMES: Record<string, string> = { turkey: "Turkey", greece: "Greece", croatia: "Croatia" };
 const cap = (s: string) => (s === "gocek" ? "Göcek" : s.charAt(0).toUpperCase() + s.slice(1));
 const GUESTS = [2, 4, 6, 8, 10, 12, 16];
 
-export function YachtSearch({ yachts }: { yachts: Yacht[] }) {
+type Props = { yachts: SearchBoat[]; variant?: "hero" | "sidebar"; initialWhere?: string };
+
+export function YachtSearch({ yachts, variant = "hero", initialWhere = "turkey" }: Props) {
   const router = useRouter();
-  const [where, setWhere] = useState("turkey");
+  const side = variant === "sidebar";
+  const [where, setWhere] = useState(initialWhere);
   const [type, setType] = useState("");
   const [guests, setGuests] = useState(0);
 
@@ -30,16 +34,28 @@ export function YachtSearch({ yachts }: { yachts: Yacht[] }) {
     router.push(`/all-boats?${q}#boats`);
   };
 
-  const field = "w-full appearance-none rounded-xl border border-sea-100 bg-white px-4 py-3 text-base font-semibold text-sea-900 focus:border-sea-500 focus:outline-none";
+  const field = side
+    ? "w-full appearance-none rounded-lg border border-sea-100 bg-cream-50 px-3 py-2.5 text-sm font-semibold text-sea-900 focus:border-sea-500 focus:outline-none"
+    : "w-full appearance-none rounded-xl border border-sea-100 bg-white px-4 py-3 text-base font-semibold text-sea-900 focus:border-sea-500 focus:outline-none";
   const label = "mb-1 block text-xs font-bold uppercase tracking-wider text-slate-500";
   return (
     <form
       onSubmit={submit}
       role="search"
       aria-label="Find a yacht"
-      className="mx-auto grid max-w-4xl grid-cols-2 gap-3 rounded-3xl bg-white/95 p-4 text-left text-sea-900 shadow-2xl backdrop-blur sm:grid-cols-[1.3fr_1fr_1fr_auto] sm:items-end sm:p-5"
+      className={
+        side
+          ? "grid grid-cols-2 gap-3 rounded-2xl border border-sea-100 bg-white p-5 text-left text-sea-900 shadow-sm"
+          : "mx-auto grid max-w-4xl grid-cols-2 gap-3 rounded-3xl bg-white/95 p-4 text-left text-sea-900 shadow-2xl backdrop-blur sm:grid-cols-[1.3fr_1fr_1fr_auto] sm:items-end sm:p-5"
+      }
     >
-      <label className="col-span-2 sm:col-span-1">
+      {side && (
+        <p className="col-span-2 font-display text-xl font-bold text-sea-900">
+          Find your yacht
+          <span className="mt-1 block font-sans text-sm font-normal text-slate-500">Private gulets and yachts with crew, with monthly prices.</span>
+        </p>
+      )}
+      <label className={side ? "col-span-2" : "col-span-2 sm:col-span-1"}>
         <span className={label}>Destination</span>
         <select value={where} onChange={(e) => { setWhere(e.target.value); setType(""); }} className={field}>
           {countries.map((c) => {
@@ -67,7 +83,7 @@ export function YachtSearch({ yachts }: { yachts: Yacht[] }) {
           {GUESTS.map((n) => <option key={n} value={n}>{n}+ guests</option>)}
         </select>
       </label>
-      <button type="submit" className="col-span-2 rounded-xl sm:col-span-1 bg-coral-500 px-7 py-3 text-base font-bold uppercase tracking-wide text-white transition hover:brightness-95">
+      <button type="submit" className={`col-span-2 rounded-xl bg-coral-500 font-bold uppercase tracking-wide text-white transition hover:brightness-95 ${side ? "py-3 text-sm" : "px-7 py-3 text-base sm:col-span-1"}`}>
         Search{count ? ` ${count} boats` : ""}
       </button>
     </form>

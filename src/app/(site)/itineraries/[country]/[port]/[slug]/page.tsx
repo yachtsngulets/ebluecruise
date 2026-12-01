@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SidebarSearch } from "@/components/SidebarSearch";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { Moon, MapPin, Flag, Repeat, ArrowRight } from "lucide-react";
@@ -140,8 +141,11 @@ export default async function RoutePage({ params }: P) {
             can be tailored to your group.
           </p>
         </article>
-        <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
-          <BrokerCard />
+        <aside className="space-y-6">
+          <SidebarSearch country={country} port={port} />
+          <div className="lg:sticky lg:top-24">
+            <BrokerCard />
+          </div>
         </aside>
       </div>
 

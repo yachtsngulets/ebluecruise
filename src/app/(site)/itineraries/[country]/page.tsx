@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SidebarSearch } from "@/components/SidebarSearch";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageHero } from "@/components/PageHero";
@@ -67,8 +68,11 @@ export default async function CountryItinerariesPage({ params }: PageProps<"/iti
             </section>
           ))}
         </article>
-        <aside className="lg:sticky lg:top-24 lg:self-start">
+        <aside className="space-y-6">
+          <SidebarSearch country={country} />
+          <div className="space-y-6 lg:sticky lg:top-24">
           <QuoteCta interest={`Blue cruise in ${countryName(country)}`} />
+          </div>
         </aside>
       </div>
     </>
