@@ -3,10 +3,12 @@ import Link from "next/link";
 import { BedDouble, Ruler, Users, Anchor, Images } from "lucide-react";
 import { YachtArt } from "@/components/YachtArt";
 import { portName, yachtHref, type Yacht } from "@/lib/content";
+import { euro, getPrice } from "@/lib/prices";
 
 export function YachtCard({ yacht, index = 0 }: { yacht: Yacht; index?: number }) {
   const href = yachtHref(yacht);
   const photo = yacht.images[0];
+  const price = getPrice(yacht.slug);
   return (
     <div className="group overflow-hidden rounded-2xl border border-sea-100 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg">
       <Link href={href} className="relative block aspect-[5/3] overflow-hidden bg-sea-100">
@@ -29,7 +31,16 @@ export function YachtCard({ yacht, index = 0 }: { yacht: Yacht; index?: number }
         )}
       </Link>
       <div className="p-5">
-        <Link href={href} className="font-display text-xl font-bold text-sea-900 hover:text-sea-700">{yacht.name}</Link>
+        <div className="flex items-baseline justify-between gap-2">
+          <Link href={href} className="font-display text-xl font-bold text-sea-900 hover:text-sea-700">{yacht.name}</Link>
+          <p className="shrink-0 text-right text-xs text-slate-500">
+            {price?.from ? (
+              <>from <span className="text-base font-bold text-coral-500">{euro(price.from)}</span> / {price.unit}</>
+            ) : (
+              <span className="font-semibold">Price on request</span>
+            )}
+          </p>
+        </div>
         <ul className="mt-3 grid grid-cols-2 gap-2 text-sm text-slate-600">
           <li className="flex items-center gap-1.5"><BedDouble size={16} className="text-sea-500" /> {yacht.cabinsLabel} cabins</li>
           {yacht.guests && <li className="flex items-center gap-1.5"><Users size={16} className="text-sea-500" /> {yacht.guests} guests</li>}

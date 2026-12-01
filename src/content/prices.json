@@ -1,0 +1,2677 @@
+{
+ "eagle-eyes": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1700
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 1700
+   }
+  ],
+  "from": 1700,
+  "source": "mirya"
+ },
+ "maya": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1800
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 1800
+   }
+  ],
+  "from": 1800,
+  "source": "mirya"
+ },
+ "gazella": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 2500
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 2500
+   }
+  ],
+  "from": 2500,
+  "source": "mirya"
+ },
+ "blu-dream": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1600
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 1600
+   }
+  ],
+  "from": 1600,
+  "source": "mirya"
+ },
+ "royall-rtt": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1650
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 1650
+   }
+  ],
+  "from": 1650,
+  "source": "mirya"
+ },
+ "armonica": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1450
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 1450
+   }
+  ],
+  "from": 1450,
+  "source": "mirya"
+ },
+ "optimist": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 1500
+   },
+   {
+    "label": "May",
+    "price": 1600
+   },
+   {
+    "label": "June",
+    "price": 1800
+   },
+   {
+    "label": "July",
+    "price": 2000
+   },
+   {
+    "label": "August",
+    "price": 2000
+   },
+   {
+    "label": "September",
+    "price": 1950
+   },
+   {
+    "label": "October",
+    "price": 1600
+   }
+  ],
+  "from": 1500,
+  "source": "mirya"
+ },
+ "golden-life": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 950
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 950
+   }
+  ],
+  "from": 950,
+  "source": "mirya"
+ },
+ "wicked-felina": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 2500
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 2500
+   }
+  ],
+  "from": 2500,
+  "source": "mirya"
+ },
+ "golden-joy": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1000
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 1000
+   }
+  ],
+  "from": 1000,
+  "source": "mirya"
+ },
+ "luce-del-mare": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 2400
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 2400
+   }
+  ],
+  "from": 2400,
+  "source": "mirya"
+ },
+ "dea-del-mare": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1750
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 1750
+   }
+  ],
+  "from": 1750,
+  "source": "mirya"
+ },
+ "derya-deniz": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1750
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 1750
+   }
+  ],
+  "from": 1750,
+  "source": "mirya"
+ },
+ "lucky-you": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 2750
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 2750
+   }
+  ],
+  "from": 2750,
+  "source": "mirya"
+ },
+ "mehmet-ayaz": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1850
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 1850
+   }
+  ],
+  "from": 1850,
+  "source": "mirya"
+ },
+ "ece-berrak": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 2500
+   },
+   {
+    "label": "May",
+    "price": 2500
+   },
+   {
+    "label": "June",
+    "price": 3000
+   },
+   {
+    "label": "July",
+    "price": 3500
+   },
+   {
+    "label": "August",
+    "price": 3500
+   },
+   {
+    "label": "September",
+    "price": 3000
+   },
+   {
+    "label": "October",
+    "price": 2500
+   }
+  ],
+  "from": 2500,
+  "source": "mirya"
+ },
+ "babylon": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 4000
+   },
+   {
+    "label": "May",
+    "price": 4000
+   },
+   {
+    "label": "June",
+    "price": 4500
+   },
+   {
+    "label": "July",
+    "price": 5500
+   },
+   {
+    "label": "August",
+    "price": 5500
+   },
+   {
+    "label": "September",
+    "price": 4500
+   },
+   {
+    "label": "October",
+    "price": 4000
+   }
+  ],
+  "from": 4000,
+  "source": "mirya"
+ },
+ "bella-mare": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 5000
+   },
+   {
+    "label": "June",
+    "price": 6000
+   },
+   {
+    "label": "July",
+    "price": 7000
+   },
+   {
+    "label": "August",
+    "price": 7000
+   },
+   {
+    "label": "September",
+    "price": 6000
+   },
+   {
+    "label": "October",
+    "price": 5000
+   }
+  ],
+  "from": 5000,
+  "source": "mirya"
+ },
+ "prenses-esila": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 2500
+   },
+   {
+    "label": "June",
+    "price": 3000
+   },
+   {
+    "label": "July",
+    "price": 4000
+   },
+   {
+    "label": "August",
+    "price": 4300
+   },
+   {
+    "label": "September",
+    "price": 3000
+   },
+   {
+    "label": "October",
+    "price": 2500
+   }
+  ],
+  "from": 2500,
+  "source": "mirya"
+ },
+ "ulucinar": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1700
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 1700
+   }
+  ],
+  "from": 1700,
+  "source": "mirya"
+ },
+ "dolce-mare": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 4000
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 4000
+   }
+  ],
+  "from": 4000,
+  "source": "mirya"
+ },
+ "calm-down": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 4000
+   },
+   {
+    "label": "May",
+    "price": 4000
+   },
+   {
+    "label": "June",
+    "price": 5500
+   },
+   {
+    "label": "July",
+    "price": 7500
+   },
+   {
+    "label": "August",
+    "price": 7500
+   },
+   {
+    "label": "September",
+    "price": 6000
+   },
+   {
+    "label": "October",
+    "price": 4000
+   }
+  ],
+  "from": 4000,
+  "source": "mirya"
+ },
+ "salamander": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1785
+   },
+   {
+    "label": "June",
+    "price": 2570
+   },
+   {
+    "label": "July",
+    "price": 2930
+   },
+   {
+    "label": "August",
+    "price": 2930
+   },
+   {
+    "label": "September",
+    "price": 2570
+   },
+   {
+    "label": "October",
+    "price": 1785
+   }
+  ],
+  "from": 1785,
+  "source": "mirya"
+ },
+ "prenses-bugce": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 2500
+   },
+   {
+    "label": "June",
+    "price": 3000
+   },
+   {
+    "label": "July",
+    "price": 4000
+   },
+   {
+    "label": "August",
+    "price": 4300
+   },
+   {
+    "label": "September",
+    "price": 3000
+   },
+   {
+    "label": "October",
+    "price": 2500
+   }
+  ],
+  "from": 2500,
+  "source": "mirya"
+ },
+ "coral": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 2400
+   },
+   {
+    "label": "May",
+    "price": 2400
+   },
+   {
+    "label": "June",
+    "price": 2900
+   },
+   {
+    "label": "July",
+    "price": 3400
+   },
+   {
+    "label": "August",
+    "price": 3400
+   },
+   {
+    "label": "September",
+    "price": 2900
+   },
+   {
+    "label": "October",
+    "price": 2400
+   }
+  ],
+  "from": 2400,
+  "source": "mirya"
+ },
+ "carpe-diem-v": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 4000
+   },
+   {
+    "label": "May",
+    "price": 4500
+   },
+   {
+    "label": "June",
+    "price": 6500
+   },
+   {
+    "label": "July",
+    "price": 7500
+   },
+   {
+    "label": "August",
+    "price": 7500
+   },
+   {
+    "label": "September",
+    "price": 6500
+   },
+   {
+    "label": "October",
+    "price": 4500
+   }
+  ],
+  "from": 4000,
+  "source": "mirya"
+ },
+ "queen-of-makri": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 6000
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 6000
+   }
+  ],
+  "from": 6000,
+  "source": "mirya"
+ },
+ "meira": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "April",
+    "price": 105000
+   },
+   {
+    "label": "May",
+    "price": 110000
+   },
+   {
+    "label": "June",
+    "price": 120000
+   },
+   {
+    "label": "July",
+    "price": 155000
+   },
+   {
+    "label": "August",
+    "price": 155000
+   },
+   {
+    "label": "September",
+    "price": 120000
+   },
+   {
+    "label": "October",
+    "price": 110000
+   }
+  ],
+  "from": 105000,
+  "source": "mirya"
+ },
+ "la-bella-vita": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 5500
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 5500
+   }
+  ],
+  "from": 5500,
+  "source": "mirya"
+ },
+ "oguz-khan": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 20000
+   },
+   {
+    "label": "May",
+    "price": 20000
+   },
+   {
+    "label": "June",
+    "price": 20000
+   },
+   {
+    "label": "July",
+    "price": 23000
+   },
+   {
+    "label": "August",
+    "price": 23000
+   },
+   {
+    "label": "September",
+    "price": 20000
+   },
+   {
+    "label": "October",
+    "price": 20000
+   }
+  ],
+  "from": 20000,
+  "source": "mirya"
+ },
+ "deep-water": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 11000
+   },
+   {
+    "label": "May",
+    "price": 11000
+   },
+   {
+    "label": "June",
+    "price": 14000
+   },
+   {
+    "label": "July",
+    "price": 14000
+   },
+   {
+    "label": "August",
+    "price": 14000
+   },
+   {
+    "label": "September",
+    "price": 13000
+   },
+   {
+    "label": "October",
+    "price": 11000
+   }
+  ],
+  "from": 11000,
+  "source": "mirya"
+ },
+ "berrak-su": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 3000
+   },
+   {
+    "label": "May",
+    "price": 3250
+   },
+   {
+    "label": "June",
+    "price": 3500
+   },
+   {
+    "label": "July",
+    "price": 3750
+   },
+   {
+    "label": "August",
+    "price": 3750
+   },
+   {
+    "label": "September",
+    "price": 3500
+   },
+   {
+    "label": "October",
+    "price": 3000
+   }
+  ],
+  "from": 3000,
+  "source": "mirya"
+ },
+ "sema-tuana": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 3250
+   },
+   {
+    "label": "May",
+    "price": 3750
+   },
+   {
+    "label": "June",
+    "price": 4100
+   },
+   {
+    "label": "July",
+    "price": 5000
+   },
+   {
+    "label": "August",
+    "price": 5000
+   },
+   {
+    "label": "September",
+    "price": 4100
+   },
+   {
+    "label": "October",
+    "price": 3750
+   }
+  ],
+  "from": 3250,
+  "source": "mirya"
+ },
+ "diva-deniz": {
+  "unit": "day",
+  "rows": [],
+  "from": 2500,
+  "source": "mirya"
+ },
+ "freedom": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 3000
+   },
+   {
+    "label": "June",
+    "price": 3500
+   },
+   {
+    "label": "July",
+    "price": 4000
+   },
+   {
+    "label": "August",
+    "price": 4000
+   },
+   {
+    "label": "September",
+    "price": 3500
+   },
+   {
+    "label": "October",
+    "price": 3000
+   }
+  ],
+  "from": 3000,
+  "source": "mirya"
+ },
+ "gul-sultan": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 2000
+   },
+   {
+    "label": "June",
+    "price": 2500
+   },
+   {
+    "label": "July",
+    "price": 3350
+   },
+   {
+    "label": "August",
+    "price": 3350
+   },
+   {
+    "label": "September",
+    "price": 2500
+   },
+   {
+    "label": "October",
+    "price": 2000
+   }
+  ],
+  "from": 2000,
+  "source": "mirya"
+ },
+ "all-about-you-2": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 25000
+   },
+   {
+    "label": "May",
+    "price": 25000
+   },
+   {
+    "label": "June",
+    "price": 30000
+   },
+   {
+    "label": "July",
+    "price": 31500
+   },
+   {
+    "label": "August",
+    "price": 31500
+   },
+   {
+    "label": "September",
+    "price": 30000
+   },
+   {
+    "label": "October",
+    "price": 25000
+   }
+  ],
+  "from": 25000,
+  "source": "mirya"
+ },
+ "esma-sultan": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 4000
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 4000
+   }
+  ],
+  "from": 4000,
+  "source": "mirya"
+ },
+ "ada-deniz": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 2140
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 2140
+   }
+  ],
+  "from": 2140,
+  "source": "mirya"
+ },
+ "kaptan-mehmet-bugra": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 3600
+   },
+   {
+    "label": "June",
+    "price": 5000
+   },
+   {
+    "label": "July",
+    "price": 7000
+   },
+   {
+    "label": "August",
+    "price": 7000
+   },
+   {
+    "label": "September",
+    "price": 5000
+   },
+   {
+    "label": "October",
+    "price": 3600
+   }
+  ],
+  "from": 3600,
+  "source": "mirya"
+ },
+ "ugur-2005": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 3000
+   },
+   {
+    "label": "May",
+    "price": 3000
+   },
+   {
+    "label": "June",
+    "price": 3500
+   },
+   {
+    "label": "July",
+    "price": 4000
+   },
+   {
+    "label": "August",
+    "price": 4000
+   },
+   {
+    "label": "September",
+    "price": 3500
+   },
+   {
+    "label": "October",
+    "price": 3000
+   }
+  ],
+  "from": 3000,
+  "source": "mirya"
+ },
+ "canariam": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 4500
+   },
+   {
+    "label": "May",
+    "price": 5000
+   },
+   {
+    "label": "June",
+    "price": 6300
+   },
+   {
+    "label": "July",
+    "price": 8000
+   },
+   {
+    "label": "August",
+    "price": 9000
+   },
+   {
+    "label": "September",
+    "price": 6300
+   },
+   {
+    "label": "October",
+    "price": 5000
+   }
+  ],
+  "from": 4500,
+  "source": "mirya"
+ },
+ "gumus-1": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1750
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 1750
+   }
+  ],
+  "from": 1750,
+  "source": "mirya"
+ },
+ "queen-of-rtt": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 3000
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 3000
+   }
+  ],
+  "from": 3000,
+  "source": "mirya"
+ },
+ "lycian-queen": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 4285
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 4285
+   }
+  ],
+  "from": 4285,
+  "source": "mirya"
+ },
+ "queen-of-salmakis": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 4000
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 4000
+   }
+  ],
+  "from": 4000,
+  "source": "mirya"
+ },
+ "vesta-1-sevil": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 2000
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 2000
+   }
+  ],
+  "from": 2000,
+  "source": "mirya"
+ },
+ "sun-world-8": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1700
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 1700
+   }
+  ],
+  "from": 1700,
+  "source": "mirya"
+ },
+ "oguzbey": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 2700
+   },
+   {
+    "label": "May",
+    "price": 2700
+   },
+   {
+    "label": "June",
+    "price": 3400
+   },
+   {
+    "label": "July",
+    "price": 3800
+   },
+   {
+    "label": "August",
+    "price": 3800
+   },
+   {
+    "label": "September",
+    "price": 3200
+   },
+   {
+    "label": "October",
+    "price": 2700
+   }
+  ],
+  "from": 2700,
+  "source": "mirya"
+ },
+ "de-love": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 10000
+   },
+   {
+    "label": "May",
+    "price": 10000
+   },
+   {
+    "label": "June",
+    "price": 12500
+   },
+   {
+    "label": "July",
+    "price": 14000
+   },
+   {
+    "label": "August",
+    "price": 14000
+   },
+   {
+    "label": "September",
+    "price": 12500
+   },
+   {
+    "label": "October",
+    "price": 10000
+   }
+  ],
+  "from": 10000,
+  "source": "mirya"
+ },
+ "king-of-the-sea": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 10000
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 10000
+   }
+  ],
+  "from": 10000,
+  "source": "mirya"
+ },
+ "parss": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 3000
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 3000
+   }
+  ],
+  "from": 3000,
+  "source": "mirya"
+ },
+ "nevra-queen": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 5000
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 5000
+   }
+  ],
+  "from": 5000,
+  "source": "mirya"
+ },
+ "fortuna": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 2570
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 2570
+   }
+  ],
+  "from": 2570,
+  "source": "mirya"
+ },
+ "boreas": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 5000
+   },
+   {
+    "label": "May",
+    "price": 5500
+   },
+   {
+    "label": "June",
+    "price": 6000
+   },
+   {
+    "label": "July",
+    "price": 7000
+   },
+   {
+    "label": "August",
+    "price": 7000
+   },
+   {
+    "label": "September",
+    "price": 6000
+   },
+   {
+    "label": "October",
+    "price": 5500
+   }
+  ],
+  "from": 5000,
+  "source": "mirya"
+ },
+ "athena": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 2800
+   },
+   {
+    "label": "May",
+    "price": 2950
+   },
+   {
+    "label": "June",
+    "price": 3500
+   },
+   {
+    "label": "July",
+    "price": 4500
+   },
+   {
+    "label": "August",
+    "price": 4500
+   },
+   {
+    "label": "September",
+    "price": 3500
+   },
+   {
+    "label": "October",
+    "price": 2950
+   }
+  ],
+  "from": 2800,
+  "source": "mirya"
+ },
+ "love-boat": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 4000
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 4000
+   }
+  ],
+  "from": 4000,
+  "source": "mirya"
+ },
+ "good-life": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "May",
+    "price": 52500
+   },
+   {
+    "label": "July",
+    "price": 77000
+   },
+   {
+    "label": "August",
+    "price": 77000
+   },
+   {
+    "label": "October",
+    "price": 52500
+   }
+  ],
+  "from": 52500,
+  "source": "mirya"
+ },
+ "elara-1": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 4000
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 4000
+   }
+  ],
+  "from": 4000,
+  "source": "mirya"
+ },
+ "tersane-8": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 4285
+   },
+   {
+    "label": "June",
+    "price": null
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": null
+   },
+   {
+    "label": "September",
+    "price": null
+   },
+   {
+    "label": "October",
+    "price": 4285
+   }
+  ],
+  "from": 4285,
+  "source": "mirya"
+ },
+ "virtuosso": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 5300
+   },
+   {
+    "label": "May",
+    "price": 5300
+   },
+   {
+    "label": "June",
+    "price": 5800
+   },
+   {
+    "label": "July",
+    "price": 7200
+   },
+   {
+    "label": "August",
+    "price": 7200
+   },
+   {
+    "label": "September",
+    "price": 6500
+   },
+   {
+    "label": "October",
+    "price": 5300
+   }
+  ],
+  "from": 5300,
+  "source": "mirya"
+ },
+ "floki": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 2500
+   },
+   {
+    "label": "June",
+    "price": 3000
+   },
+   {
+    "label": "July",
+    "price": 3575
+   },
+   {
+    "label": "August",
+    "price": 3575
+   },
+   {
+    "label": "September",
+    "price": 3000
+   },
+   {
+    "label": "October",
+    "price": 2500
+   }
+  ],
+  "from": 2500,
+  "source": "mirya"
+ },
+ "compass": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 2000
+   },
+   {
+    "label": "May",
+    "price": 2250
+   },
+   {
+    "label": "June",
+    "price": 2750
+   },
+   {
+    "label": "July",
+    "price": 3600
+   },
+   {
+    "label": "August",
+    "price": 3600
+   },
+   {
+    "label": "September",
+    "price": 2750
+   },
+   {
+    "label": "October",
+    "price": 2000
+   }
+  ],
+  "from": 2000,
+  "source": "mirya"
+ },
+ "junior-simay": {
+  "unit": "week",
+  "rows": [],
+  "from": 12500,
+  "source": "mirya"
+ },
+ "oggusto": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 1800
+   },
+   {
+    "label": "May",
+    "price": 1900
+   },
+   {
+    "label": "June",
+    "price": 2300
+   },
+   {
+    "label": "July",
+    "price": 2750
+   },
+   {
+    "label": "August",
+    "price": 2750
+   },
+   {
+    "label": "September",
+    "price": 2500
+   },
+   {
+    "label": "October",
+    "price": 2300
+   }
+  ],
+  "from": 1800,
+  "source": "mirya"
+ },
+ "almila": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 4000
+   },
+   {
+    "label": "May",
+    "price": 4000
+   },
+   {
+    "label": "June",
+    "price": 4000
+   },
+   {
+    "label": "July",
+    "price": 4500
+   },
+   {
+    "label": "August",
+    "price": 4500
+   },
+   {
+    "label": "September",
+    "price": 4000
+   },
+   {
+    "label": "October",
+    "price": 4000
+   }
+  ],
+  "from": 4000,
+  "source": "mirya"
+ },
+ "simay-s": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "April",
+    "price": 20500
+   },
+   {
+    "label": "May",
+    "price": 20500
+   },
+   {
+    "label": "June",
+    "price": 23000
+   },
+   {
+    "label": "July",
+    "price": 31000
+   },
+   {
+    "label": "August",
+    "price": 31000
+   },
+   {
+    "label": "September",
+    "price": 24500
+   },
+   {
+    "label": "October",
+    "price": 20500
+   }
+  ],
+  "from": 20500,
+  "source": "mirya"
+ },
+ "simay-m": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "April",
+    "price": 20500
+   },
+   {
+    "label": "May",
+    "price": 20500
+   },
+   {
+    "label": "June",
+    "price": 23000
+   },
+   {
+    "label": "July",
+    "price": 31000
+   },
+   {
+    "label": "August",
+    "price": 31000
+   },
+   {
+    "label": "September",
+    "price": 24500
+   },
+   {
+    "label": "October",
+    "price": 20500
+   }
+  ],
+  "from": 20500,
+  "source": "mirya"
+ },
+ "simay-f": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "April",
+    "price": 19500
+   },
+   {
+    "label": "May",
+    "price": 19500
+   },
+   {
+    "label": "June",
+    "price": 22000
+   },
+   {
+    "label": "July",
+    "price": 28500
+   },
+   {
+    "label": "August",
+    "price": 28500
+   },
+   {
+    "label": "September",
+    "price": 23500
+   },
+   {
+    "label": "October",
+    "price": 19500
+   }
+  ],
+  "from": 19500,
+  "source": "mirya"
+ },
+ "dragon-fly": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 5000
+   },
+   {
+    "label": "June",
+    "price": 6500
+   },
+   {
+    "label": "July",
+    "price": 6500
+   },
+   {
+    "label": "August",
+    "price": 6500
+   },
+   {
+    "label": "September",
+    "price": 6500
+   },
+   {
+    "label": "October",
+    "price": 5000
+   }
+  ],
+  "from": 5000,
+  "source": "golden"
+ },
+ "golden-story": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1400
+   },
+   {
+    "label": "June",
+    "price": 1750
+   },
+   {
+    "label": "July",
+    "price": 2250
+   },
+   {
+    "label": "August",
+    "price": 2250
+   },
+   {
+    "label": "September",
+    "price": 1750
+   },
+   {
+    "label": "October",
+    "price": 1400
+   }
+  ],
+  "from": 1400,
+  "source": "golden"
+ },
+ "lycian-dream": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 2700
+   },
+   {
+    "label": "June",
+    "price": 3300
+   },
+   {
+    "label": "July",
+    "price": 4100
+   },
+   {
+    "label": "August",
+    "price": 4100
+   },
+   {
+    "label": "September",
+    "price": 3300
+   },
+   {
+    "label": "October",
+    "price": 2700
+   }
+  ],
+  "from": 2700,
+  "source": "golden"
+ },
+ "kaya-guneri-3": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 2100
+   },
+   {
+    "label": "June",
+    "price": 2200
+   },
+   {
+    "label": "July",
+    "price": 2750
+   },
+   {
+    "label": "August",
+    "price": 2750
+   },
+   {
+    "label": "September",
+    "price": 2200
+   },
+   {
+    "label": "October",
+    "price": 2100
+   }
+  ],
+  "from": 2100,
+  "source": "golden"
+ },
+ "aegean-schatz": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 4150
+   },
+   {
+    "label": "June",
+    "price": 4150
+   },
+   {
+    "label": "July",
+    "price": 4850
+   },
+   {
+    "label": "August",
+    "price": 4850
+   },
+   {
+    "label": "September",
+    "price": 4150
+   },
+   {
+    "label": "October",
+    "price": 4150
+   }
+  ],
+  "from": 4150,
+  "source": "golden"
+ },
+ "desperado": {
+  "unit": "day",
+  "rows": [],
+  "from": 1380,
+  "source": "gocek"
+ },
+ "cataleya": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "May",
+    "price": 27500
+   },
+   {
+    "label": "June",
+    "price": 30000
+   },
+   {
+    "label": "July",
+    "price": null
+   },
+   {
+    "label": "August",
+    "price": 34500
+   },
+   {
+    "label": "September",
+    "price": 34500
+   },
+   {
+    "label": "October",
+    "price": 27500
+   }
+  ],
+  "from": 27500,
+  "source": "master"
+ },
+ "romanca": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "May",
+    "price": 26900
+   },
+   {
+    "label": "June",
+    "price": 31500
+   },
+   {
+    "label": "July",
+    "price": 31500
+   },
+   {
+    "label": "August",
+    "price": 31500
+   },
+   {
+    "label": "September",
+    "price": 26900
+   },
+   {
+    "label": "October",
+    "price": 26900
+   }
+  ],
+  "from": 26900,
+  "source": "master"
+ },
+ "morning-star": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "May",
+    "price": 25000
+   },
+   {
+    "label": "June",
+    "price": 25000
+   },
+   {
+    "label": "July",
+    "price": 29900
+   },
+   {
+    "label": "August",
+    "price": 29900
+   },
+   {
+    "label": "September",
+    "price": 25000
+   },
+   {
+    "label": "October",
+    "price": null
+   }
+  ],
+  "from": 25000,
+  "source": "master"
+ },
+ "love-story": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "May",
+    "price": 80000
+   },
+   {
+    "label": "June",
+    "price": 80000
+   },
+   {
+    "label": "July",
+    "price": 85000
+   },
+   {
+    "label": "August",
+    "price": 85000
+   },
+   {
+    "label": "September",
+    "price": 80000
+   },
+   {
+    "label": "October",
+    "price": 80000
+   }
+  ],
+  "from": 80000,
+  "source": "master"
+ },
+ "rara-avis": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "May",
+    "price": 80000
+   },
+   {
+    "label": "June",
+    "price": 80000
+   },
+   {
+    "label": "July",
+    "price": 80000
+   },
+   {
+    "label": "August",
+    "price": 80000
+   },
+   {
+    "label": "September",
+    "price": 80000
+   },
+   {
+    "label": "October",
+    "price": null
+   }
+  ],
+  "from": 80000,
+  "source": "master"
+ },
+ "ariela": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "Low season",
+    "price": 115000
+   },
+   {
+    "label": "Mid season",
+    "price": 130000
+   },
+   {
+    "label": "High season",
+    "price": 130000
+   }
+  ],
+  "from": 115000,
+  "source": "akasia"
+ },
+ "mar-mar": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "Low season",
+    "price": 10500
+   },
+   {
+    "label": "Mid season",
+    "price": 14000
+   },
+   {
+    "label": "High season",
+    "price": 17500
+   }
+  ],
+  "from": 10500,
+  "source": "akasia"
+ },
+ "libra": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "High season (Jun 12 – Aug 28)",
+    "price": 32000
+   },
+   {
+    "label": "Shoulder season (May 29 – Jun 12, Aug 28 – Sep 18)",
+    "price": 28000
+   },
+   {
+    "label": "Low season (Until May 29, from Sep 18)",
+    "price": 22000
+   }
+  ],
+  "from": 22000,
+  "source": "otium",
+  "note": "Food, drinks and extra costs are added on top."
+ },
+ "green-ray": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "High season (Jun 12 – Aug 28)",
+    "price": 32000
+   },
+   {
+    "label": "Shoulder season (May 29 – Jun 12, Aug 28 – Sep 18)",
+    "price": 26000
+   },
+   {
+    "label": "Low season (Until May 29, from Sep 18)",
+    "price": 22000
+   }
+  ],
+  "from": 22000,
+  "source": "otium",
+  "note": "Food, drinks and extra costs are added on top."
+ },
+ "tajna-mora": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "High season (Jun 13 – Aug 29)",
+    "price": 36000
+   },
+   {
+    "label": "Shoulder season (May 30 – Jun 13, Aug 29 – Sep 19)",
+    "price": 30000
+   },
+   {
+    "label": "Low season (Until May 30, from Sep 19)",
+    "price": 26000
+   }
+  ],
+  "from": 26000,
+  "source": "otium",
+  "note": "Food, drinks and extra costs are added on top."
+ },
+ "acapella": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "High season (Jun 22 – Aug 27)",
+    "price": 103000
+   },
+   {
+    "label": "Low season (other dates)",
+    "price": 92000
+   }
+  ],
+  "from": 92000,
+  "source": "otium",
+  "note": "Plus APA (advance provisioning allowance, about 25–30%) and VAT."
+ },
+ "son-de-mar": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "High season (Jun 21 – Aug 31)",
+    "price": 85000
+   },
+   {
+    "label": "Low season (other dates)",
+    "price": 75000
+   }
+  ],
+  "from": 75000,
+  "source": "otium",
+  "note": "Plus APA (advance provisioning allowance, about 25–30%) and VAT."
+ },
+ "omnia": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "High season (Jun 21 – Aug 31)",
+    "price": 130000
+   },
+   {
+    "label": "Low season (other dates)",
+    "price": 110000
+   }
+  ],
+  "from": 110000,
+  "source": "otium",
+  "note": "Plus APA (advance provisioning allowance, about 25–30%) and VAT."
+ },
+ "maia": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "High season (Jun 15 – Aug 31)",
+    "price": 155000
+   },
+   {
+    "label": "Low season (other dates)",
+    "price": 130000
+   }
+  ],
+  "from": 130000,
+  "source": "otium",
+  "note": "Plus APA (advance provisioning allowance, about 25–30%) and VAT."
+ },
+ "oriy": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "High season (Jun 15 – Aug 31)",
+    "price": 280000
+   },
+   {
+    "label": "Low season (other dates)",
+    "price": 240000
+   }
+  ],
+  "from": 240000,
+  "source": "otium",
+  "note": "Plus APA (advance provisioning allowance, about 25–30%) and VAT."
+ }
+}
