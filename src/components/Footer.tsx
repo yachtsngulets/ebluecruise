@@ -22,7 +22,7 @@ export function Footer() {
             <ul className="space-y-2 text-sm">
               {col.links.map((l) => (
                 <li key={l.href}>
-                  <Link href={l.href} className="hover:text-sun-400">
+                  <Link href={l.href} rel={l.href.startsWith("/portal") ? "nofollow" : undefined} className="hover:text-sun-400">
                     {l.label}
                   </Link>
                 </li>

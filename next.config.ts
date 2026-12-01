@@ -19,6 +19,9 @@ const nextConfig: NextConfig = {
   async headers() {
     // Keep the temporary *.vercel.app address out of Google; only ebluecruise.com should be indexed.
     return [
+      // The charter portal is private: never index it or follow its links.
+      { source: "/portal/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
+      { source: "/portal", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
       {
         source: "/:path*",
         has: [{ type: "host", value: "(?<sub>.*)\\.vercel\\.app" }],

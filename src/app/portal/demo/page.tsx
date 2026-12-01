@@ -5,7 +5,7 @@ import type { CharterView, ChatMessage, MemberRole, Note } from "@/lib/portal-ty
 // Authenticated, per-user page: render on every request.
 export const instant = false;
 
-export const metadata: Metadata = { title: "Charter Portal Demo", robots: { index: false } };
+export const metadata: Metadata = { title: "Charter Portal Demo", robots: { index: false, follow: false } };
 
 // Demo data only. The real portal loads this from Supabase, and Row Level Security
 // decides what each role receives.
