@@ -16,6 +16,7 @@ import { getGallery } from "@/lib/gallery";
 import { PriceBox } from "@/components/PriceBox";
 import { getTerms, type CharterTerms } from "@/lib/charter-terms";
 import { getSpecs } from "@/lib/specs";
+import { getDescription } from "@/lib/descriptions";
 import { fromLabel, getPrice } from "@/lib/prices";
 
 export function generateStaticParams() {
@@ -142,7 +143,7 @@ export default async function YachtPage({ params }: P) {
               ))}
             </dl>
             <div className="prose-ebc mt-6">
-              {y.summary && <p>{y.summary}</p>}
+              {(getDescription(y.slug) ?? y.summary) && <p>{getDescription(y.slug) ?? y.summary}</p>}
             </div>
           </section>
 

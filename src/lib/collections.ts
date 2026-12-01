@@ -34,6 +34,7 @@ export const collections: Collection[] = [
     boats: [
       "king-of-the-sea", "queen-of-salmakis", "nevra-queen", "elara-1", "esma-sultan", "queen-of-makri", "dolce-mare", "calm-down",
       "freedom", "gul-sultan", "vesta-1-sevil", "lucky-you", "gazella", "ulucinar", "good-life", "acapella", "son-de-mar", "omnia",
+      "green-ray", "navilux", "cataleya", "love-story", "rara-avis", "maia", "oriy", "ariela", "lycian-dream",
     ],
   },
   {
@@ -48,6 +49,7 @@ export const collections: Collection[] = [
       "queen-of-makri", "la-bella-vita", "dolce-mare", "carpe-diem-v", "sema-tuana", "virtuosso", "dea-del-mare", "mehmet-ayaz",
       "optimist", "blu-dream", "maya", "eagle-eyes", "simay-s", "simay-f", "compass", "floki",
       "bella-mare", "prenses-esila", "kaptan-mehmet-bugra", "de-love",
+      "libra", "oriy", "love-story", "acapella", "lycian-dream", "diva-deniz", "aegean-schatz",
     ],
   },
 ];
