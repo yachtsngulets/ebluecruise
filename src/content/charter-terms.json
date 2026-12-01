@@ -1,5 +1,71 @@
 {
-  "meira": { "fuel": false, "port": false, "apa": true, "apaPercent": 30 },
-  "tersane-8": { "fuel": false, "port": false, "apa": true, "apaPercent": 30 },
-  "deep-water": { "apaPercent": 30 }
+  "meira": {
+    "fuel": false,
+    "port": false,
+    "apa": true,
+    "apaPercent": 30
+  },
+  "tersane-8": {
+    "fuel": false,
+    "port": false,
+    "apa": true,
+    "apaPercent": 30
+  },
+  "deep-water": {
+    "apaPercent": 30
+  },
+  "cataleya": {
+    "fuel": true,
+    "port": false,
+    "apa": true,
+    "fuelNote": "cruising fuel up to €1,500 a week",
+    "apaAmount": 2000
+  },
+  "romanca": {
+    "fuel": true,
+    "port": false,
+    "apa": false,
+    "fuelNote": "cruising fuel up to €1,500 a week"
+  },
+  "morning-star": {
+    "fuel": true,
+    "port": false,
+    "apa": false,
+    "fuelNote": "cruising fuel up to €1,500 a week"
+  },
+  "love-story": {
+    "fuel": true,
+    "port": false,
+    "apa": true,
+    "fuelNote": "€3,000 of cruising fuel"
+  },
+  "rara-avis": {
+    "fuel": false,
+    "port": false,
+    "apa": true
+  },
+  "acapella": {
+    "apaPercent": 30
+  },
+  "son-de-mar": {
+    "apaPercent": 30
+  },
+  "omnia": {
+    "apaPercent": 30
+  },
+  "oriy": {
+    "apaPercent": 30
+  },
+  "maia": {
+    "apaPercent": 25
+  },
+  "libra": {
+    "apa": false
+  },
+  "green-ray": {
+    "apa": false
+  },
+  "tajna-mora": {
+    "apa": false
+  }
 }

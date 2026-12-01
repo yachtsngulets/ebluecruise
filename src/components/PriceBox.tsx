@@ -4,8 +4,8 @@ import type { CharterTerms } from "@/lib/charter-terms";
 import { euro, type YachtPrice } from "@/lib/prices";
 
 function TermsList({ terms }: { terms: CharterTerms }) {
-  const inc = [terms.fuel && "cruising fuel", terms.port && "port fees in Turkey"].filter(Boolean) as string[];
-  const extra = [!terms.fuel && "cruising fuel", !terms.port && "port and marina fees", "food and drinks"].filter(Boolean) as string[];
+  const inc = [terms.fuel && (terms.fuelNote ?? "cruising fuel"), terms.port && "port fees in Turkey"].filter(Boolean) as string[];
+  const extra = [terms.fuel ? terms.fuelNote && "fuel above that" : "cruising fuel", !terms.port && "port and marina fees", "food and drinks"].filter(Boolean) as string[];
   return (
     <div className="mt-4 space-y-1.5 rounded-xl bg-cream-50 p-3 text-xs text-slate-700">
       {inc.length > 0 && (
@@ -19,7 +19,11 @@ function TermsList({ terms }: { terms: CharterTerms }) {
             <>
               {", paid from an "}
               <Link href="/what-is-apa" className="font-semibold text-sea-700 underline hover:text-coral-500">APA</Link>
-              {terms.apaPercent ? ` of +${terms.apaPercent}% of the charter fee` : " on top of the charter fee"}
+              {terms.apaPercent
+                ? ` of +${terms.apaPercent}% of the charter fee`
+                : terms.apaAmount
+                  ? ` of ${euro(terms.apaAmount)}`
+                  : " on top of the charter fee"}
             </>
           )}
         </span>
