@@ -1,3 +1,4 @@
+import { collectionHref, collections } from "@/lib/collections";
 import type { MetadataRoute } from "next";
 import { countries, yachts, yachtHref, placeHref, places, portsIn, routeHref, routes } from "@/lib/content";
 import { site } from "@/lib/site";
@@ -30,6 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/faq",
     "/blog",
     ...posts.map(postHref),
+    ...collections.map(collectionHref),
     "/what-is-apa",
     "/booking-conditions",
     "/privacy-policy",

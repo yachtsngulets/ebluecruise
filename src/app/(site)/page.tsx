@@ -9,6 +9,7 @@ import { TrustBar } from "@/components/TrustBar";
 import Image from "next/image";
 import { YachtCard } from "@/components/YachtCard";
 import { YachtSearch } from "@/components/YachtSearch";
+import { collectionHref, collections, collectionYachts } from "@/lib/collections";
 import { searchBoats } from "@/components/SidebarSearch";
 import { routes, yachts } from "@/lib/content";
 
@@ -39,12 +40,7 @@ const why = [
   },
 ];
 
-const collections = [
-  { title: "Large Capacity Boats", href: "/all-boats?collection=large-capacity" },
-  { title: "Jacuzzi on Deck", href: "/all-boats?collection=jacuzzi" },
-  { title: "2 Master Cabins", href: "/all-boats?collection=2-master-cabins" },
-  { title: "Awarded Boats", href: "/all-boats?collection=awarded" },
-];
+const homeCollections = collections.map((c) => ({ title: c.title, href: collectionHref(c), count: collectionYachts(c).length }));
 
 const countries = [
   {
@@ -200,10 +196,11 @@ export default function HomePage() {
       <section className="bg-white py-16">
         <div className="mx-auto max-w-7xl px-4">
           <SectionTitle title="Curated Collections for Every Blue Voyage" />
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {collections.map((c) => (
+          <div className="grid gap-4 sm:grid-cols-3">
+            {homeCollections.map((c) => (
               <Link key={c.href} href={c.href} className="rounded-xl bg-sea-900 p-8 text-center font-display text-xl font-bold text-white hover:bg-sea-700">
                 {c.title}
+                <span className="mt-2 block font-sans text-sm font-normal text-white/70">{c.count} boats</span>
               </Link>
             ))}
           </div>
