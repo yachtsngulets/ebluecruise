@@ -14,12 +14,40 @@ These conditions apply to bookings made through **${site.name}**, operated by ${
 
 ## 1. Private yacht charters
 
-A private charter is the rental of a whole yacht with its captain and crew for your group.
+A private charter is the rental of a whole yacht with its captain and crew for your group. Every private charter is confirmed with a **charter contract signed by both sides**. The contract states the yacht, dates, ports, price, what is included and the payment plan. If anything in the contract differs from this page, the contract applies.
 
-- **Contract.** Every private charter is confirmed with a written charter contract. The contract states the yacht, dates, embarkation and disembarkation ports, price, what is included and excluded, the payment plan and the cancellation terms. If anything in the contract differs from this page, the contract applies.
-- **Deposit and balance.** A deposit confirms the booking and reserves the yacht for you. The amount and the due date of the balance are written in your contract. Depending on the yacht, the balance is paid by bank transfer before the cruise or in cash at embarkation.
-- **What is included.** Usually the yacht, captain and crew, fuel for a normal cruising programme, bed linen and towels. Food and drinks are offered as a package or paid on board, depending on the yacht. Your offer lists every item.
-- **Route.** The captain plans the route with you. For the safety and comfort of guests, the captain may change the route because of weather, sea conditions or port regulations.
+### Payment in Turkey
+
+- **Deposit.** After the contract is signed, a deposit of **30% to 50%** of the charter fee is paid. The exact rate depends on the yacht and is written in your contract.
+- **Balance.** The rest of the charter fee is paid **in cash** at embarkation. If you prefer to pay the balance **by bank transfer**, VAT is added and the amount is sent **one month before** the charter.
+- **Special requests.** If you need different payment terms, tell your broker before you sign. We will check what the yacht owner can accept.
+
+### Payment in Greece
+
+- **First payment.** **50% of the charter fee plus VAT**, paid after the contract is signed.
+- **Balance.** **50% of the charter fee plus VAT**, paid **one month before** the charter.
+
+### Fuel, port fees and APA
+
+What the charter fee covers depends on the country and the yacht. Please check this line in your offer.
+
+- **Gulets and motor sailers in Turkey.** On some yachts cruising fuel and port fees are included in the price. On others they are extra and paid from the APA.
+- **Motor yachts.** On all motor yachts every running cost, including fuel and port fees, is extra and paid from the APA.
+- **Greece.** All running costs are extra and paid from the APA.
+
+The APA is an advance amount you pay to the captain for these costs. The captain keeps a record of every expense and gives you the account at the end of the charter. Read more on our page [What is APA?](/what-is-apa)
+
+### Usually included and not included
+
+When fuel and port fees are included in the price, the list usually looks like this. Your offer shows the exact list for your yacht.
+
+**Included:** cruising fuel, crew service, transit log fees in Turkey, port fees in Turkey, daily cabin cleaning.
+
+**Not included:** food and drinks, fuel for motorised water sports, jet ski use, alcoholic drinks (you may bring your own), private marina fees if you ask for them, airport transfers, crew tips.
+
+### Route and cancellation
+
+- **Route.** The captain plans the route with you. For the safety and comfort of guests, the captain may change it because of weather, sea conditions or port regulations.
 - **Cancellation.** Cancellation fees for private charters follow the terms in your charter contract.
 
 ## 2. Cabin charters in Turkey
@@ -42,7 +70,6 @@ On a cabin charter you book one or more cabins on a gulet sailing a fixed route 
 
 - The last dinner.
 - Alcoholic drinks and soft drinks, which can be bought from the bar on board.
-- Wi-Fi, €10 per person as a one-time fee.
 - Optional land excursions and entrance fees to historical sites and museums.
 - Port charges of €50 per person, paid at booking. They cover charter and berth taxes, harbour procedures, shipping agency formalities, water and shore power.
 - Airport transfers.

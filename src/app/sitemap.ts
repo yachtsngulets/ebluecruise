@@ -30,6 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/faq",
     "/blog",
     ...posts.map(postHref),
+    "/what-is-apa",
     "/booking-conditions",
     "/privacy-policy",
     "/cookie-policy",

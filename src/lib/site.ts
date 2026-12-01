@@ -101,6 +101,7 @@ export const footerColumns: { title: string; links: NavItem[] }[] = [
       { label: "Testimonials", href: "/testimonials" },
       { label: "Blog", href: "/blog" },
       { label: "FAQ", href: "/faq" },
+      { label: "What Is APA?", href: "/what-is-apa" },
     ],
   },
   {

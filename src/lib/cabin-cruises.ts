@@ -88,7 +88,7 @@ const trIncluded = (n: number) => [
   "Fuel, mooring fees and yacht insurance",
   "Bed linen and bath towels",
   "Snorkel gear, fishing tackle and water toys on board",
-  "Wi-Fi on board and VAT",
+  "VAT",
 ];
 const trExcluded = (port: number) => [
   "Soft drinks and alcohol (sold at the bar on board)",
@@ -104,7 +104,7 @@ const grIncluded = [
   "Welcome dinner and Captain's farewell dinner",
   "Fuel for about 4 hours of cruising a day",
   "Daily swim stops and snorkelling gear",
-  "Basic bath amenities, mobile Wi-Fi (limited) and VAT",
+  "Basic bath amenities and VAT",
 ];
 const grExcluded = [
   "Other dinners (on board €30 per person, or ashore in tavernas)",
@@ -184,7 +184,7 @@ export const cabinCruises: CabinCruise[] = [
       "Fuel, mooring fees and yacht insurance",
       "Bed linen, bath and beach towels, changed mid-week",
       "Snorkel gear, fishing tackle and water toys on board",
-      "Wi-Fi on board and VAT",
+      "VAT",
     ],
     excluded: [
       "Soft drinks and alcohol (sold at the bar on board)",
