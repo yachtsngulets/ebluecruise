@@ -15,6 +15,7 @@ import { getCategory } from "@/lib/categories";
 import { getGallery } from "@/lib/gallery";
 import { PriceBox } from "@/components/PriceBox";
 import { getTerms, type CharterTerms } from "@/lib/charter-terms";
+import { getSpecs } from "@/lib/specs";
 import { fromLabel, getPrice } from "@/lib/prices";
 
 export function generateStaticParams() {
@@ -76,6 +77,7 @@ export default async function YachtPage({ params }: P) {
   const selfSail = y.category === "bareboat" || y.category === "catamaran";
   const price = getPrice(y.slug);
   const terms = getTerms(y);
+  const specs = getSpecs(y.slug);
   const priceFrom = price ? fromLabel(price) : null;
 
   const facts = [
@@ -141,22 +143,22 @@ export default async function YachtPage({ params }: P) {
             </dl>
             <div className="prose-ebc mt-6">
               {y.summary && <p>{y.summary}</p>}
-              {selfSail ? (
-                <p>
-                  {y.name} is based in {where}. Sail her yourself with a valid skipper licence, or add one of our professional
-                  skippers and enjoy the coast without the work. Prices change with the season, so we always confirm the current
-                  rate and free weeks for you personally.
-                </p>
-              ) : (
-                <p>
-                  {y.name} sails from {where} on private blue cruise charters. Choose a classic week along the coast, a shorter
-                  3 or 4 night escape, or tell us your own idea and the captain will shape the route around your group.
-                  Prices change with the season and the number of guests, so we always confirm the current rate and free
-                  weeks for you personally.
-                </p>
-              )}
             </div>
           </section>
+
+          {specs.length > 0 && (
+            <section>
+              <h2 className="font-display text-3xl font-bold text-sea-900">Technical specifications</h2>
+              <dl className="mt-5 divide-y divide-sea-100 overflow-hidden rounded-2xl border border-sea-100 bg-white">
+                {specs.map(([label, value]) => (
+                  <div key={label} className="grid gap-1 px-5 py-3 sm:grid-cols-[200px_1fr] sm:gap-4">
+                    <dt className="text-sm font-semibold uppercase tracking-wider text-slate-500">{label}</dt>
+                    <dd className="text-slate-800">{value}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          )}
 
           <GalleryGrid />
 

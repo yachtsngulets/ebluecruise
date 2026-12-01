@@ -47,6 +47,7 @@ export const collections: Collection[] = [
       "boreas", "ugur-2005", "queen-of-salmakis", "lycian-queen", "nevra-queen", "gumus-1", "oguzbey", "berrak-su", "deep-water",
       "queen-of-makri", "la-bella-vita", "dolce-mare", "carpe-diem-v", "sema-tuana", "virtuosso", "dea-del-mare", "mehmet-ayaz",
       "optimist", "blu-dream", "maya", "eagle-eyes", "simay-s", "simay-f", "compass", "floki",
+      "bella-mare", "prenses-esila", "kaptan-mehmet-bugra", "de-love",
     ],
   },
 ];
