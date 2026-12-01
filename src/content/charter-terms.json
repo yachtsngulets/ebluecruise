@@ -92,5 +92,15 @@
     "fuel": false,
     "port": false,
     "apa": true
+  },
+  "oguz-khan": {
+    "fuel": false,
+    "port": false,
+    "apa": true
+  },
+  "all-about-you-2": {
+    "fuel": false,
+    "port": false,
+    "apa": true
   }
 }
