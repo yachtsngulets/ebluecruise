@@ -1,0 +1,5 @@
+{
+  "meira": { "fuel": false, "port": false, "apa": true, "apaPercent": 30 },
+  "tersane-8": { "fuel": false, "port": false, "apa": true, "apaPercent": 30 },
+  "deep-water": { "apaPercent": 30 }
+}

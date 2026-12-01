@@ -14,6 +14,7 @@ import { site } from "@/lib/site";
 import { getCategory } from "@/lib/categories";
 import { getGallery } from "@/lib/gallery";
 import { PriceBox } from "@/components/PriceBox";
+import { getTerms } from "@/lib/charter-terms";
 import { fromLabel, getPrice } from "@/lib/prices";
 
 export function generateStaticParams() {
@@ -64,6 +65,7 @@ export default async function YachtPage({ params }: P) {
   const photos = await getGallery(y);
   const selfSail = y.category === "bareboat" || y.category === "catamaran";
   const price = getPrice(y.slug);
+  const terms = getTerms(y);
   const priceFrom = price ? fromLabel(price) : null;
 
   const facts = [
@@ -116,7 +118,7 @@ export default async function YachtPage({ params }: P) {
 
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 lg:grid-cols-[1fr_360px]">
         <div className="space-y-10">
-          <PriceBox price={price} quote={quote} name={y.name} className="lg:hidden" />
+          <PriceBox price={price} quote={quote} name={y.name} terms={terms} className="lg:hidden" />
           <section>
             <h2 className="font-display text-3xl font-bold text-sea-900">At a glance</h2>
             <dl className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
@@ -173,7 +175,7 @@ export default async function YachtPage({ params }: P) {
           )}
         </div>
         <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
-          <PriceBox price={price} quote={quote} name={y.name} className="hidden lg:block" />
+          <PriceBox price={price} quote={quote} name={y.name} terms={terms} className="hidden lg:block" />
           <BrokerCard />
         </aside>
       </div>

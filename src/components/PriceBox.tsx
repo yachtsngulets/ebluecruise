@@ -1,14 +1,41 @@
 import Link from "next/link";
-import { CalendarDays, Tag } from "lucide-react";
+import { CalendarDays, Check, Plus, Tag } from "lucide-react";
+import type { CharterTerms } from "@/lib/charter-terms";
 import { euro, type YachtPrice } from "@/lib/prices";
 
-export function PriceBox({ price, quote, name, className = "" }: { price?: YachtPrice; quote: string; name: string; className?: string }) {
+function TermsList({ terms }: { terms: CharterTerms }) {
+  const inc = [terms.fuel && "cruising fuel", terms.port && "port fees in Turkey"].filter(Boolean) as string[];
+  const extra = [!terms.fuel && "cruising fuel", !terms.port && "port and marina fees", "food and drinks"].filter(Boolean) as string[];
+  return (
+    <div className="mt-4 space-y-1.5 rounded-xl bg-cream-50 p-3 text-xs text-slate-700">
+      {inc.length > 0 && (
+        <p className="flex gap-1.5"><Check size={14} className="mt-px shrink-0 text-green-600" /><span><b className="text-sea-900">Included:</b> crew, {inc.join(", ")}</span></p>
+      )}
+      <p className="flex gap-1.5">
+        <Plus size={14} className="mt-px shrink-0 text-coral-500" />
+        <span>
+          <b className="text-sea-900">Extra:</b> {extra.join(", ")}
+          {terms.apa && (
+            <>
+              {", paid from an "}
+              <Link href="/what-is-apa" className="font-semibold text-sea-700 underline hover:text-coral-500">APA</Link>
+              {terms.apaPercent ? ` of +${terms.apaPercent}% of the charter fee` : " on top of the charter fee"}
+            </>
+          )}
+        </span>
+      </p>
+    </div>
+  );
+}
+
+export function PriceBox({ price, quote, name, terms, className = "" }: { price?: YachtPrice; quote: string; name: string; terms?: CharterTerms; className?: string }) {
   if (!price || (!price.from && !price.rows.length)) {
     return (
       <div className={`rounded-2xl border border-sea-100 bg-white p-5 shadow-sm ${className}`}>
         <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-coral-500"><Tag size={14} /> Charter price</p>
         <p className="mt-1 font-display text-2xl font-bold text-sea-900">Price on request</p>
         <p className="mt-2 text-sm text-slate-600">Rates for {name} depend on the week. Send your dates and we reply with the exact price within 24 hours.</p>
+        {terms && <TermsList terms={terms} />}
         <Link href={quote} className="mt-4 block rounded-full bg-sun-400 py-2.5 text-center font-bold uppercase text-sea-950 hover:bg-sun-500">Get the price</Link>
       </div>
     );
@@ -42,6 +69,7 @@ export function PriceBox({ price, quote, name, className = "" }: { price?: Yacht
           </tbody>
         </table>
       )}
+      {terms && <TermsList terms={terms} />}
       <p className="mt-3 text-xs text-slate-500">
         Price for the whole yacht with crew, in euros.{price.note ? ` ${price.note}` : ""} Final rate depends on your dates, so we confirm it in your offer.
       </p>

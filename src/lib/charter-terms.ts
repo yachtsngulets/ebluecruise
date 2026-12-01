@@ -1,0 +1,23 @@
+import overrides from "@/content/charter-terms.json";
+import type { Yacht } from "@/lib/content";
+
+/** What the charter fee covers for one yacht. Defaults follow Barış's rules; charter-terms.json holds per-yacht exceptions. */
+export type CharterTerms = {
+  fuel: boolean; // cruising fuel included in the charter fee
+  port: boolean; // port fees included in the charter fee
+  apa: boolean; // running costs paid from an APA on top of the fee
+  apaPercent?: number; // APA as % of the charter fee, when known
+};
+
+type Override = Partial<CharterTerms>;
+
+export const defaultTerms = (y: Pick<Yacht, "country" | "category">): CharterTerms => {
+  if (y.category === "bareboat" || y.category === "catamaran") return { fuel: false, port: false, apa: false };
+  if (y.country !== "turkey" || y.category === "motor-yacht") return { fuel: false, port: false, apa: true };
+  return { fuel: true, port: true, apa: false };
+};
+
+export const getTerms = (y: Yacht): CharterTerms => ({
+  ...defaultTerms(y),
+  ...((overrides as Record<string, Override>)[y.slug] ?? {}),
+});
