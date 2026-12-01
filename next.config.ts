@@ -16,6 +16,16 @@ const nextConfig: NextConfig = {
     ],
   },
   partialPrefetching: true,
+  async headers() {
+    // Keep the temporary *.vercel.app address out of Google; only ebluecruise.com should be indexed.
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "(?<sub>.*)\\.vercel\\.app" }],
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+    ];
+  },
   async redirects() {
     return [
       // Page removed at Barış's request; send old links and search results to the boat list.
