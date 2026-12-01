@@ -81,7 +81,6 @@ export const footerColumns: { title: string; links: NavItem[] }[] = [
       { label: "Trawler Charter", href: "/trawler-charter" },
       { label: "Cabin Charter", href: "/cabin-charter" },
       { label: "3 Nights Charter", href: "/3-nights-charter" },
-      { label: "Last Minute Deals", href: "/last-minute-deals" },
       { label: "Get A Quote", href: "/get-a-quote" },
     ],
   },

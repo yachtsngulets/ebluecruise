@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import { SidebarSearch } from "@/components/SidebarSearch";
+import { BrokerCard } from "@/components/BrokerCard";
 import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
-import { NewsletterBrokerRow } from "@/components/NewsletterBrokerRow";
+import { NewsletterBox } from "@/components/NewsletterBox";
 import { PlaceCard } from "@/components/PlaceCard";
 import { YachtCard } from "@/components/YachtCard";
 import { countries, placesIn, yachts } from "@/lib/content";
@@ -32,7 +34,8 @@ export default function PlacesPage() {
         subtitle="Choosing the right blue cruise depends on your travel style. Turkey offers peaceful pine-forested bays, Greece is ideal for vibrant island hopping, and Croatia blends historic walled cities with modern marinas."
         crumbs={[{ label: "Places to Visit", href: "/places-to-visit" }]}
       />
-      <div className="mx-auto max-w-6xl px-4 py-14">
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 lg:grid-cols-[1fr_340px]">
+      <div className="min-w-0">
         <h2 className="mb-6 font-display text-3xl font-bold text-sea-900">Turkey, Greece or Croatia?</h2>
         <div className="overflow-x-auto rounded-xl border border-sea-100 bg-white">
           <table className="w-full text-left text-sm">
@@ -48,7 +51,7 @@ export default function PlacesPage() {
             </tbody>
           </table>
         </div>
-        <NewsletterBrokerRow source="places-to-visit" className="mt-14" />
+        <div className="mt-14"><NewsletterBox source="places-to-visit" /></div>
         {countries.map((c, ci) => {
           const list = placesIn(c.slug);
           // Different boats per country, spread over the luxury order so each row mixes sizes.
@@ -61,7 +64,7 @@ export default function PlacesPage() {
                 <Link href={`/places-to-visit/${c.slug}`} className="text-sm font-semibold text-sea-700 hover:underline">{c.name} guide →</Link>
               </div>
               {list.length ? (
-                <div className="grid gap-5 md:grid-cols-3">{list.map((p) => <PlaceCard key={p.slug} place={p} />)}</div>
+                <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">{list.map((p) => <PlaceCard key={p.slug} place={p} />)}</div>
               ) : (
                 <p className="text-slate-600">Destination guides coming soon.</p>
               )}
@@ -71,13 +74,20 @@ export default function PlacesPage() {
                     <h3 className="font-display text-2xl font-bold text-sea-900">Yachts for a blue cruise in {c.name}</h3>
                     <Link href={`/all-boats?country=${c.slug}`} className="text-sm font-semibold text-sea-700 hover:underline">All {fleet.length} {c.name} yachts →</Link>
                   </div>
-                  <div className="grid gap-5 md:grid-cols-3">{boats.map((y, i) => <YachtCard key={y.slug} yacht={y} index={i} />)}</div>
+                  <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">{boats.map((y, i) => <YachtCard key={y.slug} yacht={y} index={i} />)}</div>
                 </div>
               )}
-              {ci === 1 && <NewsletterBrokerRow source="places-to-visit-mid" className="mt-14" />}
+              
             </section>
           );
         })}
+      </div>
+        <aside className="space-y-6">
+          <SidebarSearch />
+          <div className="lg:sticky lg:top-24">
+            <BrokerCard />
+          </div>
+        </aside>
       </div>
     </>
   );

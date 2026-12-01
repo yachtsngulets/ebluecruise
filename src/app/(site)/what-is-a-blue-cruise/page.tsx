@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Anchor, CalendarDays, Clock, Coffee, Moon, ShieldCheck, Ship, Star, Sun, Users, Utensils, Waves } from "lucide-react";
 import { BrokerCard } from "@/components/BrokerCard";
+import { SidebarSearch } from "@/components/SidebarSearch";
 import { FaqJsonLd } from "@/components/FaqJsonLd";
 import { NewsletterBox } from "@/components/NewsletterBox";
 import { RouteCard } from "@/components/RouteCard";
@@ -231,9 +232,12 @@ export default function WhatIsABlueCruisePage() {
             </div>
           </section>
         </div>
-        <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
-          <BrokerCard />
-          <NewsletterBox source="what-is-a-blue-cruise" />
+        <aside className="space-y-6">
+          <SidebarSearch />
+          <div className="space-y-6 lg:sticky lg:top-24">
+            <BrokerCard />
+            <NewsletterBox source="what-is-a-blue-cruise" />
+          </div>
         </aside>
       </div>
     </>

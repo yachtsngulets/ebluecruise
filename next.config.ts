@@ -16,6 +16,13 @@ const nextConfig: NextConfig = {
     ],
   },
   partialPrefetching: true,
+  async redirects() {
+    return [
+      // Page removed at Barış's request; send old links and search results to the boat list.
+      { source: "/last-minute-deals", destination: "/all-boats", permanent: true },
+      { source: "/last-minute-deals/:path*", destination: "/all-boats", permanent: true },
+    ];
+  },
   turbopack: {
     rules: {
       "*.css": {

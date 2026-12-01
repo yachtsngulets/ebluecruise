@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { SidebarSearch } from "@/components/SidebarSearch";
+import { BrokerCard } from "@/components/BrokerCard";
 import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 import { RouteCard } from "@/components/RouteCard";
@@ -27,7 +29,8 @@ export default function ItinerariesPage() {
         subtitle="Week-long gulet routes across three seas. Choose quiet pine-fringed coves in Turkey, island hopping in Greece, or the historic Dalmatian coast of Croatia."
         crumbs={[{ label: "Itineraries", href: "/itineraries" }]}
       />
-      <div className="mx-auto max-w-6xl space-y-14 px-4 py-14">
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 lg:grid-cols-[1fr_340px]">
+      <div className="min-w-0 space-y-14">
         {countries.map((c) => {
           const all = routesIn(c.slug);
           const featured = FEATURED[c.slug].map((s) => all.find((r) => r.slug === s)!).filter(Boolean);
@@ -44,6 +47,13 @@ export default function ItinerariesPage() {
           );
         })}
         <QuoteCta title="Not sure which route suits you?" />
+      </div>
+        <aside className="space-y-6">
+          <SidebarSearch />
+          <div className="lg:sticky lg:top-24">
+            <BrokerCard />
+          </div>
+        </aside>
       </div>
     </>
   );
