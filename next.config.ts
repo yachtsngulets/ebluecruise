@@ -31,6 +31,13 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Old homepage collection links now have their own pages.
+      {
+        source: "/all-boats",
+        has: [{ type: "query", key: "collection", value: "(?<c>large-capacity|jacuzzi|2-master-cabins)" }],
+        destination: "/collections/:c",
+        permanent: true,
+      },
       // Page removed at Barış's request; send old links and search results to the boat list.
       { source: "/last-minute-deals", destination: "/all-boats", statusCode: 301 },
       { source: "/last-minute-deals/:path*", destination: "/all-boats", statusCode: 301 },
