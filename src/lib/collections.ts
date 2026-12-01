@@ -10,20 +10,19 @@ export type Collection = {
   boats: string[]; // yacht slugs, checked against each boat's layout and deck features
 };
 
+/** Cabin count, using the lower bound of a range label such as "9–12". */
+const cabinCount = (y: Yacht) => y.cabins ?? (parseInt(y.cabinsLabel, 10) || 0);
+
 /** Curated lists. Boats are picked from their cabin layout and deck features; edit the slugs here to add or remove one. */
 export const collections: Collection[] = [
   {
     slug: "large-capacity",
     title: "Large Capacity Boats",
     h1: "Large Capacity Gulets & Yachts for Groups",
-    seoTitle: "Large Gulets for Groups: 8+ Cabins, 16+ Guests",
-    description: "Private gulets and motor sailers with 8 or more cabins for 16 guests and up. Ideal for big families, friends and company trips on a blue cruise.",
-    criteria: "8 or more cabins, room for 16 guests or more",
-    boats: [
-      "love-boat", "boreas", "tersane-8", "elara-1", "king-of-the-sea", "nevra-queen", "cataleya", "tajna-mora",
-      "queen-of-salmakis", "lycian-queen", "gumus-1", "oguzbey", "vesta-1-sevil", "sun-world-8", "queen-of-rtt", "ada-deniz",
-      "athena", "parss", "fortuna", "kaya-guneri-3", "kaptan-mehmet-bugra", "romanca",
-    ],
+    seoTitle: "Large Gulets for Groups: 7+ Cabins",
+    description: "Private gulets, motor sailers and catamarans with 7 or more cabins. Ideal for big families, friends and company trips on a blue cruise.",
+    criteria: "7 or more cabins",
+    boats: yachts.filter((y) => cabinCount(y) >= 7).map((y) => y.slug),
   },
   {
     slug: "jacuzzi",
