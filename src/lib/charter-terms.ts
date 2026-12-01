@@ -14,8 +14,7 @@ export type CharterTerms = {
 type Override = Partial<CharterTerms>;
 
 export const defaultTerms = (y: Pick<Yacht, "country" | "category">): CharterTerms => {
-  if (y.category === "bareboat" || y.category === "catamaran") return { fuel: false, port: false, apa: false };
-  if (y.country !== "turkey" || y.category === "motor-yacht") return { fuel: false, port: false, apa: true };
+    if (y.country !== "turkey" || ["motor-yacht", "bareboat", "catamaran"].includes(y.category)) return { fuel: false, port: false, apa: true };
   return { fuel: true, port: true, apa: false };
 };
 

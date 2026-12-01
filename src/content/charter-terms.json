@@ -67,5 +67,30 @@
   },
   "tajna-mora": {
     "apa": false
+  },
+  "queen-of-makri": {
+    "fuel": false,
+    "port": false,
+    "apa": true
+  },
+  "dragon-fly": {
+    "fuel": false,
+    "port": false,
+    "apa": true
+  },
+  "canariam": {
+    "fuel": false,
+    "port": false,
+    "apa": true
+  },
+  "calm-down": {
+    "fuel": false,
+    "port": false,
+    "apa": true
+  },
+  "carpe-diem-v": {
+    "fuel": false,
+    "port": false,
+    "apa": true
   }
 }
