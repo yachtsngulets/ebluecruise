@@ -1,13 +1,49 @@
 import "server-only";
 import { site } from "@/lib/site";
 
-type Mail = { subject: string; text: string; replyTo?: { email: string; name?: string } };
+export type MailRow = [label: string, value: string | undefined | null | false, kind?: "email" | "phone" | "link"];
+export type MailSection = { title: string; rows: MailRow[] };
+type Mail = { subject: string; text: string; replyTo?: { email: string; name?: string }; heading?: string; sections?: MailSection[] };
+
+const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+/** Table-based HTML with inline styles, which is what mail clients (Outlook, Gmail, Apple Mail) render reliably. */
+export function mailHtml(heading: string, sections: MailSection[], replyTo?: string): string {
+  const navy = "#0b2a4a", gold = "#f5c518", shade = "#eef4fa", line = "#d9e4ef";
+  const val = (v: string, kind?: MailRow[2]) => {
+    const t = esc(v).replace(/\n/g, "<br>");
+    if (kind === "email") return `<a href="mailto:${esc(v)}" style="color:#1a5fa8;">${t}</a>`;
+    if (kind === "phone") return `<a href="tel:${esc(v.replace(/[^+\d]/g, ""))}" style="color:#1a5fa8;">${t}</a>`;
+    if (kind === "link") return `<a href="${esc(v)}" style="color:#1a5fa8;">${t}</a>`;
+    return t;
+  };
+  const body = sections
+    .map((sec) => {
+      const rows = sec.rows.filter((r): r is [string, string, MailRow[2]] => Boolean(r[1]));
+      if (!rows.length) return "";
+      return `<tr><td style="background:${navy};color:#ffffff;font:bold 15px Arial,sans-serif;padding:10px 14px;">${esc(sec.title)}</td></tr>` +
+        rows.map(([l, v, k]) =>
+          `<tr><td style="background:${shade};font:bold 13px Arial,sans-serif;color:${navy};padding:7px 14px;border-top:1px solid ${line};">${esc(l)}</td></tr>` +
+          `<tr><td style="background:#ffffff;font:14px Arial,sans-serif;color:#1f2937;padding:8px 14px 10px 30px;">${val(v, k)}</td></tr>`).join("");
+    })
+    .join("");
+  return `<!DOCTYPE html><html><body style="margin:0;padding:0;background:#f3f6f9;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f3f6f9;padding:20px 0;"><tr><td align="center">
+<table role="presentation" width="640" cellpadding="0" cellspacing="0" style="max-width:640px;width:100%;background:#ffffff;border:1px solid ${line};">
+<tr><td style="background:${navy};padding:18px 14px;border-bottom:4px solid ${gold};">
+<span style="font:bold 22px Georgia,serif;color:#ffffff;">e<span style="color:${gold};">blue</span>cruise<span style="font-size:14px;color:#cbd5e1;">.com</span></span><br>
+<span style="font:14px Arial,sans-serif;color:${gold};">${esc(heading)}</span></td></tr>
+${body}
+<tr><td style="padding:14px;font:12px Arial,sans-serif;color:#64748b;border-top:1px solid ${line};">${replyTo ? `Hit Reply to answer ${esc(replyTo)} directly. ` : ""}Sent from the form on ebluecruise.com.</td></tr>
+</table></td></tr></table></body></html>`;
+}
 
 /**
  * Sends a notification email to the office from the server, so the visitor never needs their own mail app.
  * Uses Brevo (BREVO_API_KEY) and falls back to Resend (RESEND_API_KEY). Returns true when a provider accepted it.
  */
-export async function notifyOffice({ subject, text, replyTo }: Mail): Promise<boolean> {
+export async function notifyOffice({ subject, text, replyTo, heading, sections }: Mail): Promise<boolean> {
+  const html = sections ? mailHtml(heading ?? subject, sections, replyTo?.email) : undefined;
   const to = process.env.QUOTE_NOTIFY_EMAIL || site.email;
   const from = process.env.NOTIFY_FROM_EMAIL || site.email;
 
@@ -22,6 +58,7 @@ export async function notifyOffice({ subject, text, replyTo }: Mail): Promise<bo
         ...(replyTo ? { replyTo } : {}),
         subject,
         textContent: text,
+        ...(html ? { htmlContent: html } : {}),
       }),
     }).catch(() => null);
     if (res?.ok) return true;
@@ -33,7 +70,7 @@ export async function notifyOffice({ subject, text, replyTo }: Mail): Promise<bo
     const res = await fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: { Authorization: `Bearer ${resend}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ from: `ebluecruise.com <${from}>`, to: [to], reply_to: replyTo?.email, subject, text }),
+      body: JSON.stringify({ from: `ebluecruise.com <${from}>`, to: [to], reply_to: replyTo?.email, subject, text, ...(html ? { html } : {}) }),
     }).catch(() => null);
     if (res?.ok) return true;
     console.error("Resend send failed", res?.status);

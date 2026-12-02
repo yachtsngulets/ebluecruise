@@ -72,7 +72,26 @@ export async function requestQuote(_prev: QuoteState, form: FormData): Promise<Q
   }
 
   // Email first: it is what reaches Barış straight away.
-  const emailed = await notifyOffice({ subject: `New quote request: ${v.name}${v.interest ? ` (${v.interest})` : ""}`, text: summary, replyTo: { email: v.email, name: v.name } });
+  const emailed = await notifyOffice({
+    heading: "New quote request",
+    sections: [
+      { title: "Guest information", rows: [["Full name", v.name], ["Email", v.email, "email"], ["Telephone / WhatsApp", v.phone, "phone"]] },
+      {
+        title: "Yacht charter information",
+        rows: [
+          ["Interested in", v.interest],
+          ["Destination", v.destination],
+          ["Boat type", v.boatType],
+          ["Dates", (v.dateFrom || v.dateTo) && `${v.dateFrom || "?"} to ${v.dateTo || "?"}`],
+          ["Are the dates flexible?", v.flexible ? "Yes" : "No"],
+          ["Number of guests", v.guests],
+          ["Budget", v.budget],
+          ["Message", v.message],
+        ],
+      },
+      { title: "Source", rows: [["Sent from page", v.sourcePage && `https://ebluecruise.com${v.sourcePage}`, "link"]] },
+    ],
+    subject: `New quote request: ${v.name}${v.interest ? ` (${v.interest})` : ""}`, text: summary, replyTo: { email: v.email, name: v.name } });
 
   if (saved || emailed) return { status: "sent", name: v.name };
   return { status: "manual", summary };

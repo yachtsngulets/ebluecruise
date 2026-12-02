@@ -82,7 +82,23 @@ export async function requestCabin(_prev: CabinState, form: FormData): Promise<C
   }
 
   // Email first: it is what reaches Barış straight away.
-  const emailed = await notifyOffice({ subject: `Cabin request: ${c.title}, ${dep.from}.${cabinYear} (${v.name})`, text: summary, replyTo: { email: v.email, name: v.name } });
+  const emailed = await notifyOffice({
+    heading: "New cabin charter request",
+    sections: [
+      { title: "Guest information", rows: [["Full name", v.name], ["Email", v.email, "email"], ["Telephone / WhatsApp", v.phone, "phone"], ["Country", v.country]] },
+      {
+        title: "Cabin cruise information",
+        rows: [
+          ["Cruise", `${c.title} (${c.nights} nights)`],
+          ["Departure", `${c.startDay} ${dep.from}.${cabinYear} to ${c.endDay} ${dep.to}.${cabinYear}${dep.onRequest ? " (on request)" : ""}`],
+          ["Cabins", `${cabins} (${guests} guests)`],
+          ["Estimated price", `${eur(cruiseTotal)} + port charges ${eur(port)}`],
+          ["Message", v.message],
+        ],
+      },
+      { title: "Source", rows: [["Cruise page", `https://ebluecruise.com/cabin-charter/${c.slug}`, "link"]] },
+    ],
+    subject: `Cabin request: ${c.title}, ${dep.from}.${cabinYear} (${v.name})`, text: summary, replyTo: { email: v.email, name: v.name } });
 
   if (saved || emailed) return { status: "sent", name: v.name };
   return { status: "manual", summary };
