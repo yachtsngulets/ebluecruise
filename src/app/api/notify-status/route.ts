@@ -13,9 +13,11 @@ export async function GET() {
     const tx = await brevoRequest("/smtp/statistics/aggregatedReport?days=1");
     out.transactionalAllowed = tx.ok;
     out.transactionalStatus = tx.status;
+    out.transactionalError = (tx.data as { message?: string } | null)?.message ?? null;
     const lists = await brevoRequest("/contacts/lists?limit=1&offset=0");
     out.contactsAllowed = lists.ok;
     out.contactsStatus = lists.status;
+    out.contactsError = (lists.data as { message?: string } | null)?.message ?? null;
   }
   return Response.json(out, { headers: { "X-Robots-Tag": "noindex", "Cache-Control": "no-store" } });
 }
