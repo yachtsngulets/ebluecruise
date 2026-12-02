@@ -1,9 +1,9 @@
+import { connection } from "next/server";
 import { site } from "@/lib/site";
-
-export const dynamic = "force-dynamic";
 
 /** Health check for form emails: says which provider is configured and whether Brevo accepts the key and sender. No secrets are returned. */
 export async function GET() {
+  await connection();
   const from = process.env.NOTIFY_FROM_EMAIL || site.email;
   const key = process.env.BREVO_API_KEY;
   const out: Record<string, unknown> = { brevoKeySet: Boolean(key), resendKeySet: Boolean(process.env.RESEND_API_KEY), sender: from };
