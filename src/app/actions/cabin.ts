@@ -11,6 +11,12 @@ export type CabinState =
   | null;
 
 const str = (f: FormData, k: string, max = 500) => String(f.get(k) ?? "").trim().slice(0, max);
+// The phone field posts the dial code and the number separately; keep an older single "phone" field working too.
+const joinPhone = (f: FormData) => {
+  const n = str(f, "phoneNumber", 30).replace(/^0+/, "");
+  const d = str(f, "phoneDial", 4).replace(/\D/g, "");
+  return n ? (n.startsWith("+") ? n : `+${d} ${n}`).slice(0, 40) : str(f, "phone", 40);
+};
 const int = (s: string) => Math.max(0, Math.min(20, parseInt(s, 10) || 0));
 
 export async function requestCabin(_prev: CabinState, form: FormData): Promise<CabinState> {
@@ -22,7 +28,7 @@ export async function requestCabin(_prev: CabinState, form: FormData): Promise<C
     sng: str(form, "sng", 2),
     name: str(form, "name", 120),
     email: str(form, "email", 200).toLowerCase(),
-    phone: str(form, "phone", 40),
+    phone: joinPhone(form),
     country: str(form, "country", 80),
     message: str(form, "message", 3000),
   };
@@ -38,6 +44,8 @@ export async function requestCabin(_prev: CabinState, form: FormData): Promise<C
   if (guests === 0) return { status: "error", message: "Please choose at least one cabin.", values: v };
   if (!v.name) return { status: "error", message: "Please tell us your name.", values: v };
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email)) return { status: "error", message: "Please enter a valid email address.", values: v };
+  if (!v.phone) return { status: "error", message: "Please enter your WhatsApp phone number.", values: v };
+  if (form.get("consent") !== "yes") return { status: "error", message: "Please tick the privacy consent box to send your request.", values: v };
 
   const cruiseTotal = n.dbl * 2 * dep.dbl + n.trp * 3 * (dep.trp ?? 0) + n.sng * dep.sng;
   const port = guests * c.portCharge;
@@ -85,7 +93,7 @@ export async function requestCabin(_prev: CabinState, form: FormData): Promise<C
   const emailed = await notifyOffice({
     heading: "New cabin charter request",
     sections: [
-      { title: "Guest information", rows: [["Full name", v.name], ["Email", v.email, "email"], ["Telephone / WhatsApp", v.phone, "phone"], ["Country", v.country]] },
+      { title: "Guest information", rows: [["Full name", v.name], ["Email", v.email, "email"], ["Telephone / WhatsApp", v.phone, "phone"], ["Message on WhatsApp", v.phone && `https://wa.me/${v.phone.replace(/\D/g, "")}`, "link"], ["Country", v.country]] },
       {
         title: "Cabin cruise information",
         rows: [
@@ -96,7 +104,7 @@ export async function requestCabin(_prev: CabinState, form: FormData): Promise<C
           ["Message", v.message],
         ],
       },
-      { title: "Source", rows: [["Cruise page", `https://ebluecruise.com/cabin-charter/${c.slug}`, "link"]] },
+      { title: "Source", rows: [["Privacy consent", `Agreed on ${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC`], ["Cruise page", `https://ebluecruise.com/cabin-charter/${c.slug}`, "link"]] },
     ],
     subject: `Cabin request: ${c.title}, ${dep.from}.${cabinYear} (${v.name})`, text: summary, replyTo: { email: v.email, name: v.name } });
 

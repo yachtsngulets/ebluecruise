@@ -10,13 +10,19 @@ export type QuoteState =
   | null;
 
 const str = (f: FormData, k: string, max = 500) => String(f.get(k) ?? "").trim().slice(0, max);
+// The phone field posts the dial code and the number separately; keep an older single "phone" field working too.
+const joinPhone = (f: FormData) => {
+  const n = str(f, "phoneNumber", 30).replace(/^0+/, "");
+  const d = str(f, "phoneDial", 4).replace(/\D/g, "");
+  return n ? (n.startsWith("+") ? n : `+${d} ${n}`).slice(0, 40) : str(f, "phone", 40);
+};
 const validDate = (s: string) => (/^\d{4}-\d{2}-\d{2}$/.test(s) ? s : null);
 
 export async function requestQuote(_prev: QuoteState, form: FormData): Promise<QuoteState> {
   const v = {
     name: str(form, "name", 120),
     email: str(form, "email", 200).toLowerCase(),
-    phone: str(form, "phone", 40),
+    phone: joinPhone(form),
     guests: str(form, "guests", 3),
     dateFrom: str(form, "dateFrom", 10),
     dateTo: str(form, "dateTo", 10),
@@ -33,6 +39,8 @@ export async function requestQuote(_prev: QuoteState, form: FormData): Promise<Q
 
   if (!v.name) return { status: "error", message: "Please tell us your name.", values: v };
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email)) return { status: "error", message: "Please enter a valid email address.", values: v };
+  if (!v.phone) return { status: "error", message: "Please enter your WhatsApp phone number.", values: v };
+  if (form.get("consent") !== "yes") return { status: "error", message: "Please tick the privacy consent box to send your request.", values: v };
   if (v.dateFrom && v.dateTo && v.dateTo < v.dateFrom) return { status: "error", message: "The end date is before the start date.", values: v };
 
   const summary = [
@@ -75,7 +83,7 @@ export async function requestQuote(_prev: QuoteState, form: FormData): Promise<Q
   const emailed = await notifyOffice({
     heading: "New quote request",
     sections: [
-      { title: "Guest information", rows: [["Full name", v.name], ["Email", v.email, "email"], ["Telephone / WhatsApp", v.phone, "phone"]] },
+      { title: "Guest information", rows: [["Full name", v.name], ["Email", v.email, "email"], ["Telephone / WhatsApp", v.phone, "phone"], ["Message on WhatsApp", v.phone && `https://wa.me/${v.phone.replace(/\D/g, "")}`, "link"]] },
       {
         title: "Yacht charter information",
         rows: [
@@ -89,7 +97,7 @@ export async function requestQuote(_prev: QuoteState, form: FormData): Promise<Q
           ["Message", v.message],
         ],
       },
-      { title: "Source", rows: [["Sent from page", v.sourcePage && `https://ebluecruise.com${v.sourcePage}`, "link"]] },
+      { title: "Source", rows: [["Privacy consent", `Agreed on ${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC`], ["Sent from page", v.sourcePage && `https://ebluecruise.com${v.sourcePage}`, "link"]] },
     ],
     subject: `New quote request: ${v.name}${v.interest ? ` (${v.interest})` : ""}`, text: summary, replyTo: { email: v.email, name: v.name } });
 

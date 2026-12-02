@@ -5,6 +5,8 @@ import { CheckCircle2, MessageCircle, Minus, Plus } from "lucide-react";
 import { requestCabin, type CabinState } from "@/app/actions/cabin";
 import { cabinCruises, cabinYear, eur, getCabinCruise, prettyDate } from "@/lib/cabin-cruises";
 import { site } from "@/lib/site";
+import { PhoneField } from "@/components/PhoneField";
+import { ConsentField } from "@/components/ConsentField";
 
 const field = "w-full rounded-xl border border-sea-100 bg-white px-4 py-3 text-sea-950 outline-none focus:border-sea-500 focus:ring-2 focus:ring-sea-100";
 const label = "mb-1 block text-sm font-semibold text-sea-900";
@@ -134,8 +136,8 @@ export function CabinBookingForm({ cruise: initialCruise = "", date: initialDate
             <input id="email" name="email" type="email" required autoComplete="email" defaultValue={v.email} className={field} />
           </div>
           <div>
-            <label className={label} htmlFor="phone">Phone / WhatsApp</label>
-            <input id="phone" name="phone" type="tel" autoComplete="tel" defaultValue={v.phone} placeholder="+44 …" className={field} />
+            <label className={label} htmlFor="phone">WhatsApp phone number *</label>
+            <PhoneField required defaultNumber={(v.phone ?? "").replace(/^\+\d+\s*/, "")} className={field} />
           </div>
           <div>
             <label className={label} htmlFor="country">Country of residence</label>
@@ -147,6 +149,8 @@ export function CabinBookingForm({ cruise: initialCruise = "", date: initialDate
           </div>
         </div>
       </div>
+
+      <ConsentField />
 
       {state?.status === "error" && <p className="rounded-lg bg-coral-500/10 p-3 text-sm font-semibold text-coral-500">{state.message}</p>}
 

@@ -4,6 +4,8 @@ import { useActionState } from "react";
 import { CheckCircle2, MessageCircle } from "lucide-react";
 import { requestQuote, type QuoteState } from "@/app/actions/quote";
 import { site } from "@/lib/site";
+import { PhoneField } from "@/components/PhoneField";
+import { ConsentField } from "@/components/ConsentField";
 
 const destinations = ["Turkey (Bodrum)", "Turkey (Marmaris)", "Turkey (Fethiye / Göcek)", "Greek Islands", "Croatia", "Not sure yet"];
 const boatTypes = ["Gulet", "Motorsailer", "Motor Yacht", "Trawler", "Catamaran", "Bareboat", "Cabin Charter", "Not sure yet"];
@@ -108,14 +110,16 @@ export function QuoteForm({ interest = "", sourcePage = "" }: { interest?: strin
           <input id="email" name="email" type="email" required autoComplete="email" defaultValue={v.email} className={field} />
         </div>
         <div className="sm:col-span-2">
-          <label className={label} htmlFor="phone">Phone / WhatsApp (optional)</label>
-          <input id="phone" name="phone" type="tel" autoComplete="tel" defaultValue={v.phone} placeholder="+44 …" className={field} />
+          <label className={label} htmlFor="phone">WhatsApp phone number *</label>
+          <PhoneField required defaultNumber={(v.phone ?? "").replace(/^\+\d+\s*/, "")} className={field} />
         </div>
         <div className="sm:col-span-2">
           <label className={label} htmlFor="message">Anything else? (optional)</label>
           <textarea id="message" name="message" rows={4} defaultValue={v.message} placeholder="Occasion, children on board, food wishes, route ideas…" className={field} />
         </div>
       </div>
+
+      <ConsentField />
 
       {state?.status === "error" && <p className="rounded-lg bg-coral-500/10 p-3 text-sm font-semibold text-coral-500">{state.message}</p>}
 
