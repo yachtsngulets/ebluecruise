@@ -104,11 +104,11 @@ export function boatLinks(y: Yacht): ExploreLink[] {
       { pre: "Short on time? Ask about a ", text: "3 night gulet charter", post: ".", href: "/3-nights-charter" },
       { pre: "Only have a long weekend? See our ", text: "short blue cruise breaks", post: ".", href: "/3-nights-charter" },
       { pre: "Many boats also sail ", text: "3 or 4 night cruises", post: " in spring and autumn.", href: "/3-nights-charter" },
-      { pre: "Travelling as a couple? A ", text: "cabin charter", post: " lets you book a single cabin.", href: "/cabin-charter" },
-      { pre: "Just two of you? Book ", text: "one cabin on a shared gulet", post: " instead of the whole boat.", href: "/cabin-charter" },
-      { pre: "Solo or as a couple, see the ", text: "weekly cabin cruises", post: " with fixed dates.", href: "/cabin-charter" },
     ]));
-  return out.slice(0, 5);
+  // Only Boreas sails cabin cruises (on set dates), so no other boat page mentions them.
+  if (y.slug === "boreas")
+    out.push({ pre: "On set dates Boreas also sails ", text: "weekly cabin cruises", post: ", where you book a single cabin.", href: "/cabin-charter" });
+  return out.slice(0, 6);
 }
 
 export function placeLinks(p: Place): ExploreLink[] {
