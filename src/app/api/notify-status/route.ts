@@ -22,6 +22,9 @@ export async function GET() {
     out.contactsAllowed = lists.ok;
     out.contactsStatus = lists.status;
     out.contactsError = (lists.data as { message?: string } | null)?.message ?? null;
+    const all = await brevoRequest<{ lists?: { id: number; name: string; uniqueSubscribers?: number; totalSubscribers?: number }[] }>("/contacts/lists?limit=50&offset=0");
+    const nl = all.data?.lists?.find((l) => l.name.toLowerCase() === "ebluecruise newsletter");
+    out.newsletterList = nl ? { id: nl.id, subscribers: nl.uniqueSubscribers ?? nl.totalSubscribers ?? null } : null;
   }
   return Response.json(out, { headers: { "X-Robots-Tag": "noindex", "Cache-Control": "no-store" } });
 }
