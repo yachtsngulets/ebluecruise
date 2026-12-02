@@ -97,12 +97,23 @@ export default async function YachtPage({ params }: P) {
     "@context": "https://schema.org",
     "@type": "Product",
     name: `${y.name} ${y.type}`,
-    description: y.summary ?? `${y.type} for private blue cruise charter in ${where}.`,
+    description: getDescription(y.slug) ?? y.summary ?? `${y.type} for private blue cruise charter in ${where}.`,
     image: photos,
     brand: { "@type": "Organization", name: site.name },
     url: site.url + yachtHref(y),
     ...(price?.from
-      ? { offers: { "@type": "AggregateOffer", priceCurrency: "EUR", lowPrice: price.from, offerCount: 1, url: site.url + yachtHref(y) } }
+      ? {
+          // Low and high come from the same price table shown on the page (per day or per week, as listed).
+          offers: {
+            "@type": "AggregateOffer",
+            priceCurrency: "EUR",
+            lowPrice: price.from,
+            highPrice: Math.max(price.from, ...price.rows.map((r) => r.price ?? 0)),
+            offerCount: Math.max(1, price.rows.filter((r) => r.price).length),
+            availability: "https://schema.org/InStock",
+            url: site.url + yachtHref(y),
+          },
+        }
       : {}),
   };
 
