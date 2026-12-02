@@ -35,8 +35,8 @@ export function QuoteForm({ interest = "", sourcePage = "" }: { interest?: strin
     return (
       <div className="rounded-2xl border border-sea-100 bg-white p-8 text-center shadow-sm">
         <CheckCircle2 className="mx-auto text-sea-500" size={48} />
-        <h2 className="mt-3 font-display text-3xl font-bold text-sea-900">One last tap, please</h2>
-        <p className="mt-2 text-slate-600">Our system could not deliver your request just now. Send it on WhatsApp with one tap (your details are filled in), or write to <strong>{site.email}</strong>.</p>
+        <h2 className="mt-3 font-display text-3xl font-bold text-sea-900">Almost there: one tap to send</h2>
+        <p className="mt-2 text-slate-600">Tap the button below to send your request on WhatsApp. Your details are already filled in, and {site.broker.firstName} usually replies within the hour. You can also write to <strong>{site.email}</strong>.</p>
         <div className="mt-5 flex flex-col justify-center gap-3 sm:flex-row">
           <a href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`} className="inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3 font-bold text-white">
             <MessageCircle size={18} /> Send via WhatsApp
