@@ -1,7 +1,7 @@
 "use client";
 
 import { useActionState } from "react";
-import { CheckCircle2, Mail, MessageCircle } from "lucide-react";
+import { CheckCircle2, MessageCircle } from "lucide-react";
 import { requestQuote, type QuoteState } from "@/app/actions/quote";
 import { site } from "@/lib/site";
 
@@ -35,14 +35,11 @@ export function QuoteForm({ interest = "", sourcePage = "" }: { interest?: strin
     return (
       <div className="rounded-2xl border border-sea-100 bg-white p-8 text-center shadow-sm">
         <CheckCircle2 className="mx-auto text-sea-500" size={48} />
-        <h2 className="mt-3 font-display text-3xl font-bold text-sea-900">Almost done: one tap to send</h2>
-        <p className="mt-2 text-slate-600">Your details are ready. Choose how to send them and {site.broker.firstName} will reply within 24 hours.</p>
+        <h2 className="mt-3 font-display text-3xl font-bold text-sea-900">One last tap, please</h2>
+        <p className="mt-2 text-slate-600">Our system could not deliver your request just now. Send it on WhatsApp with one tap (your details are filled in), or write to <strong>{site.email}</strong>.</p>
         <div className="mt-5 flex flex-col justify-center gap-3 sm:flex-row">
           <a href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`} className="inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3 font-bold text-white">
             <MessageCircle size={18} /> Send via WhatsApp
-          </a>
-          <a href={`mailto:${site.email}?subject=${encodeURIComponent("Blue cruise quote request")}&body=${encodeURIComponent(text)}`} className="inline-flex items-center justify-center gap-2 rounded-full bg-sea-700 px-6 py-3 font-bold text-white">
-            <Mail size={18} /> Send via Email
           </a>
         </div>
       </div>

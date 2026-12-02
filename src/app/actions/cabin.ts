@@ -2,7 +2,7 @@
 
 import { createAdminClient } from "@/lib/supabase/admin";
 import { cabinYear, eur, getCabinCruise } from "@/lib/cabin-cruises";
-import { site } from "@/lib/site";
+import { notifyOffice } from "@/lib/notify";
 
 export type CabinState =
   | { status: "sent"; name: string }
@@ -81,23 +81,8 @@ export async function requestCabin(_prev: CabinState, form: FormData): Promise<C
     saved = !error;
   }
 
-  let emailed = false;
-  const key = process.env.RESEND_API_KEY;
-  const to = process.env.QUOTE_NOTIFY_EMAIL || site.email;
-  if (key) {
-    const res = await fetch("https://api.resend.com/emails", {
-      method: "POST",
-      headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
-      body: JSON.stringify({
-        from: `ebluecruise.com <quotes@ebluecruise.com>`,
-        to: [to],
-        reply_to: v.email,
-        subject: `Cabin request: ${c.title}, ${dep.from}.${cabinYear} (${v.name})`,
-        text: summary,
-      }),
-    }).catch(() => null);
-    emailed = Boolean(res?.ok);
-  }
+  // Email first: it is what reaches Barış straight away.
+  const emailed = await notifyOffice({ subject: `Cabin request: ${c.title}, ${dep.from}.${cabinYear} (${v.name})`, text: summary, replyTo: { email: v.email, name: v.name } });
 
   if (saved || emailed) return { status: "sent", name: v.name };
   return { status: "manual", summary };
