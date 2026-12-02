@@ -40,3 +40,51 @@ export async function notifyOffice({ subject, text, replyTo }: Mail): Promise<bo
   }
   return false;
 }
+
+const LIST_NAME = "ebluecruise newsletter";
+let listIdCache: number | null = null;
+
+async function brevo<T>(path: string, init: RequestInit = {}): Promise<{ ok: boolean; status: number; data: T | null }> {
+  const key = process.env.BREVO_API_KEY;
+  if (!key) return { ok: false, status: 0, data: null };
+  const res = await fetch(`https://api.brevo.com/v3${path}`, {
+    ...init,
+    cache: "no-store",
+    headers: { "api-key": key, "Content-Type": "application/json", Accept: "application/json", ...(init.headers ?? {}) },
+  }).catch(() => null);
+  if (!res) return { ok: false, status: 0, data: null };
+  const data = (await res.json().catch(() => null)) as T | null;
+  return { ok: res.ok, status: res.status, data };
+}
+
+/** The Brevo list for newsletter sign-ups: BREVO_LIST_ID if set, otherwise the list named "ebluecruise newsletter", created on first use. */
+export async function newsletterListId(): Promise<number | null> {
+  if (process.env.BREVO_LIST_ID) return Number(process.env.BREVO_LIST_ID) || null;
+  if (listIdCache) return listIdCache;
+  const lists = await brevo<{ lists?: { id: number; name: string }[] }>("/contacts/lists?limit=50&offset=0");
+  const found = lists.data?.lists?.find((l) => l.name.toLowerCase() === LIST_NAME);
+  if (found) return (listIdCache = found.id);
+  if (!lists.ok) return null;
+  const folders = await brevo<{ folders?: { id: number }[] }>("/contacts/folders?limit=10&offset=0");
+  let folderId = folders.data?.folders?.[0]?.id;
+  if (!folderId) folderId = (await brevo<{ id: number }>("/contacts/folders", { method: "POST", body: JSON.stringify({ name: "ebluecruise" }) })).data?.id;
+  if (!folderId) return null;
+  const made = await brevo<{ id: number }>("/contacts/lists", { method: "POST", body: JSON.stringify({ name: "ebluecruise newsletter", folderId }) });
+  return (listIdCache = made.data?.id ?? null);
+}
+
+/** Adds (or updates) a newsletter contact in Brevo. Needs the API key to have Contacts permission. */
+export async function addNewsletterContact(email: string, source: string): Promise<boolean> {
+  const listId = await newsletterListId();
+  if (!listId) return false;
+  const res = await brevo("/contacts", {
+    method: "POST",
+    body: JSON.stringify({ email, listIds: [listId], updateEnabled: true, attributes: { SOURCE: source.slice(0, 100) } }),
+  });
+  // 201 created, 204 updated; an unknown SOURCE attribute makes Brevo reject, so retry without it.
+  if (res.ok) return true;
+  const retry = await brevo("/contacts", { method: "POST", body: JSON.stringify({ email, listIds: [listId], updateEnabled: true }) });
+  return retry.ok;
+}
+
+export { brevo as brevoRequest };
