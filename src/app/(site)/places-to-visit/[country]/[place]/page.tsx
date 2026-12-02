@@ -10,6 +10,8 @@ import { NewsletterBox } from "@/components/NewsletterBox";
 import { RouteCard } from "@/components/RouteCard";
 import { TrustBar } from "@/components/TrustBar";
 import { YachtCard } from "@/components/YachtCard";
+import { ExploreLinks } from "@/components/ExploreLinks";
+import { placeLinks } from "@/lib/internal-links";
 import { countryName, getPlace, placeHref, places, placesIn, routes, yachtsNear } from "@/lib/content";
 
 export function generateStaticParams() {
@@ -93,6 +95,7 @@ export default async function PlacePage({ params }: P) {
           {p.faq.slice(0, half).map((f) => <Section key={f.q} f={f} />)}
           <NewsletterBox source={`place:${p.slug}`} />
           {p.faq.slice(half).map((f) => <Section key={f.q} f={f} />)}
+          <ExploreLinks title={`Plan your ${p.name} blue cruise`} items={placeLinks(p)} />
         </div>
         <aside className="space-y-6">
           <SidebarSearch country={country} />

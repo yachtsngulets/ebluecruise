@@ -5,6 +5,7 @@ import { NewsletterBox } from "@/components/NewsletterBox";
 import { PageHero } from "@/components/PageHero";
 import { TrustBar } from "@/components/TrustBar";
 import { YachtCard } from "@/components/YachtCard";
+import { CollectionStrip } from "@/components/CollectionStrip";
 import { boatCategories, getCategory } from "@/lib/categories";
 import { countryName, yachts } from "@/lib/content";
 import type { Metadata } from "next";
@@ -37,6 +38,7 @@ export function CategoryPage({ slug }: { slug: string }) {
             </Link>
           ))}
         </nav>
+        <CollectionStrip />
 
         {byCountry.length > 1 && (
           <div className="mt-6 flex flex-wrap items-center gap-2 text-sm">

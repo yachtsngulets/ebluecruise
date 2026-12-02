@@ -9,7 +9,7 @@ import { RouteCard } from "@/components/RouteCard";
 import { TrustBar } from "@/components/TrustBar";
 import { GalleryGrid, GalleryHero, GalleryProvider } from "@/components/YachtGallery";
 import { YachtCard } from "@/components/YachtCard";
-import { countryName, getYacht, portName, routesIn, yachtHref, yachts, yachtsNear } from "@/lib/content";
+import { countryName, getYacht, portName, routesIn, yachtHref, yachts } from "@/lib/content";
 import { site } from "@/lib/site";
 import { getCategory } from "@/lib/categories";
 import { getGallery } from "@/lib/gallery";
@@ -17,6 +17,8 @@ import { PriceBox } from "@/components/PriceBox";
 import { getTerms, type CharterTerms } from "@/lib/charter-terms";
 import { getSpecs } from "@/lib/specs";
 import { getDescription } from "@/lib/descriptions";
+import { ExploreLinks } from "@/components/ExploreLinks";
+import { boatLinks } from "@/lib/internal-links";
 import { fromLabel, getPrice } from "@/lib/prices";
 
 export function generateStaticParams() {
@@ -72,7 +74,9 @@ export default async function YachtPage({ params }: P) {
   const interest = `${y.type} ${y.name} (${where})`;
   const quote = `/get-a-quote?interest=${encodeURIComponent(interest)}`;
   const wa = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(`Hello ${site.broker.firstName}, I am interested in ${y.name} (${where}). Is it available?`)}`;
-  const similar = yachtsNear(y.country, y.port, 7).filter((o) => o.slug !== y.slug).slice(0, 3);
+  // Closest matches by type, size and port, so every boat is linked from its natural neighbours.
+  const score = (o: typeof y) => (o.category === y.category ? 0 : 10) + Math.abs((o.lengthM ?? 0) - (y.lengthM ?? 0)) / 4 + (o.port === y.port ? 0 : 1.5) + (o.images.length ? 0 : 20);
+  const similar = yachts.filter((o) => o.slug !== y.slug && o.country === y.country).toSorted((a, b) => score(a) - score(b)).slice(0, 3);
   const routes = routesIn(y.country, y.port).slice(0, 3);
   const photos = await getGallery(y);
   const selfSail = y.category === "bareboat" || y.category === "catamaran";
@@ -178,6 +182,8 @@ export default async function YachtPage({ params }: P) {
               We list everything clearly in your offer.
             </p>
           </section>
+
+          <ExploreLinks title={`Plan your charter on ${y.name}`} items={boatLinks(y)} />
 
           <NewsletterBox source={`yacht-${y.slug}`} />
 

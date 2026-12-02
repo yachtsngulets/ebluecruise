@@ -8,6 +8,7 @@ import { TrustBar } from "@/components/TrustBar";
 import Link from "next/link";
 import { yachts } from "@/lib/content";
 import { boatCategories } from "@/lib/categories";
+import { CollectionStrip } from "@/components/CollectionStrip";
 
 export const metadata: Metadata = {
   title: "Gulet & Yacht Charter: All Boats in Turkey, Greece & Croatia",
@@ -43,6 +44,7 @@ export default function AllBoatsPage({ searchParams }: PageProps<"/all-boats">) 
             </Link>
           ))}
         </nav>
+        <div className="-mt-4 mb-8"><CollectionStrip /></div>
         <Suspense fallback={<BoatExplorer yachts={yachts} initial={{ country: "turkey" }} />}>
           <Explorer searchParams={searchParams} />
         </Suspense>

@@ -13,6 +13,8 @@ import { cabinCruises, cabinHref, cabinYear, eur, fromPrice, getCabinCruise, pre
 import { getYacht } from "@/lib/content";
 import { getGallery } from "@/lib/gallery";
 import { site } from "@/lib/site";
+import { ExploreLinks } from "@/components/ExploreLinks";
+import { cabinLinks } from "@/lib/internal-links";
 
 export function generateStaticParams() {
   return cabinCruises.map((c) => ({ slug: c.slug }));
@@ -39,7 +41,9 @@ export default async function CabinCruisePage({ params }: P) {
   const quote = (date?: string) => `/cabin-charter/book?cruise=${c.slug}${date ? `&date=${date}` : ""}`;
   const wa = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(`Hello ${site.broker.firstName}, I am interested in a cabin on the ${c.title} (${cabinYear}).`)}`;
   const hasTriple = c.departures.some((d) => d.trp);
-  const others = cabinCruises.filter((o) => o.slug !== c.slug && (o.region === c.region || o.area === c.area)).slice(0, 3);
+  // Rotate from this cruise's position so every cruise shows up as a sibling somewhere.
+  const ci = cabinCruises.indexOf(c);
+  const others = [...cabinCruises.slice(ci + 1), ...cabinCruises.slice(0, ci)].filter((o) => o.region === c.region || o.area === c.area).slice(0, 3);
   const facts = [
     { icon: Moon, label: "Duration", value: `${c.nights} nights` },
     { icon: Anchor, label: "Route", value: c.startPort === c.endPort ? `${c.startPort} round trip` : `${c.startPort} to ${c.endPort}` },
@@ -204,6 +208,8 @@ export default async function CabinCruisePage({ params }: P) {
               <a href={wa} className="flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-3 font-bold text-white"><MessageCircle size={18} /> WhatsApp</a>
             </div>
           </section>
+
+          <ExploreLinks title="Plan your cabin cruise" items={cabinLinks(c)} />
 
           {others.length > 0 && (
             <section>

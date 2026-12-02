@@ -8,6 +8,8 @@ import { Prose } from "@/components/Prose";
 import { QuoteCta } from "@/components/QuoteCta";
 import { getPost, postHref, posts } from "@/lib/blog";
 import { site } from "@/lib/site";
+import { ExploreLinks } from "@/components/ExploreLinks";
+import { postLinks } from "@/lib/internal-links";
 
 export function generateStaticParams() {
   return posts.map((p) => ({ slug: p.slug }));
@@ -43,6 +45,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
             By {site.broker.name}, {site.broker.title} · {p.minutes} min read
           </p>
           <Prose>{p.body}</Prose>
+          <ExploreLinks title="Plan your own cruise" items={postLinks(p)} className="mt-10" />
         </article>
         <aside className="space-y-6">
           <SidebarSearch />
