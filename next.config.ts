@@ -4,6 +4,18 @@ const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
   images: {
+    // Vercel bills every image transformation that misses its cache. These settings keep that count low:
+    // - Yacht photos almost never change at the same URL, so keep each optimized copy for 31 days
+    //   instead of the 4 hour default (each expiry meant a fresh, billed transformation).
+    minimumCacheTTL: 2678400,
+    // Fewer widths means fewer distinct copies per photo. 1920 still covers full-screen heroes on
+    // large and retina screens; 750/2048/3840 were near-duplicates of their neighbours.
+    deviceSizes: [640, 828, 1080, 1200, 1920],
+    // Small widths for thumbnails (80px lightbox strip) and the 72-160px broker photos.
+    imageSizes: [96, 256, 384],
+    // One format and one quality, so each width is only ever made once (AVIF would double the count).
+    formats: ["image/webp"],
+    qualities: [75],
     remotePatterns: [
       { protocol: "https", hostname: "miryaguletcharter.com", pathname: "/wp-content/uploads/**" },
       { protocol: "https", hostname: "yachtsngulets.com", pathname: "/wp-content/uploads/**" },
