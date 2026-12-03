@@ -65,7 +65,7 @@ export const metadata: Metadata = {
   description:
     "Gulet charter since 2011. Plan your blue cruise in Turkey, Greece or Croatia with a local broker: private gulets, cabin charters from €520 and 3 night cruises.",
   alternates: { canonical: "/" },
-  openGraph: { images: [heroPhoto] },
+  openGraph: { siteName: site.name, type: "website", images: [heroPhoto] },
 };
 
 const homeFaq = [
@@ -88,6 +88,7 @@ const orgLd = {
       telephone: site.phone,
       foundingDate: "2011",
       image: heroPhoto,
+      logo: `${site.url}/logo.png`,
       areaServed: ["Turkey", "Greece", "Croatia"],
       founder: { "@type": "Person", name: site.broker.name },
     },

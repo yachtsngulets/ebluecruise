@@ -4,7 +4,7 @@ import { countries, yachts, yachtHref, placeHref, places, portsIn, routeHref, ro
 import { site } from "@/lib/site";
 import { boatCategories } from "@/lib/categories";
 import { cabinCruises, cabinHref } from "@/lib/cabin-cruises";
-import { postHref, posts } from "@/lib/blog";
+import { postHref, postUpdated, posts } from "@/lib/blog";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
@@ -38,5 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/cookie-policy",
     "/sitemap",
   ];
-  return paths.map((p) => ({ url: site.url + p }));
+  // Blog posts carry a last-modified date so Google re-crawls them when they are refreshed.
+  const postDates = new Map(posts.map((p) => [postHref(p), postUpdated(p)]));
+  return paths.map((p) => ({ url: site.url + p, ...(postDates.has(p) && { lastModified: postDates.get(p) }) }));
 }
