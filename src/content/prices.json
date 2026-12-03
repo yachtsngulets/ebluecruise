@@ -543,7 +543,7 @@
   "rows": [
    {
     "label": "May",
-    "price": 2000
+    "price": 2500
    },
    {
     "label": "June",
@@ -551,11 +551,11 @@
    },
    {
     "label": "July",
-    "price": 3500
+    "price": 4000
    },
    {
     "label": "August",
-    "price": 3500
+    "price": 4300
    },
    {
     "label": "September",
@@ -563,10 +563,10 @@
    },
    {
     "label": "October",
-    "price": 2000
+    "price": 2500
    }
   ],
-  "from": 2000,
+  "from": 2500,
   "source": "golden"
  },
  "ulucinar": {
@@ -706,19 +706,19 @@
    },
    {
     "label": "June",
-    "price": 3500
+    "price": 3000
    },
    {
     "label": "July",
-    "price": 4250
+    "price": 4000
    },
    {
     "label": "August",
-    "price": 4250
+    "price": 4300
    },
    {
     "label": "September",
-    "price": 3500
+    "price": 3000
    },
    {
     "label": "October",
