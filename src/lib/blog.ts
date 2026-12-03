@@ -1,7 +1,25 @@
 import data from "@/content/blog.json";
 
-export type Post = { n: number; slug: string; title: string; description: string; body: string; minutes: number };
+export type Post = {
+  n: number;
+  slug: string;
+  title: string;
+  description: string;
+  body: string;
+  minutes: number;
+  /** Large cover photo (at least 1200px wide) used on the page, in share cards and for Google Discover. */
+  image: string;
+  imageAlt: string;
+  /** First published, YYYY-MM-DD. */
+  date: string;
+  /** Last meaningful edit, YYYY-MM-DD. Defaults to date. */
+  updated?: string;
+};
 
 export const posts: Post[] = (data as Post[]).slice().sort((a, b) => a.n - b.n);
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
 export const postHref = (p: Post) => `/blog/${p.slug}`;
+export const postUpdated = (p: Post) => p.updated ?? p.date;
+export const formatPostDate = (d: string) =>
+  new Date(`${d}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+export const feedAlternate = { "application/rss+xml": [{ url: "/blog/feed.xml", title: "ebluecruise blog" }] };
