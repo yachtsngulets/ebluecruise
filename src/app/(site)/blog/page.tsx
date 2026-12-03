@@ -13,6 +13,9 @@ export const metadata: Metadata = {
   alternates: { canonical: "/blog", types: feedAlternate },
 };
 
+// Newest posts first, so fresh (Discover-friendly) articles lead the page.
+const newestFirst = posts.toSorted((a, b) => b.date.localeCompare(a.date) || b.n - a.n);
+
 export default function BlogPage() {
   return (
     <>
@@ -23,7 +26,7 @@ export default function BlogPage() {
       />
       <div className="mx-auto max-w-6xl px-4 py-14">
         <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {posts.map((p) => (
+          {newestFirst.map((p) => (
             <li key={p.slug}>
               <Link
                 href={postHref(p)}
