@@ -5,6 +5,7 @@ export const site = {
   email: "info@ebluecruise.com",
   phone: "+90 537 053 8416",
   whatsapp: "905370538416", // wa.me format: digits only
+  instagram: "https://www.instagram.com/ebluecruise",
   legal: {
     company: "Mirya Yatçılık Bilişim Tur. İth. İhr. San. ve Tic. Ltd. Şti.",
     agency: "Mavi Gök Turizm Seyahat Acentesi",
