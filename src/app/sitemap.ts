@@ -5,6 +5,7 @@ import { site } from "@/lib/site";
 import { boatCategories } from "@/lib/categories";
 import { cabinCruises, cabinHref } from "@/lib/cabin-cruises";
 import { postHref, postUpdated, posts } from "@/lib/blog";
+import lastmod from "@/content/lastmod.json";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
@@ -40,5 +41,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
   // Blog posts carry a last-modified date so Google re-crawls them when they are refreshed.
   const postDates = new Map(posts.map((p) => [postHref(p), postUpdated(p)]));
-  return paths.map((p) => ({ url: site.url + p, ...(postDates.has(p) && { lastModified: postDates.get(p) }) }));
+  // lastmod.json is kept by the IndexNow workflow: a page's date moves only when its visible text changes.
+  const seen = lastmod as Record<string, { lastmod: string }>;
+  return paths.map((p) => {
+    const d = seen[p]?.lastmod ?? postDates.get(p);
+    return { url: site.url + p, ...(d && { lastModified: d }) };
+  });
 }
