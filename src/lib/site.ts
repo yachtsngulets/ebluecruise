@@ -89,6 +89,8 @@ export const footerColumns: { title: string; links: NavItem[] }[] = [
     links: [
       { label: "What is a Blue Cruise?", href: "/what-is-a-blue-cruise" },
       { label: "Blue Cruise in Turkey", href: "/places-to-visit/turkey" },
+      { label: "Blue Cruise in Greece", href: "/places-to-visit/greece" },
+      { label: "Blue Cruise in Croatia", href: "/places-to-visit/croatia" },
       { label: "Itineraries", href: "/itineraries" },
       { label: "Places to Visit", href: "/places-to-visit" },
         ],

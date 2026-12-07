@@ -126,7 +126,7 @@ export default async function YachtPage({ params }: P) {
           <div className="mt-4 flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="text-sm font-semibold uppercase tracking-wider text-sun-400">{y.type} · {where}, {countryName(y.country)}</p>
-              <h1 className="mt-1 font-display text-4xl font-bold sm:text-5xl">{y.name}</h1>
+              <h1 className="mt-1 font-display text-4xl font-bold sm:text-5xl">{y.name} {y.category === "bareboat" ? "Sailing Yacht" : y.type}</h1>
               {priceFrom && (
                 <a href="#prices" className="mt-3 inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-1.5 text-sm font-bold hover:bg-white/25">
                   {priceFrom} <span className="font-semibold text-sun-400">· See all prices</span>

@@ -31,6 +31,7 @@ export default async function RoutePage({ params }: P) {
   const r = getRoute(country, port, slug);
   if (!r) notFound();
   const others = routesIn(country, port).filter((x) => x.slug !== r.slug).slice(0, 4);
+  const reverse = r.roundTrip ? undefined : routes.find((x) => x.country === r.country && x.startPort === r.endPort && x.endPort === r.startPort && !x.roundTrip);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -140,6 +141,12 @@ export default async function RoutePage({ params }: P) {
             Itineraries are a guide. Your captain may adjust the daily route for weather and sea conditions, and private charters
             can be tailored to your group.
           </p>
+          {reverse && (
+            <p className="mt-4 text-slate-700">
+              Prefer the other direction? See the{" "}
+              <Link href={routeHref(reverse)} className="font-semibold text-sea-700 underline">{reverse.h1}</Link>.
+            </p>
+          )}
         </article>
         <aside className="space-y-6">
           <SidebarSearch country={country} port={port} />

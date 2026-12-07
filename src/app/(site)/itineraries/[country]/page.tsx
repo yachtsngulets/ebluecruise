@@ -19,8 +19,8 @@ const SEO: Record<string, { title: string; description: string; h1: string }> = 
     description: "Day-by-day 7-night gulet itineraries in Turkey from Bodrum, Marmaris, Fethiye, Göcek and Bozburun. Compare routes, then choose your boat.",
   },
   greece: {
-    title: "Blue Cruise in Greece: Dodecanese Gulet Routes",
-    h1: "Blue Cruise in Greece",
+    title: "Greece Gulet Itineraries: Dodecanese Routes from Kos & Rhodes",
+    h1: "Greece Gulet Itineraries: 7-Night Routes",
     description: "Gulet cruise itineraries in Greece: South and North Dodecanese routes from Rhodes and Kos, with Symi, Nisyros, Patmos and more.",
   },
   croatia: {
@@ -53,17 +53,17 @@ export default async function CountryItinerariesPage({ params }: PageProps<"/iti
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 lg:grid-cols-[1fr_320px]">
         <article>
           <Prose>{countryIntro(country)}</Prose>
-          {country === "turkey" && (
-            <p className="mt-6 rounded-xl bg-cream-100 p-4 text-slate-700">
-              New to the Turkish coast? Our{" "}
-              <Link href="/places-to-visit/turkey" className="font-semibold text-sea-700 underline">blue cruise in Turkey guide</Link>{" "}
-              covers the bays, the best months to sail and how a gulet charter works, before you pick a route below.
-            </p>
-          )}
+          <p className="mt-6 rounded-xl bg-cream-100 p-4 text-slate-700">
+            New to the {countryName(country) === "Turkey" ? "Turkish" : countryName(country) === "Greece" ? "Greek" : "Croatian"} coast? Our{" "}
+            <Link href={`/places-to-visit/${country}`} className="font-semibold text-sea-700 underline">
+              {country === "turkey" ? "blue cruise in Turkey guide" : `blue cruise ${countryName(country)} guide`}
+            </Link>{" "}
+            covers the islands and bays, the best months to sail and how a gulet charter works, before you pick a route below.
+          </p>
           {ports.map((p) => (
             <section key={p} className="mt-12">
               <div className="mb-4 flex items-end justify-between">
-                <h2 className="font-display text-2xl font-bold text-sea-900">{country === "turkey" ? "Gulet Itineraries" : "Blue Cruise"} from {portName(p)}</h2>
+                <h2 className="font-display text-2xl font-bold text-sea-900">Gulet Itineraries from {portName(p)}</h2>
                 <Link href={`/itineraries/${country}/${p}`} className="text-sm font-semibold text-sea-700 hover:underline">
                   {portName(p)} routes →
                 </Link>
