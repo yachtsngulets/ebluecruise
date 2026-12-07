@@ -103,7 +103,7 @@ export default async function YachtPage({ params }: P) {
     url: site.url + yachtHref(y),
     ...(price?.from
       ? {
-          // Low and high come from the same price table shown on the page (per day or per week, as listed).
+          // Low and high come from the same weekly price table shown on the page.
           offers: {
             "@type": "AggregateOffer",
             priceCurrency: "EUR",
@@ -112,6 +112,14 @@ export default async function YachtPage({ params }: P) {
             offerCount: Math.max(1, price.rows.filter((r) => r.price).length),
             availability: "https://schema.org/InStock",
             url: site.url + yachtHref(y),
+            // All boat prices are shown per week.
+            priceSpecification: {
+              "@type": "UnitPriceSpecification",
+              price: price.from,
+              priceCurrency: "EUR",
+              unitText: "WEEK",
+              referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: "WEE" },
+            },
           },
         }
       : {}),

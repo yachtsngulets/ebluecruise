@@ -57,7 +57,7 @@ export function PriceBox({ price, quote, name, terms, className = "" }: { price?
         <table className="mt-4 w-full text-sm">
           <thead>
             <tr className="border-b border-sea-100 text-left text-xs uppercase tracking-wider text-slate-500">
-              <th className="pb-2 font-semibold"><CalendarDays size={13} className="mr-1 inline" />{daily ? "Month" : "Season"}</th>
+              <th className="pb-2 font-semibold"><CalendarDays size={13} className="mr-1 inline" />{price.rows.some((r) => /^(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/i.test(r.label)) ? "Month" : "Season"}</th>
               <th className="pb-2 text-right font-semibold">Per {price.unit}</th>
               {daily && <th className="pb-2 text-right font-semibold">7 nights</th>}
             </tr>

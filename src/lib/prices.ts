@@ -5,6 +5,12 @@ export type YachtPrice = { unit: "day" | "week"; rows: PriceRow[]; from: number 
 
 const prices = data as Record<string, YachtPrice>;
 
-export const getPrice = (slug: string): YachtPrice | undefined => prices[slug];
+// Barış: show every private charter price per week. Day rates are stored as the supplier gives them and shown × 7.
+const weekly = (p: YachtPrice): YachtPrice =>
+  p.unit === "week"
+    ? p
+    : { ...p, unit: "week", from: p.from && p.from * 7, rows: p.rows.map((r) => ({ ...r, price: r.price && r.price * 7 })) };
+
+export const getPrice = (slug: string): YachtPrice | undefined => (prices[slug] ? weekly(prices[slug]) : undefined);
 export const euro = (n: number) => `€${n.toLocaleString("en-US")}`;
 export const fromLabel = (p: YachtPrice) => (p.from ? `From ${euro(p.from)} / ${p.unit}` : null);
