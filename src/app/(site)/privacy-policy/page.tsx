@@ -26,7 +26,9 @@ For any privacy question or request, write to [${site.email}](mailto:${site.emai
 - **When you contact us directly** by email, phone or WhatsApp: the content of those conversations.
 - **Technical data.** Our hosting provider records basic technical data such as your IP address, browser type and the pages requested, to keep the site secure and running.
 
-We do not use advertising trackers or analytics cookies on this website.
+- **Analytics and marketing cookies.** Only if you allow them in our cookie banner. See our [Cookie Policy](/cookie-policy).
+
+We never load analytics or advertising tools before you give consent, and you can withdraw it at any time.
 
 ## 3. Why we use your data
 

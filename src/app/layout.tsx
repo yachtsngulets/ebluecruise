@@ -3,6 +3,8 @@ import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import { site } from "@/lib/site";
 import { yachts } from "@/lib/content";
+import { consentBootstrapScript } from "@/lib/consent";
+import { CookieConsent } from "@/components/CookieConsent";
 
 // Fallback share image for pages that do not set their own (Google Discover and social cards need a large photo).
 const defaultImage = yachts.find((y) => y.slug === "bella-mare")!.images[0];
@@ -30,7 +32,14 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${body.variable} ${heading.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col font-sans">{children}</body>
+      <head>
+        {/* Google Consent Mode v2 defaults (all denied) must run before any tag. */}
+        <script dangerouslySetInnerHTML={{ __html: consentBootstrapScript }} />
+      </head>
+      <body className="min-h-full flex flex-col font-sans">
+        {children}
+        <CookieConsent />
+      </body>
     </html>
   );
 }
