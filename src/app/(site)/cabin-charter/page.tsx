@@ -13,7 +13,7 @@ import { cabinCruises, cabinHref, cabinYear, eur, fromPrice, prettyDate } from "
 import { getYacht } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: { absolute: `Cabin Charter Blue Cruise ${cabinYear} | Turkey and Greek Islands | ebluecruise` },
+  title: { absolute: `Cabin Charter Blue Cruise ${cabinYear} | Turkey and Greek Islands | eBlueCruise` },
   description: `Book a single cabin on a shared gulet. ${cabinYear} blue cruise in Turkey and the Greek islands: Bodrum, Marmaris, Fethiye, Kos, Rhodes and Corfu, 3 to 7 nights, from ${eur(Math.min(...cabinCruises.map(fromPrice)))} per person.`,
   alternates: { canonical: "/cabin-charter" },
 };

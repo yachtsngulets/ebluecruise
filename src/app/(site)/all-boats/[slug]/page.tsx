@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const where = `${portName(y.port)}, ${countryName(y.country)}`;
   const size = [y.lengthM && `${y.lengthM} m`, `${y.cabinsLabel} cabins`, y.guests && `${y.guests} guests`].filter(Boolean).join(", ");
   return {
-    title: { absolute: `${y.name} ${y.type} Charter in ${portName(y.port)} | Blue Cruise | ebluecruise` },
+    title: { absolute: `${y.name} ${y.type} Charter in ${portName(y.port)} | Blue Cruise | eBlueCruise` },
     description: `Charter ${y.name}, a ${y.type.toLowerCase()} based in ${where} (${size}). See photos, ask for this week's availability and the best price for your blue cruise.`,
     alternates: { canonical: yachtHref(y) },
     openGraph: y.images[0] ? { images: [y.images[0]] } : undefined,

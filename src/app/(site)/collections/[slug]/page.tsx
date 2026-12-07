@@ -17,7 +17,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<"/collections/[slug]">): Promise<Metadata> {
   const c = getCollection((await params).slug);
   if (!c) return {};
-  return { title: { absolute: `${c.seoTitle} | ebluecruise` }, description: c.description, alternates: { canonical: collectionHref(c) } };
+  return { title: { absolute: `${c.seoTitle} | eBlueCruise` }, description: c.description, alternates: { canonical: collectionHref(c) } };
 }
 
 export default async function CollectionPage({ params }: PageProps<"/collections/[slug]">) {

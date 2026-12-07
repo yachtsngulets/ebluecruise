@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const c = getCabinCruise((await params).slug);
   if (!c) return {};
   return {
-    title: { absolute: `${c.title} ${cabinYear} | ${c.nights} Nights from ${eur(fromPrice(c))} | ebluecruise` },
+    title: { absolute: `${c.title} ${cabinYear} | ${c.nights} Nights from ${eur(fromPrice(c))} | eBlueCruise` },
     description: `${c.nights} night cabin charter blue cruise, ${c.startPort === c.endPort ? `${c.startPort} round trip` : `${c.startPort} to ${c.endPort}`}. Every ${c.startDay} from ${prettyDate(c.departures[0].from)} to ${prettyDate(c.departures.at(-1)!.from)} ${cabinYear}, ${c.board.toLowerCase()}, from ${eur(fromPrice(c))} per person. Day by day route and all prices.`,
     alternates: { canonical: cabinHref(c) },
   };

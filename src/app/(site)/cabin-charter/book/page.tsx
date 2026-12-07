@@ -6,7 +6,7 @@ import { CabinBookingForm } from "@/components/CabinBookingForm";
 import { PageHero } from "@/components/PageHero";
 
 export const metadata: Metadata = {
-  title: { absolute: "Book a Cabin | Cabin Charter Blue Cruise Request | ebluecruise" },
+  title: { absolute: "Book a Cabin | Cabin Charter Blue Cruise Request | eBlueCruise" },
   description: "Request a cabin on a 2027 cabin charter blue cruise in Turkey or the Greek islands. Choose your route, date and cabins and see your price instantly.",
   alternates: { canonical: "/cabin-charter/book" },
 };

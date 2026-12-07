@@ -30,7 +30,7 @@ const countryHub = (country: string, seed: string): Anchor => {
   const c = countryName(country);
   const variants: Record<string, Anchor[]> = {
     turkey: [
-      { pre: "Compare all 7-night routes for a ", text: "blue cruise in Turkey", post: "." },
+      { pre: "Compare all ", text: "7-night gulet itineraries in Turkey", post: "." },
       { pre: "See every ", text: "Turkey blue cruise itinerary", post: ", from Bodrum to Fethiye." },
       { pre: "Read the day-by-day plans on our ", text: "Turkish blue cruise routes", post: " page." },
     ],
@@ -115,6 +115,8 @@ export function placeLinks(p: Place): ExploreLink[] {
   const out: ExploreLink[] = [];
   const port = ({ gokova: "bodrum", kas: "fethiye", bozburun: "marmaris" } as Record<string, string>)[p.slug] ?? p.slug;
   out.push({ ...countryHub(p.country, p.slug), href: `/itineraries/${p.country}` });
+  if (p.country === "turkey")
+    out.push({ pre: "Planning the whole trip? Start with our ", text: "blue cruise in Turkey guide", post: ".", href: "/places-to-visit/turkey" });
   if (hasPortPage(p.country, p.slug))
     out.push({ pre: "Read day-by-day plans for ", text: `gulet routes from ${p.name}`, post: ".", href: `/itineraries/${p.country}/${p.slug}` });
   out.push(pick(p.slug, [

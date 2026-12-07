@@ -12,7 +12,7 @@ import type { Metadata } from "next";
 
 export function categoryMetadata(slug: string): Metadata {
   const c = getCategory(slug)!;
-  return { title: { absolute: `${c.seoTitle} | ebluecruise` }, description: c.seoDescription, alternates: { canonical: c.path } };
+  return { title: { absolute: `${c.seoTitle} | eBlueCruise` }, description: c.seoDescription, alternates: { canonical: c.path } };
 }
 
 /** Long country lists get a second newsletter and broker block after this many boats. */

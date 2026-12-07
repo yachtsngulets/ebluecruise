@@ -13,8 +13,8 @@ const heading = Playfair_Display({ variable: "--font-heading", subsets: ["latin"
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Blue Cruise Holidays in Turkey, Greece & Croatia | ebluecruise",
-    template: "%s | ebluecruise",
+    default: "Blue Cruise Holidays in Turkey, Greece & Croatia | eBlueCruise",
+    template: "%s | eBlueCruise",
   },
   description:
     "Blue cruise holidays and gulet charters in Turkey, Greece and Croatia since 2011. Private yachts, cabin charters and last minute deals, personally handled.",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     follow: true,
     googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
   },
-  openGraph: { siteName: site.name, locale: "en_GB", type: "website", images: [defaultImage] },
+  openGraph: { siteName: "eBlueCruise", locale: "en_GB", type: "website", images: [defaultImage] },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

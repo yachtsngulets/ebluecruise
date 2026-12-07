@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: PageProps<"/places-to-visit/[
   const p = getCountryPlace(country);
   const n = countryName(country);
   return {
-    title: { absolute: `${p?.seoTitle ?? `${n} Blue Cruise Destinations`} | ebluecruise` },
+    title: { absolute: country === "turkey" ? "Blue Cruise Turkey: Routes, Bays, Seasons & Gulet Charter | eBlueCruise" : `${p?.seoTitle ?? `${n} Blue Cruise Destinations`} | eBlueCruise` },
     description: p?.seoDescription ?? `The best places to visit on a blue cruise in ${n}.`,
     alternates: { canonical: `/places-to-visit/${country}` },
   };

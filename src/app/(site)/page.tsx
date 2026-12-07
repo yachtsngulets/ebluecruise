@@ -80,9 +80,10 @@ const orgLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "TravelAgency",
+      "@type": ["TravelAgency", "Organization"],
       "@id": `${site.url}/#agency`,
-      name: site.name,
+      name: "eBlueCruise",
+      alternateName: ["ebluecruise.com", "eBlueCruise.com"],
       url: site.url,
       email: site.email,
       telephone: site.phone,
@@ -92,7 +93,7 @@ const orgLd = {
       areaServed: ["Turkey", "Greece", "Croatia"],
       founder: { "@type": "Person", name: site.broker.name },
     },
-    { "@type": "WebSite", "@id": `${site.url}/#website`, name: site.name, url: site.url, publisher: { "@id": `${site.url}/#agency` } },
+    { "@type": "WebSite", "@id": `${site.url}/#website`, name: "eBlueCruise", alternateName: "ebluecruise.com", url: site.url, publisher: { "@id": `${site.url}/#agency` } },
   ],
 };
 
@@ -265,7 +266,8 @@ export default function HomePage() {
               Turkey is the home of the blue cruise. The most popular routes start in <Link href="/itineraries/turkey/bodrum">Bodrum</Link>,{" "}
               <Link href="/itineraries/turkey/marmaris">Marmaris</Link>, Göcek and{" "}
               <Link href="/itineraries/turkey/fethiye">Fethiye</Link>, and lead to the Gulf of Gökova, the 12 Islands, Kekova and the
-              Lycian coast. The season runs from April to November, with the warmest sea from July to September.
+              Lycian coast. The season runs from April to November, with the warmest sea from July to September. For bays, seasons
+              and practical tips, read our <Link href="/places-to-visit/turkey">blue cruise Turkey guide</Link>.
             </p>
             <p>
               You can charter a <Link href="/gulet-charter">private gulet</Link> for your own group, book a single cabin on a{" "}

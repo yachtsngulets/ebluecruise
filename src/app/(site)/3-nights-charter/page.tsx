@@ -12,7 +12,7 @@ import { boatCategories } from "@/lib/categories";
 import { yachts } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: { absolute: "3 Nights Gulet Charter in Turkey | Short Blue Cruise Breaks | ebluecruise" },
+  title: { absolute: "3 Nights Gulet Charter in Turkey | Short Blue Cruise Breaks | eBlueCruise" },
   description:
     "Short on time? Book a private 3 night blue cruise in April, May, June, September, October or November. Gulets and yachts from Bodrum, Marmaris, Fethiye and Göcek, priced for your group.",
   alternates: { canonical: "/3-nights-charter" },

@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { country, port, slug } = await params;
   const r = getRoute(country, port, slug);
   if (!r) return {};
-  return { title: { absolute: `${r.seoTitle} | ebluecruise` }, description: r.seoDescription, alternates: { canonical: routeHref(r) } };
+  return { title: { absolute: `${r.seoTitle} | eBlueCruise` }, description: r.seoDescription, alternates: { canonical: routeHref(r) } };
 }
 
 export default async function RoutePage({ params }: P) {

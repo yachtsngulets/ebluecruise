@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { country, place } = await params;
   const p = getPlace(country, place);
   if (!p) return {};
-  return { title: { absolute: `${p.seoTitle} | ebluecruise` }, description: p.seoDescription, alternates: { canonical: placeHref(p) } };
+  return { title: { absolute: `${p.seoTitle} | eBlueCruise` }, description: p.seoDescription, alternates: { canonical: placeHref(p) } };
 }
 
 export default async function PlacePage({ params }: P) {

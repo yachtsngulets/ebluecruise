@@ -14,10 +14,9 @@ export function generateStaticParams() {
 
 const SEO: Record<string, { title: string; description: string; h1: string }> = {
   turkey: {
-    title: "Blue Cruise in Turkey: 7-Night Gulet Routes & Itineraries",
-    h1: "Blue Cruise in Turkey",
-    description:
-      "Plan your blue cruise in Turkey. 7-night gulet itineraries from Bodrum, Marmaris, Fethiye, Göcek and Bozburun along the Turkish Riviera, personally handled since 2011.",
+    title: "Turkey Gulet Itineraries: 7-Night Routes from Bodrum, Marmaris & Fethiye",
+    h1: "Turkey Gulet Itineraries: 7-Night Routes",
+    description: "Day-by-day 7-night gulet itineraries in Turkey from Bodrum, Marmaris, Fethiye, Göcek and Bozburun. Compare routes, then choose your boat.",
   },
   greece: {
     title: "Blue Cruise in Greece: Dodecanese Gulet Routes",
@@ -34,7 +33,7 @@ const SEO: Record<string, { title: string; description: string; h1: string }> = 
 export async function generateMetadata({ params }: PageProps<"/itineraries/[country]">): Promise<Metadata> {
   const { country } = await params;
   const s = SEO[country];
-  return { title: s.title, description: s.description, alternates: { canonical: `/itineraries/${country}` } };
+  return { title: { absolute: `${s.title} | eBlueCruise` }, description: s.description, alternates: { canonical: `/itineraries/${country}` } };
 }
 
 export default async function CountryItinerariesPage({ params }: PageProps<"/itineraries/[country]">) {
@@ -54,10 +53,17 @@ export default async function CountryItinerariesPage({ params }: PageProps<"/iti
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 lg:grid-cols-[1fr_320px]">
         <article>
           <Prose>{countryIntro(country)}</Prose>
+          {country === "turkey" && (
+            <p className="mt-6 rounded-xl bg-cream-100 p-4 text-slate-700">
+              New to the Turkish coast? Our{" "}
+              <Link href="/places-to-visit/turkey" className="font-semibold text-sea-700 underline">blue cruise in Turkey guide</Link>{" "}
+              covers the bays, the best months to sail and how a gulet charter works, before you pick a route below.
+            </p>
+          )}
           {ports.map((p) => (
             <section key={p} className="mt-12">
               <div className="mb-4 flex items-end justify-between">
-                <h2 className="font-display text-2xl font-bold text-sea-900">Blue Cruise from {portName(p)}</h2>
+                <h2 className="font-display text-2xl font-bold text-sea-900">{country === "turkey" ? "Gulet Itineraries" : "Blue Cruise"} from {portName(p)}</h2>
                 <Link href={`/itineraries/${country}/${p}`} className="text-sm font-semibold text-sea-700 hover:underline">
                   {portName(p)} routes →
                 </Link>
