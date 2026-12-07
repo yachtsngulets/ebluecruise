@@ -15,6 +15,20 @@ export function Footer() {
           <a href={`mailto:${site.email}`} className="mt-3 block text-sm text-sun-400">
             {site.email}
           </a>
+          <a
+            href={site.instagram}
+            target="_blank"
+            rel="noopener noreferrer me"
+            aria-label="ebluecruise on Instagram"
+            className="mt-4 inline-flex items-center gap-2 text-sm hover:text-sun-400"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" />
+            </svg>
+            @ebluecruise
+          </a>
         </div>
         {footerColumns.map((col) => (
           <div key={col.title}>
