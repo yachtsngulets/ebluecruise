@@ -92,6 +92,7 @@ const orgLd = {
       logo: `${site.url}/logo.png`,
       areaServed: ["Turkey", "Greece", "Croatia"],
       founder: { "@type": "Person", name: site.broker.name },
+      sameAs: ["https://www.instagram.com/ebluecruise"],
     },
     { "@type": "WebSite", "@id": `${site.url}/#website`, name: "eBlueCruise", alternateName: "ebluecruise.com", url: site.url, publisher: { "@id": `${site.url}/#agency` } },
   ],
