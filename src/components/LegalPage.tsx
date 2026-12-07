@@ -3,7 +3,7 @@ import { Prose } from "@/components/Prose";
 import { BrokerCard } from "@/components/BrokerCard";
 import { SidebarSearch } from "@/components/SidebarSearch";
 
-export const LEGAL_UPDATED = "28 November 2026";
+export const LEGAL_UPDATED = "7 December 2026";
 
 export function LegalPage({ title, subtitle, href, body, updated = true }: { title: string; subtitle?: string; href: string; body: string; updated?: boolean }) {
   return (

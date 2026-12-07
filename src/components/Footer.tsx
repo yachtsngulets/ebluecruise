@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { footerColumns, site } from "@/lib/site";
+import { CookieSettingsButton } from "@/components/CookieConsent";
 
 export function Footer() {
   return (
@@ -56,6 +57,9 @@ export function Footer() {
         <p>© {site.since}–2026 ebluecruise.com. All rights reserved.</p>
         <p className="mt-1">
           This website is owned by {site.legal.company} / {site.legal.agency} (licensed travel agency). Licence No: {site.legal.licence}
+        </p>
+        <p className="mt-2">
+          <CookieSettingsButton className="underline underline-offset-2 hover:text-sun-400" />
         </p>
       </div>
     </footer>
