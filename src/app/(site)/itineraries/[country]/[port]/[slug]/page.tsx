@@ -1,3 +1,4 @@
+import { PinImage } from "@/components/PinImage";
 import type { Metadata } from "next";
 import { SidebarSearch } from "@/components/SidebarSearch";
 import { notFound } from "next/navigation";
@@ -147,6 +148,7 @@ export default async function RoutePage({ params }: P) {
               <Link href={routeHref(reverse)} className="font-semibold text-sea-700 underline">{reverse.h1}</Link>.
             </p>
           )}
+          <PinImage id={r.slug} />
         </article>
         <aside className="space-y-6">
           <SidebarSearch country={country} port={port} />

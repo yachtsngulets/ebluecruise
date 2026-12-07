@@ -1,3 +1,4 @@
+import { PinImage } from "@/components/PinImage";
 import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
 import { BrokerCard } from "@/components/BrokerCard";
@@ -94,6 +95,8 @@ export function CategoryPage({ slug }: { slug: string }) {
             <BrokerCard compact />
           </div>
         )}
+
+        <PinImage id={`category-${slug}`} />
       </div>
     </>
   );

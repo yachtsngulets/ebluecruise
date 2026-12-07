@@ -1,3 +1,4 @@
+import { PinImage } from "@/components/PinImage";
 import type { Metadata } from "next";
 import { SidebarSearch } from "@/components/SidebarSearch";
 import Link from "next/link";
@@ -73,6 +74,7 @@ export default async function CountryItinerariesPage({ params }: PageProps<"/iti
               </div>
             </section>
           ))}
+          <PinImage id={`itineraries/${country}`} />
         </article>
         <aside className="space-y-6">
           <SidebarSearch country={country} />
