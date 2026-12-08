@@ -2346,5 +2346,26 @@
     ],
     "source": null,
     "category": "catamaran"
+  },
+  {
+    "name": "Elifim 11",
+    "country": "turkey",
+    "port": "bodrum",
+    "cabins": 4,
+    "cabinsLabel": "4",
+    "lengthM": 21.7,
+    "guests": 8,
+    "type": "Gulet",
+    "source": "https://atikolyachting.com/elifim-11/",
+    "slug": "elifim-11",
+    "images": [
+      "https://atikolyachting.com/assets/gal-01.webp",
+      "https://atikolyachting.com/assets/gal-13.webp",
+      "https://atikolyachting.com/assets/gal-08.webp",
+      "https://atikolyachting.com/assets/gal-15.webp",
+      "https://atikolyachting.com/assets/gal-22.webp"
+    ],
+    "summary": "Elifim 11 is a 21.7 m wooden gulet in Bodrum, built in 2017, with 4 air-conditioned en-suite double cabins for 8 guests and 4 crew.",
+    "category": "gulet"
   }
 ]

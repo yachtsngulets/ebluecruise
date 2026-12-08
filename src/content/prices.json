@@ -2800,5 +2800,37 @@
   ],
   "from": 1350,
   "source": "golden"
+ },
+ "elifim-11": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "May",
+    "price": 11990
+   },
+   {
+    "label": "June",
+    "price": 14616
+   },
+   {
+    "label": "July",
+    "price": 20664
+   },
+   {
+    "label": "August",
+    "price": 20664
+   },
+   {
+    "label": "September",
+    "price": 14616
+   },
+   {
+    "label": "October",
+    "price": 11990
+   }
+  ],
+  "from": 11990,
+  "source": "atikol",
+  "note": "VAT included. Food and drinks are charged at supermarket receipt price with no markup, with no APA. In July and August Saturday to Saturday only; in May, June, September and October shorter charters from 4 days are possible."
  }
 }

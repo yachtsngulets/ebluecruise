@@ -25,6 +25,7 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "akasiayachting.com", pathname: "/wp-content/uploads/**" },
       { protocol: "https", hostname: "static.wixstatic.com", pathname: "/media/**" },
       { protocol: "https", hostname: "otiumyachts.com", pathname: "/wp-content/uploads/**" },
+      { protocol: "https", hostname: "atikolyachting.com", pathname: "/assets/**" },
     ],
   },
   partialPrefetching: true,
