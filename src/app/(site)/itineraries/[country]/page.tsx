@@ -64,7 +64,7 @@ export default async function CountryItinerariesPage({ params }: PageProps<"/iti
               <>
                 {" "}Not sure which week suits you? Read{" "}
                 <Link href="/blog/first-blue-cruise-turkey-how-to-pick-a-route" className="font-semibold text-sea-700 underline">
-                  how to choose your first gulet route
+                  how to choose a 7-night gulet route
                 </Link>
                 .
               </>
