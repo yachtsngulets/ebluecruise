@@ -4,12 +4,16 @@ export type Post = {
   n: number;
   slug: string;
   title: string;
+  /** Full title tag, used as is instead of "title | eBlueCruise". */
+  seoTitle?: string;
   description: string;
   body: string;
   minutes: number;
   /** Large cover photo (at least 1200px wide) used on the page, in share cards and for Google Discover. */
   image: string;
   imageAlt: string;
+  /** Tall infographic: shown whole at up to 500px wide instead of cropped to 16:9. */
+  imagePortrait?: boolean;
   /** First published, YYYY-MM-DD. */
   date: string;
   /** Last meaningful edit, YYYY-MM-DD. Defaults to date. */

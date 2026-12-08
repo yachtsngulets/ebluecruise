@@ -33,7 +33,7 @@ export default function BlogPage() {
                 className="group flex h-full flex-col overflow-hidden rounded-2xl border border-sea-100 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
               >
                 <span className="relative block aspect-[16/9] bg-sea-50">
-                  <Image src={p.image} alt={p.imageAlt} fill sizes="(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw" className="object-cover" />
+                  <Image src={p.image} alt={p.imageAlt} fill sizes="(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw" className={p.imagePortrait ? "object-cover object-top" : "object-cover"} />
                 </span>
                 <span className="flex flex-1 flex-col p-6">
                   <h2 className="font-display text-xl font-bold text-sea-900 group-hover:text-coral-500">{p.title}</h2>

@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): P
   const p = getPost((await params).slug);
   if (!p) return {};
   return {
-    title: p.title,
+    title: p.seoTitle ? { absolute: p.seoTitle } : p.title,
     description: p.description,
     alternates: { canonical: postHref(p), types: feedAlternate },
     authors: [{ name: site.broker.name, url: "/about-us" }],
@@ -51,7 +51,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
     description: p.description,
     url: site.url + postHref(p),
     mainEntityOfPage: { "@type": "WebPage", "@id": site.url + postHref(p) },
-    image: [p.image],
+    image: [p.image.startsWith("/") ? site.url + p.image : p.image],
     datePublished: `${p.date}T09:00:00+03:00`,
     dateModified: `${postUpdated(p)}T09:00:00+03:00`,
     author: {
@@ -69,9 +69,13 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
       <PageHero title={p.title} subtitle={p.description} crumbs={[{ label: "Blog", href: "/blog" }, { label: p.title, href: postHref(p) }]} />
       <div className="mx-auto grid max-w-6xl gap-12 px-4 py-14 lg:grid-cols-[1fr_320px]">
         <article>
-          <div className="relative mb-6 aspect-[16/9] overflow-hidden rounded-2xl bg-sea-50">
-            <Image src={p.image} alt={p.imageAlt} fill priority sizes="(min-width: 1024px) 800px, 100vw" className="object-cover" />
-          </div>
+          {p.imagePortrait ? (
+            <Image src={p.image} alt={p.imageAlt} width={1000} height={1500} priority sizes="500px" className="mx-auto mb-6 h-auto w-full max-w-[500px] rounded-2xl" />
+          ) : (
+            <div className="relative mb-6 aspect-[16/9] overflow-hidden rounded-2xl bg-sea-50">
+              <Image src={p.image} alt={p.imageAlt} fill priority sizes="(min-width: 1024px) 800px, 100vw" className="object-cover" />
+            </div>
+          )}
           <p className="mb-6 text-sm text-slate-500">
             By{" "}
             <Link href="/about-us" rel="author" className="font-semibold text-sea-700 hover:text-coral-500">

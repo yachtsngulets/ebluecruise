@@ -60,6 +60,15 @@ export default async function CountryItinerariesPage({ params }: PageProps<"/iti
               {country === "turkey" ? "blue cruise in Turkey guide" : `blue cruise ${countryName(country)} guide`}
             </Link>{" "}
             covers the islands and bays, the best months to sail and how a gulet charter works, before you pick a route below.
+            {country === "turkey" && (
+              <>
+                {" "}Not sure which week suits you? Read{" "}
+                <Link href="/blog/first-blue-cruise-turkey-how-to-pick-a-route" className="font-semibold text-sea-700 underline">
+                  how to choose your first gulet route
+                </Link>
+                .
+              </>
+            )}
           </p>
           {ports.map((p) => (
             <section key={p} className="mt-12">
