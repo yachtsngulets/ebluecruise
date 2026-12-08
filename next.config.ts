@@ -52,6 +52,7 @@ const nextConfig: NextConfig = {
       },
       // Page removed at Barış's request; send old links and search results to the boat list.
       { source: "/all-boats/derya-deniz", destination: "/all-boats", statusCode: 301 },
+      { source: "/blog/first-blue-cruise-turkey-how-to-pick-a-route", destination: "/blog/how-to-choose-a-7-night-gulet-route-turkey", statusCode: 301 },
       { source: "/last-minute-deals", destination: "/all-boats", statusCode: 301 },
       { source: "/last-minute-deals/:path*", destination: "/all-boats", statusCode: 301 },
     ];
