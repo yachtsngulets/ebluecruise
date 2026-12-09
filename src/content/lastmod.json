@@ -592,8 +592,8 @@
   "lastmod": "2026-12-07"
  },
  "/gulet-charter": {
-  "hash": "3cf557a6b411029129bf9d91ddf61d50569cd557",
-  "lastmod": "2026-12-07"
+  "hash": "64f5462206502e770dc354ed3139f13883262964",
+  "lastmod": "2026-12-09"
  },
  "/how-to-charter": {
   "hash": "a5047ed013dc5a7903c96e00c8b0a428983018c5",
@@ -664,8 +664,8 @@
   "lastmod": "2026-12-08"
  },
  "/itineraries/turkey/bodrum": {
-  "hash": "3b209f92d41134df444f64b2d6ae413617662d4f",
-  "lastmod": "2026-12-07"
+  "hash": "698dd7f884c0710db629aadf95ab64c34c5b061d",
+  "lastmod": "2026-12-09"
  },
  "/itineraries/turkey/bodrum/from-bodrum-to-bozburun": {
   "hash": "4b39d1c3ab6c1de0020567823261ce9c4a9326e4",
@@ -692,8 +692,8 @@
   "lastmod": "2026-12-07"
  },
  "/itineraries/turkey/bozburun": {
-  "hash": "8feb3bcaba8966634a527b38db64eb3a55325e0a",
-  "lastmod": "2026-12-07"
+  "hash": "8b215027dc57e86bf59ae994e33f80e81da53e0a",
+  "lastmod": "2026-12-09"
  },
  "/itineraries/turkey/bozburun/from-bozburun-to-bodrum": {
   "hash": "195787f91f6e817aec33277dbcc84d8103f79892",
@@ -720,8 +720,8 @@
   "lastmod": "2026-12-07"
  },
  "/itineraries/turkey/fethiye": {
-  "hash": "6bd7629ade3e711a4fb4f9f12a647a773f39ac43",
-  "lastmod": "2026-12-07"
+  "hash": "91a8d6bf71fd2838f411ffe7f59bbb5abd2826c6",
+  "lastmod": "2026-12-09"
  },
  "/itineraries/turkey/fethiye/from-fethiye-to-bodrum": {
   "hash": "26e30c54735ec7b42a55f21a5bb725854b26d64e",
@@ -744,8 +744,8 @@
   "lastmod": "2026-12-07"
  },
  "/itineraries/turkey/marmaris": {
-  "hash": "1354cb583c22bb644e8e6031a3d148cd518d4cd2",
-  "lastmod": "2026-12-07"
+  "hash": "853ed6349e5966ed277f1429476788fae63569e5",
+  "lastmod": "2026-12-09"
  },
  "/itineraries/turkey/marmaris/from-marmaris-to-bodrum": {
   "hash": "4d60d6b43e504bf4156ac4d8f04534acecc86cf5",
@@ -776,8 +776,8 @@
   "lastmod": "2026-12-07"
  },
  "/places-to-visit": {
-  "hash": "bd22d56ec2f0b189be30cc37def248c7671e9eed",
-  "lastmod": "2026-12-07"
+  "hash": "2ba2ee1a6d8652cdc8830ddab6020fe68da60d47",
+  "lastmod": "2026-12-09"
  },
  "/places-to-visit/croatia": {
   "hash": "dd2ce652f224c7c2d0841f4a5214b276cfa02ec5",
@@ -816,36 +816,36 @@
   "lastmod": "2026-12-08"
  },
  "/places-to-visit/turkey": {
-  "hash": "fd1e2937c1ec15cd851d3cb2950e6a05be803fa4",
-  "lastmod": "2026-12-07"
+  "hash": "c8b5613fdf9fedcc421d468d6210a8e7cf642e3e",
+  "lastmod": "2026-12-09"
  },
  "/places-to-visit/turkey/bodrum": {
-  "hash": "4b960f1705fe9ec047c0499be43a7287205f6a12",
-  "lastmod": "2026-12-07"
+  "hash": "aadd7863fb91103cf6f2debcc091ccfe57ae526b",
+  "lastmod": "2026-12-09"
  },
  "/places-to-visit/turkey/bozburun": {
-  "hash": "4a728b5b22449eafaae336109131e3ee9cace3cf",
-  "lastmod": "2026-12-07"
+  "hash": "d32b07c70ac6931ee4f4c2a4aaaaf4bc4a5a9ba4",
+  "lastmod": "2026-12-09"
  },
  "/places-to-visit/turkey/fethiye": {
-  "hash": "c88515031a1e1e2b9eb19c045b62de936b7769f9",
-  "lastmod": "2026-12-07"
+  "hash": "40301170215a195f390bf7d6e30a047f4ebba16e",
+  "lastmod": "2026-12-09"
  },
  "/places-to-visit/turkey/gocek": {
-  "hash": "402053559b205ae6e4dd9865c60857e11fded839",
-  "lastmod": "2026-12-08"
+  "hash": "3efb5192b138da05284bfdfc4a4879445ce45f3a",
+  "lastmod": "2026-12-09"
  },
  "/places-to-visit/turkey/gokova": {
-  "hash": "88c4f1fc635b585c42c6c0cfcba12e1e5191c406",
-  "lastmod": "2026-12-08"
+  "hash": "fc2c8d12334365c686f6febdef57ac09c234892a",
+  "lastmod": "2026-12-09"
  },
  "/places-to-visit/turkey/kas": {
-  "hash": "ece471c52f2110204888e1f6f8effa3020660c17",
-  "lastmod": "2026-12-08"
+  "hash": "711f97ce69fe5a916694d9c7ea182462f89c5ea4",
+  "lastmod": "2026-12-09"
  },
  "/places-to-visit/turkey/marmaris": {
-  "hash": "5e208e7a8e66560dbb11d3899f311b6e76036e12",
-  "lastmod": "2026-12-07"
+  "hash": "9de3a52040b0dc3f587b8108351cff5268405a05",
+  "lastmod": "2026-12-09"
  },
  "/privacy-policy": {
   "hash": "813a64ec7126201d2779f8af47d02d57af84b25f",
