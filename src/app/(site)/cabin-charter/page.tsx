@@ -125,7 +125,8 @@ export default function CabinCharterPage() {
               ].map((t) => <li key={t} className="flex gap-2"><CheckCircle2 size={18} className="mt-0.5 shrink-0 text-sea-500" /> {t}</li>)}
             </ul>
             <p className="mt-4 text-sm text-slate-600">
-              Prefer a boat just for your group? See our <Link href="/gulet-charter" className="font-semibold text-sea-700 underline">private gulet charters</Link> or a short{" "}
+              A cabin cruise is the easiest way into <Link href="/" className="font-semibold text-sea-700 underline">blue cruise holidays</Link> for
+              couples and solo travellers. Prefer a boat just for your group? See our <Link href="/gulet-charter" className="font-semibold text-sea-700 underline">private gulet charters</Link> or a short{" "}
               <Link href="/3-nights-charter" className="font-semibold text-sea-700 underline">3 nights charter</Link>.
             </p>
           </section>

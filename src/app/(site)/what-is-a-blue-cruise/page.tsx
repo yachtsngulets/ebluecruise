@@ -13,9 +13,9 @@ import { routes, yachts } from "@/lib/content";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "What Is a Blue Cruise? Gulet Holidays in Turkey Explained",
+  title: { absolute: "What Is a Blue Cruise? Meaning, History & How It Works | eBlueCruise" },
   description:
-    "A blue cruise is a week on a wooden gulet with your own captain, chef and crew, swimming in quiet bays of Turkey, Greece or Croatia. See how it works, what it costs and how to book.",
+    "What a blue cruise is: a week on a wooden gulet with captain, chef and crew, sailing the bays of Turkey, Greece or Croatia. Where the name comes from and how it works.",
   alternates: { canonical: "/what-is-a-blue-cruise" },
 };
 
@@ -109,13 +109,20 @@ export default function WhatIsABlueCruisePage() {
               everything else.
             </p>
             <p>
-              The idea was born on the Turkish coast. In the mid 20th century writers and artists from Bodrum, led by Cevat Şakir Kabaağaçlı,
-              the &ldquo;Fisherman of Halicarnassus&rdquo;, sailed the bays of the Gulf of Gökova on simple wooden boats and called it
-              <em> Mavi Yolculuk</em>, the Blue Voyage. Today the boats are comfortable gulets with private cabins, en-suite bathrooms and air
-              conditioning, but the spirit is the same: slow days at sea, good food and good company.
+              Ready to choose your boat and dates? Start planning your <Link href="/">blue cruise holidays</Link> in Turkey, Greece or Croatia
+              with us.
+            </p>
+            <h2>Where the name comes from: Mavi Yolculuk</h2>
+            <p>
+              &ldquo;Blue cruise&rdquo; is the English name for the Turkish <em>Mavi Yolculuk</em>, the blue voyage. The term was popularised
+              by the writer Cevat Şakir Kabaağaçlı, known as the &ldquo;Fisherman of Halicarnassus&rdquo;, and his circle of friends. In the
+              1950s and 1960s they set out from Bodrum and sailed along the Aegean and Mediterranean coast, stopping in quiet bays to swim, talk
+              and share long meals on deck.
             </p>
             <p>
-              Ready to choose your boat and dates? Start planning your <Link href="/">blue cruise in Turkey, Greece or Croatia</Link> with us.
+              The writer Azra Erhat described these journeys in her book <em>Mavi Yolculuk</em>, published in 1962, and the book made the name
+              widely known. Today a blue cruise means a gulet holiday along that same coast. The boats now have private cabins and a crew who
+              cook for you, but the idea is the same: slow days at sea, good food and good company.
             </p>
           </section>
 

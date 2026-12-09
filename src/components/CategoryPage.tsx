@@ -143,7 +143,7 @@ function GuletSalesCopy() {
       <p>
         On a private gulet charter the whole boat is yours: the cabins, the decks and a crew of captain, cook and deckhands who look after the
         sailing, the meals and the cleaning. There are no other guests, and you plan the route with your captain, stopping in the bays you like
-        for as long as you like. A private charter suits families and groups of friends, and split between the guests it is often the best value
+        for as long as you like. It is the classic way to enjoy <Link href="/">blue cruise holidays</Link> with family or friends, and split between the guests it is often the best value
         way to spend a week at sea.
       </p>
       <p>

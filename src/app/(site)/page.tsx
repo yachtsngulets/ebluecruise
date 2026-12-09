@@ -68,7 +68,12 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: "Blue Cruise Holidays in the Mediterranean | eBlueCruise", description: "Plan your blue cruise holiday on a gulet in Turkey, Greece or Croatia. Compare boats, routes and weekly prices, with private and cabin options.", images: [heroPhoto] },
 };
 
-const homeFaq = [
+const homeFaq: { q: string; a: string; link?: { href: string; text: string } }[] = [
+  {
+    q: "What is a blue cruise?",
+    a: "A blue cruise is a holiday on a traditional wooden gulet with a captain, cook and crew, sailing from bay to bay for usually a week. The name comes from the Turkish \"Mavi Yolculuk\", the blue voyage, and today it is offered along the coasts of Turkey, Greece and Croatia.",
+    link: { href: "/what-is-a-blue-cruise", text: "Read the full guide" },
+  },
   { q: "How much does a blue cruise cost?", a: "A cabin on a shared gulet starts at about €520 per person for 3 nights and €940 per person for 6 nights in Turkey. A private gulet for a group usually costs from €5,000 to over €50,000 a week, depending on the size of the boat and the month." },
   { q: "When is the best time for a blue cruise?", a: "In Turkey, Greece and Croatia the season runs from April to November, and the sea is warmest from July to September. June and September offer warm water and fewer boats, July and August are the busiest months, and May and October are ideal for short, quiet cruises." },
   { q: "What is included in a gulet charter?", a: "A private charter includes the boat, captain and crew. On most gulets in Turkey cruising fuel and port fees are included too. On motor yachts, bareboats, catamarans and some larger gulets, and on every yacht in Greece and Croatia, fuel and port fees are extra and paid from an APA. Food and drinks are added as a package or paid on board. A cabin charter in Turkey includes full board." },
@@ -84,6 +89,7 @@ const orgLd = {
       "@id": `${site.url}/#agency`,
       name: "eBlueCruise",
       alternateName: ["ebluecruise.com", "eBlueCruise.com"],
+      description: "eBlueCruise is a licensed travel agency that has planned blue cruise holidays on private gulets and yachts in Turkey, Greece and Croatia since 2011.",
       url: site.url,
       email: site.email,
       telephone: site.phone,
@@ -121,9 +127,10 @@ export default function HomePage() {
           <h1 className="mt-4 font-display text-4xl font-bold leading-tight sm:text-6xl">
             Blue Cruise Holidays in the Mediterranean
           </h1>
-          <p className="mx-auto mt-6 hidden max-w-3xl text-lg text-white/90 sm:block">
-            Spend a week sailing from bay to bay on a traditional gulet: that is a blue cruise. We plan blue cruise holidays
-            across Turkey, Greece and Croatia, with private charters, cabin cruises and handpicked last minute deals.
+          <p className="mx-auto mt-6 max-w-3xl text-base text-white/90 sm:text-lg">
+            A blue cruise is a week on a traditional wooden gulet with your own captain, cook and crew, sailing from bay to bay along
+            the coasts of Turkey, Greece and Croatia. You swim in quiet coves, eat meals cooked on board and sleep at anchor. We plan
+            blue cruise holidays as private charters and cabin cruises.
           </p>
           <div className="mt-8 sm:mt-10">
             <YachtSearch yachts={searchBoats} />
@@ -292,7 +299,15 @@ export default function HomePage() {
               {homeFaq.map((f) => (
                 <details key={f.q} className="rounded-xl border border-sea-100 bg-cream-50 p-4">
                   <summary className="cursor-pointer font-bold text-sea-900">{f.q}</summary>
-                  <p className="mt-2 text-slate-700">{f.a}</p>
+                  <p className="mt-2 text-slate-700">
+                    {f.a}
+                    {f.link && (
+                      <>
+                        {" "}
+                        <Link href={f.link.href} className="font-semibold text-sea-700 underline">{f.link.text}</Link>.
+                      </>
+                    )}
+                  </p>
                 </details>
               ))}
             </div>
