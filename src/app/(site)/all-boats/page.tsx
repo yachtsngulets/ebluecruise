@@ -9,6 +9,9 @@ import Link from "next/link";
 import { yachts } from "@/lib/content";
 import { boatCategories } from "@/lib/categories";
 import { CollectionStrip } from "@/components/CollectionStrip";
+import { collections } from "@/lib/collections";
+
+const features = collections.map((c) => ({ slug: c.slug, title: c.title, boats: c.boats }));
 
 export const metadata: Metadata = {
   title: "Gulet & Yacht Charter: All Boats in Turkey, Greece & Croatia",
@@ -19,11 +22,11 @@ export const metadata: Metadata = {
 
 async function Explorer({ searchParams }: { searchParams: PageProps<"/all-boats">["searchParams"] }) {
   const { country, port, type, guests } = await searchParams;
-  const c = typeof country === "string" && ["turkey", "greece", "croatia"].includes(country) ? country : "turkey";
-  const p = typeof port === "string" && yachts.some((y) => y.country === c && y.port === port) ? port : undefined;
+  const c = typeof country === "string" && ["turkey", "greece", "croatia"].includes(country) ? country : undefined;
+  const p = c && typeof port === "string" && yachts.some((y) => y.country === c && y.port === port) ? port : undefined;
   const t = typeof type === "string" && boatCategories.some((b) => b.slug === type) ? type : undefined;
   const g = typeof guests === "string" ? Math.max(0, parseInt(guests, 10) || 0) : 0;
-  return <BoatExplorer key={`${c}-${p}-${t}-${g}`} yachts={yachts} initial={{ country: c, port: p, type: t, guests: g }} />;
+  return <BoatExplorer key={`${c}-${p}-${t}-${g}`} yachts={yachts} features={features} initial={{ country: c, port: p, type: t, guests: g }} />;
 }
 
 export default function AllBoatsPage({ searchParams }: PageProps<"/all-boats">) {
@@ -31,7 +34,7 @@ export default function AllBoatsPage({ searchParams }: PageProps<"/all-boats">) 
     <>
       <PageHero
         title="Hand-Picked Charter Yachts & Gulets"
-        subtitle="Every boat below has been inspected by our team. Pick a country, filter by port and cabins, and ask for this week's availability and best price."
+        subtitle="Every boat below has been inspected by our team. Pick a destination, filter by boat type, guests and cabins, and ask for this week's availability and best price."
         crumbs={[{ label: "All Boats", href: "/all-boats" }]}
       />
       <TrustBar />
@@ -44,11 +47,11 @@ export default function AllBoatsPage({ searchParams }: PageProps<"/all-boats">) 
             </Link>
           ))}
         </nav>
-        <div className="-mt-4 mb-8"><CollectionStrip /></div>
-        <Suspense fallback={<BoatExplorer yachts={yachts} initial={{ country: "turkey" }} />}>
+        <Suspense fallback={<BoatExplorer yachts={yachts} features={features} initial={{}} />}>
           <Explorer searchParams={searchParams} />
         </Suspense>
-        <div className="mt-14 grid gap-8 lg:grid-cols-[1fr_360px]">
+        <CollectionStrip className="mt-14" />
+        <div className="mt-8 grid gap-8 lg:grid-cols-[1fr_360px]">
           <NewsletterBox source="all-boats" />
           <BrokerCard compact />
         </div>

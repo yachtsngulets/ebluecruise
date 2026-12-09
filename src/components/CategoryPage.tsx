@@ -2,15 +2,15 @@ import { euro, getPrice } from "@/lib/prices";
 import { portHubs } from "@/lib/port-hubs";
 import { PinImage } from "@/components/PinImage";
 import Link from "next/link";
-import { CheckCircle2 } from "lucide-react";
 import { BrokerCard } from "@/components/BrokerCard";
 import { NewsletterBox } from "@/components/NewsletterBox";
 import { PageHero } from "@/components/PageHero";
 import { TrustBar } from "@/components/TrustBar";
-import { YachtCard } from "@/components/YachtCard";
 import { CollectionStrip } from "@/components/CollectionStrip";
+import { CategoryBoats } from "@/components/CategoryBoats";
+import { collections } from "@/lib/collections";
 import { boatCategories, getCategory } from "@/lib/categories";
-import { countryName, yachts } from "@/lib/content";
+import { yachts } from "@/lib/content";
 import type { Metadata } from "next";
 
 export function categoryMetadata(slug: string): Metadata {
@@ -18,13 +18,10 @@ export function categoryMetadata(slug: string): Metadata {
   return { title: { absolute: `${c.seoTitle} | eBlueCruise` }, description: c.seoDescription, alternates: { canonical: c.path } };
 }
 
-/** Long country lists get a second newsletter and broker block after this many boats. */
-const SPLIT_AT = 18;
-
 export function CategoryPage({ slug }: { slug: string }) {
   const c = getCategory(slug)!;
   const list = yachts.filter((y) => y.category === slug); // already sorted most luxurious first
-  const byCountry = ["turkey", "greece", "croatia"].map((k) => ({ k, items: list.filter((y) => y.country === k) })).filter((g) => g.items.length);
+  const countries = new Set(list.map((y) => y.country));
   return (
     <>
       <PageHero title={c.h1} subtitle={c.intro} crumbs={[{ label: "All Boats", href: "/all-boats" }, { label: c.label, href: c.path }]} />
@@ -41,55 +38,13 @@ export function CategoryPage({ slug }: { slug: string }) {
             </Link>
           ))}
         </nav>
-        <CollectionStrip />
-
-        {byCountry.length > 1 && (
-          <div className="mt-6 flex flex-wrap items-center gap-2 text-sm">
-            <span className="font-semibold text-slate-600">Jump to:</span>
-            {byCountry.map((g) => (
-              <a key={g.k} href={`#${g.k}`} className="rounded-full border border-sea-500 px-4 py-1.5 font-bold text-sea-700 hover:bg-sea-500 hover:text-white">
-                {countryName(g.k)} ({g.items.length})
-              </a>
-            ))}
-          </div>
-        )}
-
-        <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          {c.points.map((p) => (
-            <li key={p} className="flex gap-2 rounded-xl border border-sea-100 bg-white p-4 text-sm text-slate-700">
-              <CheckCircle2 size={18} className="mt-0.5 shrink-0 text-sea-500" /> {p}
-            </li>
-          ))}
-        </ul>
-
-        {byCountry.map((g, gi) => (
-          <section key={g.k} id={g.k} className="mt-12 scroll-mt-28">
-            <h2 className="font-display text-3xl font-bold text-sea-900">
-              {c.label} in {countryName(g.k)} <span className="text-lg font-normal text-slate-500">({g.items.length})</span>
-            </h2>
-            {slug === "gulet" && g.k === "turkey" && (
-              <p className="mt-2 text-slate-700">
-                Routes, boats and prices by departure port:{" "}
-                {portHubs.map((h, i) => (
-                  <span key={h.port}>
-                    {i > 0 && ", "}
-                    <Link href={`/itineraries/turkey/${h.port}`} className="font-semibold text-sea-700 underline">{h.name}</Link>
-                  </span>
-                ))}
-                .
-              </p>
-            )}
-            {(g.items.length > SPLIT_AT + 6 ? [g.items.slice(0, SPLIT_AT), g.items.slice(SPLIT_AT)] : [g.items]).map((part, pi) => (
-              <div key={pi}>
-                
-                <div className={`${pi > 0 ? "mt-12" : "mt-5"} grid gap-6 sm:grid-cols-2 lg:grid-cols-3`}>
-                  {part.map((y, i) => <YachtCard key={y.slug} yacht={y} index={i + pi * SPLIT_AT} />)}
-                </div>
-              </div>
-            ))}
-            {gi === 0 && byCountry.length > 1 && <div className="mt-12 grid items-stretch gap-6 lg:grid-cols-[1fr_360px]"><NewsletterBox source={`category-${slug}`} /><BrokerCard compact /></div>}
-          </section>
-        ))}
+        <CategoryBoats
+          label={c.label}
+          list={list}
+          features={collections.map((k) => ({ slug: k.slug, title: k.title, boats: k.boats.filter((b) => list.some((y) => y.slug === b)) })).filter((k) => k.boats.length)}
+          countryNote={slug === "gulet" ? { country: "turkey", node: <PortHubNote /> } : undefined}
+          between={<div className="mt-12 grid items-stretch gap-6 lg:grid-cols-[1fr_360px]"><NewsletterBox source={`category-${slug}`} /><BrokerCard compact /></div>}
+        />
 
         {slug === "gulet" && <GuletSalesCopy />}
 
@@ -105,16 +60,33 @@ export function CategoryPage({ slug }: { slug: string }) {
           </div>
         )}
 
-        {byCountry.length <= 1 && (
+        {countries.size <= 1 && (
           <div className="mt-14 grid items-stretch gap-6 lg:grid-cols-[1fr_360px]">
             <NewsletterBox source={`category-${slug}`} />
             <BrokerCard compact />
           </div>
         )}
 
+        {list.length > 0 && <CollectionStrip className="mt-14" />}
+
         <PinImage id={`category-${slug}`} />
       </div>
     </>
+  );
+}
+
+function PortHubNote() {
+  return (
+    <p className="mt-2 text-slate-700">
+      Routes, boats and prices by departure port:{" "}
+      {portHubs.map((h, i) => (
+        <span key={h.port}>
+          {i > 0 && ", "}
+          <Link href={`/itineraries/turkey/${h.port}`} className="font-semibold text-sea-700 underline">{h.name}</Link>
+        </span>
+      ))}
+      .
+    </p>
   );
 }
 
