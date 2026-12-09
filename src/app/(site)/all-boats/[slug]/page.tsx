@@ -14,6 +14,7 @@ import { site } from "@/lib/site";
 import { getCategory } from "@/lib/categories";
 import { getGallery } from "@/lib/gallery";
 import { PriceBox } from "@/components/PriceBox";
+import { PricesLink } from "@/components/PricesLink";
 import { getTerms, type CharterTerms } from "@/lib/charter-terms";
 import { getSpecs } from "@/lib/specs";
 import { getDescription } from "@/lib/descriptions";
@@ -136,9 +137,9 @@ export default async function YachtPage({ params }: P) {
               <p className="text-sm font-semibold uppercase tracking-wider text-sun-400">{y.type} · {where}, {countryName(y.country)}</p>
               <h1 className="mt-1 font-display text-4xl font-bold sm:text-5xl">{y.name} {y.category === "bareboat" ? "Sailing Yacht" : y.type}</h1>
               {priceFrom && (
-                <a href="#prices" className="mt-3 inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-1.5 text-sm font-bold hover:bg-white/25">
+                <PricesLink className="mt-3 inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-1.5 text-sm font-bold hover:bg-white/25">
                   {priceFrom} <span className="font-semibold text-sun-400">· See all prices</span>
-                </a>
+                </PricesLink>
               )}
             </div>
             <div className="flex flex-wrap gap-2">
@@ -154,7 +155,7 @@ export default async function YachtPage({ params }: P) {
 
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 lg:grid-cols-[1fr_360px]">
         <div className="space-y-10">
-          <PriceBox price={price} quote={quote} name={y.name} terms={terms} className="lg:hidden" />
+          <PriceBox price={price} quote={quote} name={y.name} terms={terms} className="lg:hidden" id="prices" />
           <section>
             <h2 className="font-display text-3xl font-bold text-sea-900">At a glance</h2>
             <dl className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3">

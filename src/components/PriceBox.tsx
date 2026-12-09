@@ -32,10 +32,10 @@ function TermsList({ terms }: { terms: CharterTerms }) {
   );
 }
 
-export function PriceBox({ price, quote, name, terms, className = "" }: { price?: YachtPrice; quote: string; name: string; terms?: CharterTerms; className?: string }) {
+export function PriceBox({ price, quote, name, terms, className = "", id }: { price?: YachtPrice; quote: string; name: string; terms?: CharterTerms; className?: string; id?: string }) {
   if (!price || (!price.from && !price.rows.length)) {
     return (
-      <div className={`rounded-2xl border border-sea-100 bg-white p-5 shadow-sm ${className}`}>
+      <div id={id} data-price-box className={`scroll-mt-24 rounded-2xl border border-sea-100 bg-white p-5 shadow-sm ${className}`}>
         <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-coral-500"><Tag size={14} /> Charter price</p>
         <p className="mt-1 font-display text-2xl font-bold text-sea-900">Price on request</p>
         <p className="mt-2 text-sm text-slate-600">Rates for {name} depend on the week. Send your dates and we reply with the exact price within 24 hours.</p>
@@ -46,7 +46,7 @@ export function PriceBox({ price, quote, name, terms, className = "" }: { price?
   }
   const daily = price.unit === "day";
   return (
-    <div id="prices" className={`scroll-mt-24 rounded-2xl border border-sea-100 bg-white p-5 shadow-sm ${className}`}>
+    <div id={id} data-price-box className={`scroll-mt-24 rounded-2xl border border-sea-100 bg-white p-5 shadow-sm ${className}`}>
       <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-coral-500"><Tag size={14} /> Charter price</p>
       {price.from && (
         <p className="mt-1 font-display text-3xl font-bold text-sea-900">
