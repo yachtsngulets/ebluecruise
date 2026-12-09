@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="80" viewBox="0 0 240 80" role="img" aria-label="Featured on eBlueCruise">
+<rect width="240" height="80" rx="12" fill="#0b2545"/>
+<g fill="none" stroke="#f6c343" stroke-width="3" stroke-linecap="round">
+<path d="M18 36 q6 -7 12 0 t12 0"/>
+<path d="M18 47 q6 -7 12 0 t12 0" opacity=".65"/>
+</g>
+<text x="56" y="34" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#ffffff" opacity=".8" letter-spacing="1">FEATURED ON</text>
+<text x="56" y="56" font-family="Georgia,'Times New Roman',serif" font-size="22" font-weight="700" fill="#ffffff">e<tspan fill="#f6c343">Blue</tspan>Cruise</text>
+</svg>

@@ -98,6 +98,13 @@ const orgLd = {
       logo: `${site.url}/logo.png`,
       areaServed: ["Turkey", "Greece", "Croatia"],
       founder: { "@type": "Person", name: site.broker.name },
+      hasCredential: {
+        "@type": "EducationalOccupationalCredential",
+        name: `TÜRSAB travel agency licence No. ${site.legal.licence}`,
+        credentialCategory: "license",
+        identifier: site.legal.licence,
+        recognizedBy: { "@type": "Organization", name: "TÜRSAB – Association of Turkish Travel Agencies", url: "https://www.tursab.org.tr" },
+      },
       sameAs: [site.instagram, site.pinterest, site.medium],
     },
     { "@type": "WebSite", "@id": `${site.url}/#website`, name: "eBlueCruise", alternateName: "ebluecruise.com", url: site.url, publisher: { "@id": `${site.url}/#agency` } },

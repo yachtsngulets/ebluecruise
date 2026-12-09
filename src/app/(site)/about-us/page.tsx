@@ -125,6 +125,9 @@ export default function AboutPage() {
 
           <section>
             <h2 className="font-display text-3xl font-bold text-sea-900">Licences & memberships</h2>
+            <p className="mt-3 inline-block rounded-full bg-sea-900 px-4 py-2 text-sm font-bold text-white">
+              Licensed TÜRSAB travel agency · Licence No. {site.legal.licence}
+            </p>
             <div className="mt-6 grid gap-4 sm:grid-cols-2">
               {memberships.map((m) => (
                 <div key={m.title} className="flex gap-4 rounded-2xl border border-sea-100 bg-white p-5">
