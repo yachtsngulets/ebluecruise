@@ -1,34 +1,43 @@
 import Link from "next/link";
 import { collectionHref, collections } from "@/lib/collections";
 
-/** Links to the curated collections and the main bases, shown under the boat-type menu. */
-export function CollectionStrip() {
-  const bases = [
-    { label: "Bodrum", href: "/places-to-visit/turkey/bodrum" },
-    { label: "Marmaris", href: "/places-to-visit/turkey/marmaris" },
-    { label: "Fethiye", href: "/places-to-visit/turkey/fethiye" },
-    { label: "Göcek", href: "/places-to-visit/turkey/gocek" },
-    { label: "Rhodes", href: "/places-to-visit/greece/rhodes" },
-    { label: "Split", href: "/places-to-visit/croatia/split" },
-  ];
+const bases = [
+  { label: "Bodrum", href: "/places-to-visit/turkey/bodrum" },
+  { label: "Marmaris", href: "/places-to-visit/turkey/marmaris" },
+  { label: "Fethiye", href: "/places-to-visit/turkey/fethiye" },
+  { label: "Göcek", href: "/places-to-visit/turkey/gocek" },
+  { label: "Rhodes", href: "/places-to-visit/greece/rhodes" },
+  { label: "Split", href: "/places-to-visit/croatia/split" },
+];
+
+/** Crawlable links to the curated collections and the main bases, shown under the boat lists. */
+export function CollectionStrip({ className = "" }: { className?: string }) {
   return (
-    <div className="mt-6 space-y-2 text-sm">
-      <p className="flex flex-wrap items-center gap-2">
-        <span className="font-semibold text-slate-600">Curated collections:</span>
-        {collections.map((c) => (
-          <Link key={c.slug} href={collectionHref(c)} className="rounded-full border border-sea-200 bg-white px-3 py-1 font-semibold text-sea-700 hover:border-sea-500">
-            {c.title}
-          </Link>
-        ))}
-      </p>
-      <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
-        <span className="font-semibold text-slate-600">Main bases:</span>
-        {bases.map((b) => (
-          <Link key={b.href} href={b.href} className="font-semibold text-sea-700 hover:text-coral-500 hover:underline">
-            {b.label}
-          </Link>
-        ))}
-      </p>
-    </div>
+    <nav aria-label="Collections and bases" className={`grid gap-6 rounded-2xl border border-sea-100 bg-white p-6 sm:grid-cols-2 ${className}`}>
+      <div>
+        <h2 className="font-display text-xl font-bold text-sea-900">Curated collections</h2>
+        <ul className="mt-3 flex flex-wrap gap-2 text-sm">
+          {collections.map((c) => (
+            <li key={c.slug}>
+              <Link href={collectionHref(c)} className="inline-block rounded-full border border-sea-100 px-3 py-1 font-semibold text-sea-700 hover:border-sea-500">
+                {c.title}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div>
+        <h2 className="font-display text-xl font-bold text-sea-900">Main bases</h2>
+        <ul className="mt-3 flex flex-wrap gap-2 text-sm">
+          {bases.map((b) => (
+            <li key={b.href}>
+              <Link href={b.href} className="inline-block rounded-full border border-sea-100 px-3 py-1 font-semibold text-sea-700 hover:border-sea-500">
+                {b.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </nav>
   );
 }
