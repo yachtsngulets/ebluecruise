@@ -122,9 +122,8 @@ export default function HomePage() {
             Blue Cruise Holidays in the Mediterranean
           </h1>
           <p className="mx-auto mt-6 hidden max-w-3xl text-lg text-white/90 sm:block">
-            Escape into the blue waters of the Mediterranean with custom-designed gulet charters. Discover exclusive boat
-            holiday services across Turkey, Greece and Croatia, and save big with our handpicked last minute yacht charter
-            deals.
+            Spend a week sailing from bay to bay on a traditional gulet: that is a blue cruise. We plan blue cruise holidays
+            across Turkey, Greece and Croatia, with private charters, cabin cruises and handpicked last minute deals.
           </p>
           <div className="mt-8 sm:mt-10">
             <YachtSearch yachts={searchBoats} />
@@ -213,7 +212,7 @@ export default function HomePage() {
       {/* Routes */}
       <section className="py-16">
         <div className="mx-auto max-w-7xl px-4">
-          <SectionTitle eyebrow="Unforgettable Voyages" title="Blue Cruise Routes" />
+          <SectionTitle eyebrow="Unforgettable Voyages" title="Blue Cruise Routes and Gulet Holidays" />
           <div className="grid gap-6 md:grid-cols-3">
             {countries.map((c) => (
               <Link key={c.name} href={c.href} className="rounded-xl border border-sea-100 bg-white p-6 shadow-sm hover:shadow-md">
@@ -256,8 +255,8 @@ export default function HomePage() {
           <div className="prose-ebc">
             <h2 className="font-display text-3xl font-bold text-sea-900">What is a blue cruise?</h2>
             <p>
-              A blue cruise is a holiday on a traditional wooden gulet or a modern yacht, sailing from bay to bay along the
-              coast. Each day you swim in clear turquoise water, eat fresh meals cooked by the crew and spend the night at anchor
+              A blue cruise, often called a gulet cruise, is a holiday on a traditional wooden gulet or a modern yacht, sailing
+              from bay to bay along the coast. Each day you swim in clear turquoise water, eat fresh meals cooked by the crew and spend the night at anchor
               in a quiet cove. The name comes from the Turkish &quot;Mavi Yolculuk&quot;, made famous by writers who sailed the
               Aegean coast in the 1950s. Read our full guide:{" "}
               <Link href="/what-is-a-blue-cruise">what is a blue cruise and how it works</Link>.
@@ -284,7 +283,7 @@ export default function HomePage() {
             <p>
               Book a private <Link href="/gulet-charter">gulet charter</Link> for your own group, book a single cabin on a{" "}
               <Link href="/cabin-charter">cabin charter</Link>, or take a short <Link href="/3-nights-charter">3 nights cruise</Link> in
-              spring and autumn. We have arranged blue cruise holidays in Turkey, Greece and Croatia since 2011.
+              spring and autumn. We have arranged gulet holidays in Turkey, Greece and Croatia since 2011.
             </p>
           </div>
           <div>

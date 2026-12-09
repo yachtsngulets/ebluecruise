@@ -1,3 +1,4 @@
+import { euro, getPrice } from "@/lib/prices";
 import { portHubs } from "@/lib/port-hubs";
 import { PinImage } from "@/components/PinImage";
 import Link from "next/link";
@@ -80,7 +81,7 @@ export function CategoryPage({ slug }: { slug: string }) {
             )}
             {(g.items.length > SPLIT_AT + 6 ? [g.items.slice(0, SPLIT_AT), g.items.slice(SPLIT_AT)] : [g.items]).map((part, pi) => (
               <div key={pi}>
-                {pi > 0 && <div className="mt-12 grid items-stretch gap-6 lg:grid-cols-[1fr_360px]"><NewsletterBox source={`category-${slug}-mid`} /><BrokerCard compact /></div>}
+                
                 <div className={`${pi > 0 ? "mt-12" : "mt-5"} grid gap-6 sm:grid-cols-2 lg:grid-cols-3`}>
                   {part.map((y, i) => <YachtCard key={y.slug} yacht={y} index={i + pi * SPLIT_AT} />)}
                 </div>
@@ -89,6 +90,8 @@ export function CategoryPage({ slug }: { slug: string }) {
             {gi === 0 && byCountry.length > 1 && <div className="mt-12 grid items-stretch gap-6 lg:grid-cols-[1fr_360px]"><NewsletterBox source={`category-${slug}`} /><BrokerCard compact /></div>}
           </section>
         ))}
+
+        {slug === "gulet" && <GuletSalesCopy />}
 
         {!list.length && (
           <div className="mt-10 rounded-2xl bg-sea-900 p-8 text-center text-white">
@@ -112,5 +115,51 @@ export function CategoryPage({ slug }: { slug: string }) {
         <PinImage id={`category-${slug}`} />
       </div>
     </>
+  );
+}
+
+/** Weekly price range of the private gulets in Turkey, from the boat data. */
+function turkishGuletPrices() {
+  const rows = yachts
+    .filter((y) => y.category === "gulet" && y.country === "turkey")
+    .map((y) => ({ y, p: getPrice(y.slug) }))
+    .filter((r) => r.p?.from);
+  const lows = rows.map((r) => r.p!.from!).toSorted((a, b) => a - b);
+  const big = rows.filter((r) => (r.y.lengthM ?? 0) >= 40).map((r) => r.p!.from!);
+  return {
+    count: rows.length,
+    min: lows[0],
+    max: Math.max(...rows.map((r) => Math.max(r.p!.from!, ...r.p!.rows.map((x) => x.price ?? 0)))),
+    median: lows[Math.floor(lows.length / 2)],
+    bigFrom: big.length ? Math.min(...big) : null,
+  };
+}
+
+function GuletSalesCopy() {
+  const t = turkishGuletPrices();
+  return (
+    <div className="prose-ebc mt-14 max-w-3xl">
+      <h2>Private and luxury gulet charter</h2>
+      <p>
+        On a private gulet charter the whole boat is yours: the cabins, the decks and a crew of captain, cook and deckhands who look after the
+        sailing, the meals and the cleaning. There are no other guests, and you plan the route with your captain, stopping in the bays you like
+        for as long as you like. A private charter suits families and groups of friends, and split between the guests it is often the best value
+        way to spend a week at sea.
+      </p>
+      <p>
+        For a luxury gulet charter, look at the larger boats over 40 metres. They have more space on deck and room for more guests. In Turkey these boats start at around {t.bigFrom ? euro(t.bigFrom) : "the top of the range"} a week. Every boat
+        page lists its cabins, guest numbers, equipment and weekly prices.
+      </p>
+      <h2>Turkish gulet charter prices</h2>
+      <p>
+        Across the {t.count} private gulets we list in Turkey, a week costs from {euro(t.min)} to {euro(t.max)} for the whole boat with crew. Half of
+        them start at {euro(t.median)} a week or less. Prices rise from spring and autumn to July and August, and the size of the boat matters most.
+        On most gulets in Turkey cruising fuel and port fees are included, while food and drinks are added as a package or paid on board.
+      </p>
+      <p>
+        On a smaller budget, book a single cabin on a <Link href="/cabin-charter">cabin charter</Link>, or take a short private{" "}
+        <Link href="/3-nights-charter">3 nights charter</Link> in spring or autumn.
+      </p>
+    </div>
   );
 }
