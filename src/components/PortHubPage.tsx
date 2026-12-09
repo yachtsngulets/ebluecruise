@@ -44,7 +44,7 @@ const allInclusive = {
   boats: [
     { name: "Bella Mare", href: "/all-boats/bella-mare", guests: 12, range: "€33,000 to €54,000", months: "April €33,000 · May €40,000 · June €47,000 · July and August €54,000 · September €47,000 · October €40,000" },
     { name: "Wicked Felina", href: "/all-boats/wicked-felina", guests: 10, range: "€21,500 to €27,800", months: "May €21,500 · June €24,300 · July and August €27,800 · September €24,300 · October €21,500 (no April sailings)" },
-    { name: "Bodrum Queen", href: null, guests: 12, range: "€13,750 to €20,750", months: "Depends on the month" },
+    { name: "Bodrum Queen", href: "/all-boats/bodrum-queen", guests: 12, range: "€13,750 to €20,750", months: "Depends on the month" },
   ],
   included: [
     "The private gulet with its crew, and fuel for normal cruising",

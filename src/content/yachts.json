@@ -2346,5 +2346,27 @@
     ],
     "source": null,
     "category": "catamaran"
+  },
+  {
+    "name": "Bodrum Queen",
+    "country": "turkey",
+    "port": "bodrum",
+    "cabins": 6,
+    "cabinsLabel": "6",
+    "lengthM": 27.0,
+    "guests": 12,
+    "type": "Gulet",
+    "source": "https://miryaguletcharter.com/bodrum-queen-gulet/",
+    "slug": "bodrum-queen",
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2022/10/bodrum-queen-gulet-photo1.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2022/10/bodrum-queen-gulet-photo5.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2022/10/bodrum-queen-gulet-photo6.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2022/10/bodrum-queen-gulet-photo4.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2022/10/bodrum-queen-gulet-photo7.jpg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/bodrum-queen-gulet/",
+    "summary": "Bodrum Queen is a 27 m gulet from Bodrum with 6 en-suite cabins for up to 12 guests and a crew of 4.",
+    "category": "gulet"
   }
 ]

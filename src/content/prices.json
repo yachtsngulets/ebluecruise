@@ -2800,5 +2800,36 @@
   ],
   "from": 1350,
   "source": "golden"
+ },
+ "bodrum-queen": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1500
+   },
+   {
+    "label": "June",
+    "price": 1800
+   },
+   {
+    "label": "July",
+    "price": 2250
+   },
+   {
+    "label": "August",
+    "price": 2250
+   },
+   {
+    "label": "September",
+    "price": 1800
+   },
+   {
+    "label": "October",
+    "price": 1500
+   }
+  ],
+  "from": 1500,
+  "source": "mirya"
  }
 }
