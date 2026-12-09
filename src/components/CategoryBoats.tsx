@@ -1,5 +1,6 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { useRef, useState, type ReactNode } from "react";
 import { YachtCard } from "@/components/YachtCard";
 import { CABIN_STEPS, COUNTRY_NAMES, FilterBar, FilterSelect, GUEST_STEPS, portLabel } from "@/components/FilterBar";
@@ -14,6 +15,9 @@ const SPLIT_AT = 18;
 
 type Props = {
   label: string; // "Motorsailers"
+  slug: string;
+  /** Boat types for the mobile-only type dropdown, which replaces the type tabs on small screens. */
+  types: { slug: string; label: string; path: string; count: number }[];
   list: Yacht[];
   features: FeatureOption[];
   /** Shown above the boat cards of one country, e.g. the port hub links for Turkish gulets. */
@@ -23,12 +27,13 @@ type Props = {
 };
 
 /** The filter bar of a boat-type page and the boat lists, grouped by country. Every boat is in the server HTML. */
-export function CategoryBoats({ label, list, features, countryNote, between }: Props) {
+export function CategoryBoats({ label, slug, types, list, features, countryNote, between }: Props) {
   const [where, setWhere] = useState("");
   const [guests, setGuests] = useState(0);
   const [cabins, setCabins] = useState(0);
   const [feature, setFeature] = useState("");
   const results = useRef<HTMLDivElement>(null);
+  const router = useRouter();
 
   const countries = Object.keys(COUNTRY_NAMES).filter((c) => list.some((y) => y.country === c));
   const [country = "", port = ""] = where.split(":");
@@ -61,6 +66,11 @@ export function CategoryBoats({ label, list, features, countryNote, between }: P
                   </optgroup>
                 );
               })}
+            </FilterSelect>
+          </div>
+          <div className="col-span-2 lg:hidden">
+            <FilterSelect label="Boat type" value={slug} onChange={(v) => router.push(types.find((t) => t.slug === v)!.path)}>
+              {types.map((t) => <option key={t.slug} value={t.slug}>{t.label} ({t.count})</option>)}
             </FilterSelect>
           </div>
           <FilterSelect label="Guests" value={guests} onChange={(v) => setGuests(Number(v))}>

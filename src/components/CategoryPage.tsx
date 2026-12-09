@@ -27,7 +27,7 @@ export function CategoryPage({ slug }: { slug: string }) {
       <PageHero title={c.h1} subtitle={c.intro} crumbs={[{ label: "All Boats", href: "/all-boats" }, { label: c.label, href: c.path }]} />
       <TrustBar />
       <div className="mx-auto max-w-6xl px-4 py-10">
-        <nav aria-label="Boat types" className="flex flex-wrap gap-2">
+        <nav aria-label="Boat types" className="hidden flex-wrap gap-2 lg:flex">
           {boatCategories.map((o) => (
             <Link
               key={o.slug}
@@ -40,6 +40,8 @@ export function CategoryPage({ slug }: { slug: string }) {
         </nav>
         <CategoryBoats
           label={c.label}
+          slug={slug}
+          types={boatCategories.map((o) => ({ slug: o.slug, label: o.label, path: o.path, count: yachts.filter((y) => y.category === o.slug).length }))}
           list={list}
           features={collections.map((k) => ({ slug: k.slug, title: k.title, boats: k.boats.filter((b) => list.some((y) => y.slug === b)) })).filter((k) => k.boats.length)}
           countryNote={slug === "gulet" ? { country: "turkey", node: <PortHubNote /> } : undefined}

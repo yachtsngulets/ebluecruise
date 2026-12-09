@@ -39,7 +39,7 @@ export default function AllBoatsPage({ searchParams }: PageProps<"/all-boats">) 
       />
       <TrustBar />
       <div className="mx-auto max-w-6xl px-4 py-10">
-        <nav aria-label="Boat types" className="mb-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+        <nav aria-label="Boat types" className="mb-8 hidden gap-3 lg:grid lg:grid-cols-6">
           {boatCategories.map((c) => (
             <Link key={c.slug} href={c.path} className="rounded-2xl border border-sea-100 bg-white p-4 text-center shadow-sm transition hover:-translate-y-0.5 hover:border-sea-500">
               <span className="block font-display text-lg font-bold text-sea-900">{c.label}</span>
