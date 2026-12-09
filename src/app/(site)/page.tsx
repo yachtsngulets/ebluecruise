@@ -61,11 +61,11 @@ const countries = [
 ];
 
 export const metadata: Metadata = {
-  title: { absolute: "Blue Cruise in Turkey, Greece & Croatia | eBlueCruise" },
-  description:
-    "Gulet charter since 2011. Plan your blue cruise in Turkey, Greece or Croatia with a local broker: private gulets, cabin charters from €520 and 3 night cruises.",
+  title: { absolute: "Blue Cruise Holidays in the Mediterranean | eBlueCruise" },
+  description: "Plan your blue cruise holiday on a gulet in Turkey, Greece or Croatia. Compare boats, routes and weekly prices, with private and cabin options.",
   alternates: { canonical: "/" },
-  openGraph: { siteName: site.name, type: "website", images: [heroPhoto] },
+  openGraph: { siteName: site.name, type: "website", title: "Blue Cruise Holidays in the Mediterranean | eBlueCruise", description: "Plan your blue cruise holiday on a gulet in Turkey, Greece or Croatia. Compare boats, routes and weekly prices, with private and cabin options.", images: [heroPhoto] },
+  twitter: { card: "summary_large_image", title: "Blue Cruise Holidays in the Mediterranean | eBlueCruise", description: "Plan your blue cruise holiday on a gulet in Turkey, Greece or Croatia. Compare boats, routes and weekly prices, with private and cabin options.", images: [heroPhoto] },
 };
 
 const homeFaq = [
@@ -119,7 +119,7 @@ export default function HomePage() {
         <div className="relative mx-auto max-w-5xl px-4 pb-14 pt-12 text-center sm:pb-20 sm:pt-28">
           <p className="font-display text-2xl italic text-sun-400 sm:text-3xl">Sail the Blue, Live the Dream</p>
           <h1 className="mt-4 font-display text-4xl font-bold leading-tight sm:text-6xl">
-            Blue Cruise Holidays in Turkey, Greece &amp; Croatia
+            Blue Cruise Holidays in the Mediterranean
           </h1>
           <p className="mx-auto mt-6 hidden max-w-3xl text-lg text-white/90 sm:block">
             Escape into the blue waters of the Mediterranean with custom-designed gulet charters. Discover exclusive boat
@@ -268,10 +268,10 @@ export default function HomePage() {
               <Link href="/itineraries/turkey/marmaris">Marmaris</Link>, Göcek and{" "}
               <Link href="/itineraries/turkey/fethiye">Fethiye</Link>, and lead to the Gulf of Gökova, the 12 Islands, Kekova and the
               Lycian coast. The season runs from April to November, with the warmest sea from July to September. For bays, seasons
-              and practical tips, read our <Link href="/places-to-visit/turkey">blue cruise Turkey guide</Link>.
+              and practical tips, read our guide to a <Link href="/places-to-visit/turkey">blue cruise in Turkey</Link>.
             </p>
             <p>
-              You can charter a <Link href="/gulet-charter">private gulet</Link> for your own group, book a single cabin on a{" "}
+              Book a private <Link href="/gulet-charter">gulet charter</Link> for your own group, book a single cabin on a{" "}
               <Link href="/cabin-charter">cabin charter</Link>, or take a short <Link href="/3-nights-charter">3 nights cruise</Link> in
               spring and autumn. We have arranged blue cruise holidays in Turkey, Greece and Croatia since 2011.
             </p>
