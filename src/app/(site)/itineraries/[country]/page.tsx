@@ -1,3 +1,4 @@
+import { PortHubCards } from "@/components/PortHubCards";
 import { PinImage } from "@/components/PinImage";
 import type { Metadata } from "next";
 import { SidebarSearch } from "@/components/SidebarSearch";
@@ -70,6 +71,12 @@ export default async function CountryItinerariesPage({ params }: PageProps<"/iti
               </>
             )}
           </p>
+          {country === "turkey" && (
+            <section className="mt-12">
+              <h2 className="mb-4 font-display text-2xl font-bold text-sea-900">Choose your departure port</h2>
+              <PortHubCards />
+            </section>
+          )}
           {ports.map((p) => (
             <section key={p} className="mt-12">
               <div className="mb-4 flex items-end justify-between">

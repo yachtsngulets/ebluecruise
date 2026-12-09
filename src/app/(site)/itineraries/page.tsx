@@ -5,6 +5,7 @@ import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 import { RouteCard } from "@/components/RouteCard";
 import { QuoteCta } from "@/components/QuoteCta";
+import { PortHubCards } from "@/components/PortHubCards";
 import { countries, routesIn } from "@/lib/content";
 
 export const metadata: Metadata = {
@@ -43,6 +44,12 @@ export default function ItinerariesPage() {
                 </Link>
               </div>
               <div className="grid gap-5 md:grid-cols-2">{featured.map((r) => <RouteCard key={r.slug} route={r} />)}</div>
+              {c.slug === "turkey" && (
+                <>
+                  <h3 className="mb-4 mt-8 font-display text-2xl font-bold text-sea-900">Turkey by departure port</h3>
+                  <PortHubCards />
+                </>
+              )}
             </section>
           );
         })}

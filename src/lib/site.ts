@@ -29,7 +29,7 @@ export const trustPoints = [
   { title: "Best rate guarantee", text: "Direct, transparent pricing" },
 ];
 
-export type NavItem = { label: string; href: string; children?: NavItem[] };
+export type NavItem = { label: string; href: string; children?: NavItem[]; indent?: boolean };
 
 // "Get A Quote" is rendered separately as the centred highlighted button.
 export const navLeft: NavItem[] = [
@@ -57,6 +57,11 @@ export const navRight: NavItem[] = [
     href: "/itineraries",
     children: [
       { label: "Turkey", href: "/itineraries/turkey" },
+      { label: "Bodrum", href: "/itineraries/turkey/bodrum", indent: true },
+      { label: "Marmaris", href: "/itineraries/turkey/marmaris", indent: true },
+      { label: "Fethiye", href: "/itineraries/turkey/fethiye", indent: true },
+      { label: "Göcek", href: "/itineraries/turkey/gocek", indent: true },
+      { label: "Bozburun", href: "/itineraries/turkey/bozburun", indent: true },
       { label: "Greece", href: "/itineraries/greece" },
       { label: "Croatia", href: "/itineraries/croatia" },
     ],

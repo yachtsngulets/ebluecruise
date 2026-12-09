@@ -14,7 +14,7 @@ function DesktopItem({ item }: { item: NavItem }) {
         <ul className="invisible absolute left-0 top-full z-20 min-w-44 rounded-md bg-white py-2 shadow-lg opacity-0 transition group-hover:visible group-hover:opacity-100">
           {item.children.map((c) => (
             <li key={c.href}>
-              <Link href={c.href} className="block px-4 py-2 text-sm text-sea-900 hover:bg-sea-100">
+              <Link href={c.href} className={`block py-2 text-sm hover:bg-sea-100 ${c.indent ? "pl-8 pr-4 text-slate-600" : "px-4 text-sea-900"}`}>
                 {c.label}
               </Link>
             </li>
@@ -75,7 +75,7 @@ export function Header() {
                   {i.label}
                 </Link>
                 {i.children?.map((c) => (
-                  <Link key={c.href} href={c.href} onClick={() => setOpen(false)} className="block py-1 pl-4 text-sm text-white/70">
+                  <Link key={c.href} href={c.href} onClick={() => setOpen(false)} className={`block py-1 text-sm text-white/70 ${c.indent ? "pl-8" : "pl-4"}`}>
                     {c.label}
                   </Link>
                 ))}
