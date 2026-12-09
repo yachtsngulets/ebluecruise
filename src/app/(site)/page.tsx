@@ -70,7 +70,7 @@ export const metadata: Metadata = {
 
 const homeFaq = [
   { q: "How much does a blue cruise cost?", a: "A cabin on a shared gulet starts at about €520 per person for 3 nights and €940 per person for 6 nights in Turkey. A private gulet for a group usually costs from €5,000 to over €50,000 a week, depending on the size of the boat and the month." },
-  { q: "When is the best time for a blue cruise in Turkey?", a: "The season runs from April to November. June and September offer warm water and fewer boats, July and August are the warmest and busiest months, and May and October are ideal for short, quiet cruises." },
+  { q: "When is the best time for a blue cruise?", a: "In Turkey, Greece and Croatia the season runs from April to November, and the sea is warmest from July to September. June and September offer warm water and fewer boats, July and August are the busiest months, and May and October are ideal for short, quiet cruises." },
   { q: "What is included in a gulet charter?", a: "A private charter includes the boat, captain and crew. On most gulets in Turkey cruising fuel and port fees are included too. On motor yachts, bareboats, catamarans and some larger gulets, and on every yacht in Greece and Croatia, fuel and port fees are extra and paid from an APA. Food and drinks are added as a package or paid on board. A cabin charter in Turkey includes full board." },
   { q: "Where does a blue cruise start?", a: "In Turkey the main ports are Bodrum, Marmaris, Göcek and Fethiye. In Greece cruises start from Kos, Rhodes and Corfu, and in Croatia from Split and Dubrovnik." },
   { q: "Can we choose our own route?", a: "On a private charter, yes. The captain shapes the route around your wishes and the weather. Cabin charters follow a fixed weekly route." },
@@ -262,13 +262,24 @@ export default function HomePage() {
               Aegean coast in the 1950s. Read our full guide:{" "}
               <Link href="/what-is-a-blue-cruise">what is a blue cruise and how it works</Link>.
             </p>
-            <h2 className="mt-8 font-display text-3xl font-bold text-sea-900">Blue cruise in Turkey</h2>
+            <h2 className="mt-8 font-display text-3xl font-bold text-sea-900">Where to sail: Turkey, Greece and Croatia</h2>
             <p>
               Turkey is the home of the blue cruise. The most popular routes start in <Link href="/itineraries/turkey/bodrum">Bodrum</Link>,{" "}
               <Link href="/itineraries/turkey/marmaris">Marmaris</Link>, Göcek and{" "}
               <Link href="/itineraries/turkey/fethiye">Fethiye</Link>, and lead to the Gulf of Gökova, the 12 Islands, Kekova and the
-              Lycian coast. The season runs from April to November, with the warmest sea from July to September. For bays, seasons
-              and practical tips, read our guide to a <Link href="/places-to-visit/turkey">blue cruise in Turkey</Link>.
+              Lycian coast. For bays, seasons and practical tips, read our guide to a{" "}
+              <Link href="/places-to-visit/turkey">blue cruise in Turkey</Link>.
+            </p>
+            <p>
+              In Greece, our routes sail the Dodecanese from <Link href="/itineraries/greece/kos">Kos</Link> and{" "}
+              <Link href="/itineraries/greece/rhodes">Rhodes</Link>, past the medieval Old Town of Rhodes and quiet islands close to the
+              Turkish coast. See our guide to a <Link href="/places-to-visit/greece">blue cruise in Greece</Link>.
+            </p>
+            <p>
+              Croatia&apos;s Dalmatian coast is made for island hopping. Routes between{" "}
+              <Link href="/itineraries/croatia/split">Split</Link> and <Link href="/itineraries/croatia/dubrovnik">Dubrovnik</Link>{" "}
+              take in Hvar, Korčula and hidden Adriatic coves. Read more about a{" "}
+              <Link href="/places-to-visit/croatia">blue cruise in Croatia</Link>.
             </p>
             <p>
               Book a private <Link href="/gulet-charter">gulet charter</Link> for your own group, book a single cabin on a{" "}
