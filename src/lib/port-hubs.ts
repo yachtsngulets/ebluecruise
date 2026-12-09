@@ -1,0 +1,80 @@
+// Regional route hubs: Turkish departure ports that get a full sales page on /itineraries/turkey/{port}.
+// Every fact here comes from content already on the site (place guides, cabin cruises, 3-nights page, boat data).
+
+export type PortHub = {
+  port: string;
+  name: string;
+  /** Opening paragraph. Uses "blue cruise from {City}" and "{City} gulet charter". */
+  intro: string;
+  /** Second paragraph on what the coast around the port offers. */
+  coast: string;
+  /** Port whose fleet is shown when no boats are based at this port. */
+  fleetFrom?: string;
+  /** Cabin cruise slugs that board in this port. */
+  cabins: string[];
+  /** Whether the 3-nights charter page has a programme from this port. */
+  threeNights: boolean;
+  /** Short arrival summary, taken from the place guide. */
+  arrival: string;
+  /** Slug of the place guide. */
+  guide: string;
+};
+
+export const portHubs: PortHub[] = [
+  {
+    port: "bodrum",
+    name: "Bodrum",
+    intro:
+      "Bodrum is the best-known place to start a blue cruise from Turkey's Aegean coast. White houses climb around two bays below the Castle of St Peter, the harbour is lined with classic wooden gulets, and within a few hours you are anchored in a quiet pine bay. A blue cruise from Bodrum can stay in the sheltered Gulf of Gökova, cross to the Greek islands of the North Dodecanese, or sail one way along the coast to Bozburun, Marmaris, Göcek or Fethiye. A Bodrum gulet charter gives your group the whole boat with its captain and crew, and the route is shaped around you.",
+    coast:
+      "To the east lies the Gulf of Gökova, with Orak Island, the fishing village of Çökertme, the Seven Islands, Longoz and Tuzla bays, Sedir (Cleopatra) Island and English Harbour. To the west, Kos and the islands of the North Dodecanese are a short sail away. Bodrum also has the largest fleet on this site, so there is a wide choice of boat sizes and budgets.",
+    cabins: ["bodrum-gokova-premium-6-nights", "bodrum-gokova-6-nights", "bodrum-karacasogut-3-nights"],
+    threeNights: true,
+    arrival:
+      "Milas–Bodrum Airport (BJV) is about 36 km from Bodrum town, a drive of 35 to 45 minutes by private transfer, taxi or the Havaş airport shuttle. Gulets board at Bodrum harbour below the castle or at Milta Bodrum Marina, both in the town centre. Your captain confirms the exact berth a few days before departure.",
+    guide: "bodrum",
+  },
+  {
+    port: "marmaris",
+    name: "Marmaris",
+    intro:
+      "Marmaris sits in a deep natural harbour ringed by pine-covered mountains, where the Aegean meets the Mediterranean. Its marinas are a major base for gulets and yachts, which makes it one of the most flexible places to start a blue cruise from Turkey. A blue cruise from Marmaris can head east to Ekincik, Dalyan and Göcek, south into the quiet gulfs of the Bozburun peninsula, or across to the Greek islands of Symi and Rhodes. A Marmaris gulet charter gives your group the whole boat with its crew, on a route you plan with your captain.",
+    coast:
+      "The Hisarönü and Yeşilova gulfs around Bozburun and Selimiye are among the most sheltered waters on the coast. Heading east, you reach ancient Loryma at Bozukkale, Serçe Harbour, Ekincik and the Dalyan river, then the Göcek islands. Marmaris also has bareboat sailing yachts and catamarans for experienced sailors.",
+    cabins: ["marmaris-fethiye-6-nights", "marmaris-fethiye-3-nights"],
+    threeNights: true,
+    arrival:
+      "The nearest airport is Dalaman (DLM), about 95 km away, around 1.5 hours by private transfer or Havaş shuttle bus. Milas–Bodrum Airport is about 2.5 to 3 hours away. Gulets board at Marmaris harbour, Netsel Marina or Marmaris Yacht Marina. Netsel and the harbour are in the town centre, and Yacht Marina is about 10 minutes by taxi.",
+    guide: "marmaris",
+  },
+  {
+    port: "fethiye",
+    name: "Fethiye",
+    intro:
+      "Fethiye is a lively harbour town on the Lycian coast, set in a wide bay full of islands, with ancient rock tombs above the town and the Blue Lagoon of Ölüdeniz a short drive away. A blue cruise from Fethiye can sail west through the Göcek islands, east to Kalkan, Kaş and the Sunken City of Kekova, or one way along the coast to Marmaris, Bozburun or Bodrum. A Fethiye gulet charter gives your group the whole boat with its captain and crew, and it is close to Dalaman airport.",
+    coast:
+      "West of Fethiye are the Yassıca islands, Tersane Island and Cleopatra's Bath in the Gulf of Göcek. To the east are Gemiler (St. Nicholas) Island, Butterfly Valley, Kalkan and Kaş, then the Kekova region with Simena castle and the ruins under the sea. The town's fish market and Tuesday market are close to the harbour.",
+    cabins: ["fethiye-marmaris-3-nights"],
+    threeNights: true,
+    arrival:
+      "Dalaman Airport (DLM) is about 50 km from Fethiye, a drive of 45 to 60 minutes by private transfer or Havaş shuttle bus. Gulets board at Fethiye harbour or Ece Marina on the seafront promenade, within walking distance of the centre and the fish market.",
+    guide: "fethiye",
+  },
+  {
+    port: "bozburun",
+    name: "Bozburun",
+    intro:
+      "Bozburun is a small fishing village at the tip of a rugged peninsula south-west of Marmaris, famous for its master gulet builders. Its quiet harbour, the nearby village of Selimiye and the remote bays of the Hisarönü Gulf make it one of the most authentic and peaceful places to start. A blue cruise from Bozburun can circle the sheltered gulfs, cross to the South Dodecanese, or sail one way to Marmaris, Göcek, Fethiye or Bodrum. A Bozburun gulet charter suits groups who want calm water and village life rather than a busy marina.",
+    coast:
+      "The Hisarönü and Yeşilova gulfs are well sheltered, with pine-clad hills and small villages such as Selimiye and Orhaniye. To the south, Symi and Rhodes are within reach on a cross-border route.",
+    fleetFrom: "marmaris",
+    cabins: [],
+    threeNights: false,
+    arrival:
+      "Dalaman Airport is about 150 km away, roughly 2 to 2.5 hours by private transfer. The road from Marmaris to Bozburun is about 50 km and winds along the peninsula. Gulets board in Bozburun's small village harbour, where the boats moor right in front of the cafés, and your transfer drops you at the quay.",
+    guide: "bozburun",
+  },
+];
+
+export const getPortHub = (country: string, port: string) =>
+  country === "turkey" ? portHubs.find((h) => h.port === port) : undefined;

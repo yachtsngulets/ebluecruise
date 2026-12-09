@@ -1,0 +1,249 @@
+import Link from "next/link";
+import { PageHero } from "@/components/PageHero";
+import { YachtCard } from "@/components/YachtCard";
+import { QuoteCta } from "@/components/QuoteCta";
+import { FaqJsonLd } from "@/components/FaqJsonLd";
+import { CabinCruiseCard } from "@/components/CabinCruiseCard";
+import { routeHref, routesIn, yachts, type Route } from "@/lib/content";
+import { euro, getPrice } from "@/lib/prices";
+import { getCabinCruise, fromPrice, eur, type CabinCruise } from "@/lib/cabin-cruises";
+import { type PortHub } from "@/lib/port-hubs";
+
+const SHOW_BOATS = 12;
+const crewed = (c: string) => c !== "bareboat" && c !== "catamaran";
+const h2 = "mt-14 font-display text-3xl font-bold text-sea-900";
+
+/** One line per route: length, shape and the stops in between. */
+function routeLine(r: Route) {
+  const stops = r.days
+    .slice(1, -1)
+    .map((d) => d.title.replace(/ Harbour$/, ""))
+    .slice(0, 4)
+    .join(", ");
+  return `${r.nights} nights, ${r.roundTrip ? "round trip" : `one way to ${r.endPort}`}. ${stops}.`;
+}
+
+/** Prices are per week for the whole boat; median of the low-season "from" prices. */
+function priceStats(boats: { slug: string; category: string }[]) {
+  const rows = boats
+    .filter((b) => crewed(b.category))
+    .map((b) => getPrice(b.slug))
+    .filter((p) => p?.from)
+    .map((p) => ({ low: p!.from!, high: Math.max(p!.from!, ...p!.rows.map((r) => r.price ?? 0)) }));
+  if (!rows.length) return null;
+  const lows = rows.map((r) => r.low).toSorted((a, b) => a - b);
+  return {
+    count: rows.length,
+    min: lows[0],
+    max: Math.max(...rows.map((r) => r.high)),
+    median: lows[Math.floor(lows.length / 2)],
+  };
+}
+
+const allInclusive = {
+  boats: [
+    { name: "Bella Mare", href: "/all-boats/bella-mare", guests: 12, range: "€33,000 to €54,000", months: "April €33,000 · May €40,000 · June €47,000 · July and August €54,000 · September €47,000 · October €40,000" },
+    { name: "Wicked Felina", href: "/all-boats/wicked-felina", guests: 10, range: "€21,500 to €27,800", months: "May €21,500 · June €24,300 · July and August €27,800 · September €24,300 · October €21,500 (no April sailings)" },
+    { name: "Bodrum Queen", href: null, guests: 12, range: "€13,750 to €20,750", months: "Depends on the month" },
+  ],
+  included: [
+    "The private gulet with its crew, and fuel for normal cruising",
+    "Breakfast, lunch and dinner cooked by the chef, with seafood for dinner at least three nights",
+    "Freshly squeezed orange juice and coffee every morning",
+    "Tea and cake in the afternoon",
+    "As much water, soft drinks, tea and coffee as you like",
+    "Ten bottles of Turkish wine",
+    "Private transfers between Bodrum Airport and the boat, on arrival and departure",
+    "A guided tour of a Bodrum village",
+  ],
+  excluded: [
+    "Alcohol beyond the wine (the crew can buy it for you at supermarket prices)",
+    "A tip for the crew",
+    "Berths in private marinas",
+    "Fuel for motorised water toys, on boats that carry them",
+    "Port and tax fees if you visit the Greek islands",
+  ],
+};
+
+export function PortHubPage({ hub, country }: { hub: PortHub; country: string }) {
+  const n = hub.name;
+  const list = routesIn(country, hub.port);
+  const fleetPort = hub.fleetFrom ?? hub.port;
+  const fleetName = hub.fleetFrom ? hub.fleetFrom.charAt(0).toUpperCase() + hub.fleetFrom.slice(1) : n;
+  const fleet = yachts.filter((y) => y.country === country && y.port === fleetPort);
+  const shown = fleet.filter((y) => y.images.length > 0).slice(0, SHOW_BOATS);
+  const stats = priceStats(fleet);
+  const cabins = hub.cabins.map(getCabinCruise).filter(Boolean) as CabinCruise[];
+  const guideHref = `/places-to-visit/turkey/${hub.guide}`;
+  const isBodrum = hub.port === "bodrum";
+
+  const faq = [
+    {
+      q: `How much does a ${n} gulet charter cost?`,
+      a: stats
+        ? `Weekly prices for the whole boat with crew start at ${euro(stats.min)} and go up to ${euro(stats.max)} in high season for the largest boats${hub.fleetFrom ? ` based in nearby ${fleetName}` : ` based in ${n}`}. Half of the ${stats.count} priced boats start at ${euro(stats.median)} a week or less. The final price depends on your dates.`
+        : `Prices depend on the boat and the month. Send us your dates for an offer.`,
+    },
+    {
+      q: `Which routes start in ${n}?`,
+      a: `${list.length} seven-night routes start in ${n}: ${list.map((r) => r.name).join(", ")}. On a private charter your captain can change the route around your wishes and the weather.`,
+    },
+    { q: `How do I get to the boat in ${n}?`, a: hub.arrival },
+    {
+      q: "What is included in the weekly price?",
+      a: "On most gulets in Turkey the weekly price includes the boat, captain and crew, cruising fuel and port fees. Food and drinks are added as a package or paid on board. On motor yachts and some larger gulets, fuel and port fees are extra and paid from an APA (advance provisioning allowance).",
+    },
+    ...(isBodrum
+      ? [{
+          q: "Can I book an all inclusive blue cruise from Bodrum?",
+          a: "Yes, on three gulets: Bella Mare (12 guests, €33,000 to €54,000 a week), Wicked Felina (10 guests, €21,500 to €27,800 a week) and Bodrum Queen (12 guests, €13,750 to €20,750 a week). The price covers the boat, crew, cruising fuel, all meals, soft drinks, ten bottles of Turkish wine, Bodrum Airport transfers and a village tour. For any other boat we can put together an inclusive package on request.",
+        }]
+      : cabins.length
+        ? [{
+            q: `Can I book a single cabin from ${n}?`,
+            a: `Yes. ${cabins.map((c) => `${c.title} from ${eur(fromPrice(c))} per person`).join("; ")}. Cabin cruises follow a fixed route on set dates.`,
+          }]
+        : []),
+  ];
+
+  return (
+    <>
+      <FaqJsonLd faq={faq} />
+      <PageHero
+        title={`${n} Blue Cruise`}
+        subtitle={`${list.length} gulet routes, ${hub.fleetFrom ? `boats from nearby ${fleetName}` : `${fleet.length} boats based in ${n}`} and weekly prices for a private charter.`}
+        crumbs={[
+          { label: "Itineraries", href: "/itineraries" },
+          { label: "Turkey", href: "/itineraries/turkey" },
+          { label: n, href: `/itineraries/turkey/${hub.port}` },
+        ]}
+      />
+      <div className="mx-auto max-w-6xl px-4 py-14">
+        <div className="prose-ebc max-w-3xl">
+          <p className="text-lg">{hub.intro}</p>
+          <p>{hub.coast}</p>
+        </div>
+
+        <h2 className={h2}>Routes from {n}</h2>
+        <ul className="mt-6 grid gap-4 md:grid-cols-2">
+          {list.map((r) => (
+            <li key={r.slug} className="rounded-xl border border-sea-100 bg-cream-50 p-5">
+              <Link href={routeHref(r)} className="font-display text-xl font-bold text-sea-900 hover:text-coral-500">{r.name}</Link>
+              <p className="mt-1 text-sm text-slate-700">{routeLine(r)}</p>
+            </li>
+          ))}
+        </ul>
+
+        <h2 className={h2}>Gulets and yachts based in {hub.fleetFrom ? fleetName : n}</h2>
+        <p className="mt-3 max-w-3xl text-slate-700">
+          {hub.fleetFrom
+            ? `There are no boats listed with ${n} as their home port. For a cruise from ${n} we suggest boats based in nearby ${fleetName}, about 50 km away by road. Here are some of them, with the weekly price for the whole boat.`
+            : `${fleet.length} boats on our site are based in ${n}. Here are ${shown.length < fleet.length ? `${shown.length} of them` : "all of them"}, with the weekly price for the whole boat. `}
+          {" "}
+          <Link href="/all-boats" className="font-semibold text-sea-700 underline">See every boat</Link>.
+        </p>
+        <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {shown.map((y, i) => <YachtCard key={y.slug} yacht={y} index={i} />)}
+        </div>
+
+        <h2 className={h2}>{n} blue cruise prices</h2>
+        <div className="prose-ebc mt-4 max-w-3xl">
+          {stats && (
+            <p>
+              Across the {stats.count} crewed boats with prices {hub.fleetFrom ? `in ${fleetName}` : `in ${n}`}, a private week costs from{" "}
+              <strong>{euro(stats.min)}</strong> to <strong>{euro(stats.max)}</strong>. Half of them start at {euro(stats.median)} a week or
+              less. Prices are for the whole boat, not per person. They rise from the low season in spring and autumn to the high season in July and
+              August, and the size of the boat matters most.
+            </p>
+          )}
+          <p>
+            On most gulets in Turkey the weekly price includes the boat, the captain and crew, cruising fuel and port fees. Food and drinks are
+            added as a package or paid on board. On motor yachts and some larger gulets, fuel and port fees are extra and paid from an APA. Read{" "}
+            <Link href="/what-is-apa">what APA is and how it works</Link>.
+          </p>
+        </div>
+
+        {isBodrum && (
+          <>
+            <h2 className={h2}>All inclusive blue cruise from Bodrum</h2>
+            <p className="mt-3 max-w-3xl text-slate-700">
+              Three Bodrum gulets offer a fixed all inclusive week. These prices apply only to these three boats. For any other boat, we can put
+              together an inclusive package on request.
+            </p>
+            <div className="mt-5 overflow-x-auto">
+              <table className="w-full min-w-[560px] text-left text-sm">
+                <thead className="bg-sea-900 text-white">
+                  <tr><th className="p-3">Gulet</th><th className="p-3">Guests</th><th className="p-3">All inclusive, per week</th><th className="p-3">By month</th></tr>
+                </thead>
+                <tbody>
+                  {allInclusive.boats.map((b) => (
+                    <tr key={b.name} className="border-b border-sea-100">
+                      <td className="p-3 font-semibold">{b.href ? <Link href={b.href} className="text-sea-700 underline">{b.name}</Link> : b.name}</td>
+                      <td className="p-3">{b.guests}</td>
+                      <td className="p-3">{b.range}</td>
+                      <td className="p-3 text-slate-600">{b.months}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <div className="mt-6 grid gap-6 md:grid-cols-2">
+              <div>
+                <h3 className="font-display text-xl font-bold text-sea-900">What the price covers</h3>
+                <ul className="mt-2 list-disc space-y-1 pl-5 text-slate-700">{allInclusive.included.map((x) => <li key={x}>{x}</li>)}</ul>
+              </div>
+              <div>
+                <h3 className="font-display text-xl font-bold text-sea-900">What you pay separately</h3>
+                <ul className="mt-2 list-disc space-y-1 pl-5 text-slate-700">{allInclusive.excluded.map((x) => <li key={x}>{x}</li>)}</ul>
+              </div>
+            </div>
+          </>
+        )}
+
+        <h2 className={h2}>Cabin and 3-night options</h2>
+        <div className="prose-ebc mt-4 max-w-3xl">
+          {cabins.length > 0 ? (
+            <p>
+              Not travelling as a group? On a <Link href="/cabin-charter">cabin charter</Link> you book a single cabin on a shared gulet, on a fixed
+              route with set weekly dates. These cabin cruises board in {n}:
+            </p>
+          ) : (
+            <p>
+              There are no cabin cruises or 3-night charters from {n} itself. The nearest ones start in Marmaris: see the{" "}
+              <Link href="/cabin-charter">cabin charter</Link> cruises and the <Link href="/3-nights-charter">3 nights charter</Link>.
+            </p>
+          )}
+        </div>
+        {cabins.length > 0 && (
+          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{cabins.map((c) => <CabinCruiseCard key={c.slug} cruise={c} />)}</div>
+        )}
+        {hub.threeNights && (
+          <p className="mt-6 max-w-3xl text-slate-700">
+            Short on time? A private <Link href="/3-nights-charter" className="font-semibold text-sea-700 underline">3 nights charter</Link> from{" "}
+            {n} is possible in April, May, June, September, October and November.
+          </p>
+        )}
+
+        <h2 className={h2}>Getting to the boat</h2>
+        <div className="prose-ebc mt-4 max-w-3xl">
+          <p>{hub.arrival}</p>
+          <p>
+            For the town itself, local food, markets and what to see before you board, read our <Link href={guideHref}>{n} travel guide</Link>.
+          </p>
+        </div>
+
+        <h2 className={h2}>{n} blue cruise FAQ</h2>
+        <div className="mt-5 max-w-3xl space-y-3">
+          {faq.map((f) => (
+            <details key={f.q} className="rounded-xl border border-sea-100 bg-cream-50 p-4">
+              <summary className="cursor-pointer font-bold text-sea-900">{f.q}</summary>
+              <p className="mt-2 text-slate-700">{f.a}</p>
+            </details>
+          ))}
+        </div>
+
+        <div className="mt-14"><QuoteCta interest={`Blue cruise from ${n}`} /></div>
+      </div>
+    </>
+  );
+}

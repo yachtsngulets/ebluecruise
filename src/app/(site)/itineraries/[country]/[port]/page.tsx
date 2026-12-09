@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import { PageHero } from "@/components/PageHero";
 import { RouteCard } from "@/components/RouteCard";
 import { QuoteCta } from "@/components/QuoteCta";
+import { PortHubPage } from "@/components/PortHubPage";
+import { getPortHub } from "@/lib/port-hubs";
 import { countries, countryName, portName, portsIn, routesIn } from "@/lib/content";
 
 export function generateStaticParams() {
@@ -12,6 +14,15 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<"/itineraries/[country]/[port]">): Promise<Metadata> {
   const { country, port } = await params;
   const n = portName(port);
+  const hub = getPortHub(country, port);
+  if (hub) {
+    const full = `${n} Blue Cruise & Gulet Charter: Routes, Boats, Prices | eBlueCruise`;
+    return {
+      title: { absolute: full.length > 65 ? full.replace(", Prices", "") : full },
+      description: `Plan a blue cruise from ${n}: ${routesIn(country, port).length} gulet routes, boats with weekly prices, cabin options and how to reach the boat.`,
+      alternates: { canonical: `/itineraries/${country}/${port}` },
+    };
+  }
   return {
     title: `Blue Cruise from ${n}: Gulet Routes & Itineraries`,
     description: `All blue cruise itineraries departing from ${n}, ${countryName(country)}. One-way and round-trip gulet routes with day-by-day programmes.`,
@@ -23,6 +34,8 @@ export default async function PortPage({ params }: PageProps<"/itineraries/[coun
   const { country, port } = await params;
   const list = routesIn(country, port);
   if (!list.length) notFound();
+  const hub = getPortHub(country, port);
+  if (hub) return <PortHubPage hub={hub} country={country} />;
   const n = portName(port);
   return (
     <>
