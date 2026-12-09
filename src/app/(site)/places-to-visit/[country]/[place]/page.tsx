@@ -73,7 +73,12 @@ export default async function PlacePage({ params }: P) {
             <div>
               <p className="text-sm font-bold uppercase tracking-widest text-sun-400">Blue cruise destination · {countryName(country)}</p>
               <h1 className="mt-2 font-display text-4xl font-bold leading-tight sm:text-5xl">{p.h1}</h1>
-              <p className="mt-4 max-w-2xl text-lg text-white/85">{intro}</p>
+              <p className="mt-4 max-w-2xl text-lg text-white/85">
+                {intro.split(/(\[[^\]]+\]\([^)]+\))/).map((part, i) => {
+                  const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+                  return m ? <Link key={i} href={m[2]} className="font-semibold text-sun-400 underline">{m[1]}</Link> : part;
+                })}
+              </p>
             </div>
             <div className="flex flex-col gap-3">
               <Link href={`/get-a-quote?interest=${encodeURIComponent(`Blue cruise to ${p.name}`)}`} className="rounded-full bg-sun-400 py-3 text-center font-bold uppercase text-sea-950 hover:bg-sun-500">

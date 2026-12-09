@@ -209,8 +209,9 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
             </p>
           ) : (
             <p>
-              There are no cabin cruises or 3-night charters from {n} itself. The nearest ones start in Marmaris: see the{" "}
-              <Link href="/cabin-charter">cabin charter</Link> cruises and the <Link href="/3-nights-charter">3 nights charter</Link>.
+              There are no cabin cruises from {n} itself. The nearest ones start in {hub.cabinsNear}: see the{" "}
+              <Link href="/cabin-charter">cabin charter</Link> cruises.
+              {!hub.threeNights && <> The <Link href="/3-nights-charter">3 nights charter</Link> does not start in {n} either.</>}
             </p>
           )}
         </div>

@@ -1738,5 +1738,233 @@
     "text": "Savor a final breakfast on board with your fellow guests and crew. Disembarkation takes place at Marmaris Harbour around 09:00–10:00 AM."
    }
   ]
+ },
+ {
+  "slug": "from-gocek-to-gocek",
+  "country": "turkey",
+  "port": "gocek",
+  "startPort": "Göcek",
+  "endPort": "Göcek",
+  "via": null,
+  "nights": 7,
+  "roundTrip": true,
+  "name": "Göcek Round Trip (12 Islands)",
+  "h1": "Göcek Round Trip Blue Cruise (12 Islands)",
+  "seoTitle": "Göcek Round Trip Blue Cruise (12 Islands) | 7-Night Gulet Route",
+  "seoDescription": "A 7-night round trip from Göcek through the 12 Islands: Yassıca, Tersane, Cleopatra's Bath, Sarsala, Ekincik and an optional Dalyan river trip.",
+  "intro": "This round trip stays in the sheltered Gulf of Fethiye, where the 12 Islands sit within a short sail of Göcek. Hops between anchorages are short, the water is calm and most nights are spent in pine-backed coves, which makes it an easy first gulet week and a good choice for families. Midweek the gulet heads west to Ekincik, where you can take a river boat up to Dalyan, before coming back to Göcek's bays.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Göcek to a Nearby Bay",
+    "text": "Board your gulet in Göcek at around 16:00 and meet the captain and crew. After settling into your cabin you make a short hop to a quiet bay close to Göcek for a first swim and dinner at anchor."
+   },
+   {
+    "day": 2,
+    "title": "Yassıca Islands",
+    "text": "A morning among the Yassıca Islands, a cluster of small islets where the water is shallow and very clear. Swim between the islets, paddle a kayak along the shore and spend the night in one of the sheltered coves nearby."
+   },
+   {
+    "day": 3,
+    "title": "Tersane Island & Domuz Island",
+    "text": "On Tersane Island you can walk among the old ruins on its shore. In the afternoon the gulet moves to the green slopes of Domuz Island for more swimming and a calm evening."
+   },
+   {
+    "day": 4,
+    "title": "Cleopatra's Bath (Hamam Bay) & Bedri Rahmi",
+    "text": "Snorkel over the sunken Roman remains known as Cleopatra's Bath in Hamam Bay. Later you anchor at Bedri Rahmi Bay, where a fish painted on a rock by the Turkish artist Bedri Rahmi Eyüboğlu gives the cove its name."
+   },
+   {
+    "day": 5,
+    "title": "Sarsala Bay",
+    "text": "A slow day in Sarsala, a deep inlet with pine trees down to the water. Swim off the boat, walk the shore paths or simply rest on deck before dinner in the bay."
+   },
+   {
+    "day": 6,
+    "title": "Ekincik & Optional Dalyan Trip",
+    "text": "Sail west to Ekincik Bay. From here you can join a river trip up the Dalyan delta to the Lycian rock tombs and the ruins of Kaunos. Gulets cannot enter the protected Dalyan channel, so the river trip is made on small local wooden boats. The boat trip and the mud baths are paid separately."
+   },
+   {
+    "day": 7,
+    "title": "Göcek Bays & Göcek Town",
+    "text": "Back into the Gulf of Göcek for a last swim in one of its many coves. In the evening you can stroll through Göcek village, with its marinas, cafés and small shops."
+   },
+   {
+    "day": 8,
+    "title": "Göcek",
+    "text": "Breakfast on board, then check out at around 10:00 in Göcek."
+   }
+  ]
+ },
+ {
+  "slug": "from-gocek-to-kas-and-kekova",
+  "country": "turkey",
+  "port": "gocek",
+  "startPort": "Göcek",
+  "endPort": "Kekova",
+  "via": null,
+  "nights": 7,
+  "roundTrip": false,
+  "name": "Göcek to Kekova via Kaş",
+  "h1": "Göcek to Kekova via Kaş Blue Cruise",
+  "seoTitle": "Göcek to Kekova via Kaş Blue Cruise | 7-Night One-Way Gulet Route",
+  "seoDescription": "A 7-night one-way gulet cruise from Göcek to Kekova: Ölüdeniz, Gemiler Island, Kaş, the Sunken City, Kaleköy castle and the bays of Kekova.",
+  "intro": "This one-way route follows the Lycian coast east from Göcek. You pass Ölüdeniz and Gemiler Island, sail along the cliffs of Yedi Burunlar to the harbour town of Kaş, then spend the second half of the week in the Kekova region, among sunken ruins, a hilltop castle and quiet sheltered bays. It suits guests who enjoy history and an evening ashore as much as a day of swimming.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Göcek to a Nearby Bay",
+    "text": "Board in Göcek at around 16:00, meet the crew and make a short trip to a nearby bay for a swim and your first dinner at anchor."
+   },
+   {
+    "day": 2,
+    "title": "Ölüdeniz & Gemiler Island",
+    "text": "Sail past Ölüdeniz and its famous lagoon, then anchor at Gemiler (St. Nicholas) Island. Climb to the Byzantine church ruins on the island for the view over the coast."
+   },
+   {
+    "day": 3,
+    "title": "Yedi Burunlar & Yeşilköy",
+    "text": "A longer sailing day along Yedi Burunlar, the 'Seven Capes', where steep mountains drop straight into the sea. In the afternoon you anchor in the bay at Yeşilköy for a swim and the night."
+   },
+   {
+    "day": 4,
+    "title": "Kaş",
+    "text": "Arrive in Kaş, a small harbour town with an ancient theatre, narrow streets and lively cafés. Spend the evening ashore or dine on board in the harbour."
+   },
+   {
+    "day": 5,
+    "title": "Kekova Sunken City & Tersane Bay",
+    "text": "Cruise slowly along Kekova Island to see the ruins of the Sunken City under the water. Swimming over the ruins is not allowed, so the swim stop comes later at Tersane Bay, where the walls of an old church stand on the beach."
+   },
+   {
+    "day": 6,
+    "title": "Üçağız & Kaleköy Castle",
+    "text": "A short hop to Üçağız. From here you can walk up to Kaleköy (Simena) and its castle, with a view over the bay, the islands and Lycian tombs half in the water."
+   },
+   {
+    "day": 7,
+    "title": "Gökkaya & Bayındır",
+    "text": "Swim and kayak in Gökkaya Bay, sheltered by small islands, then spend the last evening at anchor in Bayındır Bay."
+   },
+   {
+    "day": 8,
+    "title": "Disembark",
+    "text": "Breakfast on board, then check out at around 10:00."
+   }
+  ]
+ },
+ {
+  "slug": "from-fethiye-to-gocek-islands-and-return-to-fethiye",
+  "country": "turkey",
+  "port": "fethiye",
+  "startPort": "Fethiye",
+  "endPort": "Fethiye",
+  "via": null,
+  "nights": 7,
+  "roundTrip": true,
+  "name": "Fethiye to Göcek Islands and Back",
+  "h1": "Fethiye to Göcek Islands and Back Blue Cruise",
+  "seoTitle": "Fethiye to Göcek Islands Blue Cruise | 7-Night Round-Trip Gulet Route",
+  "seoDescription": "A 7-night round trip from Fethiye: Gemiler, Butterfly Valley, Cold Water Bay, Sarsala, Cleopatra's Bath, Yassıca, Göbün, Göcek and Red Island.",
+  "intro": "This round trip starts and ends in Fethiye and spends the week in the gulf between Fethiye and Göcek. The first days follow the coast past Gemiler Island and Butterfly Valley, then the gulet works its way through the 12 Islands, from Sarsala and Cleopatra's Bath to Yassıca and Göbün, with an evening in Göcek village. Distances are short and the bays are sheltered, so there is plenty of time to swim.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Fethiye to Ölüdeniz and Gemiler",
+    "text": "Board in Fethiye at around 16:00 and meet the crew. The gulet sails a short way towards Ölüdeniz and the Gemiler area for a first swim and dinner at anchor."
+   },
+   {
+    "day": 2,
+    "title": "Gemiler, Butterfly Valley & Cold Water Bay",
+    "text": "Morning at Gemiler (St. Nicholas) Island and its Byzantine ruins, then a swim below the cliffs of Butterfly Valley. In the afternoon you reach Cold Water Bay, where cool spring water rises into the warm sea."
+   },
+   {
+    "day": 3,
+    "title": "Sarsala & Bedri Rahmi",
+    "text": "Cross into the Gulf of Göcek and anchor in Sarsala, a long inlet lined with pine trees. Later move to Bedri Rahmi Bay, named after the fish its artist painted on a rock."
+   },
+   {
+    "day": 4,
+    "title": "Cleopatra's Bath & Tersane Island",
+    "text": "Snorkel over the sunken Roman walls of Cleopatra's Bath, then sail to Tersane Island to walk among the old ruins on its shore."
+   },
+   {
+    "day": 5,
+    "title": "Yassıca Islands & Domuz Island",
+    "text": "A day of shallow turquoise water among the Yassıca Islands, followed by an afternoon off the wooded shore of Domuz Island."
+   },
+   {
+    "day": 6,
+    "title": "Boynuzbükü, Göbün & Göcek Town",
+    "text": "Swim in Boynuzbükü and the steep-sided bay of Göbün, two of the most sheltered coves in the gulf. In the evening you can go ashore in Göcek village."
+   },
+   {
+    "day": 7,
+    "title": "Kızılada (Red Island)",
+    "text": "Head back towards Fethiye with a last long swim at Kızılada, the Red Island, named for its reddish rocks and pebbles."
+   },
+   {
+    "day": 8,
+    "title": "Fethiye",
+    "text": "Breakfast on board, then check out at around 10:00 in Fethiye."
+   }
+  ]
+ },
+ {
+  "slug": "from-bodrum-to-hisaronu-gulf-and-return-to-bodrum",
+  "country": "turkey",
+  "port": "bodrum",
+  "startPort": "Bodrum",
+  "endPort": "Bodrum",
+  "via": null,
+  "nights": 7,
+  "roundTrip": true,
+  "name": "Bodrum to Hisarönü Gulf and Back",
+  "h1": "Bodrum to Hisarönü Gulf and Back Blue Cruise",
+  "seoTitle": "Bodrum to Hisarönü Gulf Blue Cruise | 7-Night Round-Trip Gulet Route",
+  "seoDescription": "A 7-night round trip from Bodrum to the Hisarönü Gulf: Kara Ada, Palamutbükü, Bencik, Orhaniye, Selimiye, Bozburun, Datça and optional Knidos.",
+  "intro": "This round trip crosses from Bodrum to the Datça peninsula and spends the heart of the week in the Hisarönü Gulf, one of the calmest and greenest cruising areas on the coast. You visit small villages such as Orhaniye, Selimiye and Bozburun, swim in quiet bays, and on the way back stop in Datça, with an optional visit to ancient Knidos at the tip of the peninsula.",
+  "days": [
+   {
+    "day": 1,
+    "title": "Bodrum to Kara Ada",
+    "text": "Board in Bodrum at around 16:00 and meet the crew. The first stop is Kara Ada (Black Island) just off Bodrum, known for its warm spring cave, for a swim and the night."
+   },
+   {
+    "day": 2,
+    "title": "Palamutbükü & İnce Burun",
+    "text": "Cross to the Datça peninsula and anchor off Palamutbükü, a quiet village with a long pebble beach. In the afternoon you continue past İnce Burun for more swimming."
+   },
+   {
+    "day": 3,
+    "title": "Aktur & Bencik",
+    "text": "Into the Hisarönü Gulf. Swim off Aktur, then anchor in Bencik, a narrow, fjord-like inlet where the pine forest comes down to the water."
+   },
+   {
+    "day": 4,
+    "title": "Emel Sayın Bay & Orhaniye (Kızkumu)",
+    "text": "A swim stop at Emel Sayın Bay, then Orhaniye, where the sandbar of Kızkumu lets you walk out into the sea."
+   },
+   {
+    "day": 5,
+    "title": "Selimiye & Dirsekbükü",
+    "text": "Spend the morning in Selimiye, a village of white houses and waterfront restaurants. In the afternoon move to Dirsekbükü, a deep, quiet bay for the night."
+   },
+   {
+    "day": 6,
+    "title": "Bozburun",
+    "text": "Visit Bozburun, the village where many of Turkey's gulets are built. Walk along the harbour and watch the boatyards at work."
+   },
+   {
+    "day": 7,
+    "title": "Datça & Optional Knidos",
+    "text": "Sail to Datça for a stroll through the town. If you wish, the gulet can stop at Knidos, the ruins of an ancient Greek city at the tip of the peninsula."
+   },
+   {
+    "day": 8,
+    "title": "Bodrum",
+    "text": "Cross back to Bodrum after breakfast and check out at around 10:00."
+   }
+  ]
  }
 ]

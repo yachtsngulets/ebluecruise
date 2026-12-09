@@ -12,6 +12,8 @@ export type PortHub = {
   fleetFrom?: string;
   /** Cabin cruise slugs that board in this port. */
   cabins: string[];
+  /** Shown when no cabin cruise boards here: where the nearest ones start. */
+  cabinsNear?: string;
   /** Whether the 3-nights charter page has a programme from this port. */
   threeNights: boolean;
   /** Short arrival summary, taken from the place guide. */
@@ -69,10 +71,25 @@ export const portHubs: PortHub[] = [
       "The Hisarönü and Yeşilova gulfs are well sheltered, with pine-clad hills and small villages such as Selimiye and Orhaniye. To the south, Symi and Rhodes are within reach on a cross-border route.",
     fleetFrom: "marmaris",
     cabins: [],
+    cabinsNear: "Marmaris",
     threeNights: false,
     arrival:
       "Dalaman Airport is about 150 km away, roughly 2 to 2.5 hours by private transfer. The road from Marmaris to Bozburun is about 50 km and winds along the peninsula. Gulets board in Bozburun's small village harbour, where the boats moor right in front of the cafés, and your transfer drops you at the quay.",
     guide: "bozburun",
+  },
+  {
+    port: "gocek",
+    name: "Göcek",
+    intro:
+      "Göcek is a small, stylish yachting village at the head of the Gulf of Fethiye, only 20 minutes from Dalaman Airport. Six marinas, calm water and the 12 Islands on its doorstep make it one of the easiest and most sheltered places to start, especially for families. A blue cruise from Göcek can stay among the islands and bays of the gulf, or sail east along the Lycian coast to Kaş and Kekova. A Göcek gulet charter gives your group the whole boat with its captain and crew, with the shortest airport transfer of any major port in Turkey.",
+    coast:
+      "The 12 Islands include the Yassıca Islands with their shallow turquoise water, Tersane Island with its old ruins, Cleopatra's Bath with its sunken Roman remains, and the sheltered bays of Göbün, Sarsala and Bedri Rahmi. To the west, the Dalyan river and its rock tombs are an easy trip from Ekincik.",
+    cabins: [],
+    cabinsNear: "Marmaris and Fethiye",
+    threeNights: true,
+    arrival:
+      "Dalaman Airport (DLM) is about 25 km from Göcek, a drive of 20 to 25 minutes. Gulets board at one of Göcek's marinas, such as D-Marin Göcek, Skopea Marina or the municipal quay, all within walking distance of the village centre.",
+    guide: "gocek",
   },
 ];
 
