@@ -4,6 +4,8 @@ const pins: Record<string, { src: string; alt: string }> = {
   "from-bodrum-to-gokova-and-return-to-bodrum": { src: "/pins/02-gokova.jpg", alt: "Bodrum to Gökova gulet route day by day" },
   "from-marmaris-to-fethiye": { src: "/pins/03-marmaris-fethiye.jpg", alt: "Marmaris to Fethiye gulet route day by day" },
   "from-fethiye-to-kas-kalkan-kekova-and-return-to-fethiye": { src: "/pins/04-kekova.jpg", alt: "Fethiye to Kaş, Kalkan and Kekova gulet route day by day" },
+  "from-gocek-to-gocek": { src: "/pins/06-gocek-12-islands.jpg", alt: "Göcek 12 Islands 7-night gulet round trip, day by day" },
+  "from-gocek-to-kas-and-kekova": { src: "/pins/07-gocek-kekova.jpg", alt: "Göcek to Kekova via Kaş 7-night gulet route, day by day" },
   "category-gulet": { src: "/pins/05-prices.jpg", alt: "Private gulet charter prices in Turkey 2027 by port" },
 };
 
