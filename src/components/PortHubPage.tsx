@@ -1,7 +1,10 @@
 import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 import { YachtCard } from "@/components/YachtCard";
-import { QuoteCta } from "@/components/QuoteCta";
+import { NewsletterBox } from "@/components/NewsletterBox";
+import { BrokerCard } from "@/components/BrokerCard";
+import { SidebarSearch } from "@/components/SidebarSearch";
+import placeMaps from "@/content/place-maps.json";
 import { FaqJsonLd } from "@/components/FaqJsonLd";
 import { CabinCruiseCard } from "@/components/CabinCruiseCard";
 import { routeHref, routesIn, yachts, type Route } from "@/lib/content";
@@ -9,9 +12,8 @@ import { euro, getPrice } from "@/lib/prices";
 import { getCabinCruise, fromPrice, eur, type CabinCruise } from "@/lib/cabin-cruises";
 import { type PortHub } from "@/lib/port-hubs";
 
-const SHOW_BOATS = 12;
+const SHOW_BOATS = 9;
 const crewed = (c: string) => c !== "bareboat" && c !== "catamaran";
-const h2 = "mt-14 font-display text-3xl font-bold text-sea-900";
 
 /** One line per route: length, shape and the stops in between. */
 function routeLine(r: Route) {
@@ -106,6 +108,9 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
         : []),
   ];
 
+  const mapVersion = (placeMaps as Record<string, string>)[hub.guide];
+  const sec = "mt-12 mb-5 font-display text-2xl font-bold text-sea-900";
+
   return (
     <>
       <FaqJsonLd faq={faq} />
@@ -118,133 +123,171 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
           { label: n, href: `/itineraries/turkey/${hub.port}` },
         ]}
       />
-      <div className="mx-auto max-w-6xl px-4 py-14">
-        <div className="prose-ebc max-w-3xl">
-          <p className="text-lg">{hub.intro}</p>
-          <p>{hub.coast}</p>
-        </div>
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 lg:grid-cols-[1fr_320px]">
+        <article className="min-w-0">
+          <div className="prose-ebc">
+            <p>{hub.intro}</p>
+            <p>{hub.coast}</p>
+          </div>
 
-        <h2 className={h2}>Routes from {n}</h2>
-        <ul className="mt-6 grid gap-4 md:grid-cols-2">
-          {list.map((r) => (
-            <li key={r.slug} className="rounded-xl border border-sea-100 bg-cream-50 p-5">
-              <Link href={routeHref(r)} className="font-display text-xl font-bold text-sea-900 hover:text-coral-500">{r.name}</Link>
-              <p className="mt-1 text-sm text-slate-700">{routeLine(r)}</p>
-            </li>
-          ))}
-        </ul>
+          <h2 className={sec}>Routes from {n}</h2>
+          <div className="grid gap-5 sm:grid-cols-2">
+            {list.map((r) => (
+              <Link key={r.slug} href={routeHref(r)} className="block rounded-xl border border-sea-100 bg-white p-5 shadow-sm transition hover:shadow-md">
+                <p className="text-xs font-semibold uppercase tracking-wider text-coral-500">
+                  {r.nights} nights · {r.roundTrip ? "Round trip" : "One way"}
+                </p>
+                <p className="mt-1 font-display text-xl font-bold text-sea-900">{r.name}</p>
+                <p className="mt-2 text-sm text-slate-600">{routeLine(r)}</p>
+              </Link>
+            ))}
+          </div>
 
-        <h2 className={h2}>Gulets and yachts based in {hub.fleetFrom ? fleetName : n}</h2>
-        <p className="mt-3 max-w-3xl text-slate-700">
-          {hub.fleetFrom
-            ? `There are no boats listed with ${n} as their home port. For a cruise from ${n} we suggest boats based in nearby ${fleetName}, about 50 km away by road. Here are some of them, with the weekly price for the whole boat.`
-            : `${fleet.length} boats on our site are based in ${n}. Here are ${shown.length < fleet.length ? `${shown.length} of them` : "all of them"}, with the weekly price for the whole boat. `}
-          {" "}
-          <Link href="/all-boats" className="font-semibold text-sea-700 underline">See every boat</Link>.
-        </p>
-        <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {shown.map((y, i) => <YachtCard key={y.slug} yacht={y} index={i} />)}
-        </div>
-
-        <h2 className={h2}>{n} blue cruise prices</h2>
-        <div className="prose-ebc mt-4 max-w-3xl">
+          <h2 className={sec}>{n} blue cruise prices</h2>
           {stats && (
+            <div className="mb-5 grid gap-3 sm:grid-cols-3">
+              {[
+                { label: "From", value: `${euro(stats.min)} / week` },
+                { label: "Half of the boats from", value: `${euro(stats.median)} / week` },
+                { label: "Largest boats, high season", value: `up to ${euro(stats.max)}` },
+              ].map((x) => (
+                <div key={x.label} className="rounded-xl border border-sea-100 bg-cream-50 p-4">
+                  <p className="text-xs uppercase tracking-wider text-slate-500">{x.label}</p>
+                  <p className="mt-1 font-display text-xl font-bold text-sea-900">{x.value}</p>
+                </div>
+              ))}
+            </div>
+          )}
+          <div className="prose-ebc">
+            {stats && (
+              <p>
+                These figures cover the {stats.count} crewed boats with prices {hub.fleetFrom ? `in ${fleetName}` : `in ${n}`}. Prices are for the
+                whole boat, not per person. They rise from the low season in spring and autumn to the high season in July and August, and the size of
+                the boat matters most.
+              </p>
+            )}
             <p>
-              Across the {stats.count} crewed boats with prices {hub.fleetFrom ? `in ${fleetName}` : `in ${n}`}, a private week costs from{" "}
-              <strong>{euro(stats.min)}</strong> to <strong>{euro(stats.max)}</strong>. Half of them start at {euro(stats.median)} a week or
-              less. Prices are for the whole boat, not per person. They rise from the low season in spring and autumn to the high season in July and
-              August, and the size of the boat matters most.
+              On most gulets in Turkey the weekly price includes the boat, the captain and crew, cruising fuel and port fees. Food and drinks are
+              added as a package or paid on board. On motor yachts and some larger gulets, fuel and port fees are extra and paid from an APA. Read{" "}
+              <Link href="/what-is-apa">what APA is and how it works</Link>.
+            </p>
+          </div>
+
+          {isBodrum && (
+            <>
+              <h2 className={sec}>All inclusive blue cruise from Bodrum</h2>
+              <p className="text-slate-700">
+                Three Bodrum gulets offer a fixed all inclusive week. These prices apply only to these three boats. For any other boat, we can put
+                together an inclusive package on request.
+              </p>
+              <div className="mt-5 overflow-x-auto rounded-xl border border-sea-100">
+                <table className="w-full min-w-[560px] text-left text-sm">
+                  <thead className="bg-sea-900 text-white">
+                    <tr><th className="p-3">Gulet</th><th className="p-3">Guests</th><th className="p-3">All inclusive, per week</th><th className="p-3">By month</th></tr>
+                  </thead>
+                  <tbody className="bg-white">
+                    {allInclusive.boats.map((b) => (
+                      <tr key={b.name} className="border-b border-sea-100 last:border-0">
+                        <td className="p-3 font-semibold">{b.href ? <Link href={b.href} className="text-sea-700 underline">{b.name}</Link> : b.name}</td>
+                        <td className="p-3">{b.guests}</td>
+                        <td className="p-3">{b.range}</td>
+                        <td className="p-3 text-slate-600">{b.months}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <div className="mt-6 grid gap-6 sm:grid-cols-2">
+                <div className="rounded-xl border border-sea-100 bg-white p-5">
+                  <h3 className="font-display text-xl font-bold text-sea-900">What the price covers</h3>
+                  <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-slate-700">{allInclusive.included.map((x) => <li key={x}>{x}</li>)}</ul>
+                </div>
+                <div className="rounded-xl border border-sea-100 bg-white p-5">
+                  <h3 className="font-display text-xl font-bold text-sea-900">What you pay separately</h3>
+                  <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-slate-700">{allInclusive.excluded.map((x) => <li key={x}>{x}</li>)}</ul>
+                </div>
+              </div>
+            </>
+          )}
+
+          <div className="mt-10"><NewsletterBox source={`hub-${hub.port}`} /></div>
+
+          <h2 className={sec}>Cabin and 3-night options</h2>
+          <div className="prose-ebc">
+            {cabins.length > 0 ? (
+              <p>
+                Not travelling as a group? On a <Link href="/cabin-charter">cabin charter</Link> you book a single cabin on a shared gulet, on a
+                fixed route with set weekly dates. These cabin cruises board in {n}:
+              </p>
+            ) : (
+              <p>
+                There are no cabin cruises from {n} itself. The nearest ones start in {hub.cabinsNear}: see the{" "}
+                <Link href="/cabin-charter">cabin charter</Link> cruises.
+                {!hub.threeNights && <> The <Link href="/3-nights-charter">3 nights charter</Link> does not start in {n} either.</>}
+              </p>
+            )}
+          </div>
+          {cabins.length > 0 && <div className="mt-5 grid gap-5 sm:grid-cols-2">{cabins.map((c) => <CabinCruiseCard key={c.slug} cruise={c} />)}</div>}
+          {hub.threeNights && (
+            <p className="mt-5 rounded-xl bg-cream-100 p-4 text-slate-700">
+              Short on time? A private <Link href="/3-nights-charter" className="font-semibold text-sea-700 underline">3 nights charter</Link> from{" "}
+              {n} is possible in April, May, June, September, October and November.
             </p>
           )}
-          <p>
-            On most gulets in Turkey the weekly price includes the boat, the captain and crew, cruising fuel and port fees. Food and drinks are
-            added as a package or paid on board. On motor yachts and some larger gulets, fuel and port fees are extra and paid from an APA. Read{" "}
-            <Link href="/what-is-apa">what APA is and how it works</Link>.
-          </p>
-        </div>
 
-        {isBodrum && (
-          <>
-            <h2 className={h2}>All inclusive blue cruise from Bodrum</h2>
-            <p className="mt-3 max-w-3xl text-slate-700">
-              Three Bodrum gulets offer a fixed all inclusive week. These prices apply only to these three boats. For any other boat, we can put
-              together an inclusive package on request.
+          <h2 className={sec}>Getting to the boat</h2>
+          <div className="prose-ebc">
+            <p>{hub.arrival}</p>
+            <p>
+              For the town itself, local food, markets and what to see before you board, read our <Link href={guideHref}>{n} travel guide</Link>.
             </p>
-            <div className="mt-5 overflow-x-auto">
-              <table className="w-full min-w-[560px] text-left text-sm">
-                <thead className="bg-sea-900 text-white">
-                  <tr><th className="p-3">Gulet</th><th className="p-3">Guests</th><th className="p-3">All inclusive, per week</th><th className="p-3">By month</th></tr>
-                </thead>
-                <tbody>
-                  {allInclusive.boats.map((b) => (
-                    <tr key={b.name} className="border-b border-sea-100">
-                      <td className="p-3 font-semibold">{b.href ? <Link href={b.href} className="text-sea-700 underline">{b.name}</Link> : b.name}</td>
-                      <td className="p-3">{b.guests}</td>
-                      <td className="p-3">{b.range}</td>
-                      <td className="p-3 text-slate-600">{b.months}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            <div className="mt-6 grid gap-6 md:grid-cols-2">
-              <div>
-                <h3 className="font-display text-xl font-bold text-sea-900">What the price covers</h3>
-                <ul className="mt-2 list-disc space-y-1 pl-5 text-slate-700">{allInclusive.included.map((x) => <li key={x}>{x}</li>)}</ul>
-              </div>
-              <div>
-                <h3 className="font-display text-xl font-bold text-sea-900">What you pay separately</h3>
-                <ul className="mt-2 list-disc space-y-1 pl-5 text-slate-700">{allInclusive.excluded.map((x) => <li key={x}>{x}</li>)}</ul>
-              </div>
-            </div>
-          </>
-        )}
+          </div>
 
-        <h2 className={h2}>Cabin and 3-night options</h2>
-        <div className="prose-ebc mt-4 max-w-3xl">
-          {cabins.length > 0 ? (
-            <p>
-              Not travelling as a group? On a <Link href="/cabin-charter">cabin charter</Link> you book a single cabin on a shared gulet, on a fixed
-              route with set weekly dates. These cabin cruises board in {n}:
-            </p>
-          ) : (
-            <p>
-              There are no cabin cruises from {n} itself. The nearest ones start in {hub.cabinsNear}: see the{" "}
-              <Link href="/cabin-charter">cabin charter</Link> cruises.
-              {!hub.threeNights && <> The <Link href="/3-nights-charter">3 nights charter</Link> does not start in {n} either.</>}
-            </p>
+          <h2 className={sec}>{n} blue cruise FAQ</h2>
+          <div className="space-y-3">
+            {faq.map((f) => (
+              <details key={f.q} className="rounded-xl border border-sea-100 bg-cream-50 p-4">
+                <summary className="cursor-pointer font-bold text-sea-900">{f.q}</summary>
+                <p className="mt-2 text-slate-700">{f.a}</p>
+              </details>
+            ))}
+          </div>
+        </article>
+        <aside className="space-y-6">
+          {mapVersion && (
+            <Link href={guideHref} className="block overflow-hidden rounded-2xl border border-sea-100 shadow-sm" title={`${n} travel guide`}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={`/maps/place-${hub.guide}.svg?v=${mapVersion}`} alt={`Map showing where ${n} is`} width={720} height={540} className="block h-auto w-full" />
+            </Link>
           )}
-        </div>
-        {cabins.length > 0 && (
-          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{cabins.map((c) => <CabinCruiseCard key={c.slug} cruise={c} />)}</div>
-        )}
-        {hub.threeNights && (
-          <p className="mt-6 max-w-3xl text-slate-700">
-            Short on time? A private <Link href="/3-nights-charter" className="font-semibold text-sea-700 underline">3 nights charter</Link> from{" "}
-            {n} is possible in April, May, June, September, October and November.
-          </p>
-        )}
-
-        <h2 className={h2}>Getting to the boat</h2>
-        <div className="prose-ebc mt-4 max-w-3xl">
-          <p>{hub.arrival}</p>
-          <p>
-            For the town itself, local food, markets and what to see before you board, read our <Link href={guideHref}>{n} travel guide</Link>.
-          </p>
-        </div>
-
-        <h2 className={h2}>{n} blue cruise FAQ</h2>
-        <div className="mt-5 max-w-3xl space-y-3">
-          {faq.map((f) => (
-            <details key={f.q} className="rounded-xl border border-sea-100 bg-cream-50 p-4">
-              <summary className="cursor-pointer font-bold text-sea-900">{f.q}</summary>
-              <p className="mt-2 text-slate-700">{f.a}</p>
-            </details>
-          ))}
-        </div>
-
-        <div className="mt-14"><QuoteCta interest={`Blue cruise from ${n}`} /></div>
+          <SidebarSearch country="turkey" port={hub.fleetFrom ?? hub.port} />
+          <div className="space-y-6 lg:sticky lg:top-24">
+            <BrokerCard />
+            <Link href={guideHref} className="block rounded-xl border border-sea-100 bg-white p-5 font-semibold text-sea-700 hover:shadow">
+              {n} travel guide →
+            </Link>
+            <Link href="/itineraries/turkey" className="block rounded-xl border border-sea-100 bg-white p-5 font-semibold text-sea-700 hover:shadow">
+              All Turkey gulet routes →
+            </Link>
+          </div>
+        </aside>
       </div>
+
+      <section id="yachts" className="scroll-mt-20 bg-cream-100 py-14">
+        <div className="mx-auto max-w-6xl px-4">
+          <p className="text-sm font-bold uppercase tracking-widest text-coral-500">Charter in {hub.fleetFrom ? fleetName : n}</p>
+          <h2 className="mt-1 font-display text-3xl font-bold text-sea-900">Gulets and yachts based in {hub.fleetFrom ? fleetName : n}</h2>
+          <p className="mt-2 max-w-2xl text-slate-600">
+            {hub.fleetFrom
+              ? `There are no boats listed with ${n} as their home port. For a cruise from ${n} we suggest boats based in nearby ${fleetName}, about 50 km away by road. Weekly prices are for the whole boat.`
+              : `${fleet.length} boats on our site are based in ${n}. Weekly prices are for the whole boat.`}
+          </p>
+          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{shown.map((y, i) => <YachtCard key={y.slug} yacht={y} index={i} />)}</div>
+          <div className="mt-6 text-center">
+            <Link href="/all-boats?country=turkey" className="font-semibold text-sea-700 hover:underline">See all boats in Turkey →</Link>
+          </div>
+        </div>
+      </section>
     </>
   );
 }
