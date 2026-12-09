@@ -1,3 +1,4 @@
+import { portHubs } from "@/lib/port-hubs";
 import { PinImage } from "@/components/PinImage";
 import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
@@ -65,6 +66,18 @@ export function CategoryPage({ slug }: { slug: string }) {
             <h2 className="font-display text-3xl font-bold text-sea-900">
               {c.label} in {countryName(g.k)} <span className="text-lg font-normal text-slate-500">({g.items.length})</span>
             </h2>
+            {slug === "gulet" && g.k === "turkey" && (
+              <p className="mt-2 text-slate-700">
+                Routes, boats and prices by departure port:{" "}
+                {portHubs.map((h, i) => (
+                  <span key={h.port}>
+                    {i > 0 && ", "}
+                    <Link href={`/itineraries/turkey/${h.port}`} className="font-semibold text-sea-700 underline">{h.name}</Link>
+                  </span>
+                ))}
+                .
+              </p>
+            )}
             {(g.items.length > SPLIT_AT + 6 ? [g.items.slice(0, SPLIT_AT), g.items.slice(SPLIT_AT)] : [g.items]).map((part, pi) => (
               <div key={pi}>
                 {pi > 0 && <div className="mt-12 grid items-stretch gap-6 lg:grid-cols-[1fr_360px]"><NewsletterBox source={`category-${slug}-mid`} /><BrokerCard compact /></div>}
