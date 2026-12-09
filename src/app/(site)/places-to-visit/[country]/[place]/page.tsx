@@ -12,6 +12,7 @@ import { TrustBar } from "@/components/TrustBar";
 import { YachtCard } from "@/components/YachtCard";
 import { ExploreLinks } from "@/components/ExploreLinks";
 import { placeLinks } from "@/lib/internal-links";
+import placeMaps from "@/content/place-maps.json";
 import { countryName, getPlace, placeHref, places, placesIn, routes, yachtsNear } from "@/lib/content";
 
 export function generateStaticParams() {
@@ -33,6 +34,8 @@ export default async function PlacePage({ params }: P) {
   if (!p) notFound();
 
   const intro = p.body.split(/\n## /)[0].trim();
+  const mapVersion = (placeMaps as Record<string, string>)[p.slug];
+  const mapSrc = `/maps/place-${p.slug}.svg?v=${mapVersion}`;
   const needle = p.name.toLowerCase();
   const related = routes
     .filter((r) => r.port === p.slug || r.slug.includes(p.slug) || r.intro.toLowerCase().includes(needle) || r.days.some((d) => d.title.toLowerCase().includes(needle)))
@@ -69,7 +72,7 @@ export default async function PlacePage({ params }: P) {
               { label: p.name, href: placeHref(p) },
             ]}
           />
-          <div className="mt-6 grid gap-8 lg:grid-cols-[1fr_340px] lg:items-end">
+          <div className={`mt-6 grid gap-8 ${mapVersion ? "lg:grid-cols-[1fr_440px]" : "lg:grid-cols-[1fr_340px]"} lg:items-end`}>
             <div>
               <p className="text-sm font-bold uppercase tracking-widest text-sun-400">Blue cruise destination · {countryName(country)}</p>
               <h1 className="mt-2 font-display text-4xl font-bold leading-tight sm:text-5xl">{p.h1}</h1>
@@ -81,6 +84,12 @@ export default async function PlacePage({ params }: P) {
               </p>
             </div>
             <div className="flex flex-col gap-3">
+              {mapVersion && (
+                <a href={mapSrc} target="_blank" className="mb-2 block overflow-hidden rounded-2xl border-4 border-white/15 shadow-2xl" title={`Open the map of ${p.name}`}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={mapSrc} alt={`Map showing where ${p.name} is`} width={720} height={540} className="block h-auto w-full" />
+                </a>
+              )}
               <Link href={`/get-a-quote?interest=${encodeURIComponent(`Blue cruise to ${p.name}`)}`} className="rounded-full bg-sun-400 py-3 text-center font-bold uppercase text-sea-950 hover:bg-sun-500">
                 Plan My {p.name} Cruise
               </Link>
