@@ -217,7 +217,7 @@ export default function HomePage() {
           <div className="grid gap-6 md:grid-cols-3">
             {countries.map((c) => (
               <Link key={c.name} href={c.href} className="rounded-xl border border-sea-100 bg-white p-6 shadow-sm hover:shadow-md">
-                <p className="font-display text-2xl font-bold text-sea-900">Blue Cruise in {c.name}</p>
+                <p className="font-display text-2xl font-bold text-sea-900">{c.name} Gulet Routes</p>
                 <p className="mt-3 text-sm">{c.text}</p>
               </Link>
             ))}
