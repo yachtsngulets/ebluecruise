@@ -29,10 +29,11 @@ export function generateStaticParams() {
 
 type P = PageProps<"/all-boats/[slug]">;
 
-/** "{Boat} Gulet Charter in {City}, {Country} | 2027 Prices", with the brand when it fits in 60 characters. */
+/** "{Boat} Gulet Charter in {City}, {Country} | {Year} Prices" (year only when confirmed), with the brand when it fits in 60 characters. */
 const typeWord = (y: Yacht) => (y.category === "bareboat" ? "Sailing Yacht" : y.type);
 function boatTitle(y: Yacht) {
-  const t = `${y.name} ${typeWord(y)} Charter in ${portName(y.port)}, ${countryName(y.country)} | 2027 Prices`;
+  const year = getPrice(y.slug)?.year;
+  const t = `${y.name} ${typeWord(y)} Charter in ${portName(y.port)}, ${countryName(y.country)} | ${year ? `${year} ` : ""}Prices`;
   return t.length + " | eBlueCruise".length <= 60 ? `${t} | eBlueCruise` : t;
 }
 
@@ -158,7 +159,7 @@ export default async function YachtPage({ params }: P) {
             highPrice: Math.max(price.from, ...price.rows.map((r) => r.price ?? 0)),
             offerCount: Math.max(1, price.rows.filter((r) => r.price).length),
             availability: "https://schema.org/InStock",
-            priceValidUntil: "2027-12-31",
+            ...(price.year ? { priceValidUntil: `${price.year}-12-31` } : {}),
             url: site.url + yachtHref(y),
             // All boat prices are shown per week.
             priceSpecification: {
@@ -219,7 +220,7 @@ export default async function YachtPage({ params }: P) {
           </section>
 
           <section id="prices" data-price-box className="scroll-mt-24">
-            <h2 className="font-display text-3xl font-bold text-sea-900">{y.name} 2027 prices</h2>
+            <h2 className="font-display text-3xl font-bold text-sea-900">{y.name} {price?.year ? `${price.year} ` : ""}prices</h2>
             {pricedRows.length > 0 ? (
               <div className="mt-5 overflow-hidden rounded-2xl border border-sea-100 bg-white">
                 <table className="w-full text-left text-sm">

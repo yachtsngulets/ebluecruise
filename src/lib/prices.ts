@@ -1,7 +1,9 @@
 import data from "@/content/prices.json";
 
 export type PriceRow = { label: string; price: number | null };
-export type YachtPrice = { unit: "day" | "week"; rows: PriceRow[]; from: number | null; source: string; note?: string };
+export type YachtPrice = { unit: "day" | "week"; rows: PriceRow[]; from: number | null; source: string; note?: string;
+  /** Season the prices are confirmed for (set only for boats updated from the supplier charts). */
+  year?: number };
 
 const prices = data as Record<string, YachtPrice>;
 
