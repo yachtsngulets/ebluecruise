@@ -889,7 +889,7 @@
    },
    {
     "label": "September",
-    "price": 7000
+    "price": 7500
    },
    {
     "label": "October",
@@ -897,7 +897,7 @@
    }
   ],
   "from": 5500,
-  "source": "golden"
+  "source": "turkyacht"
  },
  "oguz-khan": {
   "unit": "day",
