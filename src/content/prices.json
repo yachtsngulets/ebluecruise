@@ -1684,35 +1684,43 @@
   "source": "turkyacht"
  },
  "fortuna": {
-  "unit": "day",
+  "unit": "week",
   "rows": [
    {
+    "label": "April",
+    "price": 18000
+   },
+   {
     "label": "May",
-    "price": 1595
+    "price": 18000
    },
    {
     "label": "June",
-    "price": 1945
+    "price": 20000
    },
    {
     "label": "July",
-    "price": 2150
+    "price": 23000
    },
    {
     "label": "August",
-    "price": 2150
+    "price": 23000
    },
    {
     "label": "September",
-    "price": 1945
+    "price": 20000
    },
    {
     "label": "October",
-    "price": 1595
+    "price": 18000
+   },
+   {
+    "label": "November",
+    "price": 18000
    }
   ],
-  "from": 1595,
-  "source": "golden"
+  "from": 18000,
+  "source": "farout"
  },
  "boreas": {
   "unit": "day",
