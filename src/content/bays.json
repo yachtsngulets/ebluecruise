@@ -162,6 +162,16 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Sunken_City_Ruins_in_Kekova.jpg"
+   },
+   {
+    "src": "/bays/kekova-sunken-city-2.webp",
+    "alt": "Ancient ruins on the rocky shore of Kekova",
+    "width": 1280,
+    "height": 960,
+    "author": "Tanya Dedyukhina",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunken_city_of_Kekova_-_panoramio_%281%29.jpg"
    }
   ]
  },
@@ -212,6 +222,16 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Cleopatra_Beach_-_Sedir_Island_-_Kleopatra_Plaj%C4%B1_-_Sedir_Adas%C4%B1_-_panoramio.jpg"
+   },
+   {
+    "src": "/bays/sedir-island-2.webp",
+    "alt": "The ancient theatre of Kedrai among olive trees on Sedir Island",
+    "width": 1280,
+    "height": 960,
+    "author": "Fæ",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ancient_Roman_theatre_on_Sedir_Island.jpg"
    }
   ]
  },
@@ -253,6 +273,18 @@
    {
     "h": "Best time to visit",
     "text": "May, June, September and October are the best months for Gemiler Island, with warm sea, soft light and fewer boats in the channel. In July and August the anchorage is busy during the day, but it becomes quieter in the evening when the day boats leave. The sea is warmest from July to September.\n\nSpring brings fresh green hills and good light for walking up through the ruins. In autumn the water stays warm and the evenings are pleasant, which makes the sunset walk to the top of the island even more rewarding."
+   }
+  ],
+  "images": [
+   {
+    "src": "/bays/gemiler-island-1.webp",
+    "alt": "Panorama of Gemiler Island and the bay with boats at anchor",
+    "width": 1280,
+    "height": 369,
+    "author": "Cobija",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Gemiler_Adas%C4%B1_ve_koy_panoramik.jpg"
    }
   ]
  },
