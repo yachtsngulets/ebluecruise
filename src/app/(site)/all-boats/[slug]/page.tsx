@@ -341,7 +341,8 @@ export default async function YachtPage({ params }: P) {
                 ))}
               </ul>
               <p className="mt-4 text-slate-700">
-                More guest reviews are on our <Link href="/testimonials" className="font-semibold text-sea-700 underline">testimonials</Link> page.
+                More guest reviews are on our <Link href="/testimonials" className="font-semibold text-sea-700 underline">testimonials</Link> page. Sailed on {y.name}?{" "}
+                <Link href="/reviews/new" className="font-semibold text-sea-700 underline">Leave a review</Link>.
               </p>
             </section>
           )}
