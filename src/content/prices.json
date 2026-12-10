@@ -186,39 +186,39 @@
   "source": "bmy"
  },
  "optimist": {
-  "unit": "day",
+  "unit": "week",
   "rows": [
    {
     "label": "April",
-    "price": 1500
+    "price": 9800
    },
    {
     "label": "May",
-    "price": 1400
+    "price": 9800
    },
    {
     "label": "June",
-    "price": 1800
+    "price": 10500
    },
    {
     "label": "July",
-    "price": 2000
+    "price": 14000
    },
    {
     "label": "August",
-    "price": 2000
+    "price": 14000
    },
    {
     "label": "September",
-    "price": 1725
+    "price": 12000
    },
    {
     "label": "October",
-    "price": 1400
+    "price": 9800
    }
   ],
-  "from": 1400,
-  "source": "golden"
+  "from": 9800,
+  "source": "deyachting"
  },
  "golden-life": {
   "unit": "day",
@@ -1071,35 +1071,39 @@
   "source": "guletpoint"
  },
  "freedom": {
-  "unit": "day",
+  "unit": "week",
   "rows": [
    {
+    "label": "April",
+    "price": 21000
+   },
+   {
     "label": "May",
-    "price": 3000
+    "price": 21000
    },
    {
     "label": "June",
-    "price": 3500
+    "price": 24500
    },
    {
     "label": "July",
-    "price": 4000
+    "price": 28000
    },
    {
     "label": "August",
-    "price": 4000
+    "price": 28000
    },
    {
     "label": "September",
-    "price": 3500
+    "price": 24500
    },
    {
     "label": "October",
-    "price": 3000
+    "price": 21000
    }
   ],
-  "from": 3000,
-  "source": "golden"
+  "from": 21000,
+  "source": "deyachting"
  },
  "gul-sultan": {
   "unit": "day",
@@ -1793,35 +1797,39 @@
   "source": "mirya"
  },
  "love-boat": {
-  "unit": "day",
+  "unit": "week",
   "rows": [
    {
+    "label": "April",
+    "price": 28500
+   },
+   {
     "label": "May",
-    "price": 4000
+    "price": 28500
    },
    {
     "label": "June",
-    "price": 5500
+    "price": 37500
    },
    {
     "label": "July",
-    "price": 6500
+    "price": 42000
    },
    {
     "label": "August",
-    "price": 6500
+    "price": 42000
    },
    {
     "label": "September",
-    "price": 5500
+    "price": 37500
    },
    {
     "label": "October",
-    "price": 4000
+    "price": 28500
    }
   ],
-  "from": 4000,
-  "source": "golden"
+  "from": 28500,
+  "source": "deyachting"
  },
  "good-life": {
   "unit": "week",
@@ -1859,35 +1867,39 @@
   "source": "naviga"
  },
  "elara-1": {
-  "unit": "day",
+  "unit": "week",
   "rows": [
    {
+    "label": "April",
+    "price": 28500
+   },
+   {
     "label": "May",
-    "price": 4000
+    "price": 28500
    },
    {
     "label": "June",
-    "price": 5000
+    "price": 35000
    },
    {
     "label": "July",
-    "price": 6000
+    "price": 40000
    },
    {
     "label": "August",
-    "price": 6000
+    "price": 40000
    },
    {
     "label": "September",
-    "price": 5000
+    "price": 35000
    },
    {
     "label": "October",
-    "price": 4000
+    "price": 28500
    }
   ],
-  "from": 4000,
-  "source": "golden"
+  "from": 28500,
+  "source": "deyachting"
  },
  "tersane-8": {
   "unit": "week",
