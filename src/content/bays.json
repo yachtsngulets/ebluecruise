@@ -145,7 +145,7 @@
    },
    {
     "h": "Anchoring and swimming",
-    "text": "Gulets anchor near the island and take you ashore by tender. Swimming at Cleopatra Beach is allowed only in the marked area off the beach, and the rules on the sand are strictly enforced.\n\nFor a quieter swim, the captain will find a spot off the island or in a nearby cove, where the water is clear and calm. For the night, your captain will choose one of the sheltered bays nearby.\n\nBecause the beach is small and the rules are strict, the time on the sand is short. Many guests enjoy the island most by combining a walk through the ruins with a long swim from the boat afterwards, in the quieter water around the island."
+    "text": "Gulets do not tie up at the island. They anchor off the island and take you ashore by tender, and there is an entrance fee to the island. Swimming at Cleopatra Beach is allowed only in the marked area off the beach, and the rules on the sand are strictly enforced.\n\nFor a quieter swim, the captain will find a spot off the island or in a nearby cove, where the water is clear and calm. For the night, your captain will choose one of the sheltered bays nearby.\n\nBecause the beach is small and the rules are strict, the time on the sand is short. Many guests enjoy the island most by combining a walk through the ruins with a long swim from the boat afterwards, in the quieter water around the island."
    },
    {
     "h": "What to do ashore",
@@ -418,6 +418,449 @@
    {
     "h": "Best time to visit",
     "text": "The best months for Knidos are May, June, September and October, when the weather is warm but not too hot for a walk through the ruins. July and August are the hottest months, so visit early in the morning. The sea is warmest from July to September.\n\nThe ruins are open all year, but sailing to Knidos depends on the wind at the cape. In spring and autumn the winds are usually lighter, which makes the crossing from Bodrum more comfortable, while in summer the afternoon breeze can be strong."
+   }
+  ]
+ },
+ {
+  "slug": "sarsala-bay",
+  "country": "turkey",
+  "name": "Sarsala Bay",
+  "h1": "Sarsala Bay by gulet",
+  "seoTitle": "Sarsala Bay by Gulet: Blue Cruise Guide & Routes | eBlueCruise",
+  "seoDescription": "Sarsala Bay by gulet: a long, pine-lined inlet in the Gulf of Göcek with calm water for swimming and quiet nights at anchor. How to reach it, anchoring and the best time to go.",
+  "port": "gocek",
+  "guide": "gocek",
+  "lat": 36.668,
+  "lng": 28.8,
+  "routes": [
+   "from-bozburun-to-gocek",
+   "from-fethiye-to-gocek",
+   "from-gocek-to-gocek",
+   "from-fethiye-to-gocek-islands-and-return-to-fethiye"
+  ],
+  "intro": "Sarsala Bay is a long, narrow inlet on the western side of the Gulf of Göcek, lined with pine forest down to the water. It is one of the calmest places in the gulf to swim and spend the night, and a favourite on a [Göcek blue cruise](/itineraries/turkey/gocek).",
+  "sections": [
+   {
+    "h": "What makes it special",
+    "text": "Sarsala is all about shelter and green. The inlet cuts deep into the hills, so the water inside stays flat even when the wind blows across the gulf. Pine trees grow right to the edge of the rocks, and their scent fills the air on warm afternoons. The water is clear and green-blue, with small rocky points and pebble coves along both sides.\n\nMany gulets end their week here, because it is close to Göcek and offers a peaceful last night before you return to the marina. It is also a good choice early in the week if you want a quiet first evening after boarding. More about the area is in our [Göcek travel guide](/places-to-visit/turkey/gocek).\n\nCompared with the busy islands in the centre of the gulf, Sarsala feels more like a forest lake than a bay at sea. On a still morning the hills are mirrored in the water, and the only sounds are the cicadas and the odd fishing boat."
+   },
+   {
+    "h": "How to reach it by gulet",
+    "text": "Sarsala Bay lies a short sail west of Göcek, on the far side of the gulf. On a round trip from Göcek the captain often visits it on the last full day, so that you can sail back to the marina in an hour or two on the final morning. It is also a stop on routes from Fethiye to Göcek and on one-way routes from Bozburun or Marmaris that end in Göcek.\n\nBecause the Göcek islands are close together, Sarsala is easy to combine with Bedri Rahmi Bay, Cleopatra's Bath and Tersane Island in the same week."
+   },
+   {
+    "h": "Anchoring and swimming",
+    "text": "Gulets anchor in the inlet and tie a line to the trees or rocks on the shore, as in most bays of the gulf. The water is deep close to the shore and very calm, which makes it a comfortable anchorage for the night.\n\nSwimming straight from the boat is easy, and the water is good for paddleboards and kayaks, where the boat carries them. The sheltered side coves are pleasant for a slow paddle along the shore in the morning before the day boats arrive."
+   },
+   {
+    "h": "What to do ashore",
+    "text": "Ashore, short paths lead along the shore and into the pine forest, with views back over the inlet. There is a small beach area at the head of the bay. Wear proper shoes, as the ground is rocky.\n\nSarsala is mainly a place to rest. Most guests spend the day swimming, reading on deck and enjoying long meals cooked by the crew, with a walk ashore in the cooler part of the evening.\n\nIf you want a change from swimming, ask the crew to take you along the shore in the tender to explore the smaller coves of the inlet. Early in the morning, before breakfast, the water is at its stillest and a swim from the boat is one of the simple pleasures of a gulet week."
+   },
+   {
+    "h": "Best time to visit",
+    "text": "The best months for Sarsala Bay are May, June, September and October, when the inlet is quiet and the weather is warm. July and August are the busiest months in the Göcek islands, so the bay is fuller in the evening, but its shelter makes it comfortable even then. The sea is warmest from July to September.\n\nIn spring the hills are bright green and the water is fresh, while in autumn the sea keeps its summer warmth well into October and the evenings are calm and mild."
+   }
+  ]
+ },
+ {
+  "slug": "bedri-rahmi-bay",
+  "country": "turkey",
+  "name": "Bedri Rahmi Bay",
+  "h1": "Bedri Rahmi Bay by gulet",
+  "seoTitle": "Bedri Rahmi Bay by Gulet: Blue Cruise Guide & Routes | eBlueCruise",
+  "seoDescription": "Bedri Rahmi Bay by gulet: the cove in the Gulf of Göcek where the painter Bedri Rahmi Eyüboğlu painted a fish on a rock. How to reach it, swimming and the best time to go.",
+  "port": "gocek",
+  "guide": "gocek",
+  "lat": 36.63,
+  "lng": 28.9,
+  "routes": [
+   "from-bodrum-to-gocek",
+   "from-bozburun-to-fethiye",
+   "from-bozburun-to-gocek",
+   "from-fethiye-to-bozburun",
+   "from-fethiye-to-gocek",
+   "from-fethiye-to-marmaris",
+   "from-marmaris-to-fethiye",
+   "from-gocek-to-gocek",
+   "from-fethiye-to-gocek-islands-and-return-to-fethiye"
+  ],
+  "intro": "Bedri Rahmi Bay is a small, sheltered cove in the Gulf of Göcek, named after the Turkish painter and poet Bedri Rahmi Eyüboğlu. He painted a fish on a rock here during a blue voyage, and the painting is still the cove's best-known sight. It is a classic stop on a [Göcek blue cruise](/itineraries/turkey/gocek).",
+  "sections": [
+   {
+    "h": "What makes it special",
+    "text": "Bedri Rahmi Eyüboğlu was one of the best-known Turkish artists of the 20th century, and he was part of the circle of writers and painters who made the blue voyage famous. During one of these cruises he painted a large, colourful fish on a rock by the shore of this cove, and the bay has carried his name ever since.\n\nToday the painting is a small piece of blue cruise history, and gulets still stop so that guests can see it. The cove itself is green and quiet, with pine-covered slopes and clear water, and it sits close to some of the other best-known anchorages of the gulf. More about the area is in our [Göcek travel guide](/places-to-visit/turkey/gocek).\n\nThe cove is a good reminder of where the blue cruise began: a group of friends on a wooden boat, sailing slowly from bay to bay, with time for swimming, talk and art."
+   },
+   {
+    "h": "How to reach it by gulet",
+    "text": "Bedri Rahmi Bay lies on the western side of the Gulf of Göcek, close to Cleopatra's Bath and Tersane Island. Gulets visit it on round trips from Göcek and Fethiye, and on one-way routes between Göcek or Fethiye and Marmaris, Bozburun or Bodrum.\n\nIt is often a lunch or swim stop on the same day as Cleopatra's Bath or the Yassıca Islands, and some captains stay for the night.\n\nIf you are interested in the story of the blue voyage, ask your captain about the writers and artists who sailed this coast in the mid-20th century. Many Turkish captains know the stories well and are happy to share them over dinner."
+   },
+   {
+    "h": "Anchoring and swimming",
+    "text": "Gulets anchor in the cove and tie a line to the shore. The bay is well protected and the water is calm and clear, so it is a comfortable place to swim from the boat. The painted rock is near the water, so you can see it from the boat or swim over for a closer look.\n\nIn high season the cove can be busy around midday. Arriving early in the morning or staying into the evening, once the day boats have left, gives you the quietest time in the bay.\n\nSnorkelling along the rocks near the painted fish shows plenty of small fish, and the shallow edges of the cove are pleasant for children who swim well. In the late afternoon the low sun lights up the slopes and the colours of the painting."
+   },
+   {
+    "h": "What to do ashore",
+    "text": "Ashore, paths climb from the shore into the pine forest, with views over the cove and the islands of the gulf. The walk is short but rocky, so wear proper shoes.\n\nLook at the painted fish, but please do not touch it or add to it, so that it stays as the artist left it. The rest of the time is for swimming, snorkelling along the rocks and relaxing on deck."
+   },
+   {
+    "h": "Best time to visit",
+    "text": "The best months for Bedri Rahmi Bay are May, June, September and October, when the cove is quieter and the light is soft. July and August are the busiest months in the Gulf of Göcek, so visit early in the day if you can. The sea is warmest from July to September.\n\nIn autumn the water keeps its summer warmth and the evenings are calm, which makes a late-season night in the cove especially pleasant."
+   }
+  ]
+ },
+ {
+  "slug": "yassica-islands",
+  "country": "turkey",
+  "name": "Yassıca Islands",
+  "h1": "Yassıca Islands by gulet",
+  "seoTitle": "Yassıca Islands by Gulet: Blue Cruise Guide & Routes | eBlueCruise",
+  "seoDescription": "Yassıca Islands by gulet: low islands and shallow turquoise water in the Gulf of Göcek, ideal for swimming and paddling. How to reach them on a blue cruise and the best time to go.",
+  "port": "gocek",
+  "guide": "gocek",
+  "lat": 36.695,
+  "lng": 28.935,
+  "routes": [
+   "from-bodrum-to-fethiye",
+   "from-bodrum-to-gocek",
+   "from-bozburun-to-fethiye",
+   "from-bozburun-to-gocek",
+   "from-fethiye-to-bodrum",
+   "from-fethiye-to-bozburun",
+   "from-fethiye-to-gocek",
+   "from-fethiye-to-marmaris",
+   "from-marmaris-to-fethiye",
+   "from-gocek-to-gocek",
+   "from-fethiye-to-gocek-islands-and-return-to-fethiye"
+  ],
+  "intro": "The Yassıca Islands are a group of small, low islands in the middle of the Gulf of Göcek, surrounded by shallow, bright turquoise water. They are one of the most popular swim stops in the gulf and an easy first stop on a [Göcek blue cruise](/itineraries/turkey/gocek).",
+  "sections": [
+   {
+    "h": "What makes it special",
+    "text": "The name Yassıca comes from the Turkish word for flat, and the islands are just that: low, rocky islets with pine trees and scrub, rising only a little above the sea. Around them the water is shallow in many places, with sandy patches that turn the sea a light, almost tropical turquoise.\n\nBecause the water between the islands is so calm and clear, this is one of the best places in the gulf for families and for anyone who likes to swim, snorkel or paddle at a slow pace. More about the area is in our [Göcek travel guide](/places-to-visit/turkey/gocek).\n\nFrom the deck you look out over the islands to the mountains around the gulf, and in the late afternoon, when the light softens, the colours of the water are at their best.\n\nThe islands are also a good place to understand how the Gulf of Göcek works: dozens of islands and coves close together, each a short hop from the next, so you can change your view several times a day without long hours at sea."
+   },
+   {
+    "h": "How to reach it by gulet",
+    "text": "The Yassıca Islands lie only a short sail from Göcek, in the centre of the gulf. On a round trip from Göcek they are often the first stop after boarding, or a swim stop on the last day before you return to the marina. They are also on most routes from Fethiye to Göcek and on one-way routes to and from Marmaris, Bozburun and Bodrum.\n\nThe islands are easy to combine with Bedri Rahmi Bay, Cleopatra's Bath and Tersane Island, which are all nearby."
+   },
+   {
+    "h": "Anchoring and swimming",
+    "text": "Gulets anchor in the deeper water between the islands, often with a line ashore, and guests swim straight from the boat. The shallow areas are perfect for a relaxed swim, and children who swim well enjoy exploring them with a mask.\n\nThe anchorage is sheltered from most winds, but it is popular, so the captain will choose a spot that gives you space and good water. Paddleboards and kayaks, where the boat carries them, are ideal for exploring the islands.\n\nIf you prefer more privacy, ask your captain to visit early in the morning, have lunch here and then move on to a quieter cove for the night, such as Sarsala Bay or one of the smaller inlets nearby."
+   },
+   {
+    "h": "What to do ashore",
+    "text": "There is no village on the islands and nothing to visit, so the day is about the sea. Some guests swim or paddle to the rocky shores and walk a little among the pines, but the ground is rough, so wear water shoes.\n\nBring a mask and snorkel, sun cream and a hat. The shallow water reflects the sun strongly, so take care in the middle of the day."
+   },
+   {
+    "h": "Best time to visit",
+    "text": "The best months for the Yassıca Islands are June and September, when the sea is warm and the gulf is a little quieter. July and August are the warmest and busiest months, with many boats around the islands during the day. May and October are calmer, with fresher water. The sea is warmest from July to September.\n\nFor the clearest water and the fewest boats, ask your captain for an early morning or early evening swim, when the light is low and the day boats have not yet arrived or have already left."
+   }
+  ]
+ },
+ {
+  "slug": "karaada",
+  "country": "turkey",
+  "name": "Karaada",
+  "h1": "Karaada by gulet",
+  "seoTitle": "Karaada by Gulet: Blue Cruise Guide & Routes | eBlueCruise",
+  "seoDescription": "Karaada (Black Island) by gulet: the island off Bodrum with a warm spring cave and clear water for swimming. How to reach it on a blue cruise, swimming and the best time to go.",
+  "port": "bodrum",
+  "guide": "bodrum",
+  "lat": 37.005,
+  "lng": 27.46,
+  "routes": [
+   "from-bozburun-to-bodrum",
+   "from-fethiye-to-bodrum",
+   "from-marmaris-to-bodrum",
+   "from-bodrum-to-hisaronu-gulf-and-return-to-bodrum"
+  ],
+  "intro": "Karaada, the Black Island, is a rocky island just off Bodrum, easy to see from the town. It is known for a cave with warm spring water and mineral mud, and for clear, deep water around its shores. It is often the first or last stop on a [Bodrum blue cruise](/itineraries/turkey/bodrum).",
+  "sections": [
+   {
+    "h": "What makes it special",
+    "text": "Karaada takes its name from its dark, rugged rocks, which stand out against the blue water. On its shore there is a cave where warm spring water meets the sea, and visitors cover themselves in the soft mud inside, which is believed to be good for the skin. It is one of the most unusual swim stops on the coast.\n\nThe island has no village, and apart from the area by the cave it is wild and rocky. From the water you have views back to Bodrum castle and the white houses of the town. More about the town is in our [Bodrum travel guide](/places-to-visit/turkey/bodrum).\n\nBecause it is so close to Bodrum, Karaada is a good place to start or end a cruise with a swim, without a long sail on the first or last day."
+   },
+   {
+    "h": "How to reach it by gulet",
+    "text": "Karaada lies a short sail from Bodrum harbour, so gulets often anchor here on the first evening after boarding, or for a last swim on the final day before returning to Bodrum. It is on the Hisarönü Gulf round trip from Bodrum and on the last day of one-way routes from Bozburun, Marmaris or Fethiye that end in Bodrum.\n\nNearby Akvaryum Bay, on the Bodrum peninsula, is often combined with Karaada on the same day."
+   },
+   {
+    "h": "Anchoring and swimming",
+    "text": "Gulets anchor in the bays around the island, such as Poyraz Bay, and you swim or take the tender to the cave. The water is deep and clear, and the bays give shelter from the afternoon wind, which can be strong around Bodrum in summer.\n\nSwimming from the boat is good all around the island. The captain will choose the side that gives the best shelter on the day.\n\nThe water around the island is deep blue and very clear, and on calm days you can see far down from the deck. Snorkelling along the rocky shore shows small fish and interesting rock shapes. In the evening, anchoring here gives you one of the best views of Bodrum lit up across the water."
+   },
+   {
+    "h": "What to do ashore",
+    "text": "The main visit is the warm spring cave and mud area on the shore. Take the tender or swim over, rinse off in the sea afterwards, and bring water shoes for the rocks.\n\nThere is little else on the island, so most guests spend the rest of the time swimming and relaxing on board, with the lights of Bodrum across the water in the evening.\n\nIf you have not been to Bodrum before, plan a little time in the town before or after your cruise. The castle, the marina and the old streets are only a short sail away, and the [Bodrum travel guide](/places-to-visit/turkey/bodrum) has more ideas.\n\nOn a day when the wind is up in the open sea, the lee side of the island is often calm, so Karaada is also a useful shelter for a swim stop close to town."
+   },
+   {
+    "h": "Best time to visit",
+    "text": "The best months for Karaada are May, June, September and October. In July and August the island is busy with day boats from Bodrum, so an early morning or evening visit is quieter. The sea is warmest from July to September.\n\nIn spring and autumn the warm spring water is especially pleasant, and the views of Bodrum in the low evening light are at their best."
+   }
+  ]
+ },
+ {
+  "slug": "seven-islands-gokova",
+  "country": "turkey",
+  "name": "Seven Islands",
+  "h1": "Seven Islands by gulet",
+  "seoTitle": "Seven Islands by Gulet: Blue Cruise Guide & Routes | eBlueCruise",
+  "seoDescription": "Seven Islands (Yedi Adalar) by gulet: a cluster of small islands and sheltered coves in the Gulf of Gökova. How to reach them on a blue cruise, swimming and the best time to go.",
+  "port": "bodrum",
+  "guide": "gokova",
+  "lat": 36.935,
+  "lng": 28.06,
+  "routes": [
+   "from-bodrum-to-gokova-and-return-to-bodrum"
+  ],
+  "intro": "The Seven Islands, Yedi Adalar in Turkish, are a cluster of small islands and coves on the southern shore of the Gulf of Gökova. With green hills, clear water and almost no buildings, it is one of the quietest corners of the gulf on a [Bodrum blue cruise](/itineraries/turkey/bodrum).",
+  "sections": [
+   {
+    "h": "What makes it special",
+    "text": "The Seven Islands are less a single place than a small archipelago of islets and inlets, close to the shore. Between them lie sheltered coves where the water is calm and clear, with rocky shores and pine and olive trees on the slopes above.\n\nThere are no villages here and very few signs of modern life, which is exactly why it is loved by gulet captains. The Gulf of Gökova is a protected area, and its southern shore is one of the greenest stretches of the Turkish coast. More about the area is in our [Gulf of Gökova travel guide](/places-to-visit/turkey/gokova).\n\nThe coves are close to each other, so the captain can move between them during the day and find the best spot for swimming, lunch and the night."
+   },
+   {
+    "h": "How to reach it by gulet",
+    "text": "The Seven Islands lie on the southern shore of the Gulf of Gökova, about halfway between the mouth of the gulf and its eastern end. Gulets reach them on the Gökova round trip from Bodrum, usually on the second day after Çökertme on the northern shore.\n\nFrom here the route often continues east towards English Harbour and Sedir Island.\n\nAs there is no village here, the crew usually stock up with fresh food in Bodrum or at Çökertme before you arrive. Ask your captain about the plan for the next day, as the coves of the southern shore are close together and easy to explore one after another."
+   },
+   {
+    "h": "Anchoring and swimming",
+    "text": "Gulets anchor in the coves between the islands and tie a line to the shore. The water is sheltered from the afternoon breeze that blows across the gulf, so the anchorages are comfortable for swimming and for the night.\n\nThe rocky shores and shallow edges are good for snorkelling. Paddleboards and kayaks, where the boat carries them, are a lovely way to explore the islets and channels at your own pace.\n\nOn a calm day, a swim from one cove to the next or a slow paddle around the islets is one of the highlights of the Gökova round trip. Bring a mask, as the rocky shallows are full of small fish."
+   },
+   {
+    "h": "What to do ashore",
+    "text": "There is little to visit ashore, and the area is mostly wild. Short walks from the shore lead up the hills for views over the islands and the gulf, but paths are rough, so wear proper shoes.\n\nMost guests spend the time swimming, snorkelling and relaxing on deck. In the evening, the quiet and the dark sky make it a good place to watch the stars.\n\nIf you enjoy fishing, ask the crew whether a line from the boat is possible here, as many captains know the coves well. Otherwise, simply enjoy the silence, which is rare so close to the busy coast around Bodrum."
+   },
+   {
+    "h": "Best time to visit",
+    "text": "The best months for the Seven Islands are May, June, September and October, when the gulf is quiet and the weather is warm. July and August are the hottest months, but the area is still calm compared with the busier bays near Bodrum. The sea is warmest from July to September.\n\nIn spring the hills are green and the water is fresh, and in autumn the sea stays warm and the anchorages are very quiet. Outside the main season, from November to April, few boats sail here and the coves are almost empty."
+   }
+  ]
+ },
+ {
+  "slug": "cokertme",
+  "country": "turkey",
+  "name": "Çökertme",
+  "h1": "Çökertme by gulet",
+  "seoTitle": "Çökertme by Gulet: Blue Cruise Guide & Routes | eBlueCruise",
+  "seoDescription": "Çökertme by gulet: a quiet fishing village on the Gulf of Gökova, known from a famous Turkish folk song. How to reach it on a blue cruise, anchoring and the best time to go.",
+  "port": "bodrum",
+  "guide": "gokova",
+  "lat": 37.003,
+  "lng": 27.8,
+  "routes": [
+   "from-bodrum-to-gokova-and-return-to-bodrum"
+  ],
+  "intro": "Çökertme is a small fishing village in a pine-fringed bay on the northern shore of the Gulf of Gökova. Its name is known across Turkey from a famous folk song. It is often the first stop east of Bodrum on a [Bodrum blue cruise](/itineraries/turkey/bodrum) into the gulf.",
+  "sections": [
+   {
+    "h": "What makes it special",
+    "text": "Çökertme is a simple place: a curve of shore, a few houses, small piers and a backdrop of pine-covered hills. What makes it special is its calm and its story. The bay gave its name to one of the best-known Turkish folk songs, a zeybek tune from the Aegean region, and many Turkish guests know it as soon as they hear the name.\n\nThe village has stayed small, without big hotels, and in the evening the bay is lit by the lights of the boats and the few places on the shore. More about the area is in our [Gulf of Gökova travel guide](/places-to-visit/turkey/gokova).\n\nIt is a good place to see the slower side of the coast, with fishing boats coming and going and village life carrying on as it always has."
+   },
+   {
+    "h": "How to reach it by gulet",
+    "text": "Çökertme lies on the northern shore of the Gulf of Gökova, east of the Bodrum peninsula. On the Gökova round trip from Bodrum, gulets usually reach it early in the week, often after a first night near Orak Island.\n\nFrom here the route continues across the gulf to the Seven Islands and the bays of the southern shore.\n\nBecause Çökertme is only a few hours from Bodrum, it is also a good choice for a short private cruise or the first evening of a longer week in the gulf. Your captain can adjust the plan to the wind on the day."
+   },
+   {
+    "h": "Anchoring and swimming",
+    "text": "Gulets anchor in the bay off the village, and some tie up at the small piers in front of the restaurants when there is space. The bay gives shelter from the northerly wind, though the afternoon breeze across the gulf can be felt here in summer.\n\nSwimming from the boat is pleasant, and the water is clear over the pebble and sand bottom. The captain will choose the best spot for the night depending on the wind.\n\nIn the morning, before the boats leave, the bay is very calm and the light on the hills is soft. A swim before breakfast, followed by coffee on deck with the village waking up on the shore, is a good start to a day of sailing across the gulf."
+   },
+   {
+    "h": "What to do ashore",
+    "text": "Ashore, walk along the waterfront and up into the village for a look at local life. There are a few family-run places to eat by the water, many with fresh fish, and they are popular with sailors in the evening.\n\nShort walks into the hills give views over the bay and the gulf. Bring some cash for drinks and small purchases, and wear proper shoes for the paths.\n\nIf you are curious about the folk song, ask your captain to play it. It is a lively tune, and hearing it in the bay that gave it its name is a small, memorable moment of the cruise."
+   },
+   {
+    "h": "Best time to visit",
+    "text": "The best months for Çökertme are May, June, September and October, when the bay is quiet and the weather is warm. July and August are busier, especially in the evening when many boats come in for the night. The sea is warmest from July to September.\n\nIn spring and autumn the village is at its most peaceful, and the evenings are mild enough for a long dinner on deck or ashore. Outside the main season, from November to April, the village is very quiet and few boats call."
+   }
+  ]
+ },
+ {
+  "slug": "bozukkale",
+  "country": "turkey",
+  "name": "Bozukkale",
+  "h1": "Bozukkale by gulet",
+  "seoTitle": "Bozukkale by Gulet: Blue Cruise Guide & Routes | eBlueCruise",
+  "seoDescription": "Bozukkale by gulet: a natural harbour at the tip of the Bozburun peninsula, below the walls of ancient Loryma. How to reach it on a blue cruise, anchoring and the best time to go.",
+  "port": "bozburun",
+  "guide": "bozburun",
+  "lat": 36.57,
+  "lng": 28.02,
+  "routes": [
+   "from-bodrum-to-bozburun",
+   "from-bodrum-to-fethiye",
+   "from-bodrum-to-gocek",
+   "from-bodrum-to-marmaris",
+   "from-bozburun-to-bozburun",
+   "from-bozburun-to-fethiye",
+   "from-bozburun-to-gocek",
+   "from-bozburun-to-marmaris",
+   "from-bozburun-to-south-dodecanese-and-return-to-bozburun",
+   "from-fethiye-to-bodrum",
+   "from-fethiye-to-bozburun",
+   "from-fethiye-to-marmaris",
+   "from-marmaris-to-bodrum",
+   "from-marmaris-to-bozburun",
+   "from-marmaris-to-fethiye",
+   "from-marmaris-to-marmaris",
+   "from-marmaris-to-south-dodecanese-and-return-to-marmaris"
+  ],
+  "intro": "Bozukkale is a deep natural harbour near the southern tip of the Bozburun peninsula, guarded by the walls of the ancient fortress of Loryma. Wild, quiet and full of history, it is a highlight of a [Bozburun blue cruise](/itineraries/turkey/bozburun).",
+  "sections": [
+   {
+    "h": "What makes it special",
+    "text": "The name Bozukkale means \"ruined castle\" in Turkish, after the long walls of Loryma that stand on the rocky ridge above the harbour. Loryma was an ancient harbour town and fortress, and its natural harbour was used by fleets in antiquity, as it faces Rhodes across the sea.\n\nThe walls are among the best-preserved ancient fortifications on this coast, with towers and gates still standing. Below them, the harbour is surrounded by bare hills, with only a few simple buildings on the shore. The landscape is dry and rugged, very different from the green Gulf of Göcek. More about the peninsula is in our [Bozburun travel guide](/places-to-visit/turkey/bozburun).\n\nAt sunset, with the walls lit in gold and the boats at anchor below, it is one of the most memorable evenings of a cruise on this coast."
+   },
+   {
+    "h": "How to reach it by gulet",
+    "text": "Bozukkale lies near the southern tip of the Bozburun peninsula, between Bozburun and Marmaris. It is on almost every route that sails around the peninsula: round trips from Bozburun and Marmaris, one-way routes between Bodrum, Bozburun, Marmaris, Göcek and Fethiye, and routes to the southern Greek islands.\n\nBecause the sea off the peninsula can be rough in the afternoon, the captain plans the passage around it for the calmer part of the day.\n\nThe sea between the peninsula and Rhodes is open, and the views on a clear day reach across to the Greek islands. Sailing past the tip of the peninsula, with the bare cliffs falling into deep water, is one of the most dramatic passages of the whole cruise."
+   },
+   {
+    "h": "Anchoring and swimming",
+    "text": "Gulets anchor in the harbour, often with a line to the shore, and some tie up at the small piers by the simple restaurants when there is room. The harbour is well sheltered and makes a safe overnight stop.\n\nThe water is clear and deep, and swimming from the boat is excellent. The bare rocks along the shore are good for snorkelling.\n\nIn the evening, the harbour is lit by the anchor lights of the boats and the few lights on the shore, and the sky is very dark. It is one of the best places on the coast to see the stars from the deck."
+   },
+   {
+    "h": "What to do ashore",
+    "text": "Take the tender ashore and climb to the walls of Loryma. The path is steep and rocky, with no shade, so go in the early morning or late afternoon and bring water, a hat and good shoes. From the walls you look over the harbour and out to sea.\n\nThere are a couple of simple places to eat on the shore, popular with sailors. Otherwise the area is wild, and the evenings are dark and quiet.\n\nBring a light jacket for the evening on deck, as the breeze from the open sea can feel cool after sunset, even in summer. The walk to the walls is easier with a torch if you plan to come back after dusk."
+   },
+   {
+    "h": "Best time to visit",
+    "text": "The best months for Bozukkale are May, June, September and October, when the walk to the walls is pleasant and the harbour is quiet. July and August are hot, so climb early in the day. The sea is warmest from July to September.\n\nIn spring the hills are briefly green and dotted with flowers, while in autumn the light over the walls is golden and the water is still warm."
+   }
+  ]
+ },
+ {
+  "slug": "selimiye",
+  "country": "turkey",
+  "name": "Selimiye",
+  "h1": "Selimiye by gulet",
+  "seoTitle": "Selimiye by Gulet: Blue Cruise Guide & Routes | eBlueCruise",
+  "seoDescription": "Selimiye by gulet: a pretty waterfront village on the Bozburun peninsula with ancient ruins above the bay. How to reach it on a blue cruise, anchoring and the best time to go.",
+  "port": "bozburun",
+  "guide": "bozburun",
+  "lat": 36.71,
+  "lng": 28.09,
+  "routes": [
+   "from-bodrum-to-bozburun",
+   "from-bodrum-to-marmaris",
+   "from-bozburun-to-bodrum",
+   "from-bozburun-to-bozburun",
+   "from-bozburun-to-marmaris",
+   "from-marmaris-to-bodrum",
+   "from-marmaris-to-bozburun",
+   "from-marmaris-to-marmaris",
+   "from-bodrum-to-hisaronu-gulf-and-return-to-bodrum"
+  ],
+  "intro": "Selimiye is a small village at the head of a sheltered bay on the Bozburun peninsula, with whitewashed houses along the waterfront and ruins on the hill above. It is one of the prettiest evening stops on a [Bozburun blue cruise](/itineraries/turkey/bozburun).",
+  "sections": [
+   {
+    "h": "What makes it special",
+    "text": "Selimiye has kept the feel of a village, with small houses, gardens and a waterfront where boats tie up a few steps from the cafés. The bay is enclosed by hills, so the water in front of the village is usually calm.\n\nOn the hill above the village stand the remains of an ancient settlement and the walls of an old fortress, a reminder that people have lived around this bay since antiquity. The Bozburun peninsula is also known for its tradition of building wooden gulets, and you may see boats being built or repaired along the coast. More about the area is in our [Bozburun travel guide](/places-to-visit/turkey/bozburun).\n\nIn the evening the waterfront comes alive with families and sailors, and it is one of the nicest places on the peninsula for a stroll before dinner."
+   },
+   {
+    "h": "How to reach it by gulet",
+    "text": "Selimiye lies on the western side of the Bozburun peninsula, a short sail north of Bozburun. It is a regular stop on round trips from Bozburun and Marmaris, on one-way routes between Bodrum, Bozburun and Marmaris, and on the Hisarönü Gulf round trip from Bodrum.\n\nIt is often combined with the nearby bays of the Hisarönü Gulf and with Bozburun itself.\n\nBozburun itself, the home of many gulet builders, is a short sail to the south, and the two villages are often visited on the same day or on consecutive evenings. Your captain can suggest the best order depending on the wind."
+   },
+   {
+    "h": "Anchoring and swimming",
+    "text": "Gulets either anchor in the bay or tie up along the village waterfront when there is room. The bay is well sheltered, which makes it a calm overnight stop.\n\nFor swimming, the captain usually stops in a quieter cove nearby during the day, and comes into the village in the late afternoon. The water in the outer bay is clear and pleasant for a swim before dinner.\n\nTying up in the village makes it easy to step ashore in the evening and come back to the boat after dinner. In the morning, a short sail out of the bay brings you to clear water for the first swim of the day."
+   },
+   {
+    "h": "What to do ashore",
+    "text": "Walk along the waterfront and through the lanes of the village, then climb the hill to the ruins for a view over the bay. The path is short but steep and rocky, so wear proper shoes and go in the cooler part of the day.\n\nThe village has small cafés, family restaurants and a few shops. Bring some cash for drinks and small purchases, and leave time for an evening stroll along the water.\n\nSelimiye is also a good place to stock up on small things before a few days in quieter bays: fresh bread, fruit, sun cream or a last postcard. Ask the crew if they need anything from the village."
+   },
+   {
+    "h": "Best time to visit",
+    "text": "The best months for Selimiye are May, June, September and October, when the village is quiet and the weather is warm. July and August are busier, especially in the evening along the waterfront. The sea is warmest from July to September.\n\nIn spring the gardens are green and in flower, while in autumn the evenings are mild and the bay is calm."
+   }
+  ]
+ },
+ {
+  "slug": "dalyan",
+  "country": "turkey",
+  "name": "Dalyan",
+  "h1": "Dalyan by gulet",
+  "seoTitle": "Dalyan by Gulet: Blue Cruise Guide & Routes | eBlueCruise",
+  "seoDescription": "Dalyan by gulet: anchor in Ekincik Bay and take a riverboat up the Dalyan delta to the rock tombs and ancient Kaunos. How it works on a blue cruise and the best time to go.",
+  "port": "gocek",
+  "guide": "gocek",
+  "lat": 36.834,
+  "lng": 28.642,
+  "routes": [
+   "from-bodrum-to-fethiye",
+   "from-bodrum-to-gocek",
+   "from-bozburun-to-fethiye",
+   "from-bozburun-to-gocek",
+   "from-fethiye-to-bodrum",
+   "from-fethiye-to-bozburun",
+   "from-fethiye-to-marmaris",
+   "from-marmaris-to-fethiye",
+   "from-gocek-to-gocek"
+  ],
+  "intro": "Dalyan is a riverside town between Marmaris and Göcek, famous for rock tombs carved into the cliffs above the river and the ruins of ancient Kaunos. Gulets cannot sail up the river, so you anchor in Ekincik Bay and take a local riverboat. It is a highlight of many routes on a [Göcek blue cruise](/itineraries/turkey/gocek).",
+  "sections": [
+   {
+    "h": "What makes it special",
+    "text": "The Dalyan river winds through a wide delta of reeds between the sea and Köyceğiz Lake. High on the cliffs above the river are the rock tombs of ancient Kaunos, carved to look like temple fronts, one of the most photographed sights in Turkey.\n\nKaunos itself, on a hill near the river, has a theatre, temples, baths and city walls. At the mouth of the delta lies İztuzu beach, a long sand spit where loggerhead sea turtles nest, which is why the beach is protected. The area is also known for its mud baths and hot springs. More about the region is in our [Göcek travel guide](/places-to-visit/turkey/gocek)."
+   },
+   {
+    "h": "How to reach it by gulet",
+    "text": "Dalyan lies on the coast between Marmaris and Göcek. Gulets anchor in Ekincik Bay, to the west of the delta, and the river trip starts from there. Ekincik is a stop on most one-way routes between Göcek or Fethiye and Marmaris, Bozburun or Bodrum, and on the round trip from Göcek.\n\nThe river trip is optional and is arranged locally, so ask your captain the day before."
+   },
+   {
+    "h": "Anchoring and swimming",
+    "text": "Gulets cannot enter the protected Dalyan channel, so they anchor in Ekincik Bay, a wide bay with pine-covered hills and clear water. The bay is a good place to swim from the boat before or after the river trip.\n\nThe bay is open to the south, so the captain will choose a sheltered spot within it for the night, or move on if the wind changes.\n\nEkincik is a large bay, so there is usually enough room even in high season. On the days you do not take the river trip, it is simply a pleasant place to swim, with pine forest coming down to the shore and quiet evenings at anchor."
+   },
+   {
+    "h": "What to do ashore",
+    "text": "The riverboat takes you from Ekincik through the reed beds, past the rock tombs, to the ruins of Kaunos and to Dalyan town. Allow most of a day for the whole trip. At Kaunos, walk up to the theatre for views over the delta, and bring a hat, water and good shoes.\n\nMany guests also visit the mud baths and hot springs along the river, and some boats stop at İztuzu beach. In Dalyan town there are cafés and shops along the river, with views of the tombs on the cliffs opposite.\n\nThe rock tombs are best seen in the late afternoon light, when the cliffs glow warm and the river is calm. If you have your own camera, this is the moment to use it. Remember that the river trip is a long day out, so take sun cream, water and a light layer for the boat."
+   },
+   {
+    "h": "Best time to visit",
+    "text": "The best months for a Dalyan trip are May, June, September and October, when the weather is warm but not too hot for walking among the ruins. July and August are hot, especially inland along the river, so start early. The sea is warmest from July to September.\n\nİztuzu beach is a nesting site for sea turtles in summer, and local rules protect the beach, so follow the signs and the guidance of the riverboat crew."
+   }
+  ]
+ },
+ {
+  "slug": "palamutbuku",
+  "country": "turkey",
+  "name": "Palamutbükü",
+  "h1": "Palamutbükü by gulet",
+  "seoTitle": "Palamutbükü by Gulet: Blue Cruise Guide & Routes | eBlueCruise",
+  "seoDescription": "Palamutbükü by gulet: a quiet village with a long pebble beach on the south coast of the Datça peninsula. How to reach it on a blue cruise, swimming and the best time to go.",
+  "port": "bodrum",
+  "guide": "bozburun",
+  "lat": 36.67,
+  "lng": 27.5,
+  "routes": [
+   "from-bodrum-to-bozburun",
+   "from-bodrum-to-marmaris",
+   "from-bozburun-to-bodrum",
+   "from-bozburun-to-south-dodecanese-and-return-to-bozburun",
+   "from-fethiye-to-bodrum",
+   "from-marmaris-to-bodrum",
+   "from-marmaris-to-south-dodecanese-and-return-to-marmaris",
+   "from-bodrum-to-hisaronu-gulf-and-return-to-bodrum"
+  ],
+  "intro": "Palamutbükü is a small village on the southern coast of the Datça peninsula, with a long pebble beach, a little fishing harbour and clear, deep water. It is a relaxed stop close to Knidos on a [Bodrum blue cruise](/itineraries/turkey/bodrum).",
+  "sections": [
+   {
+    "h": "What makes it special",
+    "text": "Palamutbükü is one of the quietest villages on the Datça peninsula. A single line of small houses, gardens and simple places to eat runs along the beach, with almond and olive trees on the hills behind. The water is clear and blue, and the pebble beach shelves quickly into deep water.\n\nThe village sits not far from ancient Knidos at the western tip of the peninsula, so the two are often visited on the same day. More about the region is in our [Bozburun travel guide](/places-to-visit/turkey/bozburun).\n\nIn the evening the village is lit by the restaurants along the shore, and the pace of life is slow. It is a good place to see the peninsula as it was before the busier resorts grew up elsewhere on the coast."
+   },
+   {
+    "h": "How to reach it by gulet",
+    "text": "Palamutbükü lies on the south coast of the Datça peninsula, east of Knidos. Gulets reach it on routes from Bodrum to Bozburun or Marmaris, often on the second day after visiting Knidos, and on the same routes in reverse. It is also a stop on the Hisarönü Gulf round trip from Bodrum and on routes from Bozburun and Marmaris to the southern Greek islands.\n\nThe captain plans the stop around the wind, which can be strong along this stretch of coast in the afternoon.\n\nAs Knidos is close by, many captains combine the two in one day: a morning walk through the ruins at Knidos, then lunch and an afternoon swim at Palamutbükü. Your captain will decide the best order based on the wind."
+   },
+   {
+    "h": "Anchoring and swimming",
+    "text": "Gulets anchor off the beach, and some tie up at the small harbour when there is space. The bay is open to the south, so it is a good stop for lunch and swimming on calm days, and for the night when the weather allows.\n\nThe water is deep and clear right off the beach, and swimming from the boat is excellent. The rocky ends of the bay are good for snorkelling.\n\nIn the morning, the water off the beach is very still and clear, and an early swim before breakfast is a lovely way to start the day. If the wind picks up from the south, the captain will move to a more sheltered bay on the peninsula for the night."
+   },
+   {
+    "h": "What to do ashore",
+    "text": "Ashore, walk along the beach and through the village, which takes only a few minutes from end to end. There are small family-run restaurants and cafés along the shore, many with fresh fish.\n\nThe town of Datça, on the north side of the peninsula, is reachable by road from here, but most guests stay by the sea. Bring some cash for drinks and small purchases.\n\nThe village is also a good stop to stretch your legs after a long sail from Bodrum. A walk along the shore at sunset, with the fishing boats coming in and the lights of the restaurants coming on, is a simple pleasure."
+   },
+   {
+    "h": "Best time to visit",
+    "text": "The best months for Palamutbükü are May, June, September and October, when the village is quiet and the weather is warm. July and August are busier and hotter, but the beach rarely feels crowded. The sea is warmest from July to September.\n\nIn spring the almond trees on the hills are green, and in autumn the sea keeps its summer warmth while the village slows down for the end of the season."
    }
   ]
  }

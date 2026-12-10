@@ -36,6 +36,16 @@ GUIDES = {
     "orak-island": [36.969, 27.695, "Orak Island", 0.9],
     "english-harbour": [36.948, 28.17, "English Harbour", 0.9],
     "knidos": [36.686, 27.375, "Knidos", 0.9],
+    "sarsala-bay": [36.668, 28.8, "Sarsala Bay", 0.9],
+    "bedri-rahmi-bay": [36.63, 28.9, "Bedri Rahmi Bay", 0.9],
+    "yassica-islands": [36.695, 28.935, "Yassıca Islands", 0.9],
+    "karaada": [37.005, 27.46, "Karaada", 0.9],
+    "seven-islands-gokova": [36.935, 28.06, "Seven Islands", 0.9],
+    "cokertme": [37.003, 27.8, "Çökertme", 0.9],
+    "bozukkale": [36.57, 28.02, "Bozukkale", 0.9],
+    "selimiye": [36.71, 28.09, "Selimiye", 0.9],
+    "dalyan": [36.834, 28.642, "Dalyan", 0.9],
+    "palamutbuku": [36.67, 27.5, "Palamutbükü", 0.9],
 }
 
 # Nearby ports shown for orientation (only those inside the frame).
