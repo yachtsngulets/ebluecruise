@@ -12,6 +12,7 @@ import { RouteCard } from "@/components/RouteCard";
 import { YachtCard } from "@/components/YachtCard";
 import { cabinCruises } from "@/lib/cabin-cruises";
 import { FaqJsonLd } from "@/components/FaqJsonLd";
+import { bayHref, bays } from "@/lib/bays";
 import { euro, getPrice } from "@/lib/prices";
 import { countries, routeHref, countryName, getCountryPlace, placesIn, routesIn, yachts } from "@/lib/content";
 
@@ -62,12 +63,24 @@ export default async function CountryPlacesPage({ params }: PageProps<"/places-t
               ))}
             </div>
           )}
-          {country === "turkey" && <TurkeyDestinationJsonLd places={list} description={p?.seoDescription ?? ""} />}
+          {country === "turkey" && <TurkeyDestinationJsonLd places={[...list, ...bays.filter((b) => b.country === "turkey").map((b) => ({ slug: b.slug, name: b.name, lat: b.lat, lng: b.lng }))]} description={p?.seoDescription ?? ""} />}
           <div className="mt-10"><NewsletterBox source={`places-${country}`} /></div>
           {list.length > 0 && (
             <>
               <h2 className="mt-12 mb-5 font-display text-2xl font-bold text-sea-900">Places to Visit in {n}</h2>
               <div className="grid gap-5 sm:grid-cols-2">{list.map((x) => <PlaceCard key={x.slug} place={x} />)}</div>
+            </>
+          )}
+          {bays.some((b) => b.country === country) && (
+            <>
+              <h2 className="mt-12 mb-5 font-display text-2xl font-bold text-sea-900">Bays and islands by gulet</h2>
+              <ul className="grid gap-2 sm:grid-cols-2">
+                {bays.filter((b) => b.country === country).map((b) => (
+                  <li key={b.slug}>
+                    <Link href={bayHref(b)} className="font-semibold text-sea-700 underline">{b.name} by gulet</Link>
+                  </li>
+                ))}
+              </ul>
             </>
           )}
           {itins.length > 0 && (
@@ -111,7 +124,7 @@ export default async function CountryPlacesPage({ params }: PageProps<"/places-t
 }
 
 /** TouristDestination schema for the Turkey guide, listing the place guides on the page. */
-function TurkeyDestinationJsonLd({ places, description }: { places: { slug: string; name: string }[]; description: string }) {
+function TurkeyDestinationJsonLd({ places, description }: { places: { slug: string; name: string; lat?: number; lng?: number }[]; description: string }) {
   const base = "https://ebluecruise.com";
   const data = {
     "@context": "https://schema.org",
@@ -121,7 +134,12 @@ function TurkeyDestinationJsonLd({ places, description }: { places: { slug: stri
     url: `${base}/places-to-visit/turkey`,
     geo: { "@type": "GeoCoordinates", latitude: 36.8, longitude: 28.5 },
     containedInPlace: { "@type": "Country", name: "Turkey" },
-    includesAttraction: places.map((x) => ({ "@type": "TouristAttraction", name: x.name, url: `${base}/places-to-visit/turkey/${x.slug}` })),
+    includesAttraction: places.map((x) => ({
+      "@type": "TouristAttraction",
+      name: x.name,
+      url: `${base}/places-to-visit/turkey/${x.slug}`,
+      ...(x.lat !== undefined ? { geo: { "@type": "GeoCoordinates", latitude: x.lat, longitude: x.lng } } : {}),
+    })),
   };
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
 }

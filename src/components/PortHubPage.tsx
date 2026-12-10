@@ -12,6 +12,7 @@ import { routeHref, routesIn, yachts, type Route } from "@/lib/content";
 import { euro, getPrice } from "@/lib/prices";
 import { getCabinCruise, fromPrice, eur, type CabinCruise } from "@/lib/cabin-cruises";
 import { type PortHub } from "@/lib/port-hubs";
+import { bayHref, baysForPort } from "@/lib/bays";
 
 const SHOW_BOATS = 9;
 const crewed = (c: string) => c !== "bareboat" && c !== "catamaran";
@@ -264,6 +265,19 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
                   </Link>
                 ))}
               </div>
+            </>
+          )}
+
+          {baysForPort(hub.port).length > 0 && (
+            <>
+              <h2 className={sec}>Bays and islands to visit from {n}</h2>
+              <ul className="grid gap-2 sm:grid-cols-2">
+                {baysForPort(hub.port).map((b) => (
+                  <li key={b.slug}>
+                    <Link href={bayHref(b)} className="font-semibold text-sea-700 underline">{b.name} by gulet</Link>
+                  </li>
+                ))}
+              </ul>
             </>
           )}
 

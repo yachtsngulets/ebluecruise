@@ -1,5 +1,5 @@
 import { PinImage } from "@/components/PinImage";
-import { InlineLinks } from "@/components/InlineLinks";
+import { InlineLinks, stripLinks } from "@/components/InlineLinks";
 import type { Metadata } from "next";
 import { SidebarSearch } from "@/components/SidebarSearch";
 import { notFound } from "next/navigation";
@@ -44,7 +44,7 @@ export default async function RoutePage({ params }: P) {
     touristType: "Blue cruise / gulet charter",
     itinerary: {
       "@type": "ItemList",
-      itemListElement: r.days.map((d) => ({ "@type": "ListItem", position: d.day, name: `Day ${d.day}: ${d.title}`, description: d.text })),
+      itemListElement: r.days.map((d) => ({ "@type": "ListItem", position: d.day, name: `Day ${d.day}: ${d.title}`, description: stripLinks(d.text) })),
     },
     provider: { "@type": "TravelAgency", name: site.name, url: site.url },
   };
@@ -68,7 +68,7 @@ export default async function RoutePage({ params }: P) {
       </span>
       <div className="rounded-2xl border border-sea-100 bg-white p-5 shadow-sm">
         <h3 className="font-display text-xl font-bold text-sea-900">Day {d.day}: {d.title}</h3>
-        <p className="mt-2 leading-relaxed text-slate-700">{d.text}</p>
+        <p className="mt-2 leading-relaxed text-slate-700"><InlineLinks text={d.text} className="font-semibold text-sea-700 underline" /></p>
       </div>
     </li>
   );

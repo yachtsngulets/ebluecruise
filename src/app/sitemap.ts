@@ -6,6 +6,7 @@ import { boatCategories } from "@/lib/categories";
 import { cabinCruises, cabinHref } from "@/lib/cabin-cruises";
 import { postHref, postUpdated, posts } from "@/lib/blog";
 import lastmod from "@/content/lastmod.json";
+import { bayHref, bays } from "@/lib/bays";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
@@ -17,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/places-to-visit",
     ...countries.map((c) => `/places-to-visit/${c.slug}`),
     ...places.filter((p) => !p.isCountry).map(placeHref),
+    ...bays.map(bayHref),
     "/all-boats",
     ...boatCategories.map((c) => c.path),
     ...yachts.map(yachtHref),

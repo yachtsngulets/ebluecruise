@@ -1,0 +1,30 @@
+import baysData from "@/content/bays.json";
+import { portName, routes } from "@/lib/content";
+
+/** Bay and island pages under /places-to-visit/{country}/{slug}. */
+export type Bay = {
+  slug: string;
+  country: string;
+  name: string;
+  h1: string;
+  seoTitle: string;
+  seoDescription: string;
+  /** Port hub the page links to as "{City} blue cruise". */
+  port: string;
+  /** Travel guide slug that links to this page. */
+  guide: string;
+  lat: number;
+  lng: number;
+  /** Slugs of routes whose day programme includes this place. */
+  routes: string[];
+  intro: string;
+  sections: { h: string; text: string }[];
+};
+
+export const bays = baysData as Bay[];
+export const bayHref = (b: Bay) => `/places-to-visit/${b.country}/${b.slug}`;
+export const getBay = (country: string, slug: string) => bays.find((b) => b.country === country && b.slug === slug);
+export const bayRoutes = (b: Bay) => b.routes.map((s) => routes.find((r) => r.slug === s)).filter((r) => r !== undefined);
+export const baysForPort = (port: string) => bays.filter((b) => b.port === port || (port === "gocek" && b.guide === "gocek"));
+export const baysForGuide = (guide: string) => bays.filter((b) => b.guide === guide || (guide === "kas" && b.slug === "kekova-sunken-city"));
+export const bayHub = (b: Bay) => ({ href: `/itineraries/${b.country}/${b.port}`, label: `${portName(b.port)} blue cruise` });

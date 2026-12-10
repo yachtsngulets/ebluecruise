@@ -13,16 +13,23 @@ import { YachtCard } from "@/components/YachtCard";
 import { ExploreLinks } from "@/components/ExploreLinks";
 import { placeLinks } from "@/lib/internal-links";
 import placeMaps from "@/content/place-maps.json";
+import { BayPage } from "@/components/BayPage";
+import { bayHref, bays, baysForGuide, getBay } from "@/lib/bays";
 import { countryName, getPlace, placeHref, places, placesIn, routes, yachtsNear } from "@/lib/content";
 
 export function generateStaticParams() {
-  return places.filter((p) => !p.isCountry).map((p) => ({ country: p.country, place: p.slug }));
+  return [
+    ...places.filter((p) => !p.isCountry).map((p) => ({ country: p.country, place: p.slug })),
+    ...bays.map((b) => ({ country: b.country, place: b.slug })),
+  ];
 }
 
 type P = PageProps<"/places-to-visit/[country]/[place]">;
 
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { country, place } = await params;
+  const bay = getBay(country, place);
+  if (bay) return { title: { absolute: bay.seoTitle }, description: bay.seoDescription, alternates: { canonical: bayHref(bay) } };
   const p = getPlace(country, place);
   if (!p) return {};
   return { title: { absolute: `${p.seoTitle} | eBlueCruise` }, description: p.seoDescription, alternates: { canonical: placeHref(p) } };
@@ -30,8 +37,11 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
 
 export default async function PlacePage({ params }: P) {
   const { country, place } = await params;
+  const bay = getBay(country, place);
+  if (bay) return <BayPage bay={bay} />;
   const p = getPlace(country, place);
   if (!p) notFound();
+  const nearbyBays = baysForGuide(p.slug);
 
   const intro = p.body.split(/\n## /)[0].trim();
   const mapVersion = (placeMaps as Record<string, string>)[p.slug];
@@ -109,6 +119,18 @@ export default async function PlacePage({ params }: P) {
           {p.faq.slice(0, half).map((f) => <Section key={f.q} f={f} />)}
           <NewsletterBox source={`place:${p.slug}`} />
           {p.faq.slice(half).map((f) => <Section key={f.q} f={f} />)}
+          {nearbyBays.length > 0 && (
+            <section className="rounded-2xl border border-sea-100 bg-white p-6 shadow-sm">
+              <h2 className="font-display text-2xl font-bold text-sea-900">Bays and islands near {p.name}</h2>
+              <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+                {nearbyBays.map((b) => (
+                  <li key={b.slug}>
+                    <Link href={bayHref(b)} className="font-semibold text-sea-700 underline">{b.name} by gulet</Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
           <ExploreLinks title={`Plan your ${p.name} blue cruise`} items={placeLinks(p)} />
         </div>
         <aside className="space-y-6">

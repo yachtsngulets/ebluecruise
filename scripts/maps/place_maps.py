@@ -26,6 +26,16 @@ GUIDES = {
     "santorini": [36.4167, 25.4318, "Santorini", 1.8],
     "split": [43.5081, 16.4402, "Split", 1.6],
     "dubrovnik": [42.6507, 18.0944, "Dubrovnik", 1.6],
+    "butterfly-valley": [36.5267, 29.0993, "Butterfly Valley", 0.9],
+    "oludeniz": [36.549, 29.115, "Ölüdeniz", 0.9],
+    "kekova-sunken-city": [36.185, 29.86, "Kekova Sunken City", 0.9],
+    "sedir-island": [36.975, 28.234, "Sedir Island", 0.9],
+    "gemiler-island": [36.5562, 29.064, "Gemiler Island", 0.9],
+    "tersane-island": [36.676, 28.9157, "Tersane Island", 0.9],
+    "cleopatras-bath": [36.645, 28.895, "Cleopatra's Bath", 0.9],
+    "orak-island": [36.969, 27.695, "Orak Island", 0.9],
+    "english-harbour": [36.948, 28.17, "English Harbour", 0.9],
+    "knidos": [36.686, 27.375, "Knidos", 0.9],
 }
 
 # Nearby ports shown for orientation (only those inside the frame).
