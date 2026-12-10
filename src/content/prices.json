@@ -1829,8 +1829,7 @@
    }
   ],
   "from": 28500,
-  "source": "deyachting",
-  "note": "Fuel and transit log fees in Turkish waters are €7,000 extra per week."
+  "source": "deyachting"
  },
  "good-life": {
   "unit": "week",
@@ -1900,8 +1899,7 @@
    }
   ],
   "from": 28500,
-  "source": "deyachting",
-  "note": "Fuel and transit log fees in Turkish waters are €7,000 extra per week."
+  "source": "deyachting"
  },
  "tersane-8": {
   "unit": "week",
