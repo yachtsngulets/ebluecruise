@@ -6,6 +6,7 @@ const pins: Record<string, { src: string; alt: string }> = {
   "from-fethiye-to-kas-kalkan-kekova-and-return-to-fethiye": { src: "/pins/04-kekova.jpg", alt: "Fethiye to Kaş, Kalkan and Kekova gulet route day by day" },
   "from-gocek-to-gocek": { src: "/pins/06-gocek-12-islands.jpg", alt: "Göcek 12 Islands 7-night gulet round trip, day by day" },
   "from-gocek-to-kas-and-kekova": { src: "/pins/07-gocek-kekova.jpg", alt: "Göcek to Kekova via Kaş 7-night gulet route, day by day" },
+  "category-gulet": { src: "/pins/05-prices-v2.jpg", alt: "Private gulet charter prices in Turkey by port: Bodrum, Marmaris and Fethiye" },
 };
 
 export function PinImage({ id, className = "mt-12" }: { id: string; className?: string }) {
