@@ -11,7 +11,9 @@ import { NewsletterBox } from "@/components/NewsletterBox";
 import { RouteCard } from "@/components/RouteCard";
 import { YachtCard } from "@/components/YachtCard";
 import { cabinCruises } from "@/lib/cabin-cruises";
-import { countries, countryName, getCountryPlace, placesIn, routesIn, yachts } from "@/lib/content";
+import { FaqJsonLd } from "@/components/FaqJsonLd";
+import { euro, getPrice } from "@/lib/prices";
+import { countries, routeHref, countryName, getCountryPlace, placesIn, routesIn, yachts } from "@/lib/content";
 
 export function generateStaticParams() {
   return countries.map((c) => ({ country: c.slug }));
@@ -47,6 +49,7 @@ export default async function CountryPlacesPage({ params }: PageProps<"/places-t
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 lg:grid-cols-[1fr_320px]">
         <article>
           {p ? <Prose>{p.body}</Prose> : <p className="text-lg text-slate-700">Our detailed {n} destination guides are on the way. Meanwhile, here are the yachts and routes our guests love most in {n}.</p>}
+          {country === "croatia" && <CroatiaSales />}
           <div className="mt-10"><NewsletterBox source={`places-${country}`} /></div>
           {list.length > 0 && (
             <>
@@ -91,5 +94,71 @@ export default async function CountryPlacesPage({ params }: PageProps<"/places-t
         </section>
       )}
     </>
+  );
+}
+
+/** Croatia: routes, weekly prices from our boat data, season and a short FAQ. */
+function CroatiaSales() {
+  const routes = routesIn("croatia");
+  const priced = yachts
+    .filter((y) => y.country === "croatia")
+    .map((y) => getPrice(y.slug))
+    .filter((p) => p?.from)
+    .map((p) => ({ low: p!.from!, high: Math.max(p!.from!, ...p!.rows.map((r) => r.price ?? 0)) }));
+  const lows = priced.map((x) => x.low).toSorted((a, b) => a - b);
+  const min = lows[0];
+  const max = Math.max(...priced.map((x) => x.high));
+  const median = lows[Math.floor(lows.length / 2)];
+  const line = (r: (typeof routes)[number]) =>
+    `${r.nights} nights, ${r.roundTrip ? "round trip" : `one way to ${r.endPort}`}: ${r.days
+      .slice(1, -1)
+      .map((d) => d.title.replace(/\s*\(.*?\)/g, "").split(" to ").pop()!.trim())
+      .filter((t, i, all) => all.indexOf(t) === i)
+      .slice(0, 5)
+      .join(", ")}.`;
+  const faq = [
+    {
+      q: "How much does a blue cruise in Croatia cost?",
+      a: `Across the ${priced.length} boats we list in Croatia, a private week costs from ${euro(min)} to ${euro(max)} for the whole boat with crew. Half of them start at ${euro(median)} a week or less. Fuel and port fees are paid from an APA, and food and drinks are added on top.`,
+    },
+    {
+      q: "Where does a blue cruise in Croatia start?",
+      a: "Our Croatia routes start in Split or Dubrovnik. You can sail one way between the two cities, or take a round trip from either of them.",
+    },
+    {
+      q: "When is the best time for a blue cruise in Croatia?",
+      a: "Our Croatia boats sail from May to October. High season runs from mid-June to the end of August, and the sea is warmest from July to September. May, June, September and October are quieter and usually cheaper.",
+    },
+  ];
+  return (
+    <div className="prose-ebc mt-10">
+      <FaqJsonLd faq={faq} />
+      <h2>Blue cruise routes in Croatia</h2>
+      <ul>
+        {routes.map((r) => (
+          <li key={r.slug}>
+            <Link href={routeHref(r)}>{r.name}</Link>: {line(r)}
+          </li>
+        ))}
+      </ul>
+      <h2>Croatia gulet prices</h2>
+      <p>
+        Across the {priced.length} gulets, motorsailers and motor yachts we list in Croatia, a private week costs from <strong>{euro(min)}</strong> to{" "}
+        <strong>{euro(max)}</strong> for the whole boat with crew. Half of them start at {euro(median)} a week or less. On every yacht in Croatia,
+        fuel and port fees are extra and paid from an APA, and food and drinks are added on top. Read{" "}
+        <Link href="/what-is-apa">what APA is and how it works</Link>.
+      </p>
+      <h2>When to go</h2>
+      <p>
+        Our Croatia boats sail from May to October. High season runs from mid-June to the end of August, when prices are highest. The sea is warmest from July to September. May, June, September and October are quieter and usually cheaper.
+      </p>
+      <h2>Croatia blue cruise questions</h2>
+      {faq.map((f) => (
+        <div key={f.q}>
+          <h3>{f.q}</h3>
+          <p>{f.a}</p>
+        </div>
+      ))}
+    </div>
   );
 }

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { routeHref, type Route } from "@/lib/content";
+import { stripLinks } from "@/components/InlineLinks";
 
 export function RouteCard({ route }: { route: Route }) {
   return (
@@ -8,7 +9,7 @@ export function RouteCard({ route }: { route: Route }) {
         {route.nights} nights · {route.roundTrip ? "Round trip" : "One way"}
       </p>
       <p className="mt-1 font-display text-xl font-bold text-sea-900">{route.name}</p>
-      <p className="mt-2 line-clamp-3 text-sm text-slate-600">{route.intro}</p>
+      <p className="mt-2 line-clamp-3 text-sm text-slate-600">{stripLinks(route.intro)}</p>
     </Link>
   );
 }

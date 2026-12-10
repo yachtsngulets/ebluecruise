@@ -1,4 +1,5 @@
 import { PinImage } from "@/components/PinImage";
+import { InlineLinks } from "@/components/InlineLinks";
 import type { Metadata } from "next";
 import { SidebarSearch } from "@/components/SidebarSearch";
 import { notFound } from "next/navigation";
@@ -89,7 +90,7 @@ export default async function RoutePage({ params }: P) {
             <div>
               <p className="text-sm font-bold uppercase tracking-widest text-sun-400">Blue cruise itinerary · {countryName(country)}</p>
               <h1 className="mt-2 font-display text-4xl font-bold leading-tight sm:text-5xl">{r.h1}</h1>
-              <p className="mt-4 max-w-2xl text-lg text-white/85">{r.intro}</p>
+              <p className="mt-4 max-w-2xl text-lg text-white/85"><InlineLinks text={r.intro} className="font-semibold text-sun-400 underline" /></p>
             </div>
             <div className="flex flex-col gap-3">
               {hasMap && (
