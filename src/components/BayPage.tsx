@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { BrokerCard } from "@/components/BrokerCard";
 import { InlineLinks } from "@/components/InlineLinks";
@@ -6,11 +7,32 @@ import { SidebarSearch } from "@/components/SidebarSearch";
 import { TrustBar } from "@/components/TrustBar";
 import { YachtCard } from "@/components/YachtCard";
 import placeMaps from "@/content/place-maps.json";
-import { bayHref, bayHub, bayRoutes, type Bay } from "@/lib/bays";
+import { bayHref, bayHub, bayRoutes, type Bay, type BayImage } from "@/lib/bays";
 import { countryName, getPlace, placeHref, routeHref, yachtsNear } from "@/lib/content";
 import { site } from "@/lib/site";
 
 const sec = "mt-12 mb-4 font-display text-2xl font-bold text-sea-900";
+
+function Figure({ im, first }: { im: BayImage; first?: boolean }) {
+  return (
+    <figure>
+      <Image
+        src={im.src}
+        alt={im.alt}
+        width={im.width}
+        height={im.height}
+        priority={first}
+        sizes="(min-width: 1024px) 720px, 100vw"
+        className="h-auto w-full rounded-2xl"
+      />
+      <figcaption className="mt-2 text-xs text-slate-500">
+        Photo: {im.author},{" "}
+        <a href={im.licenseUrl} target="_blank" rel="noopener noreferrer license" className="underline">{im.license}</a>, via{" "}
+        <a href={im.source} target="_blank" rel="noopener noreferrer" className="underline">Wikimedia Commons</a>
+      </figcaption>
+    </figure>
+  );
+}
 
 export function BayPage({ bay }: { bay: Bay }) {
   const country = bay.country;
@@ -30,6 +52,22 @@ export function BayPage({ bay }: { bay: Bay }) {
     description,
     url: site.url + bayHref(bay),
     geo: { "@type": "GeoCoordinates", latitude: bay.lat, longitude: bay.lng },
+    ...(bay.images?.length
+      ? {
+          image: bay.images.map((im) => ({
+            "@type": "ImageObject",
+            contentUrl: site.url + im.src,
+            url: site.url + im.src,
+            caption: im.alt,
+            width: im.width,
+            height: im.height,
+            creator: { "@type": "Person", name: im.author },
+            creditText: `${im.author} / Wikimedia Commons, ${im.license}`,
+            license: im.licenseUrl,
+            acquireLicensePage: im.source,
+          })),
+        }
+      : {}),
     containedInPlace: guide
       ? { "@type": "Place", name: guide.name, url: site.url + placeHref(guide), containedInPlace: { "@type": "Country", name: countryName(country) } }
       : { "@type": "Country", name: countryName(country) },
@@ -89,7 +127,13 @@ export function BayPage({ bay }: { bay: Bay }) {
 
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 lg:grid-cols-[1fr_340px]">
         <article>
-          {bay.sections.slice(0, last).map((s) => <Section key={s.h} s={s} />)}
+          {bay.images?.[0] && <Figure im={bay.images[0]} first />}
+          {bay.sections.slice(0, last).map((s, i) => (
+            <div key={s.h}>
+              <Section s={s} />
+              {i === 2 && bay.images?.[1] && <div className="mt-6"><Figure im={bay.images[1]} /></div>}
+            </div>
+          ))}
           <h2 className={sec}>Blue cruise routes that stop here</h2>
           {list.length > 0 ? (
             <div className="prose-ebc">

@@ -18,7 +18,20 @@ export type Bay = {
   /** Slugs of routes whose day programme includes this place. */
   routes: string[];
   intro: string;
+  /** Freely licensed photos from Wikimedia Commons, stored in /public/bays, with the credit shown on the page. */
+  images?: BayImage[];
   sections: { h: string; text: string }[];
+};
+
+export type BayImage = {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+  author: string;
+  license: string;
+  licenseUrl: string;
+  source: string;
 };
 
 export const bays = baysData as Bay[];
