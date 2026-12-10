@@ -5,11 +5,11 @@ import { Anchor, BedDouble, CheckCircle2, MessageCircle, Ruler, Ship, Users } fr
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { BrokerCard } from "@/components/BrokerCard";
 import { NewsletterBox } from "@/components/NewsletterBox";
-import { RouteCard } from "@/components/RouteCard";
 import { TrustBar } from "@/components/TrustBar";
 import { GalleryGrid, GalleryHero, GalleryProvider } from "@/components/YachtGallery";
 import { YachtCard } from "@/components/YachtCard";
-import { countryName, getYacht, portName, routesIn, yachtHref, yachts } from "@/lib/content";
+import { countryName, getYacht, portName, routeHref, routesIn, yachtHref, yachts, type Yacht } from "@/lib/content";
+import { FaqJsonLd } from "@/components/FaqJsonLd";
 import { site } from "@/lib/site";
 import { getCategory } from "@/lib/categories";
 import { getGallery } from "@/lib/gallery";
@@ -20,13 +20,20 @@ import { getSpecs } from "@/lib/specs";
 import { getDescription } from "@/lib/descriptions";
 import { ExploreLinks } from "@/components/ExploreLinks";
 import { boatLinks } from "@/lib/internal-links";
-import { fromLabel, getPrice } from "@/lib/prices";
+import { euro, fromLabel, getPrice } from "@/lib/prices";
 
 export function generateStaticParams() {
   return yachts.map((y) => ({ slug: y.slug }));
 }
 
 type P = PageProps<"/all-boats/[slug]">;
+
+/** "{Boat} Gulet Charter in {City}, {Country} | 2027 Prices", with the brand when it fits in 60 characters. */
+const typeWord = (y: Yacht) => (y.category === "bareboat" ? "Sailing Yacht" : y.type);
+function boatTitle(y: Yacht) {
+  const t = `${y.name} ${typeWord(y)} Charter in ${portName(y.port)}, ${countryName(y.country)} | 2027 Prices`;
+  return t.length + " | eBlueCruise".length <= 60 ? `${t} | eBlueCruise` : t;
+}
 
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { slug } = await params;
@@ -35,7 +42,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const where = `${portName(y.port)}, ${countryName(y.country)}`;
   const size = [y.lengthM && `${y.lengthM} m`, `${y.cabinsLabel} cabins`, y.guests && `${y.guests} guests`].filter(Boolean).join(", ");
   return {
-    title: { absolute: `${y.name} ${y.type} Charter in ${portName(y.port)} | Blue Cruise | eBlueCruise` },
+    title: { absolute: boatTitle(y) },
     description: `Charter ${y.name}, a ${y.type.toLowerCase()} based in ${where} (${size}). See photos, ask for this week's availability and the best price for your blue cruise.`,
     alternates: { canonical: yachtHref(y) },
     openGraph: y.images[0] ? { images: [y.images[0]] } : undefined,
@@ -78,13 +85,46 @@ export default async function YachtPage({ params }: P) {
   // Closest matches by type, size and port, so every boat is linked from its natural neighbours.
   const score = (o: typeof y) => (o.category === y.category ? 0 : 10) + Math.abs((o.lengthM ?? 0) - (y.lengthM ?? 0)) / 4 + (o.port === y.port ? 0 : 1.5) + (o.images.length ? 0 : 20);
   const similar = yachts.filter((o) => o.slug !== y.slug && o.country === y.country).toSorted((a, b) => score(a) - score(b)).slice(0, 3);
-  const routes = routesIn(y.country, y.port).slice(0, 3);
+  const routes = routesIn(y.country, y.port).slice(0, 6);
   const photos = await getGallery(y);
   const selfSail = y.category === "bareboat" || y.category === "catamaran";
   const price = getPrice(y.slug);
   const terms = getTerms(y);
   const specs = getSpecs(y.slug);
   const priceFrom = price ? fromLabel(price) : null;
+
+  const spec = Object.fromEntries(specs) as Record<string, string>;
+  const pricedRows = price?.rows.filter((r) => r.price) ?? [];
+  const high = price?.from ? Math.max(price.from, ...pricedRows.map((r) => r.price!)) : null;
+  const peak = high && high > (price?.from ?? 0) ? pricedRows.find((r) => r.price === high)?.label : null;
+  const ensuite = /en-suite|private (shower|bathroom)/i.test(`${spec["Guest capacity"] ?? ""} ${spec["Cabin layout"] ?? ""}`);
+  const capacity = y.guests ? `${y.guests} guests` : spec["Guest capacity"];
+  const routeNames = routes.slice(0, 2).map((r) => r.name);
+  const boatFaq = [
+    {
+      q: `How many guests can ${y.name} take?`,
+      a: `${y.name} takes up to ${capacity ?? "a small group of guests"}${y.cabinsLabel ? ` in ${y.cabinsLabel} cabins` : ""}${spec["Cabin layout"] ? `: ${spec["Cabin layout"].charAt(0).toLowerCase()}${spec["Cabin layout"].slice(1)}` : ""}.`,
+    },
+    {
+      q: `How much does ${y.name} cost per week?`,
+      a: price?.from
+        ? `Weekly prices for ${y.name} start at ${euro(price.from)} for the whole ${selfSail ? "yacht" : "boat with crew"}${peak ? `, rising to ${euro(high!)} in ${peak}` : ""}. ${extraFor(terms, selfSail)}`
+        : `We do not publish a price for ${y.name} yet. Send us your dates and we reply with the exact weekly price within 24 hours.`,
+    },
+    {
+      q: `Where does ${y.name} start its cruises?`,
+      a: `${y.name} is based in ${where}, ${countryName(y.country)}.${routeNames.length ? ` From there it can sail routes such as ${routeNames.join(" and ")}, or a route you plan with ${selfSail ? "your skipper" : "the captain"}.` : ""}`,
+    },
+    {
+      q: `Can I book a single cabin on ${y.name}, or only the whole boat?`,
+      a:
+        y.slug === "boreas"
+          ? "Both. You can charter the whole boat for your group, and on set dates Boreas also sails weekly cabin cruises where you book a single cabin."
+          : selfSail
+            ? `${y.name} is chartered as a whole yacht, either bareboat or with a skipper you add on request.`
+            : `${y.name} is chartered as a whole boat for your group only, with its own crew. There are no shared cabins on this boat.`,
+    },
+  ];
 
   const facts = [
     { icon: Ship, label: "Type", value: y.type },
@@ -112,6 +152,7 @@ export default async function YachtPage({ params }: P) {
             highPrice: Math.max(price.from, ...price.rows.map((r) => r.price ?? 0)),
             offerCount: Math.max(1, price.rows.filter((r) => r.price).length),
             availability: "https://schema.org/InStock",
+            priceValidUntil: "2027-12-31",
             url: site.url + yachtHref(y),
             // All boat prices are shown per week.
             priceSpecification: {
@@ -129,6 +170,7 @@ export default async function YachtPage({ params }: P) {
   return (
     <GalleryProvider images={photos} alt={`${y.name} ${y.type.toLowerCase()} in ${where}`}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <FaqJsonLd faq={boatFaq} />
       <section className="bg-gradient-to-b from-sea-900 to-sea-700 text-white">
         <div className="mx-auto max-w-6xl px-4 pb-10 pt-8">
           <Breadcrumbs items={[{ label: "All Boats", href: "/all-boats" }, { label: cat.label, href: cat.path }, { label: y.name, href: yachtHref(y) }]} />
@@ -155,7 +197,6 @@ export default async function YachtPage({ params }: P) {
 
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 lg:grid-cols-[1fr_360px]">
         <div className="space-y-10">
-          <PriceBox price={price} quote={quote} name={y.name} terms={terms} className="lg:hidden" id="prices" />
           <section>
             <h2 className="font-display text-3xl font-bold text-sea-900">At a glance</h2>
             <dl className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
@@ -171,21 +212,37 @@ export default async function YachtPage({ params }: P) {
             </div>
           </section>
 
-          {specs.length > 0 && (
-            <section>
-              <h2 className="font-display text-3xl font-bold text-sea-900">Technical specifications</h2>
-              <dl className="mt-5 divide-y divide-sea-100 overflow-hidden rounded-2xl border border-sea-100 bg-white">
-                {specs.map(([label, value]) => (
-                  <div key={label} className="grid gap-1 px-5 py-3 sm:grid-cols-[200px_1fr] sm:gap-4">
-                    <dt className="text-sm font-semibold uppercase tracking-wider text-slate-500">{label}</dt>
-                    <dd className="text-slate-800">{value}</dd>
-                  </div>
-                ))}
-              </dl>
-            </section>
-          )}
-
-          <GalleryGrid />
+          <section id="prices" data-price-box className="scroll-mt-24">
+            <h2 className="font-display text-3xl font-bold text-sea-900">{y.name} 2027 prices</h2>
+            {pricedRows.length > 0 ? (
+              <div className="mt-5 overflow-hidden rounded-2xl border border-sea-100 bg-white">
+                <table className="w-full text-left text-sm">
+                  <thead className="bg-sea-900 text-white">
+                    <tr><th className="p-3">Period</th><th className="p-3 text-right">Weekly price</th><th className="p-3">Currency</th></tr>
+                  </thead>
+                  <tbody>
+                    {price!.rows.map((r) => (
+                      <tr key={r.label} className="border-b border-sea-100 last:border-0">
+                        <td className="p-3 text-slate-700">{r.label}</td>
+                        <td className="p-3 text-right font-bold text-sea-900">{r.price ? euro(r.price) : <span className="font-semibold text-slate-500">On request</span>}</td>
+                        <td className="p-3 text-slate-600">EUR</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            ) : price?.from ? (
+              <p className="mt-4 text-lg text-slate-700">From <strong>{euro(price.from)}</strong> per week for the whole {selfSail ? "yacht" : "boat with crew"}.</p>
+            ) : (
+              <p className="mt-4 text-slate-700">Prices for {y.name} are on request. Send us your dates and we reply with the exact weekly price within 24 hours.</p>
+            )}
+            {price && (price.from || pricedRows.length > 0) && (
+              <p className="mt-3 text-sm text-slate-600">
+                Prices are per week for the whole {selfSail ? "yacht" : "boat"}, in euros.{price.note ? ` ${price.note}` : ""} The final rate depends on your dates and is confirmed in your offer.
+              </p>
+            )}
+            <Link href={quote} className="mt-4 inline-block rounded-full bg-sun-400 px-6 py-2.5 font-bold uppercase text-sea-950 hover:bg-sun-500 lg:hidden">Check availability</Link>
+          </section>
 
           <section className="rounded-2xl bg-cream-100 p-6">
             <h2 className="font-display text-2xl font-bold text-sea-900">{selfSail ? `Included in a bareboat charter of ${y.name}` : `Included in a private charter of ${y.name}`}</h2>
@@ -203,16 +260,79 @@ export default async function YachtPage({ params }: P) {
             </p>
           </section>
 
+          <section>
+            <h2 className="font-display text-3xl font-bold text-sea-900">Cabin layout</h2>
+            <ul className="mt-5 grid gap-3 sm:grid-cols-2">
+              {[
+                y.cabinsLabel && { k: "Cabins", v: y.cabinsLabel },
+                capacity && { k: "Guests", v: spec["Guest capacity"] ?? capacity },
+                spec["Cabin layout"] && { k: "Cabin types", v: spec["Cabin layout"] },
+                ensuite && { k: "Bathrooms", v: "Each cabin has its own bathroom" },
+              ]
+                .filter((x): x is { k: string; v: string } => Boolean(x))
+                .map((x) => (
+                  <li key={x.k} className="rounded-xl border border-sea-100 bg-white p-4">
+                    <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">{x.k}</p>
+                    <p className="mt-1 font-semibold text-sea-900">{x.v}</p>
+                  </li>
+                ))}
+            </ul>
+          </section>
+
+
+          {specs.length > 0 && (
+            <section>
+              <h2 className="font-display text-3xl font-bold text-sea-900">Technical specifications</h2>
+              <dl className="mt-5 divide-y divide-sea-100 overflow-hidden rounded-2xl border border-sea-100 bg-white">
+                {specs.filter(([label]) => label !== "Cabin layout" && label !== "Guest capacity").map(([label, value]) => (
+                  <div key={label} className="grid gap-1 px-5 py-3 sm:grid-cols-[200px_1fr] sm:gap-4">
+                    <dt className="text-sm font-semibold uppercase tracking-wider text-slate-500">{label}</dt>
+                    <dd className="text-slate-800">{value}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          )}
+
+          <GalleryGrid />
+
+
+
           <ExploreLinks title={`Plan your charter on ${y.name}`} items={boatLinks(y)} />
 
           <NewsletterBox source={`yacht-${y.slug}`} />
 
           {routes.length > 0 && (
             <section>
-              <h2 className="font-display text-3xl font-bold text-sea-900">Popular routes from {where}</h2>
-              <div className="mt-5 grid gap-5 sm:grid-cols-2">{routes.map((r) => <RouteCard key={r.slug} route={r} />)}</div>
+              <h2 className="font-display text-3xl font-bold text-sea-900">Routes from {where}</h2>
+              <ul className="mt-5 grid gap-3 sm:grid-cols-2">
+                {routes.map((r) => (
+                  <li key={r.slug}>
+                    <Link href={routeHref(r)} className="block rounded-xl border border-sea-100 bg-white p-4 font-semibold text-sea-700 hover:shadow">
+                      {r.name}{r.roundTrip && !/round trip|and back/i.test(r.name) ? " round trip" : ""}
+                      <span className="block text-xs font-normal text-slate-500">{r.nights} nights · {r.roundTrip ? "Round trip" : "One way"}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-4 text-slate-700">
+                Routes, boats and prices for every start from {where}:{" "}
+                <Link href={`/itineraries/${y.country}/${y.port}`} className="font-semibold text-sea-700 underline">{where} blue cruise</Link>.
+              </p>
             </section>
           )}
+
+          <section>
+            <h2 className="font-display text-3xl font-bold text-sea-900">FAQ</h2>
+            <div className="mt-5 space-y-3">
+              {boatFaq.map((f) => (
+                <details key={f.q} className="rounded-xl border border-sea-100 bg-cream-50 p-4">
+                  <summary className="cursor-pointer font-bold text-sea-900">{f.q}</summary>
+                  <p className="mt-2 text-slate-700">{f.a}</p>
+                </details>
+              ))}
+            </div>
+          </section>
 
           {similar.length > 0 && (
             <section>
