@@ -1191,34 +1191,34 @@
   "source": "golden"
  },
  "ada-deniz": {
-  "unit": "day",
+  "unit": "week",
   "rows": [
    {
     "label": "May",
-    "price": 2140
+    "price": 19750
    },
    {
     "label": "June",
-    "price": null
+    "price": 26500
    },
    {
     "label": "July",
-    "price": null
+    "price": 32500
    },
    {
     "label": "August",
-    "price": null
+    "price": 32500
    },
    {
     "label": "September",
-    "price": null
+    "price": 26500
    },
    {
     "label": "October",
-    "price": 2140
+    "price": 19750
    }
   ],
-  "from": 2140,
+  "from": 19750,
   "source": "mirya"
  },
  "kaptan-mehmet-bugra": {
@@ -2830,6 +2830,37 @@
    }
   ],
   "from": 1500,
+  "source": "mirya"
+ },
+ "larin-su": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "May",
+    "price": 19750
+   },
+   {
+    "label": "June",
+    "price": 26500
+   },
+   {
+    "label": "July",
+    "price": 32500
+   },
+   {
+    "label": "August",
+    "price": 32500
+   },
+   {
+    "label": "September",
+    "price": 26500
+   },
+   {
+    "label": "October",
+    "price": 19750
+   }
+  ],
+  "from": 19750,
   "source": "mirya"
  }
 }

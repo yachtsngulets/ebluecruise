@@ -2368,5 +2368,27 @@
     "miryaUrl": "https://miryaguletcharter.com/bodrum-queen-gulet/",
     "summary": "Bodrum Queen is a 27 m gulet from Bodrum with 6 en-suite cabins for up to 12 guests and a crew of 4.",
     "category": "gulet"
+  },
+  {
+    "name": "Larin Su",
+    "country": "turkey",
+    "port": "fethiye",
+    "cabins": 8,
+    "cabinsLabel": "8",
+    "lengthM": 31.0,
+    "guests": 16,
+    "type": "Gulet",
+    "source": "https://miryaguletcharter.com/larin-su-gulet/",
+    "slug": "larin-su",
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2026/12/larin-su-gulet-under-sail.webp",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/12/larin-su-gulet-aerial-bay.webp",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/12/larin-su-gulet-aft-deck-dining.webp",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/12/larin-su-gulet-main-saloon.webp",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/12/larin-su-gulet-double-cabin.webp"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/larin-su-gulet/",
+    "summary": "Larin Su is a 31 m gulet from Fethiye with 8 en-suite cabins for up to 16 guests and a crew of 5.",
+    "category": "gulet"
   }
 ]
