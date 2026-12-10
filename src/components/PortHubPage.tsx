@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { PageHero } from "@/components/PageHero";
 import { YachtCard } from "@/components/YachtCard";
 import { NewsletterBox } from "@/components/NewsletterBox";
@@ -67,6 +68,23 @@ const allInclusive = {
   ],
 };
 
+const GALLERY_MAX = 12;
+const GALLERY_MIN = 8;
+
+function hubGallery(fleet: typeof yachts) {
+  const withPhotos = [...fleet].filter((y) => y.images.length > 0).sort((a, b) => Number(b.type === "Gulet") - Number(a.type === "Gulet"));
+  const out: { src: string; slug: string; name: string; type: string }[] = [];
+  for (let round = 0; round < 6 && out.length < GALLERY_MAX; round++) {
+    for (const y of withPhotos) {
+      if (out.length >= GALLERY_MAX || (round > 0 && out.length >= GALLERY_MIN)) break;
+      const src = y.images[round];
+      if (src) out.push({ src, slug: y.slug, name: y.name, type: y.type.toLowerCase() });
+    }
+    if (out.length >= GALLERY_MIN) break;
+  }
+  return out;
+}
+
 export function PortHubPage({ hub, country }: { hub: PortHub; country: string }) {
   const n = hub.name;
   const list = routesIn(country, hub.port);
@@ -75,6 +93,7 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
   const fleet = yachts.filter((y) => y.country === country && y.port === fleetPort);
   const shown = fleet.filter((y) => y.images.length > 0).slice(0, SHOW_BOATS);
   const stats = priceStats(fleet);
+  const gallery = hubGallery(fleet);
   const cabins = hub.cabins.map(getCabinCruise).filter(Boolean) as CabinCruise[];
   const guideHref = `/places-to-visit/turkey/${hub.guide}`;
   const isBodrum = hub.port === "bodrum";
@@ -235,12 +254,35 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
             </p>
           )}
 
-          <h2 className={sec}>Getting to the boat</h2>
+          {gallery.length > 0 && (
+            <>
+              <h2 className={sec}>{gallery.some((g) => g.type === "gulet") ? (hub.fleetFrom ? `Gulets for a ${n} blue cruise` : `Gulets in ${n}`) : `Boats in ${n}`}</h2>
+              <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+                {gallery.map((g) => (
+                  <Link key={g.src} href={`/all-boats/${g.slug}`} className="relative block aspect-[4/3] overflow-hidden rounded-xl bg-sea-100">
+                    <Image src={g.src} alt={`${g.name} ${g.type}, ${hub.fleetFrom ? fleetName : n}`} fill loading="lazy" sizes="(min-width: 1024px) 240px, (min-width: 640px) 33vw, 50vw" className="object-cover transition duration-500 hover:scale-105" />
+                  </Link>
+                ))}
+              </div>
+            </>
+          )}
+
+          <h2 className={sec}>Getting there</h2>
           <div className="prose-ebc">
             <p>{hub.arrival}</p>
             <p>
               For the town itself, local food, markets and what to see before you board, read our <Link href={guideHref}>{n} travel guide</Link>.
             </p>
+          </div>
+
+          <h2 className={sec}>Best time for a {n} blue cruise</h2>
+          <div className="prose-ebc">
+            <p>{hub.weather} The gulet season runs from April to November:</p>
+            <ul>
+              <li><strong>May and June:</strong> warm days, fewer boats in the bays and lower prices than in high season. The sea is still fresh in May and comfortable by June.</li>
+              <li><strong>July and August:</strong> the hottest and busiest months, with the warmest sea and the highest prices. Book early for these weeks.</li>
+              <li><strong>September and October:</strong> the sea is at its warmest in September, the crowds thin out and prices drop again. October is quieter and milder.</li>
+            </ul>
           </div>
 
           <h2 className={sec}>{n} blue cruise FAQ</h2>

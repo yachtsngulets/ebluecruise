@@ -50,6 +50,19 @@ export default async function CountryPlacesPage({ params }: PageProps<"/places-t
         <article>
           {p ? <Prose>{p.body}</Prose> : <p className="text-lg text-slate-700">Our detailed {n} destination guides are on the way. Meanwhile, here are the yachts and routes our guests love most in {n}.</p>}
           {country === "croatia" && <CroatiaSales />}
+          {p && p.faq.length > 0 && (
+            <div className="prose-ebc mt-10">
+              <FaqJsonLd faq={p.faq} />
+              <h2>{n} blue cruise FAQ</h2>
+              {p.faq.map((f) => (
+                <div key={f.q}>
+                  <h3>{f.q}</h3>
+                  <p>{f.a}</p>
+                </div>
+              ))}
+            </div>
+          )}
+          {country === "turkey" && <TurkeyDestinationJsonLd places={list} description={p?.seoDescription ?? ""} />}
           <div className="mt-10"><NewsletterBox source={`places-${country}`} /></div>
           {list.length > 0 && (
             <>
@@ -95,6 +108,22 @@ export default async function CountryPlacesPage({ params }: PageProps<"/places-t
       )}
     </>
   );
+}
+
+/** TouristDestination schema for the Turkey guide, listing the place guides on the page. */
+function TurkeyDestinationJsonLd({ places, description }: { places: { slug: string; name: string }[]; description: string }) {
+  const base = "https://ebluecruise.com";
+  const data = {
+    "@context": "https://schema.org",
+    "@type": "TouristDestination",
+    name: "Turkey blue cruise coast",
+    description,
+    url: `${base}/places-to-visit/turkey`,
+    geo: { "@type": "GeoCoordinates", latitude: 36.8, longitude: 28.5 },
+    containedInPlace: { "@type": "Country", name: "Turkey" },
+    includesAttraction: places.map((x) => ({ "@type": "TouristAttraction", name: x.name, url: `${base}/places-to-visit/turkey/${x.slug}` })),
+  };
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
 }
 
 /** Croatia: routes, weekly prices from our boat data, season and a short FAQ. */

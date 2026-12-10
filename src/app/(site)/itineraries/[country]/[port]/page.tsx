@@ -5,7 +5,7 @@ import { RouteCard } from "@/components/RouteCard";
 import { QuoteCta } from "@/components/QuoteCta";
 import { PortHubPage } from "@/components/PortHubPage";
 import { getPortHub } from "@/lib/port-hubs";
-import { countries, countryName, portName, portsIn, routesIn } from "@/lib/content";
+import { countries, countryName, portName, portsIn, routesIn, yachts } from "@/lib/content";
 
 export function generateStaticParams() {
   return countries.flatMap((c) => portsIn(c.slug).map((port) => ({ country: c.slug, port })));
@@ -16,9 +16,13 @@ export async function generateMetadata({ params }: PageProps<"/itineraries/[coun
   const n = portName(port);
   const hub = getPortHub(country, port);
   if (hub) {
-    const full = `${n} Blue Cruise & Gulet Charter: Routes, Boats, Prices | eBlueCruise`;
+    const gulets = yachts.filter((y) => y.country === country && y.port === port && y.type === "Gulet").length;
+    const rounded = gulets >= 10 ? Math.floor(gulets / 10) * 10 : 5;
+    const lead = gulets >= 5 ? `${rounded}+ Gulets, Routes` : "Routes, Boats, Prices";
+    let full = `${n} Blue Cruise & Gulet Charter: ${lead} | eBlueCruise`;
+    if (full.length > 60) full = full.replace(", Routes", "").replace(", Prices", "");
     return {
-      title: { absolute: full.length > 65 ? full.replace(", Prices", "") : full },
+      title: { absolute: full },
       description: `Plan a blue cruise from ${n}: ${routesIn(country, port).length} gulet routes, boats with weekly prices, cabin options and how to reach the boat.`,
       alternates: { canonical: `/itineraries/${country}/${port}` },
     };

@@ -18,6 +18,8 @@ export type PortHub = {
   threeNights: boolean;
   /** Short arrival summary, taken from the place guide. */
   arrival: string;
+  /** Local summer weather, from the place guide. */
+  weather: string;
   /** Slug of the place guide. */
   guide: string;
 };
@@ -33,7 +35,8 @@ export const portHubs: PortHub[] = [
     cabins: ["bodrum-gokova-premium-6-nights", "bodrum-gokova-6-nights", "bodrum-karacasogut-3-nights"],
     threeNights: true,
     arrival:
-      "Milas–Bodrum Airport (BJV) is about 36 km from Bodrum town, a drive of 35 to 45 minutes by private transfer, taxi or the Havaş airport shuttle. Gulets board at Bodrum harbour below the castle or at Milta Bodrum Marina, both in the town centre. Your captain confirms the exact berth a few days before departure.",
+      "The nearest airport is Milas–Bodrum (BJV), approximately 40 minutes by road from Bodrum town by taxi, private transfer or the Havaş airport shuttle. Gulets board at Bodrum harbour below the castle or at Milta Bodrum Marina, both in the town centre. Your captain confirms the exact berth a few days before departure.",
+    weather: "Bodrum has hot, dry summers with daytime temperatures of 30 to 34°C (86–93°F) and a pleasant afternoon breeze.",
     guide: "bodrum",
   },
   {
@@ -46,7 +49,8 @@ export const portHubs: PortHub[] = [
     cabins: ["marmaris-fethiye-6-nights", "marmaris-fethiye-3-nights"],
     threeNights: true,
     arrival:
-      "The nearest airport is Dalaman (DLM), about 95 km away, around 1.5 hours by private transfer or Havaş shuttle bus. Milas–Bodrum Airport is about 2.5 to 3 hours away. Gulets board at Marmaris harbour, Netsel Marina or Marmaris Yacht Marina. Netsel and the harbour are in the town centre, and Yacht Marina is about 10 minutes by taxi.",
+      "The nearest airport is Dalaman (DLM), approximately 1.5 hours by road from Marmaris. Milas–Bodrum Airport is approximately 2.5 to 3 hours away. Gulets board at Marmaris harbour, Netsel Marina or Marmaris Yacht Marina. Netsel and the harbour are in the town centre, and Yacht Marina is about 10 minutes by taxi.",
+    weather: "Marmaris is one of the warmest places on the coast, with summer temperatures of 32 to 36°C (90–97°F), and the bay is sheltered from strong winds.",
     guide: "marmaris",
   },
   {
@@ -59,7 +63,8 @@ export const portHubs: PortHub[] = [
     cabins: ["fethiye-marmaris-3-nights"],
     threeNights: true,
     arrival:
-      "Dalaman Airport (DLM) is about 50 km from Fethiye, a drive of 45 to 60 minutes by private transfer or Havaş shuttle bus. Gulets board at Fethiye harbour or Ece Marina on the seafront promenade, within walking distance of the centre and the fish market.",
+      "The nearest airport is Dalaman (DLM), approximately 50 minutes by road from Fethiye. Gulets board at Fethiye harbour or Ece Marina on the seafront promenade, within walking distance of the centre and the fish market.",
+    weather: "Fethiye has hot summers with 32 to 36°C (90–97°F), and the sea is warm from late May to October.",
     guide: "fethiye",
   },
   {
@@ -74,7 +79,8 @@ export const portHubs: PortHub[] = [
     cabinsNear: "Marmaris",
     threeNights: false,
     arrival:
-      "Dalaman Airport is about 150 km away, roughly 2 to 2.5 hours by private transfer. The road from Marmaris to Bozburun is about 50 km and winds along the peninsula. Gulets board in Bozburun's small village harbour, where the boats moor right in front of the cafés, and your transfer drops you at the quay.",
+      "The nearest airport is Dalaman (DLM), approximately 2 hours by road from Bozburun. From Milas–Bodrum Airport the drive takes approximately 2.5 hours. The last stretch from Marmaris winds along the peninsula. Gulets board in Bozburun's small village harbour, where the boats moor right in front of the cafés.",
+    weather: "Summers in Bozburun are hot and dry with 30 to 34°C (86–93°F) and a fresh breeze from the sea, and the bays of the Hisarönü Gulf are well sheltered.",
     guide: "bozburun",
   },
   {
@@ -88,7 +94,8 @@ export const portHubs: PortHub[] = [
     cabinsNear: "Marmaris and Fethiye",
     threeNights: true,
     arrival:
-      "Dalaman Airport (DLM) is about 25 km from Göcek, a drive of 20 to 25 minutes. Gulets board at one of Göcek's marinas, such as D-Marin Göcek, Skopea Marina or the municipal quay, all within walking distance of the village centre.",
+      "The nearest airport is Dalaman (DLM), approximately 25 minutes by road from Göcek, the shortest airport transfer of any major gulet port in Turkey. Gulets board at one of Göcek's marinas, such as D-Marin Göcek, Skopea Marina or the municipal quay, all within walking distance of the village centre.",
+    weather: "Göcek has hot summers of 32 to 36°C (90–97°F) and very calm seas, as the gulf is protected from strong winds. The water stays warm well into October.",
     guide: "gocek",
   },
 ];

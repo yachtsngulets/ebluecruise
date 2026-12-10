@@ -2,6 +2,7 @@ import { euro, getPrice } from "@/lib/prices";
 import { portHubs } from "@/lib/port-hubs";
 import { PinImage } from "@/components/PinImage";
 import Link from "next/link";
+import { FaqJsonLd } from "@/components/FaqJsonLd";
 import { BrokerCard } from "@/components/BrokerCard";
 import { NewsletterBox } from "@/components/NewsletterBox";
 import { PageHero } from "@/components/PageHero";
@@ -111,8 +112,27 @@ function turkishGuletPrices() {
 
 function GuletSalesCopy() {
   const t = turkishGuletPrices();
+  const faq = [
+    {
+      q: "How much does a gulet charter in Turkey cost?",
+      a: `Across the ${t.count} private gulets we list in Turkey, a week costs from ${euro(t.min)} to ${euro(t.max)} for the whole boat with crew. Half of them start at ${euro(t.median)} a week or less.`,
+    },
+    {
+      q: "What is included in a gulet charter?",
+      a: "On most gulets in Turkey the weekly price includes the boat, captain and crew, cruising fuel and port fees. Food and drinks are added as a package or paid on board.",
+    },
+    {
+      q: "What is the difference between a private gulet charter and a cabin charter?",
+      a: "On a private gulet charter the whole boat is yours and you plan the route with your captain. On a cabin charter you book a single cabin and share the boat with other guests on a fixed route.",
+    },
+    {
+      q: "How big is a luxury gulet?",
+      a: `For a luxury gulet charter, look at the larger boats over 40 metres. They have more space on deck and room for more guests. In Turkey these boats start at around ${t.bigFrom ? euro(t.bigFrom) : "the top of our price range"} a week.`,
+    },
+  ];
   return (
     <div className="prose-ebc mt-14 max-w-3xl">
+      <FaqJsonLd faq={faq} />
       <h2>Private and luxury gulet charter</h2>
       <p>
         On a private gulet charter the whole boat is yours: the cabins, the decks and a crew of captain, cook and deckhands who look after the
@@ -134,6 +154,13 @@ function GuletSalesCopy() {
         On a smaller budget, book a single cabin on a <Link href="/cabin-charter">cabin charter</Link>, or take a short private{" "}
         <Link href="/3-nights-charter">3 nights charter</Link> in spring or autumn.
       </p>
+      <h2>Gulet charter FAQ</h2>
+      {faq.map((f) => (
+        <div key={f.q}>
+          <h3>{f.q}</h3>
+          <p>{f.a}</p>
+        </div>
+      ))}
     </div>
   );
 }
