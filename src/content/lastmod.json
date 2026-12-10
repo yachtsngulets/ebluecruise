@@ -464,15 +464,19 @@
   "lastmod": "2026-12-10"
  },
  "/blog": {
-  "hash": "241e7e0315a1199f9754e4bab359e4f473365dba",
-  "lastmod": "2026-12-09"
+  "hash": "b87f29a3e63fdc2e29845ff85af08e1a963a7ae3",
+  "lastmod": "2026-12-10"
+ },
+ "/blog/best-time-for-a-blue-cruise-month-by-month": {
+  "hash": "4453519a53935a6606f677d359e13ac04878e004",
+  "lastmod": "2026-12-10"
  },
  "/blog/blue-cruise-2027-what-changes-next-season": {
-  "hash": "116a9b1dc214e86bb742810b54025aae53e7f06e",
+  "hash": "5e58ab2c3e4ae0604fd44dc168515325d2135354",
   "lastmod": "2026-12-10"
  },
  "/blog/christmas-gift-gulet-week-summer-2027": {
-  "hash": "01c0d9dbcd9437bc33c8a55a9973862d986a7105",
+  "hash": "45f97e44fe8956e5dcca46046a7992a8d0a100ec",
   "lastmod": "2026-12-10"
  },
  "/blog/cross-border-yacht-charters-turkey-greece-and-croatia-essentials": {
@@ -488,7 +492,7 @@
   "lastmod": "2026-12-10"
  },
  "/blog/how-to-choose-a-7-night-gulet-route-turkey": {
-  "hash": "4ddb469f379b3b9d1aa325abf7cf4cb8aca6e227",
+  "hash": "08e7fe426a189b83e4d1e540c2692650834c1f73",
   "lastmod": "2026-12-10"
  },
  "/blog/how-to-pick-the-best-yacht-for-your-cruise": {
@@ -812,11 +816,11 @@
   "lastmod": "2026-12-10"
  },
  "/places-to-visit/croatia/dubrovnik": {
-  "hash": "74cdbb2263e27beefa77e28225c0502576fab780",
+  "hash": "477b19a84fe30a4cd1c903c1cf9a5f09b4455ce0",
   "lastmod": "2026-12-10"
  },
  "/places-to-visit/croatia/split": {
-  "hash": "fcc0109e1ed1c7927f35324421ba4ddac248a39e",
+  "hash": "4cad7ac89944ecd9cb027edae021b1933a676f60",
   "lastmod": "2026-12-10"
  },
  "/places-to-visit/greece": {
@@ -824,24 +828,24 @@
   "lastmod": "2026-12-09"
  },
  "/places-to-visit/greece/kos": {
-  "hash": "5f060d66ca1e227b8128dde0a55ff0de951c4a42",
-  "lastmod": "2026-12-09"
+  "hash": "8ed7bee8159ee988e8e7df98dead69ade70e522f",
+  "lastmod": "2026-12-10"
  },
  "/places-to-visit/greece/mykonos": {
-  "hash": "15684e435f276488473893cb0cf52aeb91151e62",
-  "lastmod": "2026-12-09"
+  "hash": "d840561b413bf4e0993f5e6f1be626aad388a400",
+  "lastmod": "2026-12-10"
  },
  "/places-to-visit/greece/patmos": {
-  "hash": "a0355a6b6c2e797a2f941a68bf86c08359dc8308",
-  "lastmod": "2026-12-09"
+  "hash": "474941da034ba93ef8dbb8ef216edff04878b0cc",
+  "lastmod": "2026-12-10"
  },
  "/places-to-visit/greece/rhodes": {
-  "hash": "1b02892ae4b936849793fb958c097efcbf01e4ed",
-  "lastmod": "2026-12-09"
+  "hash": "3a84846783d4ede6eb1086554b9b2034e3f16946",
+  "lastmod": "2026-12-10"
  },
  "/places-to-visit/greece/santorini": {
-  "hash": "34591e91ce0dbe0d6ef9019e2aeda2cb8d221d2e",
-  "lastmod": "2026-12-09"
+  "hash": "61027a04e25dcb95bdb11c6cf4f434a22cccfd9f",
+  "lastmod": "2026-12-10"
  },
  "/places-to-visit/turkey": {
   "hash": "d2a3feb68f42c93fb765b4a030f10c86038fbaff",
@@ -860,15 +864,15 @@
   "lastmod": "2026-12-10"
  },
  "/places-to-visit/turkey/gocek": {
-  "hash": "e1562b693ae7ce6e667290c2a900a3f636705a33",
+  "hash": "a96a0b7837053dbdd79f10daf398b9ca22d334c3",
   "lastmod": "2026-12-10"
  },
  "/places-to-visit/turkey/gokova": {
-  "hash": "73cf31f424fcec5ab336bab3914aab0e8660d7be",
+  "hash": "4fe1da5db30361ff3bfb5752f58b1082d065bf5a",
   "lastmod": "2026-12-10"
  },
  "/places-to-visit/turkey/kas": {
-  "hash": "0a49df495bd8270ac859baedaea8ef4a16a768b3",
+  "hash": "f690a96d842221c5788f734bd72bf6da11549a76",
   "lastmod": "2026-12-10"
  },
  "/places-to-visit/turkey/marmaris": {
@@ -880,7 +884,7 @@
   "lastmod": "2026-12-10"
  },
  "/sitemap": {
-  "hash": "16997693c623d2b6441588f8530a473ea6929c46",
+  "hash": "2bdf4c00592585166ee9de48d9c0b27416b81723",
   "lastmod": "2026-12-10"
  },
  "/testimonials": {
