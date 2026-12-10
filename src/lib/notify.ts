@@ -3,7 +3,7 @@ import { site } from "@/lib/site";
 
 export type MailRow = [label: string, value: string | undefined | null | false, kind?: "email" | "phone" | "link"];
 export type MailSection = { title: string; rows: MailRow[] };
-type Mail = { subject: string; text: string; replyTo?: { email: string; name?: string }; heading?: string; sections?: MailSection[] };
+type Mail = { to?: string; subject: string; text: string; replyTo?: { email: string; name?: string }; heading?: string; sections?: MailSection[] };
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
@@ -42,9 +42,9 @@ ${body}
  * Sends a notification email to the office from the server, so the visitor never needs their own mail app.
  * Uses Brevo (BREVO_API_KEY) and falls back to Resend (RESEND_API_KEY). Returns true when a provider accepted it.
  */
-export async function notifyOffice({ subject, text, replyTo, heading, sections }: Mail): Promise<boolean> {
+export async function notifyOffice({ to: toOverride, subject, text, replyTo, heading, sections }: Mail): Promise<boolean> {
   const html = sections ? mailHtml(heading ?? subject, sections, replyTo?.email) : undefined;
-  const to = process.env.QUOTE_NOTIFY_EMAIL || site.email;
+  const to = toOverride || process.env.QUOTE_NOTIFY_EMAIL || site.email;
   const from = process.env.NOTIFY_FROM_EMAIL || site.email;
 
   const brevo = process.env.BREVO_API_KEY;

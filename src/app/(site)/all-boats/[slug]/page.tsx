@@ -9,6 +9,7 @@ import { TrustBar } from "@/components/TrustBar";
 import { GalleryGrid, GalleryHero, GalleryProvider } from "@/components/YachtGallery";
 import { YachtCard } from "@/components/YachtCard";
 import { countryName, getYacht, portName, routeHref, routesIn, yachtHref, yachts, type Yacht } from "@/lib/content";
+import { reviewsFor } from "@/lib/testimonials";
 import { FaqJsonLd } from "@/components/FaqJsonLd";
 import { site } from "@/lib/site";
 import { getCategory } from "@/lib/categories";
@@ -134,6 +135,7 @@ export default async function YachtPage({ params }: P) {
     { icon: Anchor, label: "Home port", value: `${where}, ${countryName(y.country)}` },
   ].filter(Boolean) as { icon: typeof Ship; label: string; value: string }[];
 
+  const guestReviews = reviewsFor(y.slug);
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -142,6 +144,10 @@ export default async function YachtPage({ params }: P) {
     image: photos,
     brand: { "@type": "Organization", name: site.name },
     url: site.url + yachtHref(y),
+    // Guest reviews shown in full on this page; no ratings, as the guests did not give a score.
+    ...(guestReviews.length
+      ? { review: guestReviews.map((r) => ({ "@type": "Review", author: { "@type": "Person", name: r.name }, reviewBody: r.text })) }
+      : {}),
     ...(price?.from
       ? {
           // Low and high come from the same weekly price table shown on the page.
@@ -318,6 +324,24 @@ export default async function YachtPage({ params }: P) {
               <p className="mt-4 text-slate-700">
                 Routes, boats and prices for every start from {where}:{" "}
                 <Link href={`/itineraries/${y.country}/${y.port}`} className="font-semibold text-sea-700 underline">{where} blue cruise</Link>.
+              </p>
+            </section>
+          )}
+
+          {guestReviews.length > 0 && (
+            <section>
+              <h2 className="font-display text-3xl font-bold text-sea-900">Guest reviews</h2>
+              <ul className="mt-5 grid gap-4 sm:grid-cols-2">
+                {guestReviews.map((r) => (
+                  <li key={r.text} className="rounded-2xl border border-sea-100 bg-white p-5">
+                    <p className="text-slate-700">“{r.text}”</p>
+                    <p className="mt-3 font-bold text-sea-900">{r.name}</p>
+                    {r.from && <p className="text-sm text-slate-500">{r.from}</p>}
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-4 text-slate-700">
+                More guest reviews are on our <Link href="/testimonials" className="font-semibold text-sea-700 underline">testimonials</Link> page.
               </p>
             </section>
           )}

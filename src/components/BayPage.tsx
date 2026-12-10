@@ -94,7 +94,7 @@ export function BayPage({ bay }: { bay: Bay }) {
           {list.length > 0 ? (
             <div className="prose-ebc">
               <p>
-                {list.length === 1 ? "This route" : `These ${list.length} routes`} on our site include {bay.name} in the day-by-day programme. Your captain can
+                {list.length === 1 ? `This route on our site includes ${bay.name}` : `These ${list.length} routes on our site include ${bay.name}`} in the day-by-day programme. Your captain can
                 adjust the order of the stops to suit the weather and your group.
               </p>
               <ul>

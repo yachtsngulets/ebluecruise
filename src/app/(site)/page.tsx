@@ -106,6 +106,12 @@ const orgLd = {
         recognizedBy: { "@type": "Organization", name: "TÜRSAB – Association of Turkish Travel Agencies", url: "https://www.tursab.org.tr" },
       },
       sameAs: [site.instagram, site.pinterest, site.medium],
+      parentOrganization: {
+        "@type": "Organization",
+        name: "Mirya Yachting",
+        url: "https://miryaguletcharter.com",
+        sameAs: ["https://miryaguletcharter.com", "https://maps.google.com/?cid=7591072775366939012"],
+      },
     },
     { "@type": "WebSite", "@id": `${site.url}/#website`, name: "eBlueCruise", alternateName: "ebluecruise.com", url: site.url, publisher: { "@id": `${site.url}/#agency` } },
   ],
