@@ -3028,5 +3028,36 @@
   "from": 1350,
   "source": "marevia",
   "year": 2027
+ },
+ "boa-kingdom": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "May",
+    "price": 135000
+   },
+   {
+    "label": "June",
+    "price": 135000
+   },
+   {
+    "label": "July",
+    "price": 135000
+   },
+   {
+    "label": "August",
+    "price": 135000
+   },
+   {
+    "label": "September",
+    "price": 135000
+   },
+   {
+    "label": "October",
+    "price": 135000
+   }
+  ],
+  "from": 135000,
+  "source": "mirya"
  }
 }

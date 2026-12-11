@@ -68,6 +68,7 @@ const includedFor = (t: CharterTerms) =>
   ].filter((x): x is string => Boolean(x));
 
 const extraFor = (t: CharterTerms, selfSail: boolean) => {
+  if (t.apaOnly && !selfSail) return "All extra costs: +APA.";
   const items = selfSail
     ? ["fuel", "marina fees", "transit log", "final cleaning"]
     : [t.fuel ? (t.fuelNote ? "fuel above that" : null) : "cruising fuel", !t.port && "port and marina fees", "food and drinks"].filter(Boolean);
