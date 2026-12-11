@@ -1,4 +1,7 @@
 /** Guest reviews shown on /testimonials and on the boat pages of the boats they name. */
+/** Opens the Google review form of Mirya Yachting, the company behind eBlueCruise. */
+export const GOOGLE_REVIEW_URL = "https://g.page/r/CYSR4k946FhpEBM/review";
+
 export const GOOGLE_URL = "https://maps.google.com/?cid=7591072775366939012";
 
 export type Review = { text: string; name: string; from?: string; boat: string; slug?: string; country: string };

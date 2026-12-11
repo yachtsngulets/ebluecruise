@@ -3,6 +3,7 @@
 import { useActionState } from "react";
 import { CheckCircle2 } from "lucide-react";
 import { sendReview, type ReviewState } from "@/app/actions/review";
+import { GOOGLE_REVIEW_URL } from "@/lib/testimonials";
 
 const field = "w-full rounded-xl border border-sea-100 bg-white px-4 py-3 text-sea-950 outline-none focus:border-sea-500 focus:ring-2 focus:ring-sea-100";
 const label = "mb-1 block text-sm font-semibold text-sea-900";
@@ -17,6 +18,10 @@ export function ReviewForm({ boats }: { boats: string[] }) {
         <CheckCircle2 className="mx-auto text-sea-500" size={48} />
         <h2 className="mt-3 font-display text-3xl font-bold text-sea-900">Thank you, {state.name.split(" ")[0]}!</h2>
         <p className="mt-2 text-slate-600">We have received your review. We check every review against our bookings before it appears on the site.</p>
+        <p className="mt-4 text-slate-700">
+          You can also share it on Google:{" "}
+          <a href={GOOGLE_REVIEW_URL} target="_blank" rel="nofollow noopener" className="font-semibold text-sea-700 underline">leave a Google review</a>.
+        </p>
       </div>
     );
   }

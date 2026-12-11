@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/testimonials" },
 };
 
-import { GOOGLE_URL, reviews } from "@/lib/testimonials";
+import { GOOGLE_REVIEW_URL, GOOGLE_URL, reviews } from "@/lib/testimonials";
 
 export default function TestimonialsPage() {
   return (
@@ -59,7 +59,8 @@ export default function TestimonialsPage() {
           ))}
         </ul>
         <p className="mt-4 text-center text-slate-700">
-          Sailed with us? <Link href="/reviews/new" className="font-semibold text-sea-700 underline">Leave a review</Link>.
+          Sailed with us? <Link href="/reviews/new" className="font-semibold text-sea-700 underline">Leave a review</Link> or{" "}
+          <a href={GOOGLE_REVIEW_URL} target="_blank" rel="nofollow noopener" className="font-semibold text-sea-700 underline">leave a Google review</a>.
         </p>
         <NewsletterBrokerRow source="testimonials" className="mt-8" />
       </div>
