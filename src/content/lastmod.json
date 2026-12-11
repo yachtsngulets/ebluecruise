@@ -528,44 +528,32 @@
   "lastmod": "2026-12-10"
  },
  "/cabin-charter": {
-  "hash": "2f9d0014e03db1709a286b0593d6b0f135067573",
-  "lastmod": "2026-12-10"
+  "hash": "c0fbfee4fb823c559fc8bcbd326f75a2faaff422",
+  "lastmod": "2026-12-11"
  },
  "/cabin-charter/bodrum-gokova-6-nights": {
-  "hash": "6ee42f305cc311c82bf35b049ae8df74054b76f4",
-  "lastmod": "2026-12-10"
+  "hash": "3a7753c478cc462305a309df0f33dbf16240de6d",
+  "lastmod": "2026-12-11"
  },
  "/cabin-charter/bodrum-gokova-premium-6-nights": {
-  "hash": "4c0d4f0be89229ce7bf934509603b7fe860b5273",
-  "lastmod": "2026-12-10"
+  "hash": "2b2d309af3f063c90b9860b73b2b0a0f61472c2b",
+  "lastmod": "2026-12-11"
  },
  "/cabin-charter/bodrum-karacasogut-3-nights": {
-  "hash": "a1a3bfda877f20b8a8f85e82c8deae6f5e9121ab",
-  "lastmod": "2026-12-10"
+  "hash": "2598564fef47e7b24a16caf6ca40355393a5a6d8",
+  "lastmod": "2026-12-11"
  },
  "/cabin-charter/corfu-ionian-7-nights": {
   "hash": "b18ba8c40464e8fd7ebb22320870970cf1e56637",
   "lastmod": "2026-12-09"
  },
- "/cabin-charter/fethiye-marmaris-3-nights": {
-  "hash": "b5d7a8eebeed5758e3642c3120f5455e8e74f836",
-  "lastmod": "2026-12-10"
- },
  "/cabin-charter/karacasogut-bodrum-3-nights": {
-  "hash": "a5a5b32cc61a9ef84696190a27d7dde08cdf7503",
-  "lastmod": "2026-12-10"
+  "hash": "580ac664dfe1e88b230c286042b1fda1d8784601",
+  "lastmod": "2026-12-11"
  },
  "/cabin-charter/kos-dodecanese-7-nights": {
   "hash": "8a542d1f7cbe6fa044a6ebc83e612a4155e5181b",
   "lastmod": "2026-12-09"
- },
- "/cabin-charter/marmaris-fethiye-3-nights": {
-  "hash": "f57c40cf34b92dd9b2bc154f5ecfb62f5950f0e0",
-  "lastmod": "2026-12-10"
- },
- "/cabin-charter/marmaris-fethiye-6-nights": {
-  "hash": "5cee695734b2a368fbc9d3d5952db4a0e51176d5",
-  "lastmod": "2026-12-10"
  },
  "/cabin-charter/rhodes-dodecanese-7-nights": {
   "hash": "832fb8aabc841a992a0b207e53c1e15d8d959693",
@@ -708,8 +696,8 @@
   "lastmod": "2026-12-10"
  },
  "/itineraries/turkey/bozburun": {
-  "hash": "f98d674ceae53ce887b37707c15e41241df3dda7",
-  "lastmod": "2026-12-10"
+  "hash": "c98a0f47294c63e46ae005108082b3d4bf3ab5b2",
+  "lastmod": "2026-12-11"
  },
  "/itineraries/turkey/bozburun/from-bozburun-to-bodrum": {
   "hash": "194d6c9c56796161a0449167622c827c0ca083f3",
@@ -736,8 +724,8 @@
   "lastmod": "2026-12-10"
  },
  "/itineraries/turkey/fethiye": {
-  "hash": "48a448bb9ef9e635fdf059ce66b98418659f0c9c",
-  "lastmod": "2026-12-10"
+  "hash": "3becfe4495e5043dcef018fcce3fd5e5532d34c3",
+  "lastmod": "2026-12-11"
  },
  "/itineraries/turkey/fethiye/from-fethiye-to-bodrum": {
   "hash": "371e857504bf8f5fa61651fbb81409f9af405479",
@@ -764,8 +752,8 @@
   "lastmod": "2026-12-10"
  },
  "/itineraries/turkey/gocek": {
-  "hash": "b151bdefa4eb725b685f0c3269aca7444ca46a42",
-  "lastmod": "2026-12-10"
+  "hash": "51d49328c8ecdf66787ac7a3960dcdec7823f3a6",
+  "lastmod": "2026-12-11"
  },
  "/itineraries/turkey/gocek/from-gocek-to-gocek": {
   "hash": "2afe7960d61c6b0081d4476b30e62fe94bf83be0",
@@ -776,8 +764,8 @@
   "lastmod": "2026-12-10"
  },
  "/itineraries/turkey/marmaris": {
-  "hash": "504c04d2c9972f8ae2b8ffad27284530d5d4a66b",
-  "lastmod": "2026-12-10"
+  "hash": "23b9f0d4148b99ed51426703c15ab56e842c49f1",
+  "lastmod": "2026-12-11"
  },
  "/itineraries/turkey/marmaris/from-marmaris-to-bodrum": {
   "hash": "9f3ea18250bb14438c72e26d4694e36c5ba9d223",
@@ -848,8 +836,8 @@
   "lastmod": "2026-12-10"
  },
  "/places-to-visit/turkey": {
-  "hash": "5a48340e50e6dd3261607bd6d7efa055a147afcd",
-  "lastmod": "2026-12-10"
+  "hash": "e58c5a42526592270abe3f1a4035b584366415fe",
+  "lastmod": "2026-12-11"
  },
  "/places-to-visit/turkey/bedri-rahmi-bay": {
   "hash": "0edfdd68a2debf75e62ff37461d84415b1da347e",
@@ -860,8 +848,8 @@
   "lastmod": "2026-12-10"
  },
  "/places-to-visit/turkey/bozburun": {
-  "hash": "6f18b4159df537eb2d1323adc0560f53667010f8",
-  "lastmod": "2026-12-10"
+  "hash": "3431300f98a2272e84c9deef5ddd29a3383b4b81",
+  "lastmod": "2026-12-11"
  },
  "/places-to-visit/turkey/bozukkale": {
   "hash": "306c1b14e7c3be7a7133b262b9715534abc2c654",
@@ -888,16 +876,16 @@
   "lastmod": "2026-12-10"
  },
  "/places-to-visit/turkey/fethiye": {
-  "hash": "0a2261bd133fc79cb01c9500d895207063b8952c",
-  "lastmod": "2026-12-10"
+  "hash": "b3fc154a20d1b34068a2f1b81a6e54b019333e55",
+  "lastmod": "2026-12-11"
  },
  "/places-to-visit/turkey/gemiler-island": {
   "hash": "b3910875722ec6a8eb5a627899ce22256e1eb8bf",
   "lastmod": "2026-12-10"
  },
  "/places-to-visit/turkey/gocek": {
-  "hash": "ad3666526a4ae2ec77240ee9ef32e0de2249c867",
-  "lastmod": "2026-12-10"
+  "hash": "c60f735f52e914fddb5c1004d43aa31de05fbc49",
+  "lastmod": "2026-12-11"
  },
  "/places-to-visit/turkey/gokova": {
   "hash": "6154fa98162a6c46dad16ebfc8eebc07a10eb9ed",
@@ -908,8 +896,8 @@
   "lastmod": "2026-12-10"
  },
  "/places-to-visit/turkey/kas": {
-  "hash": "b3746afef9e68133b1fb2c0e4cd76d040aeedef8",
-  "lastmod": "2026-12-10"
+  "hash": "ccd5ac95570db41115576ca4041eea29a63e2414",
+  "lastmod": "2026-12-11"
  },
  "/places-to-visit/turkey/kekova-sunken-city": {
   "hash": "1c8709cedaffa7858a16383e4acf742e8c308592",
@@ -920,8 +908,8 @@
   "lastmod": "2026-12-10"
  },
  "/places-to-visit/turkey/marmaris": {
-  "hash": "e9cac8a805b9a14f76595e990e19820a5435bffe",
-  "lastmod": "2026-12-10"
+  "hash": "8ef5515e5117f48cd8f759f13ba4d020324ee117",
+  "lastmod": "2026-12-11"
  },
  "/places-to-visit/turkey/oludeniz": {
   "hash": "ad60ed1422912be482651109cd3f978cdbae5ab8",
@@ -964,8 +952,8 @@
   "lastmod": "2026-12-10"
  },
  "/sitemap": {
-  "hash": "2bdf4c00592585166ee9de48d9c0b27416b81723",
-  "lastmod": "2026-12-10"
+  "hash": "79495c5a193eb5115d8d0276960828df5701bfdb",
+  "lastmod": "2026-12-11"
  },
  "/testimonials": {
   "hash": "e04fc4e329317b214b35b115abad5121ac086b0b",
