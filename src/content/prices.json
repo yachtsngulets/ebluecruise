@@ -2257,11 +2257,11 @@
   "rows": [
    {
     "label": "May",
-    "price": 5000
+    "price": 4500
    },
    {
     "label": "June",
-    "price": 6500
+    "price": 5500
    },
    {
     "label": "July",
@@ -2273,15 +2273,15 @@
    },
    {
     "label": "September",
-    "price": 6500
+    "price": 5500
    },
    {
     "label": "October",
-    "price": 5000
+    "price": 4500
    }
   ],
-  "from": 5000,
-  "source": "golden"
+  "from": 4500,
+  "source": "carpediem"
  },
  "golden-story": {
   "unit": "day",
