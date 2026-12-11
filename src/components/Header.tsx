@@ -7,7 +7,7 @@ import { navLeft, navRight, type NavItem } from "@/lib/site";
 function DesktopItem({ item }: { item: NavItem }) {
   return (
     <li className="group relative">
-      <Link href={item.href} className="px-3 py-2 text-sm font-medium text-white/90 hover:text-sun-400">
+      <Link href={item.href} className="whitespace-nowrap px-2 py-2 text-sm font-medium text-white/90 hover:text-sun-400 xl:px-3">
         {item.label}
       </Link>
       {item.children && (
@@ -40,7 +40,7 @@ export function Header() {
           <ul className="flex items-center">{navLeft.map((i) => <DesktopItem key={i.href} item={i} />)}</ul>
           <Link
             href="/get-a-quote"
-            className="mx-4 rounded-full bg-sun-400 px-5 py-2 text-sm font-bold uppercase tracking-wide text-sea-950 shadow hover:bg-sun-500"
+            className="mx-2 whitespace-nowrap rounded-full bg-sun-400 px-4 py-2 text-sm font-bold uppercase tracking-wide text-sea-950 shadow hover:bg-sun-500 xl:mx-4 xl:px-5"
           >
             Get A Quote
           </Link>
