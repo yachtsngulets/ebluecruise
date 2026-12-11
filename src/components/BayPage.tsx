@@ -27,8 +27,8 @@ function Figure({ im, first }: { im: BayImage; first?: boolean }) {
       />
       <figcaption className="mt-2 text-xs text-slate-500">
         Photo: {im.author},{" "}
-        <a href={im.licenseUrl} target="_blank" rel="noopener noreferrer license" className="underline">{im.license}</a>, via{" "}
-        <a href={im.source} target="_blank" rel="noopener noreferrer" className="underline">Wikimedia Commons</a>
+        <a href={im.licenseUrl} target="_blank" rel="nofollow noopener noreferrer license" className="underline">{im.license}</a>, via{" "}
+        <a href={im.source} target="_blank" rel="nofollow noopener noreferrer" className="underline">Wikimedia Commons</a>
       </figcaption>
     </figure>
   );
