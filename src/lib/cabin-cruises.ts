@@ -1,6 +1,10 @@
 /**
  * 2027 cabin charter (shared gulet) programmes.
  * Prices are per person in EUR and already include VAT. Port charges are extra.
+ *
+ * The Marmaris-based routes (Marmaris and Gulf of Fethiye 6 nights, Marmaris to Fethiye and
+ * Fethiye to Marmaris 3 nights) do not run in 2027. Their old URLs 301 to the Bodrum routes
+ * (see next.config.ts).
  */
 
 export type Band = { until: string; dbl: number; trp?: number; sng?: number };
@@ -132,16 +136,6 @@ const gokovaDays = [
   { title: "Back to Bodrum", text: "Breakfast and a last swim, then back to Bodrum harbour. Disembarkation by 12:00." },
 ];
 
-const fethiyeDays = [
-  { title: "Marmaris to Paradise Island", text: "Boarding from 15:00 in Marmaris harbour. After a short briefing the gulet leaves by 18:00 for Cennet (Paradise) Island, a swim and the first night at anchor." },
-  { title: "Ekincik Bay", text: "Cruise along the coast to Ekincik, a pine-framed bay with clear water. Swim, snorkel and relax, or join the optional afternoon trip up the Dalyan river to the rock tombs of Kaunos and Turtle Beach." },
-  { title: "Ağa Limanı and Cleopatra's Bath", text: "A morning swim at Ağa Limanı, then into the Gulf of Göcek to Cleopatra's Bath, where you can snorkel over sunken Roman ruins or walk the pine forest trail above the bay." },
-  { title: "Red Island and Fethiye", text: "Swim off Kızılada with its red pebbles, then Fethiye harbour, where guests change and the famous Tuesday market is open. In the late afternoon the gulet leaves for the quiet waters of Çığlık Bay." },
-  { title: "Devil's Island, Pig Island and Göbün", text: "Swim stops at Şeytan and Domuz islands, then the sheltered, steep-sided bay of Dış Göbün for the evening." },
-  { title: "Aşı Bay and Semizce", text: "The return west begins. Snorkel in the deep clear water of Aşı Bay, then spend the last night at Semizce Bay after the day boats have gone." },
-  { title: "Kumlubük and back to Marmaris", text: "Breakfast and a final swim at Kumlubük, below the ancient Carian city of Amos, then back to Marmaris. Disembarkation by 12:00." },
-];
-
 const trBase = {
   region: "Turkey" as const,
   board: "Full board",
@@ -248,44 +242,6 @@ export const cabinCruises: CabinCruise[] = [
   },
   {
     ...trBase,
-    slug: "marmaris-fethiye-6-nights",
-    title: "Marmaris and Gulf of Fethiye Cabin Cruise",
-    short: "Marmaris round trip via Ekincik, Göcek and Fethiye",
-    area: "Marmaris, Göcek and the Gulf of Fethiye",
-    nights: 6,
-    tier: "Classic",
-    startPort: "Marmaris",
-    endPort: "Marmaris",
-    startDay: "Saturday",
-    endDay: "Friday",
-    boarding: "Saturday from 15:00, Marmaris harbour",
-    disembark: "Friday by 12:00, Marmaris harbour",
-    lateArrival: "Arriving after 18:00? Take a taxi to Adaköy Marina and the crew will collect you by tender at no cost.",
-    portCharge: 50,
-    portChargeWhen: "paid when you book",
-    heroYacht: "boreas",
-    intro:
-      "A week along the Turkish Riviera from Marmaris to the Gulf of Fethiye and back. Ekincik and the Dalyan river, Cleopatra's Bath in Göcek, Red Island and the islands of the Fethiye gulf, on a traditional gulet with full board.",
-    highlights: ["Ekincik and the Dalyan river trip", "Cleopatra's Bath and the Göcek bays", "Fethiye Tuesday market", "All meals on board"],
-    days: fethiyeDays,
-    included: trIncluded(6),
-    excluded: trExcluded(50),
-    extras: [
-      { name: "Extra night on board (Friday)", price: "€40 per person double, €60 single", note: "Bed and breakfast, on request" },
-      { name: "Dalyan, Kaunos and Turtle Beach (day 2)", price: "from €50 per person", note: "Half day, self guided" },
-      { name: "Quad bike in the Kayaköy forest (day 4)", price: "€50 single, €65 double" },
-      { name: "Tandem paragliding from Babadağ (day 4)", price: "€200 per person", note: "Photos and video included" },
-    ],
-    departures: weekly("08.05", "16.10", 6, [
-      { until: "12.06", dbl: 940 },
-      { until: "16.07", dbl: 1040 },
-      { until: "11.09", dbl: 1190 },
-      { until: "25.09", dbl: 1040 },
-      { until: "16.10", dbl: 940 },
-    ], 1.6),
-  },
-  {
-    ...trBase,
     slug: "bodrum-karacasogut-3-nights",
     title: "Bodrum to Karacasöğüt Mini Cruise",
     short: "3 nights from Bodrum into the Gulf of Gökova",
@@ -365,85 +321,6 @@ export const cabinCruises: CabinCruise[] = [
       { until: "14.09", dbl: 740 },
       { until: "28.09", dbl: 640 },
       { until: "19.10", dbl: 540 },
-    ], 1.6),
-  },
-  {
-    ...trBase,
-    slug: "marmaris-fethiye-3-nights",
-    title: "Marmaris to Fethiye Mini Cruise",
-    short: "3 nights from Marmaris to Fethiye",
-    area: "Marmaris, Göcek and Fethiye",
-    nights: 3,
-    tier: "Mini",
-    startPort: "Marmaris",
-    endPort: "Fethiye",
-    startDay: "Saturday",
-    endDay: "Tuesday",
-    boarding: "Saturday from 15:00, Marmaris harbour",
-    disembark: "Tuesday by 12:00, Fethiye harbour",
-    lateArrival: "Arriving after 18:00? Take a taxi to Adaköy Marina and the crew will collect you by tender at no cost.",
-    portCharge: 30,
-    portChargeWhen: "paid when you book",
-    heroYacht: "boreas",
-    intro:
-      "A one way short cruise from Marmaris to Fethiye. Paradise Island, Ekincik and the Dalyan river, Cleopatra's Bath and Red Island in three relaxed nights, ending in Fethiye on market day.",
-    highlights: ["Three nights, Saturday to Tuesday", "Dalyan river and Turtle Beach option", "Cleopatra's Bath in Göcek", "Ends near Dalaman airport"],
-    days: [
-      fethiyeDays[0],
-      fethiyeDays[1],
-      fethiyeDays[2],
-      { title: "Red Island and Fethiye", text: "Breakfast and a swim at Kızılada, then into Fethiye harbour. Disembarkation by 12:00. Transfers onward or to Dalaman airport can be arranged." },
-    ],
-    included: trIncluded(3),
-    excluded: trExcluded(30),
-    extras: [
-      { name: "Dalyan, Kaunos and Turtle Beach (day 2)", price: "from €50 per person" },
-      { name: "Quad bike in the Kayaköy forest (day 4)", price: "€50 single, €65 double" },
-      { name: "Tandem paragliding from Babadağ (day 4)", price: "€200 per person" },
-    ],
-    departures: weekly("08.05", "16.10", 3, [
-      { until: "12.06", dbl: 540 },
-      { until: "10.07", dbl: 640 },
-      { until: "11.09", dbl: 740 },
-      { until: "25.09", dbl: 640 },
-      { until: "16.10", dbl: 540 },
-    ], 1.6),
-  },
-  {
-    ...trBase,
-    slug: "fethiye-marmaris-3-nights",
-    title: "Fethiye to Marmaris Mini Cruise",
-    short: "3 nights from Fethiye back to Marmaris",
-    area: "Fethiye, Göcek and Marmaris",
-    nights: 3,
-    tier: "Mini",
-    startPort: "Fethiye",
-    endPort: "Marmaris",
-    startDay: "Tuesday",
-    endDay: "Friday",
-    boarding: "Tuesday from 15:00, Fethiye harbour",
-    disembark: "Friday by 12:00, Marmaris harbour",
-    portCharge: 30,
-    portChargeWhen: "paid when you book",
-    heroYacht: "boreas",
-    intro:
-      "The return half of the Fethiye week. Board in Fethiye on Tuesday and cruise the islands of the gulf, Göbün, Aşı Bay and Semizce back to Marmaris. The best value cabin cruise of the season.",
-    highlights: ["Three nights, Tuesday to Friday", "Islands of the Fethiye gulf", "Quiet bays of Semizce and Kumlubük", "All meals on board"],
-    days: [
-      { title: "Fethiye to Çığlık Bay", text: "Board in Fethiye harbour in the afternoon (Tuesday is market day) and cruise to the secluded Çığlık Bay for dinner and the night." },
-      fethiyeDays[4],
-      fethiyeDays[5],
-      fethiyeDays[6],
-    ],
-    included: trIncluded(3),
-    excluded: trExcluded(30),
-    extras: [{ name: "Extra night on board in Marmaris (Friday)", price: "on request" }],
-    departures: weekly("11.05", "19.10", 3, [
-      { until: "15.06", dbl: 520 },
-      { until: "13.07", dbl: 620 },
-      { until: "14.09", dbl: 720 },
-      { until: "28.09", dbl: 620 },
-      { until: "19.10", dbl: 520 },
     ], 1.6),
   },
   {

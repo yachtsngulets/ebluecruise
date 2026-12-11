@@ -55,6 +55,11 @@ const nextConfig: NextConfig = {
       { source: "/blog/first-blue-cruise-turkey-how-to-pick-a-route", destination: "/blog/how-to-choose-a-7-night-gulet-route-turkey", statusCode: 301 },
       { source: "/last-minute-deals", destination: "/all-boats", statusCode: 301 },
       { source: "/last-minute-deals/:path*", destination: "/all-boats", statusCode: 301 },
+      // Marmaris-based cabin cruises do not run in 2027 (operator notice, 2026-12-11).
+      // Each old route goes to its closest Bodrum equivalent: week to week, first half to first half.
+      { source: "/cabin-charter/marmaris-fethiye-6-nights", destination: "/cabin-charter/bodrum-gokova-6-nights", statusCode: 301 },
+      { source: "/cabin-charter/marmaris-fethiye-3-nights", destination: "/cabin-charter/bodrum-karacasogut-3-nights", statusCode: 301 },
+      { source: "/cabin-charter/fethiye-marmaris-3-nights", destination: "/cabin-charter/karacasogut-bodrum-3-nights", statusCode: 301 },
     ];
   },
   turbopack: {

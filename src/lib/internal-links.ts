@@ -123,7 +123,10 @@ export function placeLinks(p: Place): ExploreLink[] {
     { pre: "Compare boats for a ", text: `${p.name} gulet charter`, post: ".", href: "/gulet-charter" },
     { pre: "Most guests explore ", text: `${p.name} by gulet`, post: ", a classic wooden boat with crew.", href: "/gulet-charter" },
   ]));
-  const cabin = cabinCruises.find((c) => ascii(c.startPort) === port || ascii(c.startPort) === p.slug);
+  // No cabin cruise from this port (e.g. Marmaris and Fethiye in 2027): point Turkish places to the Bodrum one.
+  const cabin =
+    cabinCruises.find((c) => ascii(c.startPort) === port || ascii(c.startPort) === p.slug) ??
+    (p.country === "turkey" ? cabinCruises.find((c) => c.slug === "bodrum-gokova-6-nights") : undefined);
   if (cabin) out.push({ pre: "Travelling as two? Join a ", text: `cabin cruise from ${cabin.startPort}`, post: ".", href: cabinHref(cabin) });
   // Link the next place in the same country, so the places form a loop and none is left out.
   const inCountry = places.filter((x) => x.country === p.country && !x.isCountry);
