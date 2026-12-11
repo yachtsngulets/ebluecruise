@@ -13,7 +13,13 @@ import { collectionHref, collections, collectionYachts } from "@/lib/collections
 import { searchBoats } from "@/components/SidebarSearch";
 import { routes, yachts } from "@/lib/content";
 
-const featuredYachts = ["gazella", "bella-mare", "queen-of-makri", "king-of-the-sea", "good-life", "maia"]
+// 12 featured boats (4 rows on desktop): mostly Bodrum, Fethiye and Göcek, plus one each from Marmaris, Greece and Croatia.
+const featuredYachts = [
+  "gazella", "larin-su", "lycian-dream",
+  "bella-mare", "queen-of-makri", "bodrum-queen",
+  "lycian-queen", "esma-sultan", "ada-deniz",
+  "king-of-the-sea", "good-life", "maia",
+]
   .map((s) => yachts.find((y) => y.slug === s))
   .filter((y) => y !== undefined);
 const heroPhoto = yachts.find((y) => y.slug === "bella-mare")!.images[0];
@@ -209,7 +215,7 @@ export default function HomePage() {
             {featuredYachts.map((y, i) => <YachtCard key={y.slug} yacht={y} index={i} />)}
           </div>
           <div className="mt-8 text-center">
-            <Link href="/all-boats" className="font-semibold text-sea-700 hover:underline">See all boats →</Link>
+            <Link href="/all-boats" className="font-semibold text-sea-700 hover:underline">See all {yachts.length} boats →</Link>
           </div>
         </div>
       </section>
