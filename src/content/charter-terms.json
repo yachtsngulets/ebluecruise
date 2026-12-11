@@ -106,6 +106,7 @@
   "boa-kingdom": {
     "fuel": false,
     "port": false,
-    "apa": true
+    "apa": true,
+    "apaOnly": true
   }
 }

@@ -14,8 +14,13 @@ function TermsList({ terms }: { terms: CharterTerms }) {
       <p className="flex gap-1.5">
         <Plus size={14} className="mt-px shrink-0 text-coral-500" />
         <span>
-          <b className="text-sea-900">Extra:</b> {extra.join(", ")}
-          {terms.apa && (
+          <b className="text-sea-900">Extra:</b>{" "}
+          {terms.apaOnly ? (
+            <>
+              +<Link href="/what-is-apa" className="font-semibold text-sea-700 underline hover:text-coral-500">APA</Link>
+            </>
+          ) : extra.join(", ")}
+          {terms.apa && !terms.apaOnly && (
             <>
               {", paid from an "}
               <Link href="/what-is-apa" className="font-semibold text-sea-700 underline hover:text-coral-500">APA</Link>
