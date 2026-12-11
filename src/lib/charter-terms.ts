@@ -8,6 +8,7 @@ export type CharterTerms = {
   apa: boolean; // running costs paid from an APA on top of the fee
   apaPercent?: number; // APA as % of the charter fee, when known
   apaAmount?: number; // fixed APA in euros, when the yacht asks a set amount instead of a percentage
+  apaOnly?: boolean; // show extra costs simply as "+APA" (Barış, 2026-12-11)
   fuelNote?: string; // replaces "cruising fuel" in the Included line, e.g. "cruising fuel up to €1,500"
 };
 

@@ -2456,5 +2456,27 @@
     "summary": "Halil Ağa 5 is a 30 m gulet from Bodrum with 6 cabins for 12 guests, giving every guest generous space.",
     "category": "gulet",
     "miryaUrl": "https://miryaguletcharter.com/halil-aga-5-gulet/"
+  },
+  {
+    "name": "Boa Kingdom",
+    "country": "turkey",
+    "port": "bodrum",
+    "cabins": 5,
+    "cabinsLabel": "5",
+    "lengthM": 40.0,
+    "guests": 12,
+    "type": "Motorsailer",
+    "source": "https://miryaguletcharter.com/boa-kingdom-motorsailer/",
+    "slug": "boa-kingdom",
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/boa-kingdom-motorsailer-1-scaled.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/boa-kingdom-motorsailer-2-scaled.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/boa-kingdom-motorsailer-3-scaled.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/boa-kingdom-motorsailer-4-scaled.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/11/boa-kingdom-motorsailer-5-scaled.jpg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/boa-kingdom-motorsailer/",
+    "summary": "Boa Kingdom is a new 40 m luxury motorsailer from Bodrum with 5 cabins for 12 guests, a crew of 7 and a beach club.",
+    "category": "motorsailer"
   }
 ]
