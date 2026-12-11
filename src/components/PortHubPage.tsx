@@ -13,6 +13,7 @@ import { euro, getPrice } from "@/lib/prices";
 import { getCabinCruise, fromPrice, eur, cabinYear, type CabinCruise } from "@/lib/cabin-cruises";
 import { type PortHub } from "@/lib/port-hubs";
 import { bayHref, baysForPort } from "@/lib/bays";
+import { ALL_INCLUSIVE_HREF, aiBoats, aiRange } from "@/lib/all-inclusive";
 
 const SHOW_BOATS = 9;
 const crewed = (c: string) => c !== "bareboat" && c !== "catamaran";
@@ -43,31 +44,6 @@ function priceStats(boats: { slug: string; category: string }[]) {
     median: lows[Math.floor(lows.length / 2)],
   };
 }
-
-const allInclusive = {
-  boats: [
-    { name: "Bella Mare", href: "/all-boats/bella-mare", guests: 12, range: "€33,000 to €54,000", months: "April €33,000 · May €40,000 · June €47,000 · July and August €54,000 · September €47,000 · October €40,000" },
-    { name: "Wicked Felina", href: "/all-boats/wicked-felina", guests: 10, range: "€21,500 to €27,800", months: "May €21,500 · June €24,300 · July and August €27,800 · September €24,300 · October €21,500 (no April sailings)" },
-    { name: "Bodrum Queen", href: "/all-boats/bodrum-queen", guests: 12, range: "€13,750 to €20,750", months: "Depends on the month" },
-  ],
-  included: [
-    "The private gulet with its crew, and fuel for normal cruising",
-    "Breakfast, lunch and dinner cooked by the chef, with seafood for dinner at least three nights",
-    "Freshly squeezed orange juice and coffee every morning",
-    "Tea and cake in the afternoon",
-    "As much water, soft drinks, tea and coffee as you like",
-    "Ten bottles of Turkish wine",
-    "Private transfers between Bodrum Airport and the boat, on arrival and departure",
-    "A guided tour of a Bodrum village",
-  ],
-  excluded: [
-    "Alcohol beyond the wine (the crew can buy it for you at supermarket prices)",
-    "A tip for the crew",
-    "Berths in private marinas",
-    "Fuel for motorised water toys, on boats that carry them",
-    "Port and tax fees if you visit the Greek islands",
-  ],
-};
 
 const GALLERY_MAX = 12;
 const GALLERY_MIN = 8;
@@ -203,36 +179,24 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
             <>
               <h2 className={sec}>All inclusive blue cruise from Bodrum</h2>
               <p className="text-slate-700">
-                Three Bodrum gulets offer a fixed all inclusive week. These prices apply only to these three boats. For any other boat, we can put
-                together an inclusive package on request.
+                Three Bodrum gulets sail a fixed-price all inclusive week: boat, crew, fuel, all meals, soft drinks, ten bottles of wine and airport
+                transfers in one price. For any other boat, we can put together an inclusive package on request.
               </p>
-              <div className="mt-5 overflow-x-auto rounded-xl border border-sea-100">
-                <table className="w-full min-w-[560px] text-left text-sm">
-                  <thead className="bg-sea-900 text-white">
-                    <tr><th className="p-3">Gulet</th><th className="p-3">Guests</th><th className="p-3">All inclusive, per week</th><th className="p-3">By month</th></tr>
-                  </thead>
-                  <tbody className="bg-white">
-                    {allInclusive.boats.map((b) => (
-                      <tr key={b.name} className="border-b border-sea-100 last:border-0">
-                        <td className="p-3 font-semibold">{b.href ? <Link href={b.href} className="text-sea-700 underline">{b.name}</Link> : b.name}</td>
-                        <td className="p-3">{b.guests}</td>
-                        <td className="p-3">{b.range}</td>
-                        <td className="p-3 text-slate-600">{b.months}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-              <div className="mt-6 grid gap-6 sm:grid-cols-2">
-                <div className="rounded-xl border border-sea-100 bg-white p-5">
-                  <h3 className="font-display text-xl font-bold text-sea-900">What the price covers</h3>
-                  <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-slate-700">{allInclusive.included.map((x) => <li key={x}>{x}</li>)}</ul>
-                </div>
-                <div className="rounded-xl border border-sea-100 bg-white p-5">
-                  <h3 className="font-display text-xl font-bold text-sea-900">What you pay separately</h3>
-                  <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-slate-700">{allInclusive.excluded.map((x) => <li key={x}>{x}</li>)}</ul>
-                </div>
-              </div>
+              <ul className="mt-4 grid gap-3 sm:grid-cols-3">
+                {aiBoats.map((b) => {
+                  const r = aiRange(b);
+                  return (
+                    <li key={b.slug} className="rounded-xl border border-sea-100 bg-cream-50 p-4">
+                      <Link href={`/all-boats/${b.slug}`} className="font-semibold text-sea-700 underline">{b.name}</Link>
+                      <p className="mt-1 text-sm text-slate-600">{b.guests} guests · {euro(r.min)} to {euro(r.max)} a week</p>
+                    </li>
+                  );
+                })}
+              </ul>
+              <p className="mt-4 text-slate-700">
+                Monthly prices, what is included and a sample week:{" "}
+                <Link href={ALL_INCLUSIVE_HREF} className="font-semibold text-sea-700 underline">all inclusive gulet cruise in Bodrum</Link>.
+              </p>
             </>
           )}
 

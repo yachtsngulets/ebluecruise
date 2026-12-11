@@ -49,6 +49,7 @@ export const navLeft: NavItem[] = [
   },
   { label: "Cabin Charter", href: "/cabin-charter" },
   { label: "3 Nights Charter", href: "/3-nights-charter" },
+  { label: "All Inclusive", href: "/all-inclusive-gulet-cruise-bodrum" },
 ];
 
 export const navRight: NavItem[] = [
@@ -88,6 +89,7 @@ export const footerColumns: { title: string; links: NavItem[] }[] = [
       { label: "Trawler Charter", href: "/trawler-charter" },
       { label: "Cabin Charter", href: "/cabin-charter" },
       { label: "3 Nights Charter", href: "/3-nights-charter" },
+      { label: "All Inclusive Bodrum", href: "/all-inclusive-gulet-cruise-bodrum" },
       { label: "Get A Quote", href: "/get-a-quote" },
     ],
   },

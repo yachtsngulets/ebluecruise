@@ -25,6 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about-us",
     "/get-a-quote",
     "/3-nights-charter",
+    "/all-inclusive-gulet-cruise-bodrum",
     "/cabin-charter",
     ...cabinCruises.map(cabinHref),
     "/how-to-charter",
