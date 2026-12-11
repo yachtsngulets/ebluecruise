@@ -13,12 +13,12 @@ import { collectionHref, collections, collectionYachts } from "@/lib/collections
 import { searchBoats } from "@/components/SidebarSearch";
 import { routes, yachts } from "@/lib/content";
 
-// 12 featured boats (4 rows on desktop): mostly Bodrum, Fethiye and Göcek, plus one each from Marmaris, Greece and Croatia.
+// 12 featured boats chosen by Barış (2026-12-11), in his order.
 const featuredYachts = [
-  "gazella", "larin-su", "lycian-dream",
-  "bella-mare", "queen-of-makri", "bodrum-queen",
-  "lycian-queen", "esma-sultan", "ada-deniz",
-  "king-of-the-sea", "good-life", "maia",
+  "bella-mare", "oguz-khan", "queen-of-makri",
+  "king-of-the-sea", "deep-water", "queen-of-salmakis",
+  "good-life", "kaptan-mehmet-bugra", "calm-down",
+  "rara-avis", "maia", "son-de-mar",
 ]
   .map((s) => yachts.find((y) => y.slug === s))
   .filter((y) => y !== undefined);
