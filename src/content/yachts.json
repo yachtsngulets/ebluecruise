@@ -2390,5 +2390,68 @@
     "miryaUrl": "https://miryaguletcharter.com/larin-su-gulet/",
     "summary": "Larin Su is a 31 m gulet from Fethiye with 8 en-suite cabins for up to 16 guests and a crew of 5.",
     "category": "gulet"
+  },
+  {
+    "name": "Halil Ağa 1",
+    "country": "turkey",
+    "port": "bodrum",
+    "cabins": 8,
+    "cabinsLabel": "8",
+    "lengthM": 26,
+    "guests": 16,
+    "type": "Gulet",
+    "source": "https://akasiayachting.com/?p=6529979",
+    "slug": "halil-aga-1",
+    "images": [
+      "https://akasiayachting.com/wp-content/uploads/images/akasiayachting.com/2022/12/halil-aga-1-master-for-charter-1440-960.jpg",
+      "https://akasiayachting.com/wp-content/uploads/images/akasiayachting.com/2022/12/halil-aga-1-7-1440-960.jpg",
+      "https://akasiayachting.com/wp-content/uploads/images/akasiayachting.com/2022/12/halil-aga-1-13-1440-960.jpg",
+      "https://akasiayachting.com/wp-content/uploads/images/akasiayachting.com/2022/12/halil-aga-1-5-1440-960.jpg",
+      "https://akasiayachting.com/wp-content/uploads/images/akasiayachting.com/2022/12/halil-aga-1-1-1440-960.jpg"
+    ],
+    "summary": "Halil Ağa 1 is a 26 m gulet from Bodrum with 8 en-suite cabins for up to 16 guests and a crew of 4.",
+    "category": "gulet"
+  },
+  {
+    "name": "Halil Ağa 3",
+    "country": "turkey",
+    "port": "bodrum",
+    "cabins": 7,
+    "cabinsLabel": "7",
+    "lengthM": 30,
+    "guests": 18,
+    "type": "Gulet",
+    "source": "https://faroutyachting.com/yacht-charter-turkey/halil-aga-3.html",
+    "slug": "halil-aga-3",
+    "images": [
+      "https://cdn.medgulets.com/fit-in/2048x0/filters:quality(80):format(webp)/yacht/1-230503-202607-8481.jpg",
+      "https://cdn.medgulets.com/fit-in/2048x0/filters:quality(80):format(webp)/yacht/2-230503-202608-0733.jpg",
+      "https://cdn.medgulets.com/fit-in/2048x0/filters:quality(80):format(webp)/yacht/1-230610-125226-6027.jpg",
+      "https://cdn.medgulets.com/fit-in/2048x0/filters:quality(80):format(webp)/yacht/3-230503-202607-8013.jpg",
+      "https://cdn.medgulets.com/fit-in/2048x0/filters:quality(80):format(webp)/room/1-230119-192707-5733.jpg"
+    ],
+    "summary": "Halil Ağa 3 is a 30 m gulet from Bodrum with 7 cabins for up to 18 guests, ideal for large groups.",
+    "category": "gulet"
+  },
+  {
+    "name": "Halil Ağa 5",
+    "country": "turkey",
+    "port": "bodrum",
+    "cabins": 6,
+    "cabinsLabel": "6",
+    "lengthM": 30,
+    "guests": 12,
+    "type": "Gulet",
+    "source": "https://www.medgulets.com/gulet-charter/turkey/bodrum/halil-aga-5",
+    "slug": "halil-aga-5",
+    "images": [
+      "https://cdn.medgulets.com/fit-in/2048x0/filters:quality(80):format(webp)/yacht/1-251113-180921-9494.jpg",
+      "https://cdn.medgulets.com/fit-in/2048x0/filters:quality(80):format(webp)/yacht/2-251113-180921-8989.jpg",
+      "https://cdn.medgulets.com/fit-in/2048x0/filters:quality(80):format(webp)/yacht/1-251113-181105-6193.jpg",
+      "https://cdn.medgulets.com/fit-in/2048x0/filters:quality(80):format(webp)/room/1-251113-181454-5532.jpg",
+      "https://cdn.medgulets.com/fit-in/2048x0/filters:quality(80):format(webp)/room/2-251113-181453-9673.jpg"
+    ],
+    "summary": "Halil Ağa 5 is a 30 m gulet from Bodrum with 6 cabins for 12 guests, giving every guest generous space.",
+    "category": "gulet"
   }
 ]
