@@ -2932,5 +2932,101 @@
   ],
   "from": 19750,
   "source": "mirya"
+ },
+ "halil-aga-1": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1500
+   },
+   {
+    "label": "June",
+    "price": 2250
+   },
+   {
+    "label": "July",
+    "price": 2650
+   },
+   {
+    "label": "August",
+    "price": 2850
+   },
+   {
+    "label": "September",
+    "price": 2450
+   },
+   {
+    "label": "October",
+    "price": 1900
+   }
+  ],
+  "from": 1500,
+  "source": "marevia",
+  "year": 2027
+ },
+ "halil-aga-3": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1500
+   },
+   {
+    "label": "June",
+    "price": 2250
+   },
+   {
+    "label": "July",
+    "price": 2650
+   },
+   {
+    "label": "August",
+    "price": 2850
+   },
+   {
+    "label": "September",
+    "price": 2450
+   },
+   {
+    "label": "October",
+    "price": 1900
+   }
+  ],
+  "from": 1500,
+  "source": "marevia",
+  "year": 2027
+ },
+ "halil-aga-5": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1350
+   },
+   {
+    "label": "June",
+    "price": 2100
+   },
+   {
+    "label": "July",
+    "price": 2450
+   },
+   {
+    "label": "August",
+    "price": 2650
+   },
+   {
+    "label": "September",
+    "price": 2250
+   },
+   {
+    "label": "October",
+    "price": 1700
+   }
+  ],
+  "from": 1350,
+  "source": "marevia",
+  "year": 2027
  }
 }
