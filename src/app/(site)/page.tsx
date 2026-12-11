@@ -13,11 +13,11 @@ import { collectionHref, collections, collectionYachts } from "@/lib/collections
 import { searchBoats } from "@/components/SidebarSearch";
 import { routes, yachts } from "@/lib/content";
 
-// 12 featured boats chosen by Barış (2026-12-11), in his order.
+// 12 featured boats chosen by Barış (2026-12-11), in his order; the 3 Croatian boats last.
 const featuredYachts = [
-  "bella-mare", "oguz-khan", "queen-of-makri",
-  "king-of-the-sea", "deep-water", "queen-of-salmakis",
-  "good-life", "kaptan-mehmet-bugra", "calm-down",
+  "boa-kingdom", "oguz-khan", "queen-of-makri",
+  "bella-mare", "good-life", "calm-down",
+  "queen-of-salmakis", "deep-water", "king-of-the-sea",
   "rara-avis", "maia", "son-de-mar",
 ]
   .map((s) => yachts.find((y) => y.slug === s))
