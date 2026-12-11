@@ -23,7 +23,6 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "www.goldenyachting.com", pathname: "/img/**" },
       { protocol: "https", hostname: "api.4uyachting.com", pathname: "/images/**" },
       { protocol: "https", hostname: "akasiayachting.com", pathname: "/wp-content/uploads/**" },
-      { protocol: "https", hostname: "cdn.medgulets.com", pathname: "/fit-in/**" },
       { protocol: "https", hostname: "static.wixstatic.com", pathname: "/media/**" },
       { protocol: "https", hostname: "otiumyachts.com", pathname: "/wp-content/uploads/**" },
     ],
