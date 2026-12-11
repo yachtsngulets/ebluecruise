@@ -14,6 +14,8 @@ export type PortHub = {
   cabins: string[];
   /** Shown when no cabin cruise boards here: where the nearest ones start. */
   cabinsNear?: string;
+  /** Cabin cruises from nearby ports, shown as cards when none board in this port. */
+  nearCabins?: string[];
   /** Whether the 3-nights charter page has a programme from this port. */
   threeNights: boolean;
   /** Short arrival summary, taken from the place guide. */
@@ -46,7 +48,9 @@ export const portHubs: PortHub[] = [
       "Marmaris sits in a deep natural harbour ringed by pine-covered mountains, where the Aegean meets the Mediterranean. Its marinas are a major base for gulets and yachts, which makes it one of the most flexible places to start a blue cruise from Turkey. A blue cruise from Marmaris can head east to Ekincik, Dalyan and Göcek, south into the quiet gulfs of the Bozburun peninsula, or across to the Greek islands of Symi and Rhodes. A Marmaris gulet charter gives your group the whole boat with its crew, on a route you plan with your captain.",
     coast:
       "The Hisarönü and Yeşilova gulfs around Bozburun and Selimiye are among the most sheltered waters on the coast. Heading east, you reach ancient Loryma at Bozukkale, Serçe Harbour, Ekincik and the Dalyan river, then the Göcek islands. Marmaris also has bareboat sailing yachts and catamarans for experienced sailors.",
-    cabins: ["marmaris-fethiye-6-nights", "marmaris-fethiye-3-nights"],
+    cabins: [],
+    cabinsNear: "Karacasöğüt, near Marmaris, and in Bodrum",
+    nearCabins: ["karacasogut-bodrum-3-nights", "bodrum-gokova-6-nights"],
     threeNights: true,
     arrival:
       "The nearest airport is Dalaman (DLM), approximately 1.5 hours by road from Marmaris. Milas–Bodrum Airport is approximately 2.5 to 3 hours away. Gulets board at Marmaris harbour, Netsel Marina or Marmaris Yacht Marina. Netsel and the harbour are in the town centre, and Yacht Marina is about 10 minutes by taxi.",
@@ -60,7 +64,9 @@ export const portHubs: PortHub[] = [
       "Fethiye is a lively harbour town on the Lycian coast, set in a wide bay full of islands, with ancient rock tombs above the town and the Blue Lagoon of Ölüdeniz a short drive away. A blue cruise from Fethiye can sail west through the Göcek islands, east to Kalkan, Kaş and the Sunken City of Kekova, or one way along the coast to Marmaris, Bozburun or Bodrum. A Fethiye gulet charter gives your group the whole boat with its captain and crew, and it is close to Dalaman airport.",
     coast:
       "West of Fethiye are the Yassıca islands, Tersane Island and Cleopatra's Bath in the Gulf of Göcek. To the east are Gemiler (St. Nicholas) Island, Butterfly Valley, Kalkan and Kaş, then the Kekova region with Simena castle and the ruins under the sea. The town's fish market and Tuesday market are close to the harbour.",
-    cabins: ["fethiye-marmaris-3-nights"],
+    cabins: [],
+    cabinsNear: "Bodrum",
+    nearCabins: ["bodrum-gokova-6-nights", "bodrum-karacasogut-3-nights"],
     threeNights: true,
     arrival:
       "The nearest airport is Dalaman (DLM), approximately 50 minutes by road from Fethiye. Gulets board at Fethiye harbour or Ece Marina on the seafront promenade, within walking distance of the centre and the fish market.",
@@ -76,7 +82,8 @@ export const portHubs: PortHub[] = [
       "The Hisarönü and Yeşilova gulfs are well sheltered, with pine-clad hills and small villages such as Selimiye and Orhaniye. To the south, Symi and Rhodes are within reach on a cross-border route.",
     fleetFrom: "marmaris",
     cabins: [],
-    cabinsNear: "Marmaris",
+    cabinsNear: "Karacasöğüt, near Marmaris, and in Bodrum",
+    nearCabins: ["karacasogut-bodrum-3-nights", "bodrum-gokova-6-nights"],
     threeNights: false,
     arrival:
       "The nearest airport is Dalaman (DLM), approximately 2 hours by road from Bozburun. From Milas–Bodrum Airport the drive takes approximately 2.5 hours. The last stretch from Marmaris winds along the peninsula. Gulets board in Bozburun's small village harbour, where the boats moor right in front of the cafés.",
@@ -91,7 +98,8 @@ export const portHubs: PortHub[] = [
     coast:
       "The 12 Islands include the Yassıca Islands with their shallow turquoise water, Tersane Island with its old ruins, Cleopatra's Bath with its sunken Roman remains, and the sheltered bays of Göbün, Sarsala and Bedri Rahmi. To the west, the Dalyan river and its rock tombs are an easy trip from Ekincik.",
     cabins: [],
-    cabinsNear: "Marmaris and Fethiye",
+    cabinsNear: "Bodrum",
+    nearCabins: ["bodrum-gokova-6-nights", "bodrum-karacasogut-3-nights"],
     threeNights: true,
     arrival:
       "The nearest airport is Dalaman (DLM), approximately 25 minutes by road from Göcek, the shortest airport transfer of any major gulet port in Turkey. Gulets board at one of Göcek's marinas, such as D-Marin Göcek, Skopea Marina or the municipal quay, all within walking distance of the village centre.",

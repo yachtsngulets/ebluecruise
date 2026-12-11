@@ -10,7 +10,7 @@ import { FaqJsonLd } from "@/components/FaqJsonLd";
 import { CabinCruiseCard } from "@/components/CabinCruiseCard";
 import { routeHref, routesIn, yachts, type Route } from "@/lib/content";
 import { euro, getPrice } from "@/lib/prices";
-import { getCabinCruise, fromPrice, eur, type CabinCruise } from "@/lib/cabin-cruises";
+import { getCabinCruise, fromPrice, eur, cabinYear, type CabinCruise } from "@/lib/cabin-cruises";
 import { type PortHub } from "@/lib/port-hubs";
 import { bayHref, baysForPort } from "@/lib/bays";
 
@@ -96,6 +96,7 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
   const stats = priceStats(fleet);
   const gallery = hubGallery(fleet);
   const cabins = hub.cabins.map(getCabinCruise).filter(Boolean) as CabinCruise[];
+  const nearCabins = cabins.length ? [] : ((hub.nearCabins ?? []).map(getCabinCruise).filter(Boolean) as CabinCruise[]);
   const guideHref = `/places-to-visit/turkey/${hub.guide}`;
   const isBodrum = hub.port === "bodrum";
 
@@ -125,7 +126,12 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
             q: `Can I book a single cabin from ${n}?`,
             a: `Yes. ${cabins.map((c) => `${c.title} from ${eur(fromPrice(c))} per person`).join("; ")}. Cabin cruises follow a fixed route on set dates.`,
           }]
-        : []),
+        : nearCabins.length
+          ? [{
+              q: `Can I book a single cabin from ${n}?`,
+              a: `Not in ${n} itself: there are no cabin cruises from ${n} in ${cabinYear}. The nearest ones start in ${hub.cabinsNear}: ${nearCabins.map((c) => `${c.title} from ${eur(fromPrice(c))} per person`).join("; ")}. For your own dates and route from ${n}, a private gulet charter is the better choice.`,
+            }]
+          : []),
   ];
 
   const mapVersion = (placeMaps as Record<string, string>)[hub.guide];
@@ -248,6 +254,7 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
             )}
           </div>
           {cabins.length > 0 && <div className="mt-5 grid gap-5 sm:grid-cols-2">{cabins.map((c) => <CabinCruiseCard key={c.slug} cruise={c} />)}</div>}
+          {nearCabins.length > 0 && <div className="mt-5 grid gap-5 sm:grid-cols-2">{nearCabins.map((c) => <CabinCruiseCard key={c.slug} cruise={c} />)}</div>}
           {hub.threeNights && (
             <p className="mt-5 rounded-xl bg-cream-100 p-4 text-slate-700">
               Short on time? A private <Link href="/3-nights-charter" className="font-semibold text-sea-700 underline">3 nights charter</Link> from{" "}

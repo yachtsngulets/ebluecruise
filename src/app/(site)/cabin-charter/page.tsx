@@ -14,7 +14,7 @@ import { getYacht } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: { absolute: `Cabin Charter Blue Cruise ${cabinYear} | Turkey and Greek Islands | eBlueCruise` },
-  description: `Book a single cabin on a shared gulet. ${cabinYear} blue cruise in Turkey and the Greek islands: Bodrum, Marmaris, Fethiye, Kos, Rhodes and Corfu, 3 to 7 nights, from ${eur(Math.min(...cabinCruises.map(fromPrice)))} per person.`,
+  description: `Book a single cabin on a shared gulet. ${cabinYear} blue cruise in Turkey and the Greek islands: Bodrum and the Gulf of Gökova, Kos, Rhodes and Corfu, 3 to 7 nights, from ${eur(Math.min(...cabinCruises.map(fromPrice)))} per person.`,
   alternates: { canonical: "/cabin-charter" },
 };
 
@@ -51,7 +51,7 @@ export default function CabinCharterPage() {
           <p className="mt-6 font-display text-xl italic text-sun-400">Your cabin, our gulet, the whole coast</p>
           <h1 className="mt-2 font-display text-4xl font-bold leading-tight sm:text-5xl">Cabin Charter Blue Cruise {cabinYear}</h1>
           <p className="mt-4 max-w-2xl text-lg text-white/90">
-            Book a cabin on a shared gulet and join a weekly blue cruise in Turkey or the Greek islands. Ten routes from 3 to 7
+            Book a cabin on a shared gulet and join a weekly blue cruise in Turkey or the Greek islands. Choose from {cabinCruises.length} routes of 3 to 7
             nights, every week from May to October, with fixed prices per person.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
@@ -79,7 +79,7 @@ export default function CabinCharterPage() {
 
           <section id="routes" className="scroll-mt-28">
             <h2 className="font-display text-3xl font-bold text-sea-900">Blue cruise in Turkey by cabin</h2>
-            <p className="mt-2 text-slate-600">Full board on traditional wooden gulets from Bodrum, Marmaris and Fethiye.</p>
+            <p className="mt-2 text-slate-600">Full board on traditional wooden gulets from Bodrum into the Gulf of Gökova.</p>
             <div className="mt-6 grid gap-5 sm:grid-cols-2">{turkey.map((c) => <CabinCruiseCard key={c.slug} cruise={c} />)}</div>
           </section>
 
