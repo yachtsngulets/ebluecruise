@@ -143,20 +143,20 @@ export default function AllInclusiveBodrumPage() {
             <h2 className="font-display text-3xl font-bold text-sea-900">{allInclusiveYear} all inclusive prices by month</h2>
             <p className="mt-2 text-slate-600">Euros per week for the whole boat, not per person. A dash means the boat has no all inclusive week that month.</p>
             <div className="mt-5 overflow-x-auto rounded-xl border border-sea-100">
-              <table className="w-full min-w-[640px] text-left text-sm">
+              <table className="w-full min-w-[600px] text-left text-sm">
                 <thead className="bg-sea-900 text-white">
                   <tr>
                     <th className="p-3">Gulet</th>
                     <th className="p-3">Guests</th>
-                    {aiMonths.map((m) => <th key={m} className="p-3 text-right">{m.slice(0, 3)}</th>)}
+                    {aiMonths.map((m) => <th key={m} className="px-2 py-3 text-right">{m.slice(0, 3)}</th>)}
                   </tr>
                 </thead>
                 <tbody className="bg-white">
                   {aiBoats.map((b) => (
                     <tr key={b.slug} className="border-b border-sea-100 last:border-0">
-                      <td className="p-3 font-semibold"><Link href={`/all-boats/${b.slug}`} className="text-sea-700 underline">{b.name}</Link></td>
+                      <td className="whitespace-nowrap p-3 font-semibold"><Link href={`/all-boats/${b.slug}`} className="text-sea-700 underline">{b.name}</Link></td>
                       <td className="p-3">{b.guests}</td>
-                      {aiMonths.map((m) => <td key={m} className="p-3 text-right tabular-nums">{b.prices[m] ? euro(b.prices[m]!) : "–"}</td>)}
+                      {aiMonths.map((m) => <td key={m} className="px-2 py-3 text-right tabular-nums">{b.prices[m] ? euro(b.prices[m]!) : "–"}</td>)}
                     </tr>
                   ))}
                 </tbody>
@@ -187,7 +187,7 @@ export default function AllInclusiveBodrumPage() {
                       <h3 className="mt-1 font-display text-2xl font-bold text-sea-900">{b.name}</h3>
                       <p className="mt-2 text-slate-700">{b.pitch}</p>
                       {specs.length > 0 && (
-                        <ul className="mt-3 grid gap-1 text-sm text-slate-600 sm:grid-cols-2">
+                        <ul className="mt-3 space-y-1 text-sm text-slate-600">
                           {specs.map(([k, v]) => <li key={k}><span className="font-semibold text-sea-900">{k}:</span> {v}</li>)}
                         </ul>
                       )}
