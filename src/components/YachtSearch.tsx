@@ -83,7 +83,7 @@ export function YachtSearch({ yachts, variant = "hero", initialWhere = "turkey" 
           {GUESTS.map((n) => <option key={n} value={n}>{n}+ guests</option>)}
         </select>
       </label>
-      <button type="submit" className={`col-span-2 rounded-xl bg-coral-500 font-bold uppercase tracking-wide text-white transition hover:brightness-95 ${side ? "py-3 text-sm" : "px-7 py-3 text-base sm:col-span-1"}`}>
+      <button type="submit" className={`col-span-2 rounded-xl bg-coral-500 font-bold uppercase tracking-wide text-sea-950 transition hover:brightness-95 ${side ? "py-3 text-sm" : "px-7 py-3 text-base sm:col-span-1"}`}>
         Search{count ? ` ${count} boats` : ""}
       </button>
     </form>

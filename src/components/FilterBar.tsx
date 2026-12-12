@@ -29,7 +29,7 @@ export function FilterBar({ children, count, onShow, onReset, active, cols = "lg
         <button
           type="button"
           onClick={onShow}
-          className="col-span-2 rounded-xl bg-coral-500 px-6 py-3 text-sm font-bold uppercase tracking-wide text-white transition hover:brightness-95 lg:col-span-1"
+          className="col-span-2 rounded-xl bg-coral-500 px-6 py-3 text-sm font-bold uppercase tracking-wide text-sea-950 transition hover:brightness-95 lg:col-span-1"
         >
           Show {count} {count === 1 ? "boat" : "boats"}
         </button>

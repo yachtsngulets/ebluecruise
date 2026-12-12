@@ -142,7 +142,7 @@ export default function HomePage() {
         <Image src={heroPhoto} alt="Bella Mare gulet on a private blue cruise in Turkey" fill priority sizes="100vw" className="object-cover" />
         <div className="absolute inset-0 bg-gradient-to-b from-sea-950/70 via-sea-900/40 to-sea-950/80" />
         <div className="relative mx-auto max-w-5xl px-4 pb-14 pt-12 text-center sm:pb-20 sm:pt-28">
-          <p className="font-display text-2xl italic text-sun-400 sm:text-3xl">Sail the Blue, Live the Dream</p>
+          <p className="font-display text-2xl italic text-cream-100 sm:text-3xl">Sail the Blue, Live the Dream</p>
           <h1 className="mt-4 font-display text-4xl font-bold leading-tight sm:text-6xl">
             Blue Cruise Holidays in the Mediterranean
           </h1>
@@ -335,10 +335,10 @@ export default function HomePage() {
       </section>
 
       {/* CTA */}
-      <section className="bg-coral-500 py-14 text-center text-white">
+      <section className="bg-coral-500 py-14 text-center text-sea-950">
         <h2 className="font-display text-3xl font-bold">Ready to Sail?</h2>
         <p className="mt-3">Contact ebluecruise.com today to lock in your blue cruise holiday.</p>
-        <Link href="/get-a-quote" className="mt-6 inline-block rounded-full bg-white px-8 py-3 font-bold uppercase text-coral-500">
+        <Link href="/get-a-quote" className="mt-6 inline-block rounded-full bg-sea-900 px-8 py-3 font-bold uppercase text-sun-400 hover:bg-sea-950">
           Get A Quote
         </Link>
       </section>

@@ -47,7 +47,7 @@ export function YachtCard({ yacht, index = 0 }: { yacht: Yacht; index?: number }
           {yacht.lengthM && <li className="flex items-center gap-1.5"><Ruler size={16} className="text-sea-500" /> {yacht.lengthM} m</li>}
           <li className="flex items-center gap-1.5"><Anchor size={16} className="text-sea-500" /> {portName(yacht.port)}</li>
         </ul>
-        <Link href={href} className="mt-4 block rounded-full bg-sea-700 py-2 text-center text-sm font-bold text-white transition group-hover:bg-coral-500">
+        <Link href={href} className="mt-4 block rounded-full bg-sea-700 py-2 text-center text-sm font-bold text-white transition group-hover:bg-coral-500 group-hover:text-sea-950">
           View Yacht & Check Availability
         </Link>
       </div>

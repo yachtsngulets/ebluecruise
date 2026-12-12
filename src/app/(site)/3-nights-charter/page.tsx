@@ -122,7 +122,7 @@ export default function ThreeNightsPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-sea-950/70 via-sea-900/50 to-sea-950/80" />
         <div className="relative mx-auto max-w-5xl px-4 py-16 sm:py-24">
           <Breadcrumbs items={[{ label: "3 Nights Charter", href: "/3-nights-charter" }]} />
-          <p className="mt-6 font-display text-xl italic text-sun-400">Short on time, big on blue</p>
+          <p className="mt-6 font-display text-xl italic text-cream-100">Short on time, big on blue</p>
           <h1 className="mt-2 font-display text-4xl font-bold leading-tight sm:text-5xl">3 Nights Gulet Charter in Turkey</h1>
           <p className="mt-4 max-w-2xl text-lg text-white/90">
             A private blue cruise does not have to take a whole week. In spring and autumn you can charter a gulet or yacht for just
