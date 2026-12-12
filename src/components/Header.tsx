@@ -30,7 +30,7 @@ export function Header() {
   const all = [...navLeft, ...navRight];
 
   return (
-    <header className="sticky top-0 z-30 bg-coral-500/95 shadow-sm backdrop-blur">
+    <header className="sticky top-0 z-30 bg-sunset-500 shadow-sm">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4">
         <Link href="/" className="font-display text-xl font-bold text-sea-950">
           e<span className="text-sea-700">blue</span>cruise<span className="text-sm font-normal text-sea-950/70">.com</span>
@@ -60,7 +60,7 @@ export function Header() {
       </div>
 
       {open && (
-        <nav className="border-t border-sea-950/10 bg-coral-500 px-4 pb-4 lg:hidden" aria-label="Mobile">
+        <nav className="border-t border-sea-950/10 bg-sunset-500 px-4 pb-4 lg:hidden" aria-label="Mobile">
           <Link
             href="/get-a-quote"
             onClick={() => setOpen(false)}
