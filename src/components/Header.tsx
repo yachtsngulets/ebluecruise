@@ -43,7 +43,7 @@ export function Header() {
           <ul className="flex items-center">{navLeft.map((i) => <DesktopItem key={i.href} item={i} />)}</ul>
           <Link
             href="/get-a-quote"
-            className="mx-2 whitespace-nowrap rounded-full bg-sea-900 px-4 py-2 text-sm font-bold uppercase tracking-wide text-sun-400 shadow hover:bg-sea-950 xl:mx-4 xl:px-5"
+            className="mx-2 whitespace-nowrap rounded-full bg-sea-900 px-4 py-2 text-sm font-bold uppercase tracking-wide text-white shadow hover:bg-sea-950 xl:mx-4 xl:px-5"
           >
             Get A Quote
           </Link>
@@ -71,7 +71,7 @@ export function Header() {
           <Link
             href="/get-a-quote"
             onClick={() => setOpen(false)}
-            className="my-3 block rounded-full bg-sea-900 py-2 text-center font-bold uppercase text-sun-400"
+            className="my-3 block rounded-full bg-sea-900 py-2 text-center font-bold uppercase text-white"
           >
             Get A Quote
           </Link>
