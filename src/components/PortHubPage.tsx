@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import { PinImage } from "@/components/PinImage";
 import { PageHero } from "@/components/PageHero";
 import { YachtCard } from "@/components/YachtCard";
 import { NewsletterBox } from "@/components/NewsletterBox";
@@ -145,6 +146,7 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
               </Link>
             ))}
           </div>
+          <PinImage id={`hub-${hub.port}`} className="mt-8" />
 
           <h2 className={sec}>{n} blue cruise prices</h2>
           {stats && (
