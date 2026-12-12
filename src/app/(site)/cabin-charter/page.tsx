@@ -11,6 +11,7 @@ import { NewsletterBox } from "@/components/NewsletterBox";
 import { TrustBar } from "@/components/TrustBar";
 import { cabinCruises, cabinHref, cabinYear, eur, fromPrice, prettyDate } from "@/lib/cabin-cruises";
 import { getYacht } from "@/lib/content";
+import { Money } from "@/components/Money";
 
 export const metadata: Metadata = {
   title: { absolute: `Cabin Charter Blue Cruise ${cabinYear} | Turkey and Greek Islands | eBlueCruise` },
@@ -105,8 +106,8 @@ export default function CabinCharterPage() {
                       <td className="p-3"><Link href={cabinHref(c)} className="font-semibold text-sea-900 hover:text-coral-500">{c.title}</Link></td>
                       <td className="p-3">{c.nights}</td>
                       <td className="p-3 whitespace-nowrap">{prettyDate(c.departures[0].from)} to {prettyDate(c.departures.at(-1)!.from)}</td>
-                      <td className="p-3 text-right font-bold text-sea-900">{eur(Math.min(...c.departures.map((d) => d.dbl)))}</td>
-                      <td className="p-3 text-right">{eur(Math.max(...c.departures.map((d) => d.dbl)))}</td>
+                      <td className="p-3 text-right font-bold text-sea-900"><Money eur={Math.min(...c.departures.map((d) => d.dbl))} /></td>
+                      <td className="p-3 text-right"><Money eur={Math.max(...c.departures.map((d) => d.dbl))} /></td>
                     </tr>
                   ))}
                 </tbody>

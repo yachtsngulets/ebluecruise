@@ -14,6 +14,7 @@ import { getCabinCruise, fromPrice, eur, cabinYear, type CabinCruise } from "@/l
 import { type PortHub } from "@/lib/port-hubs";
 import { bayHref, baysForPort } from "@/lib/bays";
 import { ALL_INCLUSIVE_HREF, aiBoats, aiRange } from "@/lib/all-inclusive";
+import { Money } from "@/components/Money";
 
 const SHOW_BOATS = 9;
 const crewed = (c: string) => c !== "bareboat" && c !== "catamaran";
@@ -149,9 +150,9 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
           {stats && (
             <div className="mb-5 grid gap-3 sm:grid-cols-3">
               {[
-                { label: "From", value: `${euro(stats.min)} / week` },
-                { label: "Half of the boats from", value: `${euro(stats.median)} / week` },
-                { label: "Largest boats, high season", value: `up to ${euro(stats.max)}` },
+                { label: "From", value: <><Money eur={stats.min} /> / week</> },
+                { label: "Half of the boats from", value: <><Money eur={stats.median} /> / week</> },
+                { label: "Largest boats, high season", value: <>up to <Money eur={stats.max} /></> },
               ].map((x) => (
                 <div key={x.label} className="rounded-xl border border-sea-100 bg-cream-50 p-4">
                   <p className="text-xs uppercase tracking-wider text-slate-500">{x.label}</p>
@@ -188,7 +189,7 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
                   return (
                     <li key={b.slug} className="rounded-xl border border-sea-100 bg-cream-50 p-4">
                       <Link href={`/all-boats/${b.slug}`} className="font-semibold text-sea-700 underline">{b.name}</Link>
-                      <p className="mt-1 text-sm text-slate-600">{b.guests} guests · {euro(r.min)} to {euro(r.max)} a week</p>
+                      <p className="mt-1 text-sm text-slate-600">{b.guests} guests · <Money eur={r.min} /> to <Money eur={r.max} /> a week</p>
                     </li>
                   );
                 })}

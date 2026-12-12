@@ -2,7 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { CalendarDays, MapPin, Moon } from "lucide-react";
 import { getYacht } from "@/lib/content";
-import { cabinCruises, cabinHref, eur, fromPrice, prettyDate, type CabinCruise } from "@/lib/cabin-cruises";
+import { cabinCruises, cabinHref, fromPrice, prettyDate, type CabinCruise } from "@/lib/cabin-cruises";
+import { Money } from "@/components/Money";
 
 export function CabinCruiseCard({ cruise }: { cruise: CabinCruise }) {
   const imgs = getYacht(cruise.heroYacht)?.images ?? [];
@@ -14,7 +15,7 @@ export function CabinCruiseCard({ cruise }: { cruise: CabinCruise }) {
         <span className={`absolute left-3 top-3 rounded-full px-3 py-1 text-xs font-bold ${cruise.tier === "Premium" ? "bg-sun-400 text-sea-950" : "bg-white/90 text-sea-900"}`}>
           {cruise.tier === "Mini" ? "Mini cruise" : `${cruise.tier} cruise`}
         </span>
-        <span className="absolute bottom-3 right-3 rounded-full bg-sea-950/80 px-3 py-1 text-sm font-bold text-white">from {eur(fromPrice(cruise))} pp</span>
+        <span className="absolute bottom-3 right-3 rounded-full bg-sea-950/80 px-3 py-1 text-sm font-bold text-white">from <Money eur={fromPrice(cruise)} /> pp</span>
       </div>
       <div className="flex flex-1 flex-col p-5">
         <h3 className="font-display text-xl font-bold text-sea-900 group-hover:text-sea-700">{cruise.title}</h3>

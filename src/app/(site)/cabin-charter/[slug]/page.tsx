@@ -15,6 +15,7 @@ import { getGallery } from "@/lib/gallery";
 import { site } from "@/lib/site";
 import { ExploreLinks } from "@/components/ExploreLinks";
 import { cabinLinks } from "@/lib/internal-links";
+import { FxNote, Money } from "@/components/Money";
 
 export function generateStaticParams() {
   return cabinCruises.map((c) => ({ slug: c.slug }));
@@ -75,7 +76,7 @@ export default async function CabinCruisePage({ params }: P) {
           <h1 className="mt-2 font-display text-4xl font-bold leading-tight sm:text-5xl">{c.title} {cabinYear}</h1>
           <p className="mt-4 max-w-3xl text-lg text-white/90">{c.intro}</p>
           <div className="mt-6 flex flex-wrap items-center gap-3">
-            <span className="rounded-full bg-white/15 px-5 py-3 font-bold">from {eur(fromPrice(c))} per person</span>
+            <span className="rounded-full bg-white/15 px-5 py-3 font-bold">from <Money eur={fromPrice(c)} /> per person</span>
             <a href="#dates" className="rounded-full bg-sun-400 px-6 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">Dates and Prices</a>
             <a href={wa} className="flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-3 font-bold text-white"><MessageCircle size={18} /> WhatsApp</a>
           </div>
@@ -125,7 +126,7 @@ export default async function CabinCruisePage({ params }: P) {
           <section id="dates" className="scroll-mt-28">
             <h2 className="font-display text-3xl font-bold text-sea-900">{cabinYear} dates and prices</h2>
             <p className="mt-2 text-slate-600">
-              Per person, including VAT. Port charges of {eur(c.portCharge)} per person are added, {c.portChargeWhen}.
+              Per person, including VAT. Port charges of <Money eur={c.portCharge} /> per person are added, {c.portChargeWhen}.<FxNote />
             </p>
             <div className="mt-5 overflow-x-auto rounded-2xl border border-sea-100 bg-white">
               <table className="w-full min-w-[520px] text-left text-sm">
@@ -144,9 +145,9 @@ export default async function CabinCruisePage({ params }: P) {
                     <tr key={d.from} className="border-t border-sea-100">
                       <td className="p-3 font-semibold text-sea-900">{c.startDay.slice(0, 3)} {prettyDate(d.from)}</td>
                       <td className="p-3">{c.endDay.slice(0, 3)} {prettyDate(d.to)}</td>
-                      <td className="p-3 text-right font-bold text-sea-900">{eur(d.dbl)}</td>
-                      {hasTriple && <td className="p-3 text-right">{d.trp ? eur(d.trp) : "-"}</td>}
-                      <td className="p-3 text-right">{eur(d.sng)}</td>
+                      <td className="p-3 text-right font-bold text-sea-900"><Money eur={d.dbl} /></td>
+                      {hasTriple && <td className="p-3 text-right">{d.trp ? <Money eur={d.trp} /> : "-"}</td>}
+                      <td className="p-3 text-right"><Money eur={d.sng} /></td>
                       <td className="p-3 text-right">
                         {d.onRequest ? (
                           <Link href={quote(d.from)} className="whitespace-nowrap text-xs font-bold text-slate-500 hover:text-coral-500">On request</Link>

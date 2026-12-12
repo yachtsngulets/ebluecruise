@@ -13,6 +13,7 @@ import { collections } from "@/lib/collections";
 import { boatCategories, getCategory } from "@/lib/categories";
 import { yachts } from "@/lib/content";
 import type { Metadata } from "next";
+import { Money } from "@/components/Money";
 
 export function categoryMetadata(slug: string): Metadata {
   const c = getCategory(slug)!;
@@ -146,8 +147,8 @@ function GuletSalesCopy() {
       </p>
       <h2>Turkish gulet charter prices</h2>
       <p>
-        Across the {t.count} private gulets we list in Turkey, a week costs from {euro(t.min)} to {euro(t.max)} for the whole boat with crew. Half of
-        them start at {euro(t.median)} a week or less. Prices rise from spring and autumn to July and August, and the size of the boat matters most.
+        Across the {t.count} private gulets we list in Turkey, a week costs from <Money eur={t.min} /> to <Money eur={t.max} /> for the whole boat with crew. Half of
+        them start at <Money eur={t.median} /> a week or less. Prices rise from spring and autumn to July and August, and the size of the boat matters most.
         On most gulets in Turkey cruising fuel and port fees are included, while food and drinks are added as a package or paid on board.
       </p>
       <p>

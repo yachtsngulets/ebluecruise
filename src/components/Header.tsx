@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { navLeft, navRight, type NavItem } from "@/lib/site";
+import { CurrencySelect } from "@/components/Money";
 
 function DesktopItem({ item }: { item: NavItem }) {
   return (
@@ -47,10 +48,13 @@ export function Header() {
             Get A Quote
           </Link>
           <ul className="flex items-center">{navRight.map((i) => <DesktopItem key={i.href} item={i} />)}</ul>
+          <CurrencySelect className="ml-1 xl:ml-3" />
         </nav>
 
+        <div className="flex items-center gap-1 lg:hidden">
+        <CurrencySelect />
         <button
-          className="rounded p-2 text-sea-950 lg:hidden"
+          className="rounded p-2 text-sea-950"
           aria-label="Open menu"
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}
@@ -59,6 +63,7 @@ export function Header() {
             <path d="M3 6h18M3 12h18M3 18h18" />
           </svg>
         </button>
+        </div>
       </div>
 
       {open && (

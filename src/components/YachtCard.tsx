@@ -3,7 +3,8 @@ import Link from "next/link";
 import { BedDouble, Ruler, Users, Anchor, Images } from "lucide-react";
 import { YachtArt } from "@/components/YachtArt";
 import { portName, yachtHref, type Yacht } from "@/lib/content";
-import { euro, getPrice } from "@/lib/prices";
+import { getPrice } from "@/lib/prices";
+import { Money } from "@/components/Money";
 
 export function YachtCard({ yacht, index = 0 }: { yacht: Yacht; index?: number }) {
   const href = yachtHref(yacht);
@@ -35,7 +36,7 @@ export function YachtCard({ yacht, index = 0 }: { yacht: Yacht; index?: number }
           <Link href={href} className="font-display text-xl font-bold text-sea-900 hover:text-sea-700">{yacht.name}</Link>
           <p className="shrink-0 text-right text-xs text-slate-500">
             {price?.from ? (
-              <>from <span className="text-base font-bold text-coral-500">{euro(price.from)}</span> / {price.unit}</>
+              <>from <span className="text-base font-bold text-coral-500"><Money eur={price.from} /></span> / {price.unit}</>
             ) : (
               <span className="font-semibold">Price on request</span>
             )}
