@@ -149,7 +149,7 @@ export function SupportChat() {
             </div>
             <p className="mt-4 max-w-[85%] rounded-2xl rounded-tl-sm bg-white px-4 py-3 text-sm text-slate-800 shadow-sm">{greeting}</p>
             <p className="mt-2 max-w-[85%] rounded-2xl rounded-tl-sm bg-white px-4 py-3 text-sm text-slate-800 shadow-sm">
-              Write your question below and it will open in WhatsApp. I usually reply within the hour.
+              Write your question below and it will open in WhatsApp.
             </p>
           </div>
 
