@@ -6,9 +6,11 @@
   --color-sea-700: #0b4f8a;
   --color-sea-500: #1679c2;
   --color-sea-100: #e3f0fa;
-  --color-sun-400: #f5c518;
-  --color-sun-500: #e8a90c;
-  --color-coral-500: #f2802a;
+  /* One accent colour site-wide: orange for actions and highlights, navy for backgrounds.
+     sun-* and coral-* keep their old names but are now the same orange family. */
+  --color-sun-400: #ff7a00;
+  --color-sun-500: #e86a00;
+  --color-coral-500: #ff7a00;
   --color-sunset-500: #ff7a00; /* header bar */
   --color-cream-50: #fdfaf3;
   --color-cream-100: #f7f0e1;

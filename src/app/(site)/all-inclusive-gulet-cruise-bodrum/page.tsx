@@ -102,7 +102,7 @@ export default function AllInclusiveBodrumPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-sea-950/70 via-sea-900/50 to-sea-950/80" />
         <div className="relative mx-auto max-w-5xl px-4 py-16 sm:py-24">
           <Breadcrumbs items={[{ label: "All Inclusive Gulet Cruise Bodrum", href: ALL_INCLUSIVE_HREF }]} />
-          <p className="mt-6 font-display text-xl italic text-sun-400">One price, nothing to organise</p>
+          <p className="mt-6 font-display text-xl italic text-cream-100">One price, nothing to organise</p>
           <h1 className="mt-2 font-display text-4xl font-bold leading-tight sm:text-5xl">All Inclusive Gulet Cruise from Bodrum</h1>
           <p className="mt-4 max-w-2xl text-lg text-white/90">
             A private gulet for your group, its crew, the fuel, three meals a day, soft drinks, wine and your airport transfers, all in one weekly

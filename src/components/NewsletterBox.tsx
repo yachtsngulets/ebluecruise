@@ -7,7 +7,7 @@ import { subscribe, type NewsletterState } from "@/app/actions/newsletter";
 export function NewsletterBox({ source }: { source: string }) {
   const [state, action, pending] = useActionState<NewsletterState, FormData>(subscribe, null);
   return (
-    <section className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-coral-500 to-sun-500 p-8 text-white shadow-lg">
+    <section className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-sea-900 to-sea-700 p-8 text-white shadow-lg">
       <Mail className="absolute -right-4 -top-4 opacity-20" size={140} />
       <p className="text-xs font-bold uppercase tracking-widest">Insider list</p>
       <h2 className="mt-1 font-display text-3xl font-bold">Get last minute blue cruise deals first</h2>
@@ -25,9 +25,9 @@ export function NewsletterBox({ source }: { source: string }) {
             required
             placeholder="Your email address"
             aria-label="Email address"
-            className="flex-1 rounded-full px-5 py-3 text-sea-950 outline-none ring-sea-900 focus:ring-2"
+            className="flex-1 rounded-full bg-white px-5 py-3 text-sea-950 outline-none ring-sea-900 focus:ring-2"
           />
-          <button disabled={pending} className="rounded-full bg-sea-950 px-6 py-3 font-bold uppercase disabled:opacity-60">
+          <button disabled={pending} className="rounded-full bg-sun-400 px-6 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500 disabled:opacity-60">
             {pending ? "Joining…" : "Join"}
           </button>
         </form>

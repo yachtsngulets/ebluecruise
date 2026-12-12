@@ -48,7 +48,7 @@ export default function CabinCharterPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-sea-950/70 via-sea-900/50 to-sea-950/80" />
         <div className="relative mx-auto max-w-5xl px-4 py-16 sm:py-24">
           <Breadcrumbs items={[{ label: "Cabin Charter", href: "/cabin-charter" }]} />
-          <p className="mt-6 font-display text-xl italic text-sun-400">Your cabin, our gulet, the whole coast</p>
+          <p className="mt-6 font-display text-xl italic text-cream-100">Your cabin, our gulet, the whole coast</p>
           <h1 className="mt-2 font-display text-4xl font-bold leading-tight sm:text-5xl">Cabin Charter Blue Cruise {cabinYear}</h1>
           <p className="mt-4 max-w-2xl text-lg text-white/90">
             Book a cabin on a shared gulet and join a weekly blue cruise in Turkey or the Greek islands. Choose from {cabinCruises.length} routes of 3 to 7
