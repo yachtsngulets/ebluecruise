@@ -7,7 +7,7 @@ import { navLeft, navRight, type NavItem } from "@/lib/site";
 function DesktopItem({ item }: { item: NavItem }) {
   return (
     <li className="group relative">
-      <Link href={item.href} className="whitespace-nowrap px-2 py-2 text-sm font-medium text-white/90 hover:text-sun-400 xl:px-3">
+      <Link href={item.href} className="whitespace-nowrap px-2 py-2 text-sm font-semibold tracking-wide text-sea-950 decoration-2 underline-offset-8 hover:underline xl:px-3 xl:text-base">
         {item.label}
       </Link>
       {item.children && (
@@ -30,17 +30,17 @@ export function Header() {
   const all = [...navLeft, ...navRight];
 
   return (
-    <header className="sticky top-0 z-30 bg-sea-900/95 backdrop-blur">
+    <header className="sticky top-0 z-30 bg-coral-500/95 shadow-sm backdrop-blur">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4">
-        <Link href="/" className="font-display text-xl font-bold text-white">
-          e<span className="text-sun-400">blue</span>cruise<span className="text-sm font-normal text-white/70">.com</span>
+        <Link href="/" className="font-display text-xl font-bold text-sea-950">
+          e<span className="text-sea-700">blue</span>cruise<span className="text-sm font-normal text-sea-950/70">.com</span>
         </Link>
 
         <nav className="hidden items-center lg:flex" aria-label="Main">
           <ul className="flex items-center">{navLeft.map((i) => <DesktopItem key={i.href} item={i} />)}</ul>
           <Link
             href="/get-a-quote"
-            className="mx-2 whitespace-nowrap rounded-full bg-sun-400 px-4 py-2 text-sm font-bold uppercase tracking-wide text-sea-950 shadow hover:bg-sun-500 xl:mx-4 xl:px-5"
+            className="mx-2 whitespace-nowrap rounded-full bg-sea-900 px-4 py-2 text-sm font-bold uppercase tracking-wide text-sun-400 shadow hover:bg-sea-950 xl:mx-4 xl:px-5"
           >
             Get A Quote
           </Link>
@@ -48,7 +48,7 @@ export function Header() {
         </nav>
 
         <button
-          className="rounded p-2 text-white lg:hidden"
+          className="rounded p-2 text-sea-950 lg:hidden"
           aria-label="Open menu"
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}
@@ -60,22 +60,22 @@ export function Header() {
       </div>
 
       {open && (
-        <nav className="border-t border-white/10 bg-sea-900 px-4 pb-4 lg:hidden" aria-label="Mobile">
+        <nav className="border-t border-sea-950/10 bg-coral-500 px-4 pb-4 lg:hidden" aria-label="Mobile">
           <Link
             href="/get-a-quote"
             onClick={() => setOpen(false)}
-            className="my-3 block rounded-full bg-sun-400 py-2 text-center font-bold uppercase text-sea-950"
+            className="my-3 block rounded-full bg-sea-900 py-2 text-center font-bold uppercase text-sun-400"
           >
             Get A Quote
           </Link>
           <ul>
             {all.map((i) => (
               <li key={i.href}>
-                <Link href={i.href} onClick={() => setOpen(false)} className="block py-2 text-white">
+                <Link href={i.href} onClick={() => setOpen(false)} className="block py-2 font-semibold text-sea-950">
                   {i.label}
                 </Link>
                 {i.children?.map((c) => (
-                  <Link key={c.href} href={c.href} onClick={() => setOpen(false)} className={`block py-1 text-sm text-white/70 ${c.indent ? "pl-8" : "pl-4"}`}>
+                  <Link key={c.href} href={c.href} onClick={() => setOpen(false)} className={`block py-1 text-sm text-sea-950/80 ${c.indent ? "pl-8" : "pl-4"}`}>
                     {c.label}
                   </Link>
                 ))}

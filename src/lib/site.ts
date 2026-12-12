@@ -47,9 +47,9 @@ export const navLeft: NavItem[] = [
       { label: "Bareboats", href: "/bareboat-charter" },
     ],
   },
+  { label: "All Inclusive", href: "/all-inclusive-gulet-cruise-bodrum" },
   { label: "Cabin Charter", href: "/cabin-charter" },
   { label: "3 Nights Charter", href: "/3-nights-charter" },
-  { label: "All Inclusive", href: "/all-inclusive-gulet-cruise-bodrum" },
 ];
 
 export const navRight: NavItem[] = [
