@@ -22,6 +22,7 @@ import { getDescription } from "@/lib/descriptions";
 import { ExploreLinks } from "@/components/ExploreLinks";
 import { boatLinks } from "@/lib/internal-links";
 import { euro, fromLabel, getPrice } from "@/lib/prices";
+import { CurrencyCode, FxNote, Money } from "@/components/Money";
 
 export function generateStaticParams() {
   return yachts.map((y) => ({ slug: y.slug }));
@@ -188,7 +189,7 @@ export default async function YachtPage({ params }: P) {
               <h1 className="mt-1 font-display text-4xl font-bold sm:text-5xl">{y.name} {y.category === "bareboat" ? "Sailing Yacht" : y.type}</h1>
               {priceFrom && (
                 <PricesLink className="mt-3 inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-1.5 text-sm font-bold hover:bg-white/25">
-                  {priceFrom} <span className="font-semibold text-sun-400">· See all prices</span>
+                  From <Money eur={price!.from!} /> / {price!.unit} <span className="font-semibold text-sun-400">· See all prices</span>
                 </PricesLink>
               )}
             </div>
@@ -232,21 +233,21 @@ export default async function YachtPage({ params }: P) {
                     {price!.rows.map((r) => (
                       <tr key={r.label} className="border-b border-sea-100 last:border-0">
                         <td className="p-3 text-slate-700">{r.label}</td>
-                        <td className="p-3 text-right font-bold text-sea-900">{r.price ? euro(r.price) : <span className="font-semibold text-slate-500">On request</span>}</td>
-                        <td className="p-3 text-slate-600">EUR</td>
+                        <td className="p-3 text-right font-bold text-sea-900">{r.price ? <Money eur={r.price} /> : <span className="font-semibold text-slate-500">On request</span>}</td>
+                        <td className="p-3 text-slate-600"><CurrencyCode /></td>
                       </tr>
                     ))}
                   </tbody>
                 </table>
               </div>
             ) : price?.from ? (
-              <p className="mt-4 text-lg text-slate-700">From <strong>{euro(price.from)}</strong> per week for the whole {selfSail ? "yacht" : "boat with crew"}.</p>
+              <p className="mt-4 text-lg text-slate-700">From <strong><Money eur={price.from} /></strong> per week for the whole {selfSail ? "yacht" : "boat with crew"}.</p>
             ) : (
               <p className="mt-4 text-slate-700">Prices for {y.name} are on request. Send us your dates and we reply with the exact weekly price within 24 hours.</p>
             )}
             {price && (price.from || pricedRows.length > 0) && (
               <p className="mt-3 text-sm text-slate-600">
-                Prices are per week for the whole {selfSail ? "yacht" : "boat"}, in euros.{price.note ? ` ${price.note}` : ""} The final rate depends on your dates and is confirmed in your offer.
+                Prices are per week for the whole {selfSail ? "yacht" : "boat"}, in euros.{price.note ? ` ${price.note}` : ""} The final rate depends on your dates and is confirmed in your offer.<FxNote />
               </p>
             )}
             <Link href={quote} className="mt-4 inline-block rounded-full bg-sun-400 px-6 py-2.5 font-bold uppercase text-sea-950 hover:bg-sun-500 lg:hidden">Check availability</Link>

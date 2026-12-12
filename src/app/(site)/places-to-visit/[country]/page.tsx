@@ -15,6 +15,7 @@ import { FaqJsonLd } from "@/components/FaqJsonLd";
 import { bayHref, bays } from "@/lib/bays";
 import { euro, getPrice } from "@/lib/prices";
 import { countries, routeHref, countryName, getCountryPlace, placesIn, routesIn, yachts } from "@/lib/content";
+import { Money } from "@/components/Money";
 
 export function generateStaticParams() {
   return countries.map((c) => ({ country: c.slug }));
@@ -190,8 +191,8 @@ function CroatiaSales() {
       </ul>
       <h2>Croatia gulet prices</h2>
       <p>
-        Across the {priced.length} gulets, motorsailers and motor yachts we list in Croatia, a private week costs from <strong>{euro(min)}</strong> to{" "}
-        <strong>{euro(max)}</strong> for the whole boat with crew. Half of them start at {euro(median)} a week or less. On every yacht in Croatia,
+        Across the {priced.length} gulets, motorsailers and motor yachts we list in Croatia, a private week costs from <strong><Money eur={min} /></strong> to{" "}
+        <strong><Money eur={max} /></strong> for the whole boat with crew. Half of them start at <Money eur={median} /> a week or less. On every yacht in Croatia,
         fuel and port fees are extra and paid from an APA, and food and drinks are added on top. Read{" "}
         <Link href="/what-is-apa">what APA is and how it works</Link>.
       </p>

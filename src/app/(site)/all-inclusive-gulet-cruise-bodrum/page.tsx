@@ -12,6 +12,7 @@ import { getRoute, getYacht, routeHref } from "@/lib/content";
 import { euro } from "@/lib/prices";
 import { getSpecs } from "@/lib/specs";
 import { ALL_INCLUSIVE_HREF, aiBoats, aiExcluded, aiFrom, aiIncluded, aiMonths, aiRange, allInclusiveYear } from "@/lib/all-inclusive";
+import { FxNote, Money } from "@/components/Money";
 
 export const metadata: Metadata = {
   title: { absolute: `All Inclusive Gulet Cruise Bodrum | ${allInclusiveYear} Weekly Prices | eBlueCruise` },
@@ -31,7 +32,7 @@ const facts = [
   { icon: CalendarDays, label: "Length", value: "7 nights, Saturday to Saturday" },
   { icon: Anchor, label: "Season", value: "April to October" },
   { icon: Users, label: "Group size", value: "Up to 10 or 12 guests" },
-  { icon: Wallet, label: "Whole boat from", value: `${euro(aiFrom)} / week` },
+  { icon: Wallet, label: "Whole boat from", value: <><Money eur={aiFrom} /> / week</> },
 ];
 
 const fit = {
@@ -156,7 +157,7 @@ export default function AllInclusiveBodrumPage() {
                     <tr key={b.slug} className="border-b border-sea-100 last:border-0">
                       <td className="whitespace-nowrap p-3 font-semibold"><Link href={`/all-boats/${b.slug}`} className="text-sea-700 underline">{b.name}</Link></td>
                       <td className="p-3">{b.guests}</td>
-                      {aiMonths.map((m) => <td key={m} className="px-2 py-3 text-right tabular-nums">{b.prices[m] ? euro(b.prices[m]!) : "–"}</td>)}
+                      {aiMonths.map((m) => <td key={m} className="px-2 py-3 text-right tabular-nums">{b.prices[m] ? <Money eur={b.prices[m]!} /> : "–"}</td>)}
                     </tr>
                   ))}
                 </tbody>
@@ -164,7 +165,7 @@ export default function AllInclusiveBodrumPage() {
             </div>
             <p className="mt-3 text-sm text-slate-500">
               These are package prices and are higher than the boat-only rates on each boat&apos;s page, because meals, drinks and transfers are
-              added. Your written offer confirms the final price for your dates.
+              added. Your written offer confirms the final price for your dates.<FxNote />
             </p>
           </section>
 
@@ -191,7 +192,7 @@ export default function AllInclusiveBodrumPage() {
                           {specs.map(([k, v]) => <li key={k}><span className="font-semibold text-sea-900">{k}:</span> {v}</li>)}
                         </ul>
                       )}
-                      <p className="mt-3 font-bold text-sea-900">{euro(r.min)} to {euro(r.max)} a week, all inclusive</p>
+                      <p className="mt-3 font-bold text-sea-900"><Money eur={r.min} /> to <Money eur={r.max} /> a week, all inclusive</p>
                       <div className="mt-3 flex flex-wrap gap-4 text-sm font-bold">
                         <Link href={`/all-boats/${b.slug}`} className="text-sea-700 hover:text-coral-500">Photos and full details →</Link>
                         <Link href={quote(b.name)} className="text-sea-700 hover:text-coral-500">Ask for {b.name} →</Link>
@@ -236,8 +237,8 @@ export default function AllInclusiveBodrumPage() {
                     <tr key={b.slug} className="border-b border-sea-100 last:border-0">
                       <td className="p-3 font-semibold">{b.name}</td>
                       <td className="p-3">{b.guests}</td>
-                      <td className="p-3 text-right tabular-nums">{euro(low)} <span className="text-slate-500">({euro(Math.round(low / 7))} a night)</span></td>
-                      <td className="p-3 text-right tabular-nums">{euro(high)} <span className="text-slate-500">({euro(Math.round(high / 7))} a night)</span></td>
+                      <td className="p-3 text-right tabular-nums"><Money eur={low} /> <span className="text-slate-500">(<Money eur={Math.round(low / 7)} /> a night)</span></td>
+                      <td className="p-3 text-right tabular-nums"><Money eur={high} /> <span className="text-slate-500">(<Money eur={Math.round(high / 7)} /> a night)</span></td>
                     </tr>
                   ))}
                 </tbody>

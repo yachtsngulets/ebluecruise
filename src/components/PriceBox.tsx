@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { CalendarDays, Check, Plus, Tag } from "lucide-react";
 import type { CharterTerms } from "@/lib/charter-terms";
-import { euro, type YachtPrice } from "@/lib/prices";
+import type { YachtPrice } from "@/lib/prices";
+import { FxNote, Money } from "@/components/Money";
 
 function TermsList({ terms }: { terms: CharterTerms }) {
   const inc = [terms.fuel && (terms.fuelNote ?? "cruising fuel"), terms.port && "port fees in Turkey"].filter(Boolean) as string[];
@@ -27,7 +28,7 @@ function TermsList({ terms }: { terms: CharterTerms }) {
               {terms.apaPercent
                 ? ` of +${terms.apaPercent}% of the charter fee`
                 : terms.apaAmount
-                  ? ` of ${euro(terms.apaAmount)}`
+                  ? <> of <Money eur={terms.apaAmount} /></>
                   : " on top of the charter fee"}
             </>
           )}
@@ -55,7 +56,7 @@ export function PriceBox({ price, quote, name, terms, className = "", id }: { pr
       <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-coral-500"><Tag size={14} /> Charter price</p>
       {price.from && (
         <p className="mt-1 font-display text-3xl font-bold text-sea-900">
-          {euro(price.from)} <span className="text-base font-semibold text-slate-500">/ {price.unit}</span>
+          <Money eur={price.from} /> <span className="text-base font-semibold text-slate-500">/ {price.unit}</span>
         </p>
       )}
       {price.rows.length > 0 && (
@@ -71,8 +72,8 @@ export function PriceBox({ price, quote, name, terms, className = "", id }: { pr
             {price.rows.map((r) => (
               <tr key={r.label} className="border-b border-sea-100/70 last:border-0">
                 <td className="py-1.5 pr-2 text-slate-700">{r.label}</td>
-                <td className="py-1.5 text-right font-bold text-sea-900">{r.price ? euro(r.price) : <span className="font-semibold text-slate-500">On request</span>}</td>
-                {daily && <td className="py-1.5 text-right text-slate-600">{r.price ? euro(r.price * 7) : "–"}</td>}
+                <td className="py-1.5 text-right font-bold text-sea-900">{r.price ? <Money eur={r.price} /> : <span className="font-semibold text-slate-500">On request</span>}</td>
+                {daily && <td className="py-1.5 text-right text-slate-600">{r.price ? <Money eur={r.price * 7} /> : "–"}</td>}
               </tr>
             ))}
           </tbody>
@@ -80,7 +81,7 @@ export function PriceBox({ price, quote, name, terms, className = "", id }: { pr
       )}
       {terms && <TermsList terms={terms} />}
       <p className="mt-3 text-xs text-slate-500">
-        Price for the whole yacht with crew, in euros.{price.note ? ` ${price.note}` : ""} Final rate depends on your dates, so we confirm it in your offer.
+        Price for the whole yacht with crew, in euros.{price.note ? ` ${price.note}` : ""} Final rate depends on your dates, so we confirm it in your offer.<FxNote />
       </p>
       <Link href={quote} className="mt-4 block rounded-full bg-sun-400 py-2.5 text-center font-bold uppercase text-sea-950 hover:bg-sun-500">Check availability</Link>
     </div>

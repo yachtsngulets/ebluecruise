@@ -3,15 +3,17 @@
 import { useActionState, useState } from "react";
 import { CheckCircle2, MessageCircle, Minus, Plus } from "lucide-react";
 import { requestCabin, type CabinState } from "@/app/actions/cabin";
-import { cabinCruises, cabinYear, eur, getCabinCruise, prettyDate } from "@/lib/cabin-cruises";
+import { cabinCruises, cabinYear, getCabinCruise, prettyDate } from "@/lib/cabin-cruises";
 import { site } from "@/lib/site";
 import { PhoneField } from "@/components/PhoneField";
 import { ConsentField } from "@/components/ConsentField";
+import { FxNote, Money, useMoneyText } from "@/components/Money";
+import type { ReactNode } from "react";
 
 const field = "w-full rounded-xl border border-sea-100 bg-white px-4 py-3 text-sea-950 outline-none focus:border-sea-500 focus:ring-2 focus:ring-sea-100";
 const label = "mb-1 block text-sm font-semibold text-sea-900";
 
-function Stepper({ name, value, onChange, title, note, price }: { name: string; value: number; onChange: (n: number) => void; title: string; note: string; price?: string }) {
+function Stepper({ name, value, onChange, title, note, price }: { name: string; value: number; onChange: (n: number) => void; title: string; note: string; price?: ReactNode }) {
   return (
     <div className="flex items-center justify-between gap-3 rounded-xl border border-sea-100 p-4">
       <div>
@@ -30,6 +32,7 @@ function Stepper({ name, value, onChange, title, note, price }: { name: string; 
 export function CabinBookingForm({ cruise: initialCruise = "", date: initialDate = "" }: { cruise?: string; date?: string }) {
   const [state, action, pending] = useActionState<CabinState, FormData>(requestCabin, null);
   const v = state?.status === "error" ? state.values : {};
+  const money = useMoneyText();
   const [slug, setSlug] = useState(v.cruise ?? (getCabinCruise(initialCruise) ? initialCruise : ""));
   const c = getCabinCruise(slug);
   const [date, setDate] = useState(v.date ?? initialDate);
@@ -91,7 +94,7 @@ export function CabinBookingForm({ cruise: initialCruise = "", date: initialDate
               <option value="">{c ? "Choose a date" : "Choose a route first"}</option>
               {c?.departures.map((d) => (
                 <option key={d.from} value={d.from}>
-                  {c.startDay} {prettyDate(d.from)} to {c.endDay} {prettyDate(d.to)} {cabinYear} · from {eur(d.trp ?? d.dbl)} pp{d.onRequest ? " · on request" : ""}
+                  {c.startDay} {prettyDate(d.from)} to {c.endDay} {prettyDate(d.to)} {cabinYear} · from {money(d.trp ?? d.dbl)} pp{d.onRequest ? " · on request" : ""}
                 </option>
               ))}
             </select>
@@ -103,18 +106,18 @@ export function CabinBookingForm({ cruise: initialCruise = "", date: initialDate
         <p className="text-xs font-bold uppercase tracking-wider text-coral-500">Step 2</p>
         <h2 className="font-display text-2xl font-bold text-sea-900">Your cabins</h2>
         <div className="mt-4 space-y-3">
-          <Stepper name="dbl" value={dbl} onChange={setDbl} title="Double cabins" note="2 guests sharing" price={dep && `${eur(dep.dbl)} pp`} />
-          {dep?.trp && <Stepper name="trp" value={trp} onChange={setTrp} title="Triple cabins" note="3 guests sharing" price={`${eur(dep.trp)} pp`} />}
-          <Stepper name="sng" value={sng} onChange={setSng} title="Single cabins" note="1 guest" price={dep && eur(dep.sng)} />
+          <Stepper name="dbl" value={dbl} onChange={setDbl} title="Double cabins" note="2 guests sharing" price={dep && <><Money eur={dep.dbl} /> pp</>} />
+          {dep?.trp && <Stepper name="trp" value={trp} onChange={setTrp} title="Triple cabins" note="3 guests sharing" price={<><Money eur={dep.trp} /> pp</>} />}
+          <Stepper name="sng" value={sng} onChange={setSng} title="Single cabins" note="1 guest" price={dep && <Money eur={dep.sng} />} />
         </div>
         <div className="mt-4 rounded-xl bg-cream-100 p-4">
           {c && dep ? (
             <>
               <div className="flex items-baseline justify-between gap-3">
                 <span className="text-slate-700">{guests} {guests === 1 ? "guest" : "guests"}, cruise price</span>
-                <span className="font-display text-2xl font-bold text-sea-900">{eur(total)}</span>
+                <span className="font-display text-2xl font-bold text-sea-900"><Money eur={total} /></span>
               </div>
-              <p className="mt-1 text-sm text-slate-600">Plus port charges of {eur(c.portCharge)} per person ({eur(c.portCharge * guests)}), {c.portChargeWhen}. VAT included.</p>
+              <p className="mt-1 text-sm text-slate-600">Plus port charges of <Money eur={c.portCharge} /> per person (<Money eur={c.portCharge * guests} />), {c.portChargeWhen}. VAT included.<FxNote /></p>
               {dep.onRequest && <p className="mt-1 text-sm font-semibold text-coral-500">This week is on request: we check the cabins with the boat for you.</p>}
             </>
           ) : (
