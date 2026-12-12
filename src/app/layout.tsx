@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import { site } from "@/lib/site";
@@ -11,6 +11,9 @@ const defaultImage = yachts.find((y) => y.slug === "bella-mare")!.images[0];
 
 const body = Inter({ variable: "--font-body", subsets: ["latin"] });
 const heading = Playfair_Display({ variable: "--font-heading", subsets: ["latin"] });
+
+// Keep the browser toolbar neutral (older Safari / Chrome Android read theme-color) instead of tinting it orange.
+export const viewport: Viewport = { themeColor: "#ffffff" };
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
