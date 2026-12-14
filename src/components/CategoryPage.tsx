@@ -149,6 +149,7 @@ function GuletSalesCopy() {
         Across the {t.count} private gulets we list in Turkey, a week costs from <Money eur={t.min} /> to <Money eur={t.max} /> for the whole boat with crew. Half of
         them start at <Money eur={t.median} /> a week or less. Prices rise from spring and autumn to July and August, and the size of the boat matters most.
         On most gulets in Turkey cruising fuel and port fees are included, while food and drinks are added as a package or paid on board.
+        For medians by season, length and port, see our <Link href="/gulet-price-index">2027 gulet price index</Link>.
       </p>
       <p>
         On a smaller budget, book a single cabin on a <Link href="/cabin-charter">cabin charter</Link>, or take a short private{" "}

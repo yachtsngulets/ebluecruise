@@ -37,6 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...posts.map(postHref),
     ...collections.map(collectionHref),
     "/what-is-apa",
+    "/gulet-price-index",
     "/booking-conditions",
     "/privacy-policy",
     "/cookie-policy",

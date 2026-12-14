@@ -178,7 +178,8 @@ function TurkeyPrices() {
       <p>
         Across all {rows.length} priced gulets in Turkey, that works out at roughly {euro(round(ppLow, 100))} to {euro(round(ppHigh, 100))} per
         person a week on a full boat. On most gulets cruising fuel and port fees are included, while food and drinks are added as a package or
-        paid on board. Compare boats and prices on our <Link href="/gulet-charter">gulet charter</Link> page.
+        paid on board. Compare boats and prices on our <Link href="/gulet-charter">gulet charter</Link> page, or{" "}
+        <Link href="/gulet-price-index">see the full price index</Link> for 2027.
       </p>
     </div>
   );
