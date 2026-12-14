@@ -309,7 +309,7 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
 
       <section id="yachts" className="scroll-mt-20 bg-cream-100 py-14">
         <div className="mx-auto max-w-6xl px-4">
-          <p className="text-sm font-bold uppercase tracking-widest text-coral-500">Charter in {hub.fleetFrom ? fleetName : n}</p>
+          <p className="text-sm font-bold uppercase tracking-widest text-coral-500">Charter in {hub.fleetFrom && !local.length ? fleetName : n}</p>
           <h2 className="mt-1 font-display text-3xl font-bold text-sea-900">Gulets and yachts based in {hub.fleetFrom ? (local.length ? `${n} and ${fleetName}` : fleetName) : n}</h2>
           <p className="mt-2 max-w-2xl text-slate-600">
             {hub.fleetFrom && local.length
