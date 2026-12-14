@@ -14,7 +14,7 @@ import { cabinCruises } from "@/lib/cabin-cruises";
 import { FaqJsonLd } from "@/components/FaqJsonLd";
 import { bayHref, bays } from "@/lib/bays";
 import { euro, getPrice } from "@/lib/prices";
-import { countries, routeHref, countryName, getCountryPlace, placesIn, routesIn, yachts } from "@/lib/content";
+import { countries, routeHref, countryName, getCountryPlace, placesIn, portName, routesIn, yachts } from "@/lib/content";
 import { Money } from "@/components/Money";
 
 export function generateStaticParams() {
@@ -50,7 +50,21 @@ export default async function CountryPlacesPage({ params }: PageProps<"/places-t
       />
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 lg:grid-cols-[1fr_320px]">
         <article>
-          {p ? <Prose>{p.body}</Prose> : <p className="text-lg text-slate-700">Our detailed {n} destination guides are on the way. Meanwhile, here are the yachts and routes our guests love most in {n}.</p>}
+          {p && country === "turkey" && p.body.includes("\n## When to Go") ? (
+            <>
+              <Prose>{p.body.split("\n## When to Go")[0]}</Prose>
+              {itins.length > 0 && (
+                <>
+                  <h2 className="mt-12 mb-5 font-display text-2xl font-bold text-sea-900">Popular {n} blue cruise routes</h2>
+                  <div className="grid gap-5 sm:grid-cols-2">{itins.map((r) => <RouteCard key={r.slug} route={r} />)}</div>
+                </>
+              )}
+              <TurkeyPrices />
+              <div className="mt-10">
+                <Prose>{"## When to Go" + p.body.split("\n## When to Go")[1]}</Prose>
+              </div>
+            </>
+          ) : p ? <Prose>{p.body}</Prose> : <p className="text-lg text-slate-700">Our detailed {n} destination guides are on the way. Meanwhile, here are the yachts and routes our guests love most in {n}.</p>}
           {country === "croatia" && <CroatiaSales />}
           {p && p.faq.length > 0 && (
             <div className="prose-ebc mt-10">
@@ -84,7 +98,7 @@ export default async function CountryPlacesPage({ params }: PageProps<"/places-t
               </ul>
             </>
           )}
-          {itins.length > 0 && (
+          {itins.length > 0 && country !== "turkey" && (
             <>
               <h2 className="mt-12 mb-5 font-display text-2xl font-bold text-sea-900">Popular {n} blue cruise routes</h2>
               <div className="grid gap-5 sm:grid-cols-2">{itins.map((r) => <RouteCard key={r.slug} route={r} />)}</div>
@@ -121,6 +135,52 @@ export default async function CountryPlacesPage({ params }: PageProps<"/places-t
         </section>
       )}
     </>
+  );
+}
+
+/** Turkey: weekly gulet prices by port, from the boat price data (median of each boat's lowest and highest week). */
+function TurkeyPrices() {
+  const median = (a: number[]) => {
+    const s = a.toSorted((x, y) => x - y);
+    const m = Math.floor(s.length / 2);
+    return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
+  };
+  const rows = yachts
+    .filter((y) => y.country === "turkey" && y.type === "Gulet")
+    .map((y) => {
+      const p = getPrice(y.slug);
+      const all = (p?.rows ?? []).map((r) => r.price).filter((x): x is number => !!x);
+      return all.length ? { y, low: Math.min(...all), high: Math.max(...all) } : null;
+    })
+    .filter((r) => r !== null);
+  const ports = ["bodrum", "marmaris", "fethiye"].map((port) => {
+    const r = rows.filter((x) => x.y.port === port);
+    return { port, count: r.length, low: median(r.map((x) => x.low)), high: median(r.map((x) => x.high)) };
+  });
+  const perPerson = rows.filter((r) => r.y.guests);
+  const ppLow = Math.min(...perPerson.map((r) => r.low / r.y.guests!));
+  const ppHigh = Math.max(...perPerson.map((r) => r.high / r.y.guests!));
+  const round = (n: number, step: number) => Math.round(n / step) * step;
+  return (
+    <div className="prose-ebc mt-12">
+      <h2>Blue cruise prices in Turkey</h2>
+      <p>
+        These are typical weekly prices for a private gulet with crew, for the whole boat. Each range runs from the median low season week to
+        the median high season week of the gulets we list in each port.
+      </p>
+      <ul>
+        {ports.map((x) => (
+          <li key={x.port}>
+            <Link href={`/itineraries/turkey/${x.port}`}>{portName(x.port)}</Link>: {euro(x.low)} to {euro(x.high)} a week ({x.count} gulets)
+          </li>
+        ))}
+      </ul>
+      <p>
+        Across all {rows.length} priced gulets in Turkey, that works out at roughly {euro(round(ppLow, 100))} to {euro(round(ppHigh, 100))} per
+        person a week on a full boat. On most gulets cruising fuel and port fees are included, while food and drinks are added as a package or
+        paid on board. Compare boats and prices on our <Link href="/gulet-charter">gulet charter</Link> page.
+      </p>
+    </div>
   );
 }
 

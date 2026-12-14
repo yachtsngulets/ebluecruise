@@ -162,8 +162,10 @@ export default function WhatIsABlueCruisePage() {
               <Link href="/itineraries" className="text-sm font-semibold text-sea-700 hover:underline">All routes →</Link>
             </div>
             <p className="mt-2 text-slate-700">
-              In Turkey the classic routes start from Bodrum, Marmaris, Fethiye, Göcek and Bozburun. You can also cross to the Greek
-              Dodecanese islands or sail the Dalmatian coast of Croatia.
+              On a <Link href="/places-to-visit/turkey" className="font-semibold text-sea-700 underline">blue cruise in Turkey</Link> the classic
+              routes start from Bodrum, Marmaris, Fethiye, Göcek and Bozburun. You can also sail the Dodecanese islands of{" "}
+              <Link href="/places-to-visit/greece" className="font-semibold text-sea-700 underline">Greece</Link> or the Dalmatian coast of{" "}
+              <Link href="/places-to-visit/croatia" className="font-semibold text-sea-700 underline">Croatia</Link>.
             </p>
             <div className="mt-6 grid gap-4 sm:grid-cols-2">{picks.map((r) => <RouteCard key={r.slug} route={r} />)}</div>
           </section>

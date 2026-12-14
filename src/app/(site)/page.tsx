@@ -151,9 +151,11 @@ export default function HomePage() {
             Blue Cruise Holidays in the Mediterranean
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-base text-white/90 sm:text-lg">
-            A blue cruise is a week on a traditional wooden gulet with your own captain, cook and crew, sailing from bay to bay along
-            the coasts of Turkey, Greece and Croatia. You swim in quiet coves, eat meals cooked on board and sleep at anchor. We plan
-            blue cruise holidays as private charters and cabin cruises.
+            A blue cruise is a week-long holiday on a traditional wooden gulet, sailing between quiet bays in Turkey, Greece and Croatia
+            with a private crew. You swim in hidden coves, eat meals cooked on board and sleep at anchor. Start with a{" "}
+            <Link href="/places-to-visit/turkey" className="font-semibold text-sun-400 underline">blue cruise in Turkey</Link>, the islands of{" "}
+            <Link href="/places-to-visit/greece" className="font-semibold text-sun-400 underline">Greece</Link> or the coast of{" "}
+            <Link href="/places-to-visit/croatia" className="font-semibold text-sun-400 underline">Croatia</Link>.
           </p>
           <div className="mt-8 sm:mt-10">
             <YachtSearch yachts={searchBoats} />

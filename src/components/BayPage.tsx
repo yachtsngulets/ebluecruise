@@ -8,11 +8,20 @@ import { SidebarSearch } from "@/components/SidebarSearch";
 import { TrustBar } from "@/components/TrustBar";
 import { YachtCard } from "@/components/YachtCard";
 import placeMaps from "@/content/place-maps.json";
-import { bayHref, bayHub, bayRoutes, type Bay, type BayImage } from "@/lib/bays";
+import { bayHref, bayHub, bayRoutes, bays, type Bay, type BayImage } from "@/lib/bays";
 import { countryName, getPlace, placeHref, routeHref, yachtsNear } from "@/lib/content";
 import { site } from "@/lib/site";
 
 const sec = "mt-12 mb-4 font-display text-2xl font-bold text-sea-900";
+
+/** One contextual link to the Turkey guide, with the anchor rotating across the bay pages. */
+const TURKEY_LINKS = [
+  "For more bays, routes and seasons, see our guide to a [blue cruise in Turkey](/places-to-visit/turkey).",
+  "Our [Turkey blue cruise guide](/places-to-visit/turkey) covers the rest of the coast, from Bodrum to Kaş.",
+  "Read more about [sailing the Turkish coast by gulet](/places-to-visit/turkey), with the main regions and seasons.",
+  "See the [Turkey destination guide](/places-to-visit/turkey) for the other regions you can combine on the same cruise.",
+];
+const turkeyLink = (bay: Bay) => TURKEY_LINKS[Math.max(0, bays.filter((b) => b.country === "turkey").indexOf(bay)) % TURKEY_LINKS.length];
 
 function Figure({ im, first }: { im: BayImage; first?: boolean }) {
   return (
@@ -156,6 +165,9 @@ export function BayPage({ bay }: { bay: Bay }) {
               None of our set routes includes {bay.name} yet, but your captain can add it to a private charter. See the <Link href={hub.href} className="font-semibold text-sea-700 underline">{hub.label}</Link> page for routes nearby.
             </p>
           )}
+          <p className="mt-6 text-slate-700">
+            <InlineLinks text={turkeyLink(bay)} className="font-semibold text-sea-700 underline" />
+          </p>
           <Section s={bay.sections[last]} />
         </article>
         <aside className="space-y-6">
