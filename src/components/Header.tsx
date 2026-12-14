@@ -35,11 +35,11 @@ export function Header() {
   return (
     <header className="sticky top-0 z-30 bg-sunset-500 shadow-sm backdrop-blur">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4">
-        <Link href="/" className="font-display text-xl font-bold text-sea-950">
+        <Link href="/" className="mr-6 shrink-0 font-display text-xl font-bold text-sea-950 xl:mr-12">
           e<span className="text-sea-700">blue</span>cruise<span className="text-sm font-normal text-sea-950/70">.com</span>
         </Link>
 
-        <nav className="hidden items-center lg:flex" aria-label="Main">
+        <nav className="ml-auto hidden items-center lg:flex" aria-label="Main">
           <ul className="flex items-center">{navLeft.map((i) => <DesktopItem key={i.href} item={i} />)}</ul>
           <Link
             href="/get-a-quote"
