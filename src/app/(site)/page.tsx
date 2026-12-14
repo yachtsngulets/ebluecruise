@@ -12,6 +12,10 @@ import { YachtSearch } from "@/components/YachtSearch";
 import { collectionHref, collections, collectionYachts } from "@/lib/collections";
 import { searchBoats } from "@/components/SidebarSearch";
 import { routes, yachts } from "@/lib/content";
+import { formatPostDate, newestPosts, postHref } from "@/lib/blog";
+
+// The 3 newest blog posts; updates itself with every new post in blog.json.
+const latestPosts = newestPosts.slice(0, 3);
 
 // 12 featured boats chosen by Barış (2026-12-11), in his order; the 3 Croatian boats last.
 const featuredYachts = [
@@ -265,6 +269,35 @@ export default function HomePage() {
           <Link href="/how-to-charter" className="mt-8 inline-block rounded-full bg-sun-400 px-8 py-3 font-bold uppercase text-sea-950">
             How to Charter
           </Link>
+        </div>
+      </section>
+
+      {/* Latest blog posts (kept below the money sections, neutral heading) */}
+      <section className="pt-16">
+        <div className="mx-auto max-w-7xl px-4">
+          <SectionTitle eyebrow="Latest Stories" title="From the Blog" />
+          <ul className="grid gap-6 md:grid-cols-3">
+            {latestPosts.map((p) => (
+              <li key={p.slug}>
+                <Link
+                  href={postHref(p)}
+                  className="group flex h-full flex-col overflow-hidden rounded-2xl border border-sea-100 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
+                >
+                  <span className="relative block aspect-[16/9] bg-sea-50">
+                    <Image src={p.image} alt={p.imageAlt} fill sizes="(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw" className={p.imagePortrait ? "object-cover object-top" : "object-cover"} />
+                  </span>
+                  <span className="flex flex-1 flex-col p-6">
+                    <time dateTime={p.date} className="text-xs font-semibold uppercase text-slate-500">{formatPostDate(p.date)}</time>
+                    <h3 className="mt-2 font-display text-xl font-bold text-sea-900 group-hover:text-coral-500">{p.title}</h3>
+                    <span className="mt-4 text-sm font-semibold text-sea-700">Read more →</span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-8 text-center">
+            <Link href="/blog" className="font-semibold text-sea-700 hover:underline">All blog posts →</Link>
+          </div>
         </div>
       </section>
 

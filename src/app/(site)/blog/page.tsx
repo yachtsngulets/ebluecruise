@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Clock } from "lucide-react";
 import { NewsletterBrokerRow } from "@/components/NewsletterBrokerRow";
 import { PageHero } from "@/components/PageHero";
-import { feedAlternate, formatPostDate, postHref, posts } from "@/lib/blog";
+import { feedAlternate, formatPostDate, newestPosts, postHref } from "@/lib/blog";
 
 export const metadata: Metadata = {
   title: "Blue Cruise Blog: Yacht Charter Tips and Guides",
@@ -13,8 +13,6 @@ export const metadata: Metadata = {
   alternates: { canonical: "/blog", types: feedAlternate },
 };
 
-// Newest posts first, so fresh (Discover-friendly) articles lead the page.
-const newestFirst = posts.toSorted((a, b) => b.date.localeCompare(a.date) || b.n - a.n);
 
 export default function BlogPage() {
   return (
@@ -26,7 +24,7 @@ export default function BlogPage() {
       />
       <div className="mx-auto max-w-6xl px-4 py-14">
         <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {newestFirst.map((p) => (
+          {newestPosts.map((p) => (
             <li key={p.slug}>
               <Link
                 href={postHref(p)}
