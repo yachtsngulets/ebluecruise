@@ -38,7 +38,9 @@
     ]
   },
   "kaptan-mehmet-bugra": {
-    "alt": ["Kaptan Mehmet Bugra"],
+    "alt": [
+      "Kaptan Mehmet Bugra"
+    ],
     "sections": [
       {
         "h": "A big gulet for big groups",
@@ -76,7 +78,9 @@
     ]
   },
   "caferoglu-10": {
-    "alt": ["Caferoglu 10"],
+    "alt": [
+      "Caferoglu 10"
+    ],
     "sections": [
       {
         "h": "Why book Caferoğlu 10",
@@ -142,7 +146,9 @@
     ]
   },
   "oguz-khan": {
-    "alt": ["Oguz Khan"],
+    "alt": [
+      "Oguz Khan"
+    ],
     "sections": [
       {
         "h": "Ten crew for twelve guests",
@@ -227,6 +233,20 @@
         "h": "Where Maia sails",
         "p": [
           "Maia is based in Split. At 11 knots cruising and 14 knots top speed she can cover the central Dalmatian islands, Brač, Hvar, Vis and Korčula, and still reach Mljet or Dubrovnik on a one-way week."
+        ]
+      }
+    ]
+  },
+  "tanway": {
+    "alt": [
+      "Tanway"
+    ],
+    "sections": [
+      {
+        "h": "Who TanWay suits",
+        "p": [
+          "TanWay (often written Tanway) is a smaller, newer alternative to a big gulet for families and groups of up to nine. With four en-suite cabins, a master, two doubles and a triple, she fits one large family, or two families where one has children who share the triple cabin.",
+          "Because she was built in 2024 and runs a 330-litre-an-hour water maker, there is no rationing of fresh water for showers, and air conditioning covers every indoor area. Her crew of four handles the cooking, the tender runs ashore and the Seabob between swim stops."
         ]
       }
     ]
