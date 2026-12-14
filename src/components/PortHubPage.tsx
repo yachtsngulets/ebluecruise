@@ -70,7 +70,9 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
   const list = routesIn(country, hub.port);
   const fleetPort = hub.fleetFrom ?? hub.port;
   const fleetName = hub.fleetFrom ? hub.fleetFrom.charAt(0).toUpperCase() + hub.fleetFrom.slice(1) : n;
-  const fleet = yachts.filter((y) => y.country === country && y.port === fleetPort);
+  // Boats based in the hub port itself come first, then the nearby base's fleet.
+  const local = hub.fleetFrom ? yachts.filter((y) => y.country === country && y.port === hub.port) : [];
+  const fleet = [...local, ...yachts.filter((y) => y.country === country && y.port === fleetPort)];
   const shown = fleet.filter((y) => y.images.length > 0).slice(0, SHOW_BOATS);
   const stats = priceStats(fleet);
   const gallery = hubGallery(fleet);
@@ -307,10 +309,12 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
 
       <section id="yachts" className="scroll-mt-20 bg-cream-100 py-14">
         <div className="mx-auto max-w-6xl px-4">
-          <p className="text-sm font-bold uppercase tracking-widest text-coral-500">Charter in {hub.fleetFrom ? fleetName : n}</p>
-          <h2 className="mt-1 font-display text-3xl font-bold text-sea-900">Gulets and yachts based in {hub.fleetFrom ? fleetName : n}</h2>
+          <p className="text-sm font-bold uppercase tracking-widest text-coral-500">Charter in {hub.fleetFrom && !local.length ? fleetName : n}</p>
+          <h2 className="mt-1 font-display text-3xl font-bold text-sea-900">Gulets and yachts based in {hub.fleetFrom ? (local.length ? `${n} and ${fleetName}` : fleetName) : n}</h2>
           <p className="mt-2 max-w-2xl text-slate-600">
-            {hub.fleetFrom
+            {hub.fleetFrom && local.length
+              ? `${local.length === 1 ? "One boat on our site is" : `${local.length} boats on our site are`} based in ${n} itself, and more are in nearby ${fleetName}, about 50 km away by road. Weekly prices are for the whole boat.`
+              : hub.fleetFrom
               ? `There are no boats listed with ${n} as their home port. For a cruise from ${n} we suggest boats based in nearby ${fleetName}, about 50 km away by road. Weekly prices are for the whole boat.`
               : `${fleet.length} boats on our site are based in ${n}. Weekly prices are for the whole boat.`}
           </p>
