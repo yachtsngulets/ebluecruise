@@ -3059,5 +3059,37 @@
   ],
   "from": 135000,
   "source": "mirya"
+ },
+ "tanway": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 3000
+   },
+   {
+    "label": "June",
+    "price": 4000
+   },
+   {
+    "label": "July",
+    "price": 4750
+   },
+   {
+    "label": "August",
+    "price": 4750
+   },
+   {
+    "label": "September",
+    "price": 4000
+   },
+   {
+    "label": "October",
+    "price": 3000
+   }
+  ],
+  "from": 3000,
+  "source": "tanway",
+  "year": 2027
  }
 }

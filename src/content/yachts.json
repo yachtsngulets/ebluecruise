@@ -2500,5 +2500,26 @@
     "miryaUrl": "https://miryaguletcharter.com/caferoglu-10-gulet/",
     "summary": "Caferoğlu 10 is a brand-new 24 m gulet from Bozburun with 6 air-conditioned cabins for up to 12 guests.",
     "category": "gulet"
+  },
+  {
+    "name": "TanWay",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 4,
+    "cabinsLabel": "4",
+    "lengthM": 26.0,
+    "guests": 9,
+    "type": "Motor Yacht",
+    "source": "https://tanwayyachting.com/",
+    "slug": "tanway",
+    "images": [
+      "https://tanwayyachting.com/wp-content/uploads/2025/02/PSU4077.webp",
+      "https://tanwayyachting.com/wp-content/uploads/2025/02/DJI_0404.webp",
+      "https://tanwayyachting.com/wp-content/uploads/2025/02/DJI_0253.webp",
+      "https://tanwayyachting.com/wp-content/uploads/2025/02/PSU4274.webp",
+      "https://tanwayyachting.com/wp-content/uploads/2025/02/PSU4408-1.webp"
+    ],
+    "summary": "TanWay is a 26 m custom motor yacht built in 2024, based in Marmaris, with 4 en-suite cabins for 9 guests and a crew of 4.",
+    "category": "motor-yacht"
   }
 ]
