@@ -23,6 +23,8 @@ export type Post = {
 };
 
 export const posts: Post[] = (data as Post[]).slice().sort((a, b) => a.n - b.n);
+/** Newest first (by date, then post number), so fresh articles lead lists. */
+export const newestPosts: Post[] = posts.toSorted((a, b) => b.date.localeCompare(a.date) || b.n - a.n);
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
 export const postHref = (p: Post) => `/blog/${p.slug}`;
 export const postUpdated = (p: Post) => p.updated ?? p.date;
