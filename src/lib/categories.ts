@@ -17,9 +17,9 @@ export const boatCategories: BoatCategory[] = [
     h1: "Gulet Charter: Classic Wooden Boats for a Blue Cruise",
     seoTitle: "Gulet Charter in Turkey, Greece & Croatia | Private Blue Cruise Gulets",
     seoDescription:
-      "Charter a traditional wooden gulet with captain, cook and crew. Compare inspected gulets in Bodrum, Marmaris, Fethiye, Göcek and the Greek islands, then ask for this week's price.",
+      "Charter a traditional wooden gulet with captain, cook and crew. Compare inspected gulets in Bodrum, Marmaris, Fethiye, Göcek, the Greek islands and Croatia's Dalmatian coast, then ask for this week's price.",
     intro:
-      "The gulet is the boat the blue cruise was born on: a hand-built wooden yacht with a wide aft deck for long lunches, big sunbeds at the bow and a crew who cook for you every day. It is the most relaxed way to explore the Turkish coast and the nearby Greek islands.",
+      "The gulet is the boat the blue cruise was born on: a hand-built wooden yacht with a wide aft deck for long lunches, big sunbeds at the bow and a crew who cook for you every day. It is the most relaxed way to explore the Turkish coast, the nearby Greek islands and Croatia's Dalmatian coast.",
     points: ["Hand-built wooden hull and teak decks", "Captain, cook and deckhands included", "Wide shaded aft deck for meals", "Best value per guest for families and groups"],
   },
   {

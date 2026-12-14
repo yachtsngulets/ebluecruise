@@ -13,7 +13,7 @@ import { CollectionStrip } from "@/components/CollectionStrip";
 import { CategoryBoats } from "@/components/CategoryBoats";
 import { collections } from "@/lib/collections";
 import { boatCategories, getCategory } from "@/lib/categories";
-import { yachts } from "@/lib/content";
+import { countryName, yachts } from "@/lib/content";
 import type { Metadata } from "next";
 import { Money } from "@/components/Money";
 
@@ -42,6 +42,16 @@ export function CategoryPage({ slug }: { slug: string }) {
             </Link>
           ))}
         </nav>
+        {slug === "gulet" && countries.size > 1 && (
+          <nav aria-label="Gulets by country" className="mt-4 text-sm font-semibold text-sea-700">
+            {["turkey", "greece", "croatia"].filter((k) => countries.has(k)).map((k, i) => (
+              <span key={k}>
+                {i > 0 && <span className="mx-2 text-slate-400">·</span>}
+                <a href={`#${k}`} className="underline">{countryName(k)} ({list.filter((y) => y.country === k).length})</a>
+              </span>
+            ))}
+          </nav>
+        )}
         <CategoryBoats
           label={c.label}
           slug={slug}
