@@ -65,6 +65,7 @@ export const getPlace = (country: string, slug: string) =>
   places.find((p) => !p.isCountry && p.country === country && p.slug === slug);
 
 import yachtsData from "@/content/yachts.json";
+import { isFocusBoat } from "@/lib/boat-focus";
 
 export type Yacht = {
   slug: string;
@@ -85,8 +86,12 @@ export type Yacht = {
 // Boats with real photos first, so lists look alive.
 // Most luxurious first: boats with photos, then longest, then most cabins.
 const yachtSize = (y: Yacht) => y.lengthM ?? (y.cabins ?? (parseInt(y.cabinsLabel, 10) || 0)) * 4;
+// Name-search priority boats (src/content/boat-focus.json) come first among boats with photos.
 export const byLuxury = (a: Yacht, b: Yacht) =>
-  Number(b.images.length > 0) - Number(a.images.length > 0) || yachtSize(b) - yachtSize(a) || (b.cabins ?? 0) - (a.cabins ?? 0);
+  Number(b.images.length > 0) - Number(a.images.length > 0) ||
+  Number(isFocusBoat(b.slug)) - Number(isFocusBoat(a.slug)) ||
+  yachtSize(b) - yachtSize(a) ||
+  (b.cabins ?? 0) - (a.cabins ?? 0);
 export const yachts = (yachtsData as Yacht[]).toSorted(byLuxury);
 export const getYacht = (slug: string) => yachts.find((y) => y.slug === slug);
 export const yachtHref = (y: Yacht) => `/all-boats/${y.slug}`;

@@ -1,6 +1,10 @@
 import Link from "next/link";
 import { footerColumns, site } from "@/lib/site";
 import { CookieSettingsButton } from "@/components/CookieConsent";
+import { getYacht, yachtHref, type Yacht } from "@/lib/content";
+import { focusSlugs } from "@/lib/boat-focus";
+
+const popularBoats = focusSlugs.map(getYacht).filter((y): y is Yacht => Boolean(y));
 
 export function Footer() {
   return (
@@ -53,6 +57,20 @@ export function Footer() {
           </div>
         ))}
       </div>
+      {popularBoats.length > 0 && (
+        <div className="mx-auto max-w-7xl px-4 pb-8">
+          <p className="mb-3 text-sm font-semibold uppercase tracking-wider text-white">Popular boats</p>
+          <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+            {popularBoats.map((y) => (
+              <li key={y.slug}>
+                <Link href={yachtHref(y)} className="hover:text-sun-400">
+                  {y.name} {y.category === "bareboat" ? "Sailing Yacht" : y.type}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
       <div className="border-t border-white/10 px-4 py-5 text-center text-xs leading-relaxed text-white/60">
         <p className="mb-2 font-semibold text-white/80">Licensed TÜRSAB travel agency · Licence No. {site.legal.licence}</p>
         <p>© {site.since}–2026 ebluecruise.com. All rights reserved.</p>
