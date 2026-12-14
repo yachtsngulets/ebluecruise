@@ -2478,5 +2478,27 @@
     "miryaUrl": "https://miryaguletcharter.com/boa-kingdom-motorsailer/",
     "summary": "Boa Kingdom is a new 40 m luxury motorsailer from Bodrum with 5 cabins for 12 guests, a crew of 7 and a beach club.",
     "category": "motorsailer"
+  },
+  {
+    "name": "Caferoğlu 10",
+    "country": "turkey",
+    "port": "bozburun",
+    "cabins": 6,
+    "cabinsLabel": "6",
+    "lengthM": 24.0,
+    "guests": 12,
+    "type": "Gulet",
+    "source": "https://miryaguletcharter.com/caferoglu-10-gulet/",
+    "slug": "caferoglu-10",
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2026/12/caferoglu-10-gulet-01.webp",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/12/caferoglu-10-gulet-03.webp",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/12/caferoglu-10-gulet-05.webp",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/12/caferoglu-10-gulet-08.webp",
+      "https://miryaguletcharter.com/wp-content/uploads/2026/12/caferoglu-10-gulet-12.webp"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/caferoglu-10-gulet/",
+    "summary": "Caferoğlu 10 is a brand-new 24 m gulet from Bozburun with 6 air-conditioned cabins for up to 12 guests.",
+    "category": "gulet"
   }
 ]
