@@ -23,6 +23,8 @@ import { ExploreLinks } from "@/components/ExploreLinks";
 import { boatLinks } from "@/lib/internal-links";
 import { euro, fromLabel, getPrice } from "@/lib/prices";
 import { CurrencyCode, FxNote, Money } from "@/components/Money";
+import { InlineLinks } from "@/components/InlineLinks";
+import { getFocus, isFocusBoat } from "@/lib/boat-focus";
 
 export function generateStaticParams() {
   return yachts.map((y) => ({ slug: y.slug }));
@@ -87,7 +89,8 @@ export default async function YachtPage({ params }: P) {
   const quote = `/get-a-quote?interest=${encodeURIComponent(interest)}`;
   const wa = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(`Hello ${site.broker.firstName}, I am interested in ${y.name} (${where}). Is it available?`)}`;
   // Closest matches by type, size and port, so every boat is linked from its natural neighbours.
-  const score = (o: typeof y) => (o.category === y.category ? 0 : 10) + Math.abs((o.lengthM ?? 0) - (y.lengthM ?? 0)) / 4 + (o.port === y.port ? 0 : 1.5) + (o.images.length ? 0 : 20);
+  // Name-search priority boats get a small pull so more boat pages link to them.
+  const score = (o: typeof y) => (isFocusBoat(o.slug) ? -1.5 : 0) + (o.category === y.category ? 0 : 10) + Math.abs((o.lengthM ?? 0) - (y.lengthM ?? 0)) / 4 + (o.port === y.port ? 0 : 1.5) + (o.images.length ? 0 : 20);
   const similar = yachts.filter((o) => o.slug !== y.slug && o.country === y.country).toSorted((a, b) => score(a) - score(b)).slice(0, 3);
   const routes = routesIn(y.country, y.port).slice(0, 6);
   const photos = await getGallery(y);
@@ -139,10 +142,22 @@ export default async function YachtPage({ params }: P) {
   ].filter(Boolean) as { icon: typeof Ship; label: string; value: string }[];
 
   const guestReviews = reviewsFor(y.slug);
+  const focus = getFocus(y.slug);
+  const built = spec["Built / Refit"]?.match(/Built (\d{4})/)?.[1];
+  const props = [
+    y.lengthM && { name: "Length", value: y.lengthM, unitCode: "MTR" },
+    y.cabins && { name: "Cabins", value: y.cabins },
+    y.guests && { name: "Guests", value: y.guests },
+    built && { name: "Year built", value: Number(built) },
+    { name: "Home port", value: `${where}, ${countryName(y.country)}` },
+  ].filter(Boolean);
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Product",
     name: `${y.name} ${y.type}`,
+    ...(focus?.alt.length ? { alternateName: focus.alt.map((a) => `${a} ${y.type}`) } : {}),
+    category: `${y.type} charter`,
+    additionalProperty: props.map((p) => ({ "@type": "PropertyValue", ...(p as object) })),
     description: getDescription(y.slug) ?? y.summary ?? `${y.type} for private blue cruise charter in ${where}.`,
     image: photos,
     brand: { "@type": "Organization", name: site.name },
@@ -268,6 +283,15 @@ export default async function YachtPage({ params }: P) {
               We list everything clearly in your offer.
             </p>
           </section>
+
+          {focus?.sections.map((sec) => (
+            <section key={sec.h}>
+              <h2 className="font-display text-3xl font-bold text-sea-900">{sec.h}</h2>
+              <div className="prose-ebc mt-4 space-y-4">
+                {sec.p.map((t) => <p key={t}><InlineLinks text={t} className="font-semibold text-sea-700 underline" /></p>)}
+              </div>
+            </section>
+          ))}
 
           <section>
             <h2 className="font-display text-3xl font-bold text-sea-900">Cabin layout</h2>
