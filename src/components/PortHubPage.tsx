@@ -1,3 +1,4 @@
+import { QuestionAnswers, qaSchema } from "@/components/QuestionAnswers";
 import Link from "next/link";
 import Image from "next/image";
 import { PinImage } from "@/components/PinImage";
@@ -117,7 +118,7 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
 
   return (
     <>
-      <FaqJsonLd faq={faq} />
+      <FaqJsonLd faq={[...faq, ...qaSchema(hub.questions ?? [])]} />
       <PageHero
         title={`${n} Blue Cruise`}
         subtitle={`${list.length} gulet routes, ${hub.fleetFrom ? `boats from nearby ${fleetName}` : `${fleet.length} boats based in ${n}`} and weekly prices for a private charter.`}
@@ -262,6 +263,7 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
               For the town itself, local food, markets and what to see before you board, read our <Link href={guideHref}>{n} travel guide</Link>.
             </p>
           </div>
+          <QuestionAnswers items={hub.questions} schema={false} />
 
           <h2 className={sec}>Best time for a {n} blue cruise</h2>
           <div className="prose-ebc">

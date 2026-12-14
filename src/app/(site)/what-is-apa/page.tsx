@@ -1,3 +1,4 @@
+import { qaSchema } from "@/components/QuestionAnswers";
 import type { Metadata } from "next";
 import { FaqJsonLd } from "@/components/FaqJsonLd";
 import { LegalPage } from "@/components/LegalPage";
@@ -8,6 +9,8 @@ export const metadata: Metadata = {
     "APA is the advance payment for running costs on a private yacht charter: fuel, port and marina fees, food and drinks. How much it is, who manages it and what happens to the balance.",
   alternates: { canonical: "/what-is-apa" },
 };
+
+const howCalculated = { q: "What is APA in a yacht charter and how is it calculated?", a: "APA is an advance payment for the running costs of your charter, such as fuel, port fees, food and drinks. It is usually calculated as 25% to 30% of the charter fee, and can be higher on large motor yachts. The captain keeps an account and refunds what is not spent. Compare boats on our [gulet charter](/gulet-charter) page." };
 
 const faq = [
   {
@@ -30,6 +33,10 @@ const faq = [
 
 const body = `
 When you charter a whole yacht, the price you pay is the **charter fee**: the yacht, its captain and crew. The costs of using the yacht during your week come on top. To cover them, you pay the captain an advance amount before the cruise starts. This amount is called the **APA** (advance payment).
+
+## ${howCalculated.q}
+
+${howCalculated.a}
 
 ## How much is the APA?
 
@@ -74,7 +81,7 @@ ${faq.map((f) => `### ${f.q}\n\n${f.a}`).join("\n\n")}
 export default function WhatIsApaPage() {
   return (
     <>
-      <FaqJsonLd faq={faq} />
+      <FaqJsonLd faq={[...qaSchema([howCalculated]), ...faq]} />
       <LegalPage
         title="What Is APA?"
         subtitle="The advance payment for fuel, port fees, food and drinks on a private yacht charter, and how it is settled at the end of your cruise."

@@ -18,6 +18,8 @@ export type Route = {
   seoDescription: string;
   intro: string;
   days: RouteDay[];
+  /** Search questions answered on the route page as H2s, with FAQPage schema. */
+  questions?: { q: string; a: string }[];
 };
 export type Place = {
   slug: string;

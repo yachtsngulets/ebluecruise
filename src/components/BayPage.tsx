@@ -1,3 +1,4 @@
+import { QuestionAnswers } from "@/components/QuestionAnswers";
 import Link from "next/link";
 import Image from "next/image";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -134,6 +135,7 @@ export function BayPage({ bay }: { bay: Bay }) {
               {i === 2 && bay.images?.[1] && <div className="mt-6"><Figure im={bay.images[1]} /></div>}
             </div>
           ))}
+          <QuestionAnswers items={bay.questions} />
           <h2 className={sec}>Blue cruise routes that stop here</h2>
           {list.length > 0 ? (
             <div className="prose-ebc">

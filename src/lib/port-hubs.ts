@@ -18,6 +18,8 @@ export type PortHub = {
   nearCabins?: string[];
   /** Whether the 3-nights charter page has a programme from this port. */
   threeNights: boolean;
+  /** Search questions answered as H2s after "Getting there"; added to the hub FAQPage schema. */
+  questions?: { q: string; a: string }[];
   /** Short arrival summary, taken from the place guide. */
   arrival: string;
   /** Local summer weather, from the place guide. */
@@ -68,6 +70,12 @@ export const portHubs: PortHub[] = [
     cabinsNear: "Bodrum",
     nearCabins: ["bodrum-gokova-6-nights", "bodrum-karacasogut-3-nights"],
     threeNights: true,
+    questions: [
+      {
+        q: "What is the nearest airport to Fethiye?",
+        a: "The nearest airport to Fethiye is Dalaman Airport (DLM), approximately 50 minutes away by road. Taxis and private transfers run between the airport and the town. Gulets board at Fethiye harbour or Ece Marina on the seafront promenade, within walking distance of the centre, and your captain confirms the exact berth before departure.",
+      },
+    ],
     arrival:
       "The nearest airport is Dalaman (DLM), approximately 50 minutes by road from Fethiye. Gulets board at Fethiye harbour or Ece Marina on the seafront promenade, within walking distance of the centre and the fish market.",
     weather: "Fethiye has hot summers with 32 to 36°C (90–97°F), and the sea is warm from late May to October.",

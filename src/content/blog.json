@@ -30,7 +30,13 @@
   "minutes": 2,
   "image": "https://miryaguletcharter.com/wp-content/uploads/2024/05/La-Bella-Vita-2023-156.jpg",
   "imageAlt": "La Bella Vita gulet deck ready for guests on a blue cruise",
-  "date": "2026-11-28"
+  "date": "2026-11-28",
+  "questions": [
+   {
+    "q": "What should I pack for a gulet cruise?",
+    "a": "Pack light, in a soft bag rather than a hard suitcase, because cabin storage is compact. Bring swimsuits, light clothes, a warm layer for the evenings, reef-safe sunscreen, a hat, water shoes and non-marking deck shoes. Towels and bed linen are provided on board. See [what a blue cruise is](/what-is-a-blue-cruise) and how a day on board works."
+   }
+  ]
  },
  {
   "n": 4,

@@ -1,3 +1,4 @@
+import { QuestionAnswers } from "@/components/QuestionAnswers";
 import { PinImage } from "@/components/PinImage";
 import { InlineLinks, stripLinks } from "@/components/InlineLinks";
 import type { Metadata } from "next";
@@ -143,6 +144,7 @@ export default async function RoutePage({ params }: P) {
             Itineraries are a guide. Your captain may adjust the daily route for weather and sea conditions, and private charters
             can be tailored to your group.
           </p>
+          <QuestionAnswers items={r.questions} />
           {reverse && (
             <p className="mt-4 text-slate-700">
               Prefer the other direction? See the{" "}

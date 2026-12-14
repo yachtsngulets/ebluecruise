@@ -8,6 +8,8 @@ export type Post = {
   seoTitle?: string;
   description: string;
   body: string;
+  /** Search questions answered after the article as H2s, with FAQPage schema. */
+  questions?: { q: string; a: string }[];
   minutes: number;
   /** Large cover photo (at least 1200px wide) used on the page, in share cards and for Google Discover. */
   image: string;

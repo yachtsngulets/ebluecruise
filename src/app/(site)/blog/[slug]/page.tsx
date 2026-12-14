@@ -1,3 +1,4 @@
+import { QuestionAnswers } from "@/components/QuestionAnswers";
 import type { Metadata } from "next";
 import { SidebarSearch } from "@/components/SidebarSearch";
 import Image from "next/image";
@@ -90,6 +91,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
             · {p.minutes} min read
           </p>
           <Prose>{p.body}</Prose>
+          <QuestionAnswers items={p.questions} />
           <ExploreLinks title="Plan your own cruise" items={postLinks(p)} className="mt-10" />
         </article>
         <aside className="space-y-6">

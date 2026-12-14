@@ -1,3 +1,5 @@
+import { InlineLinks } from "@/components/InlineLinks";
+import { qaSchema } from "@/components/QuestionAnswers";
 import type { Metadata } from "next";
 import { SidebarSearch } from "@/components/SidebarSearch";
 import Image from "next/image";
@@ -85,6 +87,8 @@ const steps = [
   { title: "Confirm and sail", text: "Sign the charter contract, pay the deposit and get ready for your short blue cruise." },
 ];
 
+const worthIt = { q: "Is a 3-night gulet cruise worth it?", a: "Yes, a 3-night gulet cruise is worth it if you have a long weekend or want to try a blue cruise before booking a full week. You still get a private boat, quiet bays and meals cooked by the crew, for a much lower total budget. For a full week, read about a [blue cruise in Turkey](/places-to-visit/turkey)." };
+
 const faq = [
   {
     q: "Can I book a 3 night gulet charter in July or August?",
@@ -116,7 +120,7 @@ export default function ThreeNightsPage() {
   const heroPhoto = yachts.find((y) => y.slug === "queen-of-makri")?.images[0];
   return (
     <>
-      <FaqJsonLd faq={faq} />
+      <FaqJsonLd faq={[...qaSchema([worthIt]), ...faq]} />
       <section className="relative overflow-hidden bg-sea-900 text-white">
         {heroPhoto && <Image src={heroPhoto} alt="Gulet on a short 3 night blue cruise in Turkey" fill priority sizes="100vw" className="object-cover opacity-50" />}
         <div className="absolute inset-0 bg-gradient-to-b from-sea-950/70 via-sea-900/50 to-sea-950/80" />
@@ -180,6 +184,13 @@ export default function ThreeNightsPage() {
                 </div>
               ))}
             </div>
+          </section>
+
+          <section>
+            <h2 className="font-display text-3xl font-bold text-sea-900">{worthIt.q}</h2>
+            <p className="mt-4 leading-relaxed text-slate-700">
+              <InlineLinks text={worthIt.a} className="font-semibold text-sea-700 underline" />
+            </p>
           </section>
 
           <section id="routes" className="scroll-mt-28">

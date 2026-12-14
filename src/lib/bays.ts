@@ -20,6 +20,8 @@ export type Bay = {
   intro: string;
   /** Freely licensed photos from Wikimedia Commons, stored in /public/bays, with the credit shown on the page. */
   images?: BayImage[];
+  /** Search questions answered on the page as H2s, with FAQPage schema. */
+  questions?: { q: string; a: string }[];
   sections: { h: string; text: string }[];
 };
 
