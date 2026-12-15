@@ -8,14 +8,14 @@ import { NewsletterBox } from "@/components/NewsletterBox";
 import { site } from "@/lib/site";
 
 const PDF = "/magazine/ebluecruise-magazine-2027.pdf";
-const PDF_SIZE = "4.6 MB";
-const PAGES = 20;
+const PDF_SIZE = "5.8 MB";
+const PAGES = 26;
 const PUBLISHED = "2026-12-15";
 
 export const metadata: Metadata = {
   title: { absolute: "eBlueCruise Magazine: 2027 Highlights (Free PDF) | eBlueCruise" },
   description:
-    "Our free 20-page magazine for summer 2027: three signature routes on the Turkish coast, the quiet weeks of May and October, boats we know well and what the 2027 price lists say about timing.",
+    "Our free 26-page magazine for summer 2027: signature routes in Turkey, the Greek islands and Croatia, the quiet weeks of May and October, boats we know well and what the 2027 price lists say about timing.",
   alternates: { canonical: "/magazine" },
   openGraph: { images: [{ url: "/magazine/cover.jpg", width: 909, height: 1287, alt: "Cover of eBlueCruise Magazine, Issue 01, Summer 2027" }] },
 };
@@ -29,6 +29,24 @@ const inside = [
       { label: "Marmaris round trip", href: "/itineraries/turkey/from-marmaris-to-marmaris" },
       { label: "Gulf of Gökova from Bodrum", href: "/itineraries/turkey/from-bodrum-to-gokova-and-return-to-bodrum" },
       { label: "Fethiye, Kaş and Kekova", href: "/itineraries/turkey/from-fethiye-to-kas-kalkan-kekova-and-return-to-fethiye" },
+    ],
+  },
+  {
+    title: "Across to the Greek islands",
+    text: "Two round trips that cross the border: the small, quiet islands of the North Dodecanese from Bodrum, and Rhodes, Lindos, Symi and Nisyros from Marmaris. Plus what to know about passports, customs and which boats can make the crossing.",
+    links: [
+      { label: "Bodrum and the North Dodecanese", href: "/itineraries/turkey/from-bodrum-to-north-dodecanese-and-return-to-bodrum" },
+      { label: "Marmaris and the South Dodecanese", href: "/itineraries/turkey/from-marmaris-to-south-dodecanese-and-return-to-marmaris" },
+    ],
+  },
+  {
+    title: "Croatia: the Dalmatian islands",
+    text: "A one-way week from Split to Dubrovnik through Brač, Hvar, Korčula, Mljet and the Elafiti islands, and three large yachts we know on that coast.",
+    links: [
+      { label: "Split to Dubrovnik", href: "/itineraries/croatia/from-split-to-dubrovnik" },
+      { label: "Rara Avis", href: "/all-boats/rara-avis" },
+      { label: "Maia", href: "/all-boats/maia" },
+      { label: "Son de Mar", href: "/all-boats/son-de-mar" },
     ],
   },
   {
@@ -64,9 +82,9 @@ const inside = [
 
 const previews = [
   { src: "/magazine/page-05.jpg", alt: "Magazine page: the Bozburun peninsula route from Marmaris" },
-  { src: "/magazine/page-11.jpg", alt: "Magazine page: May and October on a private gulet" },
-  { src: "/magazine/page-13.jpg", alt: "Magazine page: the sister gulets Prenses Esila and Prenses Bugce" },
-  { src: "/magazine/page-16.jpg", alt: "Magazine page: reading the 2027 price lists" },
+  { src: "/magazine/page-12.jpg", alt: "Magazine page: Bodrum and the North Dodecanese islands" },
+  { src: "/magazine/page-16.jpg", alt: "Magazine page: three yachts in Croatia" },
+  { src: "/magazine/page-19.jpg", alt: "Magazine page: the sister gulets Prenses Esila and Prenses Bugce" },
 ];
 
 export default function MagazinePage() {
@@ -91,7 +109,7 @@ export default function MagazinePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(issue) }} />
       <PageHero
         title="eBlueCruise Magazine: 2027 Highlights"
-        subtitle="Issue 01, Summer 2027. Twenty pages of the coast we know best, free to download."
+        subtitle="Issue 01, Summer 2027. The coasts we know best, from Turkey to the Greek islands and Croatia, free to download."
         crumbs={[{ label: "Magazine", href: "/magazine" }]}
       />
 
