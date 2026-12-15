@@ -118,7 +118,6 @@ export default function MagazinePage() {
       />
 
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 lg:grid-cols-[1fr_300px]">
-        <div className="space-y-12">
           <section className="grid items-start gap-8 sm:grid-cols-[260px_1fr]">
             <a href={PDF} className="block overflow-hidden rounded-lg shadow-lg ring-1 ring-sea-100 transition hover:shadow-xl">
               <Image src="/magazine/cover.jpg" alt="Cover of eBlueCruise Magazine, Issue 01, Summer 2027" width={909} height={1287} priority sizes="260px" />
@@ -151,14 +150,17 @@ export default function MagazinePage() {
             </div>
           </section>
 
-          <section id="inside" className="scroll-mt-24">
+          <section id="inside" className="scroll-mt-24 lg:col-span-2">
             <h2 className="font-display text-3xl font-bold text-sea-900">Inside this issue</h2>
-            <div className="mt-6 space-y-6">
-              {inside.map((s) => (
-                <div key={s.title} className="rounded-2xl border border-sea-100 bg-white p-6">
-                  <h3 className="text-lg font-bold text-sea-900">{s.title}</h3>
-                  <p className="mt-2 text-slate-700">{s.text}</p>
-                  <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm font-semibold">
+            <div className="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+              {inside.map((s, i) => (
+                <div
+                  key={s.title}
+                  className={`flex flex-col rounded-2xl border border-sea-100 bg-white p-5 ${i === inside.length - 1 ? "lg:col-span-2" : ""}`}
+                >
+                  <h3 className="text-base font-bold leading-snug text-sea-900">{s.title}</h3>
+                  <p className="mt-2 text-[15px] leading-relaxed text-slate-700">{s.text}</p>
+                  <p className="mt-auto flex flex-wrap pt-3 gap-x-4 gap-y-1 text-sm font-semibold">
                     {s.links.map((l) => (
                       <Link key={l.href} href={l.href} className="text-sea-700 underline hover:text-coral-500">
                         {l.label}
@@ -167,9 +169,21 @@ export default function MagazinePage() {
                   </p>
                 </div>
               ))}
+              <div className="flex flex-col justify-center rounded-2xl bg-sea-700 p-5 text-white">
+                <p className="font-display text-xl font-bold">The full issue, free</p>
+                <p className="mt-2 text-[15px] leading-relaxed text-sea-100">26 pages with maps, photos and the captain&apos;s tips. Read it offline on board.</p>
+                <a
+                  href={PDF}
+                  download
+                  className="mt-4 inline-flex items-center gap-2 self-start rounded-full bg-sun-400 px-5 py-2.5 font-bold text-sea-950 hover:bg-sun-500"
+                >
+                  <Download size={18} /> Download PDF
+                </a>
+              </div>
             </div>
           </section>
 
+        <div className="space-y-12">
           <section>
             <h2 className="font-display text-3xl font-bold text-sea-900">A look at the pages</h2>
             <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-4">
@@ -193,7 +207,7 @@ export default function MagazinePage() {
           <NewsletterBox source="magazine" />
         </div>
 
-        <aside className="space-y-6">
+        <aside className="space-y-6 lg:col-start-2 lg:row-start-1">
           <BrokerCard compact />
         </aside>
       </div>
