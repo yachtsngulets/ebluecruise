@@ -11,6 +11,9 @@ const PDF = "/magazine/ebluecruise-magazine-2027.pdf";
 const PDF_SIZE = "5.8 MB";
 const PAGES = 26;
 const PUBLISHED = "2026-12-15";
+/** Change when the PDF or this page is updated. */
+const UPDATED = "2026-12-15";
+const fmt = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
 export const metadata: Metadata = {
   title: { absolute: "eBlueCruise Magazine: 2027 Highlights (Free PDF) | eBlueCruise" },
@@ -23,8 +26,8 @@ export const metadata: Metadata = {
 /** What is inside, each with a link to the page on the site that goes deeper. */
 const inside = [
   {
-    title: "Three signature routes",
-    text: "The Bozburun peninsula from Marmaris for village dinners and short hops, the Gulf of Gökova from Bodrum for calm water and empty coves, and the Lycian coast from Fethiye for Göcek's islands and the sunken city of Kekova. Each comes with a route map, a day-by-day outline and a tip from the captains.",
+    title: "Signature routes on the Turkish coast: Bozburun, Gökova and Lycia",
+    text: "The magazine opens with the three loops we suggest most often. From Marmaris, the Bozburun peninsula packs short hops, the Kızkumu sandbar and family-run quayside restaurants in Selimiye and Bozburun into one week. From Bodrum, the Gulf of Gökova is the calm, green original: Orak Island, Sedir Island and the fjord of Longoz, with very little road access. From Fethiye, the Lycian coast offers two moods: the sheltered islands of the Gulf of Göcek for young families, or Butterfly Valley, Kaş and the sunken city of Kekova for history lovers. Each route comes with a map, a day-by-day outline and a captain's tip.",
     links: [
       { label: "Marmaris round trip", href: "/itineraries/turkey/from-marmaris-to-marmaris" },
       { label: "Gulf of Gökova from Bodrum", href: "/itineraries/turkey/from-bodrum-to-gokova-and-return-to-bodrum" },
@@ -32,16 +35,16 @@ const inside = [
     ],
   },
   {
-    title: "Across to the Greek islands",
-    text: "Two round trips that cross the border: the small, quiet islands of the North Dodecanese from Bodrum, and Rhodes, Lindos, Symi and Nisyros from Marmaris. Plus what to know about passports, customs and which boats can make the crossing.",
+    title: "Greek island routes from Bodrum and Marmaris",
+    text: "Two round trips cross the border for four or five days in Greek waters. From Bodrum, the North Dodecanese loop visits Leros, Patmos and its monastery, Lipsi and the tiny islets of Arki and Marathi, with Kalymnos on the way home. From Marmaris, the South Dodecanese loop takes in the Old Town of Rhodes, the acropolis at Lindos, the painted harbour of Symi and the crater on Nisyros. The section explains passports, customs at Kos or Rhodes and Greek port fees, and why we recommend only survey-checked Turkish-flagged boats, or Greek-flagged yachts from Kos or Rhodes, for these weeks.",
     links: [
       { label: "Bodrum and the North Dodecanese", href: "/itineraries/turkey/from-bodrum-to-north-dodecanese-and-return-to-bodrum" },
       { label: "Marmaris and the South Dodecanese", href: "/itineraries/turkey/from-marmaris-to-south-dodecanese-and-return-to-marmaris" },
     ],
   },
   {
-    title: "Croatia: the Dalmatian islands",
-    text: "A one-way week from Split to Dubrovnik through Brač, Hvar, Korčula, Mljet and the Elafiti islands, and three large yachts we know on that coast.",
+    title: "Croatia: Split to Dubrovnik and three Adriatic yachts",
+    text: "Croatia feels different from the Turkish coast: Venetian towns, busy café harbours and islands close enough to swim in a cove at lunch and walk a medieval old town the same evening. Our favourite week runs one way from Split through Brač, Hvar and the Pakleni islands, Korčula, the national park on Mljet and the Elafiti islands to the walls of Dubrovnik. The fleet leans towards large motorsailers and modern yachts, so we profile three we know: the sailing yacht Rara Avis, the new 53 m motor yacht Maia and the steel-hulled motorsailer Son de Mar.",
     links: [
       { label: "Split to Dubrovnik", href: "/itineraries/croatia/from-split-to-dubrovnik" },
       { label: "Rara Avis", href: "/all-boats/rara-avis" },
@@ -50,13 +53,13 @@ const inside = [
     ],
   },
   {
-    title: "The quiet weeks",
-    text: "Why May and October are the months many captains prefer, what the sea and the weather are like, and the four boats we suggest for those weeks.",
+    title: "Low season: why captains prefer May and October",
+    text: "Ask a captain which month they like best and the answer is rarely August. In May the hills are still green and the evenings fresh; by October the sea has warmed all summer and is often warmer than in June, while the air is pleasant for walking and ruins. The boats, crews and menus are the same as in high season, but the bays are quieter and day-trip boats fewer. The section covers sea and weather, the in-between weeks of early June and late September, and the four boats we suggest for the quiet months.",
     links: [{ label: "Low season gulets", href: "/low-season-gulet-cruises" }],
   },
   {
-    title: "Boats we would book ourselves",
-    text: "Two sister gulets from Marmaris, a large family boat for 18, a 38 m gulet for a one-way week and five more for very different groups, from a fast trawler to a boat that seats a whole wedding party.",
+    title: "Boats we would book ourselves: nine favourites",
+    text: "Not a catalogue, just the boats we know well and recommend most. The sister gulets Prenses Esila and Prenses Bugce from Marmaris, refitted every winter and crewed by English speakers. Kaptan Mehmet Bugra, with eight cabins for groups of up to 18. Bella Mare, a 38 m gulet for only 12 guests that suits a one-way week. Then five very different boats: the new 51 m motorsailer Oguz Khan, Queen of Salmakis for large families, Luce del Mare for the Göcek islands, the fast trawler Calm Down and Love Boat for weddings and company trips.",
     links: [
       { label: "Prenses Esila", href: "/all-boats/prenses-esila" },
       { label: "Prenses Bugce", href: "/all-boats/prenses-bugce" },
@@ -65,13 +68,13 @@ const inside = [
     ],
   },
   {
-    title: "What the 2027 numbers say",
-    text: "A short reading of our Price Index: how far prices move between the cheapest and the busiest weeks, and why the date you pick often matters more than the boat.",
+    title: "Price Index 2027: how timing changes the price of a week",
+    text: "A short reading of our Price Index, built only from confirmed 2027 price lists. Across the gulets in Turkey with final lists, the median week costs 49% more in its most expensive period than in its cheapest. For the same boat, crew and route, moving from August to late May or early October usually saves more than switching to a smaller or older boat. The page explains how the index is built, why we use medians rather than averages, and where to find the full tables by length, port and cabin cruise.",
     links: [{ label: "Gulet Price Index 2027", href: "/gulet-price-index" }],
   },
   {
-    title: "All inclusive, a day on board and a planning checklist",
-    text: "How the fixed-price weeks from Bodrum work, what a normal day at anchor looks like from the first swim to dinner, and the ten things we tell every client before they book, including when a cabin cruise makes more sense than a whole boat.",
+    title: "All inclusive weeks, a day on board and a planning checklist",
+    text: "The last pages are practical. How our fixed-price weeks from Bodrum work, with meals, soft drinks, Turkish wine and airport transfers in one agreed price, on Bodrum Queen, Wicked Felina or Bella Mare. What a normal day looks like, from a swim before breakfast to dinner at the captain's table. And the ten points we go through with every client before booking: cabins versus guests, fuel, APA, Greek paperwork, flights to Bodrum or Dalaman and tipping, plus when a cabin cruise makes more sense than a whole boat.",
     links: [
       { label: "All inclusive weeks", href: "/all-inclusive-gulet-cruise-bodrum" },
       { label: "Cabin cruises", href: "/cabin-charter" },
@@ -94,6 +97,7 @@ export default function MagazinePage() {
     name: "eBlueCruise Magazine: 2027 Highlights",
     issueNumber: "1",
     datePublished: PUBLISHED,
+    dateModified: UPDATED,
     numberOfPages: PAGES,
     inLanguage: "en",
     url: `${site.url}/magazine`,
@@ -121,6 +125,10 @@ export default function MagazinePage() {
             </a>
             <div>
               <p className="text-xs font-bold uppercase tracking-widest text-sea-500">Free PDF · {PAGES} pages · {PDF_SIZE}</p>
+              <p className="mt-1 text-sm text-slate-500">
+                Published <time dateTime={PUBLISHED}>{fmt(PUBLISHED)}</time>
+                {UPDATED !== PUBLISHED && <> · Updated <time dateTime={UPDATED}>{fmt(UPDATED)}</time></>}
+              </p>
               <h2 className="mt-2 font-display text-3xl font-bold text-sea-900">Not everything. Just the best of it.</h2>
               <p className="mt-4 text-lg text-slate-700">
                 This is not a brochure of every boat we sell. It is the short list we would give a friend: the routes we never tire of, the weeks most
@@ -135,15 +143,15 @@ export default function MagazinePage() {
                 >
                   <Download size={18} /> Download the magazine
                 </a>
-                <a href={PDF} target="_blank" rel="noopener" className="inline-flex items-center rounded-full border border-sea-700 px-6 py-3 font-semibold text-sea-700 hover:bg-sea-100">
-                  Read it in your browser
+                <a href="#inside" className="inline-flex items-center rounded-full border border-sea-700 px-6 py-3 font-semibold text-sea-700 hover:bg-sea-100">
+                  Read the highlights
                 </a>
               </div>
               <p className="mt-3 text-sm text-slate-500">No sign-up needed.</p>
             </div>
           </section>
 
-          <section>
+          <section id="inside" className="scroll-mt-24">
             <h2 className="font-display text-3xl font-bold text-sea-900">Inside this issue</h2>
             <div className="mt-6 space-y-6">
               {inside.map((s) => (
