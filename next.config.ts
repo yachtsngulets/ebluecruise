@@ -36,6 +36,8 @@ const nextConfig: NextConfig = {
       // The charter portal is private: never index it or follow its links.
       { source: "/portal/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
       { source: "/portal", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
+      // The magazine PDF stays out of the index so it never competes with its HTML page (/magazine); links inside it are still followed.
+      { source: "/magazine/:file(.+\\.pdf)", headers: [{ key: "X-Robots-Tag", value: "noindex" }] },
       {
         source: "/:path*",
         has: [{ type: "host", value: "(?<sub>.*)\\.vercel\\.app" }],
