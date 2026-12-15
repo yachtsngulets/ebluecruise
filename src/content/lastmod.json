@@ -12,16 +12,16 @@
   "lastmod": "2026-12-14"
  },
  "/all-boats": {
-  "hash": "786764a36f037b74ad4511388095c621ebfe5b0a",
-  "lastmod": "2026-12-14"
+  "hash": "addfd97aa0ec744d9ba34db39a0f7875cbf4d87c",
+  "lastmod": "2026-12-15"
  },
  "/all-boats/acapella": {
   "hash": "eb4cf868a447af24f07e2025d64c5e263f3885e5",
   "lastmod": "2026-12-14"
  },
  "/all-boats/ada-deniz": {
-  "hash": "7f10e2673766d8c1cad3a38fc53aaee696dfaf82",
-  "lastmod": "2026-12-14"
+  "hash": "f8a010c78c23966c41b25bc04ed848cd9849751f",
+  "lastmod": "2026-12-15"
  },
  "/all-boats/aegean-schatz": {
   "hash": "ded23876212cb6224ad5168bd117afd460103cca",
@@ -60,8 +60,8 @@
   "lastmod": "2026-12-14"
  },
  "/all-boats/bella-mare": {
-  "hash": "8d3f975c1749120820b432190af852a1518d855d",
-  "lastmod": "2026-12-14"
+  "hash": "3c47d00930af3f5d95d2f3b1d80405734d1518ed",
+  "lastmod": "2026-12-15"
  },
  "/all-boats/berrak-su": {
   "hash": "e8c46b48b3e7e580b097a1722c3b058787e2091e",
@@ -268,8 +268,8 @@
   "lastmod": "2026-12-14"
  },
  "/all-boats/larin-su": {
-  "hash": "569b32a60d3d1b90c01d205a5a4c109635727898",
-  "lastmod": "2026-12-14"
+  "hash": "135911c5f866bf13503a808cf5da75cf4ceeb655",
+  "lastmod": "2026-12-15"
  },
  "/all-boats/libra": {
   "hash": "0452c49e0647000e18b23b303d15bf7d73dc45bd",
@@ -284,8 +284,8 @@
   "lastmod": "2026-12-14"
  },
  "/all-boats/luce-del-mare": {
-  "hash": "1896d5d8f4bd9bc6af63036f5cc4681c6ea7216d",
-  "lastmod": "2026-12-14"
+  "hash": "860e2a95501e8dbe32a2e0732d19ef58598f0f8b",
+  "lastmod": "2026-12-15"
  },
  "/all-boats/lucky-you": {
   "hash": "9350bb8e390fd439941bbc049bab69ba8b7383dd",
@@ -296,8 +296,8 @@
   "lastmod": "2026-12-14"
  },
  "/all-boats/lycian-queen": {
-  "hash": "95491b72a4f93e011e8c4d01f19a6fb6455c0818",
-  "lastmod": "2026-12-14"
+  "hash": "69bf69b678b8be67ab294d75c4104b6f25c2267e",
+  "lastmod": "2026-12-15"
  },
  "/all-boats/maia": {
   "hash": "7fdb0bfe5dd097467e7dbeccb0baf99b9b1d68b7",
@@ -312,8 +312,8 @@
   "lastmod": "2026-12-14"
  },
  "/all-boats/maya": {
-  "hash": "cf58c2d559061c2460b817b262ba2f617f4c5dbf",
-  "lastmod": "2026-12-14"
+  "hash": "d4f7aaaee58b8122a9e1f3bb68383546cf3c36f8",
+  "lastmod": "2026-12-15"
  },
  "/all-boats/mehmet-ayaz": {
   "hash": "fac47271870653c1ec5bdbbdd57c02676b9e6fde",
@@ -384,8 +384,8 @@
   "lastmod": "2026-12-14"
  },
  "/all-boats/queen-of-rtt": {
-  "hash": "e3c2e9a02617c21bdabad74baefd871f7b0e944a",
-  "lastmod": "2026-12-14"
+  "hash": "0ae4ac9e7ffe36a7dae2dfdcbba366161990c97c",
+  "lastmod": "2026-12-15"
  },
  "/all-boats/queen-of-salmakis": {
   "hash": "b1a5aac308ce174cd29d5ab5d9f5c1cb804f03dd",
@@ -456,8 +456,8 @@
   "lastmod": "2026-12-14"
  },
  "/all-boats/tersane-8": {
-  "hash": "71df7a2de99ee976a18acdc1a439664af4ee2b35",
-  "lastmod": "2026-12-14"
+  "hash": "c52335d8fbf913e0b2544ec1b3ada8e29f6a4d64",
+  "lastmod": "2026-12-15"
  },
  "/all-boats/ugur-2005": {
   "hash": "e83dad71f80de7f7de446db48f5529467ee48732",
@@ -624,8 +624,8 @@
   "lastmod": "2026-12-14"
  },
  "/gulet-charter": {
-  "hash": "43853d7ccdf3bf0c9d24051fe9f1e62aaa55f3a8",
-  "lastmod": "2026-12-14"
+  "hash": "f8eebceefbaa0ab2aac4affb5885405a65875391",
+  "lastmod": "2026-12-15"
  },
  "/gulet-price-index": {
   "hash": "f4be7c01855fa302eccf4fd35c2aa1b2cad4e8a0",
@@ -760,12 +760,12 @@
   "lastmod": "2026-12-14"
  },
  "/itineraries/turkey/fethiye": {
-  "hash": "ff464f8d361083a5504ef7679aba88a60d21d5b4",
-  "lastmod": "2026-12-14"
+  "hash": "4eb19805c032ea632c22456b1e7d9518adbfeb28",
+  "lastmod": "2026-12-15"
  },
  "/itineraries/turkey/fethiye/from-fethiye-to-bodrum": {
-  "hash": "58c99509ff7553e7ec73abb6ddefc6ed12bda462",
-  "lastmod": "2026-12-14"
+  "hash": "79b1a837079251a20ba9199bce50d33b67b752d7",
+  "lastmod": "2026-12-15"
  },
  "/itineraries/turkey/fethiye/from-fethiye-to-bozburun": {
   "hash": "93cdf00f864a20784ed1c8cdc7031cbc0e19ffb0",
@@ -876,8 +876,8 @@
   "lastmod": "2026-12-14"
  },
  "/places-to-visit/turkey/bedri-rahmi-bay": {
-  "hash": "3dfebd59a06fe3e22c3845454bcc5e1a22fc765a",
-  "lastmod": "2026-12-14"
+  "hash": "f3d53c33fa59ef8834958abf67b244bc0d9b98a4",
+  "lastmod": "2026-12-15"
  },
  "/places-to-visit/turkey/bodrum": {
   "hash": "5e3d4481d6b21387acec3f819dd50aa3b6aac5b8",
@@ -892,20 +892,20 @@
   "lastmod": "2026-12-14"
  },
  "/places-to-visit/turkey/butterfly-valley": {
-  "hash": "46b8975b6a60c28c0052b4396261d1809de49272",
-  "lastmod": "2026-12-14"
+  "hash": "5b9b589df68152b5807c02662d0a69197d8b083e",
+  "lastmod": "2026-12-15"
  },
  "/places-to-visit/turkey/cleopatras-bath": {
-  "hash": "c0437f886259fd2319b0a3f73ae08d93405efd28",
-  "lastmod": "2026-12-14"
+  "hash": "8ba603ad0a5e5f731ea93b3c4595b795e20e186a",
+  "lastmod": "2026-12-15"
  },
  "/places-to-visit/turkey/cokertme": {
   "hash": "32ea1dc17b3fde6360eea7edf17642907331fde4",
   "lastmod": "2026-12-14"
  },
  "/places-to-visit/turkey/dalyan": {
-  "hash": "d8dda39a4f0c16cc252b9dc0423d1ff73d3b9388",
-  "lastmod": "2026-12-14"
+  "hash": "5d8b6a8a09005ee59683d46564f62b3af19519a5",
+  "lastmod": "2026-12-15"
  },
  "/places-to-visit/turkey/english-harbour": {
   "hash": "353b74e7fbbe4479c39de512acf7a2a6b37b723b",
@@ -916,8 +916,8 @@
   "lastmod": "2026-12-14"
  },
  "/places-to-visit/turkey/gemiler-island": {
-  "hash": "818313c6e7cd220737d60f00de50e1c3729fcfa2",
-  "lastmod": "2026-12-14"
+  "hash": "90cdaf02f68f9031da1ae83e91217ade3f61bc42",
+  "lastmod": "2026-12-15"
  },
  "/places-to-visit/turkey/gocek": {
   "hash": "253b48dbcabc1a61b4fbcf5bac3f253a0f535547",
@@ -936,8 +936,8 @@
   "lastmod": "2026-12-14"
  },
  "/places-to-visit/turkey/kekova-sunken-city": {
-  "hash": "73eeb5339e746c1faebefd754e6501dda025dba0",
-  "lastmod": "2026-12-14"
+  "hash": "d79f1d3e2573f44c7cdd91a9b4d60640d3319d9a",
+  "lastmod": "2026-12-15"
  },
  "/places-to-visit/turkey/knidos": {
   "hash": "092fb2b1156c9a9e7b032d434c2b1baec847d281",
@@ -948,8 +948,8 @@
   "lastmod": "2026-12-14"
  },
  "/places-to-visit/turkey/oludeniz": {
-  "hash": "b3f2ded72d910d44faa3c7c34e6e440cbaa67171",
-  "lastmod": "2026-12-14"
+  "hash": "c3da48681348c727b3486ff0ca8e820af8723fdf",
+  "lastmod": "2026-12-15"
  },
  "/places-to-visit/turkey/orak-island": {
   "hash": "b47ecf51b3c6032a71f08d54736efcaecd758938",
@@ -960,8 +960,8 @@
   "lastmod": "2026-12-14"
  },
  "/places-to-visit/turkey/sarsala-bay": {
-  "hash": "d245aa5e7eb9d2bf11ba09d98c1a1b1bd6867113",
-  "lastmod": "2026-12-14"
+  "hash": "375412daa0329d75d269957557d6f9f4c0655882",
+  "lastmod": "2026-12-15"
  },
  "/places-to-visit/turkey/sedir-island": {
   "hash": "89f953faa18036390441378e1766dd9064ca6677",
@@ -976,12 +976,12 @@
   "lastmod": "2026-12-14"
  },
  "/places-to-visit/turkey/tersane-island": {
-  "hash": "76c6fae9ed392d4206f620b25b93396f12a08fa6",
-  "lastmod": "2026-12-14"
+  "hash": "01874449357014233ccc1e56c95936eac8aa373a",
+  "lastmod": "2026-12-15"
  },
  "/places-to-visit/turkey/yassica-islands": {
-  "hash": "50cd6ed785f35c656b9e369bf34e1c1e44cb5363",
-  "lastmod": "2026-12-14"
+  "hash": "e188d72727877d807aa8bc5647c05226c183fe10",
+  "lastmod": "2026-12-15"
  },
  "/privacy-policy": {
   "hash": "9d3cfa0d822a0971610a8498ab3f833b61d1c4df",
