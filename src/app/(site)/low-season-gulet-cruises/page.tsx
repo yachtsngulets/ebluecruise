@@ -49,6 +49,29 @@ const reasons = [
 
 const routes = [
   {
+    key: "hisaronu",
+    name: "Marmaris, the Gulf of Hisarönü and back",
+    route: getRoute("turkey", "marmaris", "from-marmaris-to-marmaris"),
+    place: "/places-to-visit/turkey/bozburun",
+    why: [
+      "The gulf sits where the Aegean meets the Mediterranean, so its water holds summer warmth longer: swimming is comfortable into October, and some guests swim even later.",
+      "No high-rise hotels and little traffic on land or sea. Selimiye, Bozburun, where gulets are still built by hand, and Orhaniye with its sand spit Kızkumu are villages, not resorts, and in the quiet months you get the table on the quay without booking.",
+      "Deep, sheltered inlets such as Bencik and Dirsekbükü give calm nights, which is why yoga and wellness groups favour the gulf in May, June, late September and October.",
+      "Green hills with old paths between bays make it the best walking and cycling coast on the route, and at the tip of the Datça peninsula the ruins of Knidos are best explored without the summer heat.",
+    ],
+  },
+  {
+    key: "bodrum-gocek",
+    name: "One way from Bodrum through Hisarönü to Göcek",
+    route: getRoute("turkey", "bodrum", "from-bodrum-to-gocek"),
+    place: "/places-to-visit/turkey/gocek",
+    why: [
+      "A one-way week shows you three different coasts: the open Aegean off Bodrum, the quiet villages of the Gulf of Hisarönü and the pine islands of Göcek.",
+      "Longer passages are more pleasant in spring and autumn, when the sun is softer and the wind usually lighter than in the summer peak.",
+      "You fly into Bodrum and out of Dalaman, so no day is spent sailing back to where you started.",
+    ],
+  },
+  {
     key: "gokova",
     name: "Gulf of Gökova from Bodrum",
     route: getRoute("turkey", "bodrum", "from-bodrum-to-gokova-and-return-to-bodrum"),
@@ -90,17 +113,6 @@ const routes = [
       "This is the coast of ruins: the Sunken City, the castle of Simena and the rock tombs of Myra. Climbing to them is a pleasure at 24 °C and hard work at 38 °C.",
       "The water around Kaş is among the clearest on the coast, and it is still warm enough in October for long swims.",
       "Outside the summer peak, Kaleköy and Üçağız feel like fishing villages again rather than tour stops.",
-    ],
-  },
-  {
-    key: "bozburun",
-    name: "Marmaris and the Bozburun peninsula",
-    route: getRoute("turkey", "marmaris", "from-marmaris-to-marmaris"),
-    place: "/places-to-visit/turkey/bozburun",
-    why: [
-      "Selimiye, Bozburun and Söğüt are working villages with a handful of quayside restaurants. In the quiet months you get the table on the water without booking.",
-      "The peninsula is rugged and hilly, with old paths between bays: the best walking on this coast, and best done in spring or autumn.",
-      "Deep, sheltered inlets such as Bencik and Dirsekbükü give calm nights even when the wind gets up outside.",
     ],
   },
 ];

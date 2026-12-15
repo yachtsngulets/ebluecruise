@@ -14,26 +14,26 @@ export const lowSeasonPicks: LowSeasonPick[] = [
   {
     slug: "prenses-esila",
     band: "featured",
-    why: "Built in 2019, she is young by gulet standards, and her two triple cabins next to two masters and two doubles make her easy for families with children. Five crew, including a host, look after twelve guests. In May and October her weekly rate drops by over 40%, which turns a near-new boat into a sensible family budget.",
-    routeHint: "Marmaris and the Bozburun peninsula",
+    why: "Built in 2019 and refitted every winter, so she starts each season in top condition. Wide decks, high equipment standards, plenty of water toys and a five-person crew in which two or three speak good English. Two triple cabins next to the masters and doubles make her easy for families, and in May and October her rate falls by over 40%.",
+    routeHint: "Marmaris, the Gulf of Hisarönü and back to Marmaris",
   },
   {
     slug: "prenses-bugce",
     band: "featured",
-    why: "Six air-conditioned en-suite cabins and a 4.90 m tender with a 100 HP outboard. That fast tender matters in the quiet months: the crew can run you ashore to a village tea house, a hiking path or a ruin while the gulet waits in a calm bay.",
-    routeHint: "Marmaris and the Bozburun peninsula",
+    why: "Like Esila, she is refitted every year and kept to a high standard, with generous deck space and an attentive crew, two or three of them English speakers. Add six air-conditioned en-suite cabins, a long list of water toys and a 4.90 m tender with a 100 HP outboard that runs you ashore to villages and walking paths while the boat waits in a calm cove.",
+    routeHint: "Marmaris, the Gulf of Hisarönü and back to Marmaris",
   },
   {
     slug: "kaptan-mehmet-bugra",
     band: "featured",
-    why: "Eight cabins for up to 18 guests, a crew of seven and the option to start from Marmaris or Bodrum. Large groups feel the low season saving most: her May and October rate is about half of her August rate, and split across a full boat it is less than many hotel weeks on the same coast.",
-    routeHint: "Gulf of Gökova from Bodrum",
+    why: "Eight cabins for up to 18 guests and a crew of seven. Large groups feel the low season saving most: her May and October rate is about half of her August rate, and split across a full boat it costs less than many hotel weeks on the same coast.",
+    routeHint: "Marmaris, the Gulf of Hisarönü and back to Marmaris",
   },
   {
     slug: "bella-mare",
     band: "featured",
-    why: "A 38 m gulet with a crew of seven, a hostess among them, and air conditioning in every cabin and the saloon. In spring and autumn the service level stays exactly the same while the price falls, and she is one of the three boats with a fixed all inclusive package from Bodrum.",
-    routeHint: "Gulf of Gökova from Bodrum",
+    why: "A 38 m gulet with a crew of seven, a hostess among them, and air conditioning in every cabin and the saloon. Her size suits a longer, one-way week: in spring and autumn the service stays exactly the same while the price falls, and she is also one of the three boats with a fixed all inclusive package from Bodrum.",
+    routeHint: "One way from Bodrum through the Gulf of Hisarönü to Göcek",
   },
   {
     slug: "halil-aga-5",
@@ -63,7 +63,7 @@ export const lowSeasonPicks: LowSeasonPick[] = [
     slug: "diva-deniz",
     band: "mid",
     why: "A 29 m Marmaris gulet with teak decks, two masters and a windsurf on board. A good base for the Bozburun peninsula, where spring and autumn bring the walking weather and the empty village quays.",
-    routeHint: "Marmaris and the Bozburun peninsula",
+    routeHint: "Marmaris, the Gulf of Hisarönü and back to Marmaris",
   },
   {
     slug: "lucky-you",
@@ -93,7 +93,7 @@ export const lowSeasonPicks: LowSeasonPick[] = [
     slug: "la-bella-vita",
     band: "premium",
     why: "At 47 m one of the largest boats we offer from Marmaris, yet she takes only 12 guests, with a crew of seven and a full set of water toys. Space is the luxury here, and the low season adds the quiet bays to match it.",
-    routeHint: "Marmaris and the Bozburun peninsula",
+    routeHint: "Marmaris, the Gulf of Hisarönü and back to Marmaris",
   },
 ];
 
