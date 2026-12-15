@@ -97,14 +97,15 @@ export const lowSeasonPicks: LowSeasonPick[] = [
   },
 ];
 
-const LOW_MONTHS = ["April", "May", "October", "November"];
+/** May and October are low season on every boat; April and November only on some, so they are left out of the comparison. */
+const LOW_MONTHS = ["May", "October"];
 
 export type LowSeasonRow = {
   pick: LowSeasonPick;
   y: Yacht;
   /** Weekly prices by month label, whole boat. */
   month: Record<string, number | null>;
-  /** Cheapest low season week (April, May, October or November) and the highest week of the year. */
+  /** Cheapest May or October week and the highest week of the year. */
   low: number;
   peak: number;
   save: number;
