@@ -83,6 +83,9 @@ const it: Content = {
   },
 
   turkey: {
+    questions: (n) => [
+      { q: "Si può fare una crociera in caicco di 3 o 4 giorni?", a: `Sì. Da Bodrum parte una mini crociera in cabina di 3 notti (4 giorni) verso Karacasöğüt, nel golfo di Gökova, da ${n.cabin3} a persona con pensione completa. Se preferite la barca tutta per voi, molti caicchi accettano noleggi privati di 3 notti in aprile, maggio, giugno, settembre, ottobre e novembre. Partenze e barche: [crociera in caicco da Bodrum](hub:bodrum).` },
+    ],
     meta: {
       title: "Crociera in caicco in Turchia: itinerari, baie e prezzi | eBlueCruise",
       description: "Crociera in caicco in Turchia: Bodrum, Gökova, Marmaris, Göcek, Fethiye e Kekova. Le baie più belle, gli itinerari, il periodo migliore e i prezzi reali del caicco a settimana.",
@@ -157,6 +160,10 @@ const it: Content = {
   },
 
   gulet: {
+    questions: (n) => [
+      { q: "Quanto costa una crociera in caicco in Turchia?", a: `Nel ${n.year} il prezzo mediano di un caicco privato con equipaggio è di ${n.low} a settimana in bassa stagione e ${n.high} in alta stagione, per l'intera barca. A barca piena sono circa ${n.ppLow}–${n.ppHigh} a persona. Una cabina sulla mini crociera da Bodrum parte da ${n.cabin3} a persona per 3 notti. Si spende meno in [bassa stagione](low).` },
+      { q: "Quante persone può ospitare un caicco?", a: `La maggior parte dei caicchi che proponiamo in Turchia ospita da ${n.guestsLow} a ${n.guestsHigh} persone. I più piccoli sono adatti a una famiglia o a due coppie, i più grandi a gruppi di amici numerosi. Il numero esatto di ospiti e di cabine è indicato nella scheda di ogni barca, per esempio [Bella Mare](boat:bella-mare).` },
+    ],
     meta: {
       title: "Noleggio caicco in Turchia: prezzi e barche con equipaggio | eBlueCruise",
       description: "Noleggio caicco in Turchia con capitano, cuoco ed equipaggio: prezzi reali a settimana per l'intera barca, cosa è incluso e caicchi ispezionati a Bodrum, Marmaris e Fethiye.",

@@ -9,6 +9,10 @@ import type { PilotBoat, PilotPort } from "@/i18n/config";
  * resolved to the same language, or an English path starting with "/".
  */
 export type Faq = { q: string; a: string };
+/** Live figures for the search questions (Price Index medians, cabin prices, guest range), already formatted. */
+export type QNums = { year: number; low: string; high: string; ppLow: string; ppHigh: string; count: number; cabin3: string; guestsLow: number; guestsHigh: number };
+/** Search questions shown as H2 + short answer and merged into the page's FAQPage. */
+export type Questions = (n: QNums) => Faq[];
 export type Section = { h: string; p: string[] };
 export type Meta = { title: string; description: string };
 
@@ -43,6 +47,7 @@ export type HomeText = {
 };
 
 export type TurkeyText = {
+  questions?: Questions;
   meta: Meta;
   h1: string;
   sub: string;
@@ -61,6 +66,7 @@ export type TurkeyText = {
 };
 
 export type GuletText = {
+  questions?: Questions;
   meta: Meta;
   h1: string;
   sub: string;
@@ -121,6 +127,7 @@ export type HubText = {
 };
 
 export type LowText = {
+  questions?: Questions;
   meta: (year: number, save: number) => Meta;
   crumb: string;
   h1: (year: number) => string;
@@ -144,6 +151,7 @@ export type LowText = {
 };
 
 export type WhatIsText = {
+  questions?: Questions;
   meta: Meta;
   crumb: string;
   h1: string;

@@ -4,7 +4,7 @@ import { PageHero } from "@/components/PageHero";
 import { Money } from "@/components/Money";
 import { Rich } from "@/components/intl/Rich";
 import { IntlBrokerCard } from "@/components/intl/IntlBrokerCard";
-import { FaqList, WebPageLd, content, sec } from "@/components/intl/shared";
+import { FaqList, IntlQuestions, WebPageLd, questionsFor, content, sec } from "@/components/intl/shared";
 import { lowSave } from "@/components/intl/IntlHome";
 import { lowSeasonRows, lowSeasonYear } from "@/lib/low-season";
 import { isPilotBoat, pathFor, type Lang, type PageKey } from "@/i18n/config";
@@ -21,11 +21,12 @@ export function IntlLow({ lang }: { lang: Lang }) {
   // Only the low season picks that have a translated boat page; prices from the shared price list.
   const rows = lowSeasonRows().filter((r) => isPilotBoat(r.y.slug) && c.picks[r.y.slug as keyof typeof c.picks]);
   const faq = c.faq(save);
+  const qs = questionsFor(c.questions, lang);
   const home = { label: ui(lang).home, href: pathFor("home", lang) };
   const meta = lowMeta(lang);
   return (
     <>
-      <WebPageLd lang={lang} keyName="low" name={meta.title} description={meta.description} faq={faq} />
+      <WebPageLd lang={lang} keyName="low" name={meta.title} description={meta.description} faq={[...qs, ...faq]} />
       <PageHero title={c.h1(lowSeasonYear)} subtitle={c.sub(save)} home={home} crumbs={[{ label: c.crumb, href: pathFor("low", lang) }]} />
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 lg:grid-cols-[1fr_320px]">
         <article className="min-w-0">
@@ -87,6 +88,7 @@ export function IntlLow({ lang }: { lang: Lang }) {
             ))}
           </div>
 
+          <IntlQuestions items={qs} lang={lang} />
           <h2 className={sec}>{c.faqH}</h2>
           <FaqList faq={faq} lang={lang} />
         </article>

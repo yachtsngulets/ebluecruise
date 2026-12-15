@@ -4,7 +4,7 @@ import { YachtCard } from "@/components/YachtCard";
 import { Money } from "@/components/Money";
 import { Rich } from "@/components/intl/Rich";
 import { IntlBrokerCard } from "@/components/intl/IntlBrokerCard";
-import { FaqList, WebPageLd, content, fmt, pilotYachts, portStats, sec } from "@/components/intl/shared";
+import { FaqList, IntlQuestions, WebPageLd, questionsFor, content, fmt, pilotYachts, portStats, sec } from "@/components/intl/shared";
 import { pathFor, type Lang } from "@/i18n/config";
 import { ui } from "@/i18n/ui";
 
@@ -12,11 +12,12 @@ export function IntlGulet({ lang }: { lang: Lang }) {
   const c = content(lang).gulet;
   const stats = portStats(["bodrum", "marmaris", "fethiye", "gocek", "bozburun"]);
   const faq = c.faq({ from: fmt(stats?.min ?? 0, lang), median: fmt(stats?.median ?? 0, lang) });
+  const qs = questionsFor(c.questions, lang);
   const gulets = pilotYachts().filter((y) => y.type === "Gulet");
   const home = { label: ui(lang).home, href: pathFor("home", lang) };
   return (
     <>
-      <WebPageLd lang={lang} keyName="gulet" name={c.meta.title} description={c.meta.description} faq={faq} />
+      <WebPageLd lang={lang} keyName="gulet" name={c.meta.title} description={c.meta.description} faq={[...qs, ...faq]} />
       <PageHero title={c.h1} subtitle={c.sub} home={home} crumbs={[{ label: c.crumb, href: pathFor("gulet", lang) }]} />
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 lg:grid-cols-[1fr_320px]">
         <article className="min-w-0">
@@ -63,6 +64,7 @@ export function IntlGulet({ lang }: { lang: Lang }) {
               </li>
             ))}
           </ol>
+          <IntlQuestions items={qs} lang={lang} />
           <h2 className={sec}>{c.faqH}</h2>
           <FaqList faq={faq} lang={lang} />
         </article>

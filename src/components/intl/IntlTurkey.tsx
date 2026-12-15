@@ -3,7 +3,7 @@ import { PageHero } from "@/components/PageHero";
 import { YachtCard } from "@/components/YachtCard";
 import { Rich } from "@/components/intl/Rich";
 import { IntlBrokerCard } from "@/components/intl/IntlBrokerCard";
-import { FaqList, WebPageLd, content, fmt, pilotYachts, turkeyGuletPrices } from "@/components/intl/shared";
+import { FaqList, IntlQuestions, WebPageLd, questionsFor, content, fmt, pilotYachts, turkeyGuletPrices } from "@/components/intl/shared";
 import { PILOT_PORTS, pathFor, type Lang } from "@/i18n/config";
 import { ui } from "@/i18n/ui";
 
@@ -12,10 +12,11 @@ const PORT_NAMES: Record<string, string> = { bodrum: "Bodrum", marmaris: "Marmar
 export function IntlTurkey({ lang }: { lang: Lang }) {
   const c = content(lang).turkey;
   const p = turkeyGuletPrices();
+  const qs = questionsFor(c.questions, lang);
   const home = { label: ui(lang).home, href: pathFor("home", lang) };
   return (
     <>
-      <WebPageLd lang={lang} keyName="turkey" name={c.meta.title} description={c.meta.description} faq={c.faq} />
+      <WebPageLd lang={lang} keyName="turkey" name={c.meta.title} description={c.meta.description} faq={[...qs, ...c.faq]} />
       <PageHero title={c.h1} subtitle={c.sub} home={home} crumbs={[{ label: c.crumb, href: pathFor("turkey", lang) }]} />
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 lg:grid-cols-[1fr_320px]">
         <article className="prose-ebc min-w-0">
@@ -41,6 +42,7 @@ export function IntlTurkey({ lang }: { lang: Lang }) {
               {s.p.map((x) => <p key={x}><Rich text={x} lang={lang} /></p>)}
             </section>
           ))}
+          <div className="not-prose"><IntlQuestions items={qs} lang={lang} /></div>
           <h2>{c.faqH}</h2>
           <div className="not-prose"><FaqList faq={c.faq} lang={lang} /></div>
         </article>

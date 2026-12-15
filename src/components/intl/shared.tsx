@@ -6,7 +6,9 @@ import { PILOT_BOATS, alternatesFor, pathFor, LANG_META, type Lang, type PageKey
 import { CONTENT } from "@/i18n/content";
 import { ui, euroIn } from "@/i18n/ui";
 import { Rich, plain } from "@/components/intl/Rich";
-import type { Faq } from "@/i18n/content/types";
+import type { Faq, Questions } from "@/i18n/content/types";
+import { INDEX_YEAR, guletGuestRange, indexRows, indexSummary } from "@/lib/price-index";
+import { cabinFrom } from "@/lib/cabin-cruises";
 
 export const sec = "mt-12 mb-5 font-display text-2xl font-bold text-sea-900";
 
@@ -119,3 +121,36 @@ export function turkeyGuletPrices() {
 
 export const quoteHref = (lang: Lang, interest?: string) => `${pathFor("quote", lang)}${interest ? `?interest=${encodeURIComponent(interest)}` : ""}`;
 export const t = ui;
+
+/** The page's search questions with live figures filled in. */
+export function questionsFor(q: Questions | undefined, lang: Lang): Faq[] {
+  if (!q) return [];
+  const t = indexSummary(indexRows());
+  const g = guletGuestRange();
+  return q({
+    year: INDEX_YEAR,
+    low: euroIn(t.low, lang),
+    high: euroIn(t.high, lang),
+    ppLow: euroIn(t.ppLow, lang),
+    ppHigh: euroIn(t.ppHigh, lang),
+    count: t.count,
+    cabin3: euroIn(cabinFrom(3), lang),
+    guestsLow: g.low,
+    guestsHigh: g.high,
+  });
+}
+
+/** Each search question as an H2 with its answer; the FAQPage comes from WebPageLd. */
+export function IntlQuestions({ items, lang }: { items: Faq[]; lang: Lang }) {
+  if (!items.length) return null;
+  return (
+    <div>
+      {items.map((x) => (
+        <section key={x.q} className="mt-10">
+          <h2 className="font-display text-2xl font-bold text-sea-900">{x.q}</h2>
+          <p className="mt-3 leading-relaxed text-slate-700"><Rich text={x.a} lang={lang} /></p>
+        </section>
+      ))}
+    </div>
+  );
+}

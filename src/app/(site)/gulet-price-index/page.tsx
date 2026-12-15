@@ -3,13 +3,14 @@ import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 import { BrokerCard } from "@/components/BrokerCard";
 import { cabinCruises, cabinHref } from "@/lib/cabin-cruises";
-import { portName, yachts, type Yacht } from "@/lib/content";
-import { euro, getPrice } from "@/lib/prices";
+import { portName } from "@/lib/content";
+import { euro } from "@/lib/prices";
+import { INDEX_YEAR, indexRows as rows, indexSummary as summary } from "@/lib/price-index";
 import { site } from "@/lib/site";
 
 /** Update this date whenever 2027 price lists are added or changed. */
 const UPDATED = "2026-12-15";
-const YEAR = 2027;
+const YEAR = INDEX_YEAR;
 
 export const metadata: Metadata = {
   title: { absolute: `Gulet Price Index ${YEAR}: First Look at Turkey Gulet and Cabin Cruise Prices | eBlueCruise` },
@@ -17,38 +18,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/gulet-price-index" },
 };
 
-const median = (a: number[]) => {
-  const s = a.toSorted((x, y) => x - y);
-  const m = Math.floor(s.length / 2);
-  return s.length % 2 ? s[m] : Math.round((s[m - 1] + s[m]) / 2);
-};
 const pct = (high: number, low: number) => Math.round((high / low - 1) * 100);
-
-type Row = { y: Yacht; low: number; high: number };
-
-/** Gulets in Turkey with a confirmed price list for YEAR, as weekly prices. */
-function rows(): Row[] {
-  return yachts
-    .filter((y) => y.country === "turkey" && y.type === "Gulet")
-    .map((y) => {
-      const p = getPrice(y.slug);
-      if (p?.year !== YEAR) return null;
-      const all = p.rows.map((r) => r.price).filter((x): x is number => !!x);
-      return all.length ? { y, low: Math.min(...all), high: Math.max(...all) } : null;
-    })
-    .filter((r) => r !== null);
-}
-
-function summary(r: Row[]) {
-  const withGuests = r.filter((x) => x.y.guests);
-  return {
-    count: r.length,
-    low: median(r.map((x) => x.low)),
-    high: median(r.map((x) => x.high)),
-    ppLow: Math.round(median(withGuests.map((x) => x.low / x.y.guests!))),
-    ppHigh: Math.round(median(withGuests.map((x) => x.high / x.y.guests!))),
-  };
-}
 
 const cabinRows = cabinCruises.map((c) => {
   const dbl = c.departures.map((d) => d.dbl);

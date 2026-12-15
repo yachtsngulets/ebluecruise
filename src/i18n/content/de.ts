@@ -157,6 +157,9 @@ const de: Content = {
   },
 
   gulet: {
+    questions: (n) => [
+      { q: "Was kostet eine Blaue Reise in der Türkei?", a: `Eine private Gulet mit Crew kostet ${n.year} im Median ${n.low} pro Woche in der Nebensaison und ${n.high} in der Hochsaison, für das ganze Boot. Bei voller Belegung sind das etwa ${n.ppLow} bis ${n.ppHigh} pro Person und Woche. Eine Kabine auf der Kurzfahrt ab Bodrum gibt es ab ${n.cabin3} pro Person für 3 Nächte. Günstiger reisen Sie in der [Nebensaison](low).` },
+    ],
     meta: {
       title: "Gulet mieten in der Türkei: Preise & Yachten mit Crew | eBlueCruise",
       description: "Gulet mieten in der Türkei mit Kapitän, Koch und Crew: echte Wochenpreise für das ganze Boot, was inklusive ist und geprüfte Gulets in Bodrum, Marmaris und Fethiye.",
@@ -358,6 +361,9 @@ const de: Content = {
   },
 
   low: {
+    questions: (n) => [
+      { q: "Kann man eine Blaue Reise im Oktober oder November machen?", a: `Ja, die Saison an der türkischen Küste dauert bis November. Die erste Oktoberhälfte fühlt sich meist noch wie Sommer an, mit einem Meer über 20 °C. Später im Herbst wird das Wetter wechselhafter, dann wählen die Kapitäne geschützte Routen. Im Herbst sind auch kurze Fahrten mit drei Nächten möglich. Boote und Routen: [Blaue Reise ab Bodrum](hub:bodrum).` },
+    ],
     meta: (year, save) => ({
       title: `Gulet in der Nebensaison ${year}: Blaue Reise im Mai & Oktober | eBlueCruise`,
       description: `Private Gulets in der Türkei für Mai, Anfang Juni, Ende September und Oktober ${year}: ausgewählte Boote, echte Wochenpreise (meist ${save} % unter August) und die passenden Routen.`,
@@ -413,12 +419,14 @@ const de: Content = {
       { q: "Wann ist Nebensaison für eine Gulet in der Türkei?", a: "Nebensaisonpreise gelten im Mai und Oktober, auf manchen Booten auch Ende April und Anfang November. Juni und September sind Zwischensaison, Juli und August Hochsaison." },
       { q: "Wie viel günstiger ist eine Gulet im Mai oder Oktober?", a: `Auf den Booten dieser Seite liegt die Woche in der Nebensaison meist ${save} % unter der teuersten Sommerwoche, für genau dasselbe Boot, dieselbe Crew und dieselbe Route.` },
       { q: "Kann man im Mai schon baden?", a: "Für die meisten Gäste ja. Das Meer hat im Mai etwa 19 bis 21 °C und wird im Lauf des Monats schnell wärmer. Ende Mai ist deutlich wärmer als Anfang Mai." },
-      { q: "Ist Oktober zu spät für eine Blaue Reise?", a: "Nein. Die erste Oktoberhälfte fühlt sich meist noch wie Sommer an, mit einem Meer über 20 °C. Später im Monat wird das Wetter wechselhafter, dann wählen die Kapitäne geschützte Routen wie den Golf von Gökova oder die Inseln von Göcek." },
       { q: "Haben Restaurants und Dörfer in der Nebensaison geöffnet?", a: "An der türkischen Küste ja: Hafenstädte und die meisten Dorfrestaurants sind im Mai und Oktober geöffnet." },
     ],
   },
 
   whatis: {
+    questions: (n) => [
+      { q: "Ist eine Blaue Reise mit Kindern geeignet?", a: `Ja, eine private Blaue Reise eignet sich sehr gut für Familien mit Kindern. Boot, Crew und Route gehören nur Ihrer Gruppe, und Sie bestimmen, welche Buchten Sie ansteuern und wie lange gebadet wird. Unsere Kabinenfahrten in der Türkei nehmen dagegen keine Kinder unter 10 Jahren auf. Passende Boote finden Sie unter [Gulet mieten in der Türkei](gulet).` },
+    ],
     meta: {
       title: "Was ist eine Blaue Reise? Bedeutung, Ablauf & Kosten | eBlueCruise",
       description: "Was ist eine Blaue Reise? Eine Woche auf einer Holz-Gulet mit Kapitän, Koch und Crew. Woher der Name kommt, wie ein Tag an Bord aussieht und was sie kostet.",
@@ -466,7 +474,6 @@ const de: Content = {
       { q: "Woher kommt der Name Blaue Reise?", a: "Vom türkischen „Mavi Yolculuk“. Schriftsteller und Künstler aus Bodrum um Cevat Şakir Kabaağaçlı, den „Fischer von Halikarnassos“, machten diese Fahrten Mitte des 20. Jahrhunderts bekannt." },
       { q: "Was kostet eine Blaue Reise in der Türkei?", a: `Eine Kabine auf einer geteilten Gulet kostet ab etwa ${cabin3} pro Person für 3 Nächte und ${cabin6} für 6 Nächte. Eine private Gulet kostet meist zwischen 5.000 € und über 50.000 € pro Woche, je nach Boot und Monat. Typische Preise pro Hafen: [Blaue Reise Türkei](turkey).` },
       { q: "Wie lange dauert eine Blaue Reise?", a: "Klassisch sieben Nächte und acht Tage, meist von Samstag bis Samstag. Im Frühjahr und Herbst sind auch Kurzreisen mit drei Nächten möglich." },
-      { q: "Ist eine Blaue Reise etwas für Familien mit Kindern?", a: "Ja, eine private Blaue Reise passt sehr gut zu Familien: Boot, Crew und Route gehören nur Ihnen, Sie bestimmen die Buchten und wie lange gebadet wird. Unsere Kabinenfahrten in der Türkei nehmen dagegen keine Kinder unter 10 Jahren auf." },
       { q: "Brauche ich Segelerfahrung?", a: "Nein. Ein Berufskapitän und seine Crew fahren das Boot, kochen und kümmern sich um Sie." },
     ],
     ctaTitle: "Bereit für Ihre Blaue Reise?",

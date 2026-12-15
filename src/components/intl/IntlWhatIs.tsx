@@ -3,7 +3,7 @@ import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 import { Rich } from "@/components/intl/Rich";
 import { IntlBrokerCard } from "@/components/intl/IntlBrokerCard";
-import { FaqList, WebPageLd, content, fmt, sec } from "@/components/intl/shared";
+import { FaqList, IntlQuestions, WebPageLd, questionsFor, content, fmt, sec } from "@/components/intl/shared";
 import { cabinFrom } from "@/lib/cabin-cruises";
 import { yachts } from "@/lib/content";
 import { PAGE_KEYS, pathFor, type Lang, type PageKey } from "@/i18n/config";
@@ -15,11 +15,12 @@ export function IntlWhatIs({ lang }: { lang: Lang }) {
   const c = content(lang).whatis;
   const n = { cabin3: fmt(cabinFrom(3), lang), cabin6: fmt(cabinFrom(6), lang) };
   const faq = c.faq(n);
+  const qs = questionsFor(c.questions, lang);
   const home = { label: ui(lang).home, href: pathFor("home", lang) };
   const target = (h?: string) => (h && (PAGE_KEYS as string[]).includes(h) ? pathFor(h as PageKey, lang) : h);
   return (
     <>
-      <WebPageLd lang={lang} keyName="whatis" name={c.meta.title} description={c.meta.description} faq={faq} />
+      <WebPageLd lang={lang} keyName="whatis" name={c.meta.title} description={c.meta.description} faq={[...qs, ...faq]} />
       <PageHero title={c.h1} subtitle={c.sub} home={home} crumbs={[{ label: c.crumb, href: pathFor("whatis", lang) }]} />
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 lg:grid-cols-[1fr_320px]">
         <article className="min-w-0">
@@ -61,6 +62,7 @@ export function IntlWhatIs({ lang }: { lang: Lang }) {
             ))}
           </div>
 
+          <IntlQuestions items={qs} lang={lang} />
           <h2 className={sec}>{c.faqH}</h2>
           <FaqList faq={faq} lang={lang} />
 

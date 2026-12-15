@@ -158,6 +158,10 @@ const es: Content = {
   },
 
   gulet: {
+    questions: (n) => [
+      { q: "¿Cuánto cuesta un crucero en goleta por Turquía?", a: `En ${n.year}, el precio mediano de una goleta privada con tripulación es de ${n.low} por semana en temporada baja y ${n.high} en temporada alta, por el barco entero. Con el barco lleno, son unos ${n.ppLow} a ${n.ppHigh} por persona. Un camarote en el minicrucero desde Bodrum cuesta desde ${n.cabin3} por persona, 3 noches. Es más barato en [temporada baja](low).` },
+      { q: "¿Cuántas personas caben en una goleta?", a: `La mayoría de las goletas que ofrecemos en Turquía admiten de ${n.guestsLow} a ${n.guestsHigh} personas. Las más pequeñas son ideales para una familia o dos parejas, y las más grandes para grupos numerosos de amigos. El número exacto de invitados y camarotes aparece en la ficha de cada barco, por ejemplo [Bella Mare](boat:bella-mare).` },
+    ],
     meta: {
       title: "Alquiler de goleta en Turquía: precios y barcos con tripulación | eBlueCruise",
       description: "Alquiler de goleta en Turquía con capitán, cocinero y tripulación: precios reales por semana del barco entero, qué incluye y goletas inspeccionadas en Bodrum, Marmaris y Fethiye.",
@@ -359,6 +363,9 @@ const es: Content = {
   },
 
   low: {
+    questions: (n) => [
+      { q: "¿Cuál es la mejor época para un crucero en goleta por Turquía?", a: `La mejor época son mayo, junio, septiembre y octubre: el agua está cálida y las calas están más tranquilas. La temporada va de abril a noviembre. Julio y agosto son los meses más calurosos y concurridos, con el mar a 26–28 °C. En mayo y octubre, además, los precios son más bajos. Más información: [crucero en goleta por Turquía](turkey).` },
+    ],
     meta: (year, save) => ({
       title: `Goleta en temporada baja ${year}: crucero en mayo y octubre | eBlueCruise`,
       description: `Goletas privadas en Turquía para mayo, principios de junio, finales de septiembre y octubre de ${year}: barcos seleccionados, precios reales por semana (normalmente un ${save}% por debajo de agosto) y las rutas adecuadas.`,
