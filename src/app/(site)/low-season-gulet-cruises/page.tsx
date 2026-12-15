@@ -117,46 +117,47 @@ const routes = [
   },
 ];
 
-const bandTitle: Record<LowSeasonRow["pick"]["band"], string> = {
-  featured: "Our low season picks",
-  value: "Best value for 6 to 12 guests",
-  mid: "Mid-range: bigger boats, bigger groups",
-  group: "For large groups",
-  premium: "Premium boats at a low season price",
+const bandTag: Record<LowSeasonRow["pick"]["band"], string> = {
+  featured: "Our pick",
+  value: "Best value",
+  mid: "Mid-range",
+  group: "Large groups",
+  premium: "Premium",
 };
-const bandOrder: LowSeasonRow["pick"]["band"][] = ["featured", "value", "mid", "group", "premium"];
+const bandOrder: LowSeasonRow["pick"]["band"][] = ["value", "mid", "group", "premium"];
+const byBand = (bands: LowSeasonRow["pick"]["band"][]) =>
+  bands.flatMap((band) => rows.filter((r) => r.pick.band === band));
 
 function BoatCard({ r }: { r: LowSeasonRow }) {
   const { y, pick } = r;
   const href = `/all-boats/${y.slug}`;
   return (
-    <article className="grid overflow-hidden rounded-2xl border border-sea-100 bg-white shadow-sm sm:grid-cols-[240px_1fr]">
-      <Link href={href} className="relative block aspect-[4/3] bg-sea-100 sm:aspect-auto">
-        {y.images[0] && <Image src={y.images[0]} alt={`${y.name} ${y.type.toLowerCase()} in ${portName(y.port)}, available in the low season`} fill sizes="(min-width: 640px) 240px, 100vw" className="object-cover" />}
+    <article className="flex flex-col overflow-hidden rounded-2xl border border-sea-100 bg-white shadow-sm">
+      <Link href={href} className="relative block aspect-[16/9] bg-sea-100">
+        {y.images[0] && <Image src={y.images[0]} alt={`${y.name} ${y.type.toLowerCase()} in ${portName(y.port)}, available in the low season`} fill sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw" className="object-cover" />}
         <span className="absolute left-3 top-3 rounded-full bg-sun-400 px-3 py-1 text-xs font-bold text-sea-950">{r.save}% below peak</span>
+        <span className="absolute right-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-sea-900">{bandTag[pick.band]}</span>
       </Link>
-      <div className="p-5">
-        <p className="text-xs font-semibold uppercase tracking-wider text-coral-500">
-          {y.type} · {portName(y.port)} · {y.lengthM ? `${y.lengthM} m · ` : ""}{y.cabins} cabins{y.guests ? ` · ${y.guests} guests` : ""}
+      <div className="flex flex-1 flex-col p-4">
+        <p className="text-[11px] font-semibold uppercase tracking-wider text-coral-500">
+          {portName(y.port)} · {y.lengthM ? `${y.lengthM} m · ` : ""}{y.cabins} cabins{y.guests ? ` · ${y.guests} guests` : ""}
         </p>
-        <h3 className="mt-1 font-display text-2xl font-bold text-sea-900">{y.name}</h3>
-        <p className="mt-2 text-slate-700"><span className="font-semibold text-sea-900">Why this boat: </span>{pick.why}</p>
-        <p className="mt-2 text-sm text-slate-600"><span className="font-semibold text-sea-900">Suggested low season route: </span>{pick.routeHint}</p>
+        <h3 className="mt-1 font-display text-xl font-bold text-sea-900"><Link href={href} className="hover:text-sea-700">{y.name}</Link></h3>
+        <p className="mt-1 font-bold text-sea-900">
+          From <Money eur={r.low} /> / week <span className="text-sm font-normal text-slate-500">(peak <Money eur={r.peak} />)</span>
+        </p>
+        {y.guests ? <p className="text-xs text-slate-500">≈ <Money eur={Math.round(r.low / y.guests)} /> per person, all {y.guests} berths full</p> : null}
+        <p className={`mt-2 text-sm text-slate-700 ${pick.band === "featured" ? "" : "line-clamp-3"}`} title={pick.band === "featured" ? undefined : pick.why}>{pick.why}</p>
+        <p className="mt-2 text-xs text-slate-600"><span className="font-semibold text-sea-900">Route: </span>{pick.routeHint}</p>
         {pick.band === "featured" && (
-          <p className="mt-3 rounded-lg bg-cream-50 px-3 py-2 text-sm text-slate-700">
+          <p className="mt-2 rounded-lg bg-cream-50 px-3 py-2 text-xs text-slate-700">
             <span className="font-semibold text-sea-900">All inclusive on request: </span>
-            we can add all meals, soft drinks and local wine to {y.name}&apos;s week as one package, priced specially for the low season.
-            Ask for it with your quote.
+            all meals, soft drinks and local wine as one package, priced specially for the low season.
           </p>
         )}
-        <p className="mt-3 font-bold text-sea-900">
-          Low season from <Money eur={r.low} /> a week{" "}
-          <span className="font-normal text-slate-500">(peak <Money eur={r.peak} />)</span>
-          {y.guests ? <span className="block text-sm font-normal text-slate-600">About <Money eur={Math.round(r.low / y.guests)} /> per person with all {y.guests} berths full</span> : null}
-        </p>
-        <div className="mt-3 flex flex-wrap gap-4 text-sm font-bold">
-          <Link href={href} className="text-sea-700 hover:text-coral-500">Photos and full details →</Link>
-          <Link href={quote(y.name)} className="text-sea-700 hover:text-coral-500">Check {y.name} for my dates →</Link>
+        <div className="mt-auto flex flex-wrap gap-x-4 gap-y-1 pt-3 text-sm font-bold">
+          <Link href={href} className="text-sea-700 hover:text-coral-500">Details →</Link>
+          <Link href={quote(y.name)} className="text-sea-700 hover:text-coral-500">Check my dates →</Link>
         </div>
       </div>
     </article>
@@ -243,6 +244,25 @@ export default function LowSeasonPage() {
             </div>
           </section>
 
+          <section id="boats" className="scroll-mt-28 space-y-8">
+            <div>
+              <h2 className="font-display text-3xl font-bold text-sea-900">The boats we pick for the low season</h2>
+              <p className="mt-2 text-slate-600">
+                Every boat here has a confirmed {lowSeasonYear} price list. We chose them for the size of the low season saving, for a spread
+                of group sizes and budgets, and for home ports that put the best quiet-month routes within reach.
+              </p>
+            </div>
+            <div>
+              <h3 className="font-display text-2xl font-bold text-sea-900">Our low season picks</h3>
+              <div className="mt-4 grid gap-5 sm:grid-cols-2">{byBand(["featured"]).map((r) => <BoatCard key={r.y.slug} r={r} />)}</div>
+            </div>
+            <div>
+              <h3 className="font-display text-2xl font-bold text-sea-900">More boats with a low season price</h3>
+              <p className="mt-1 text-sm text-slate-600">From best value to premium, and one boat for groups of up to 36.</p>
+              <div className="mt-4 grid gap-5 sm:grid-cols-2">{byBand(bandOrder).map((r) => <BoatCard key={r.y.slug} r={r} />)}</div>
+            </div>
+          </section>
+
           <section>
             <h2 className="flex items-center gap-2 font-display text-3xl font-bold text-sea-900"><CalendarDays className="text-coral-500" /> Which low season weeks</h2>
             <div className="mt-5 overflow-x-auto rounded-xl border border-sea-100">
@@ -266,26 +286,6 @@ export default function LowSeasonPage() {
               Sea temperatures are typical for the coast between Bodrum and Fethiye. For July and August too, see our{" "}
               <Link href="/blog/best-time-for-a-blue-cruise-month-by-month" className="underline">month by month guide</Link>.
             </p>
-          </section>
-
-          <section id="boats" className="scroll-mt-28 space-y-10">
-            <div>
-              <h2 className="font-display text-3xl font-bold text-sea-900">The boats we pick for the low season</h2>
-              <p className="mt-2 text-slate-600">
-                Every boat here has a confirmed {lowSeasonYear} price list. We chose them for the size of the low season saving, for a spread
-                of group sizes and budgets, and for home ports that put the best quiet-month routes within reach.
-              </p>
-            </div>
-            {bandOrder.map((band) => {
-              const list = rows.filter((r) => r.pick.band === band);
-              if (!list.length) return null;
-              return (
-                <div key={band}>
-                  <h3 className="font-display text-2xl font-bold text-sea-900">{bandTitle[band]}</h3>
-                  <div className="mt-4 space-y-5">{list.map((r) => <BoatCard key={r.y.slug} r={r} />)}</div>
-                </div>
-              );
-            })}
           </section>
 
           <section>
@@ -329,11 +329,11 @@ export default function LowSeasonPage() {
               Not day-by-day plans, but the reasons each route works better in spring and autumn. Your captain fixes the exact bays around the
               wind once you are on board.
             </p>
-            <div className="mt-5 space-y-5">
+            <div className="mt-5 grid gap-5 sm:grid-cols-2">
               {routes.map((r) => (
                 <article key={r.key} className="rounded-2xl border border-sea-100 bg-white p-5">
-                  <h3 className="font-display text-2xl font-bold text-sea-900">{r.name}</h3>
-                  <ul className="mt-3 list-disc space-y-2 pl-5 text-slate-700">{r.why.map((w) => <li key={w}>{w}</li>)}</ul>
+                  <h3 className="font-display text-xl font-bold text-sea-900">{r.name}</h3>
+                  <ul className="mt-3 list-disc space-y-2 pl-5 text-sm text-slate-700">{r.why.map((w) => <li key={w}>{w}</li>)}</ul>
                   <div className="mt-3 flex flex-wrap gap-4 text-sm font-bold">
                     {r.route && <Link href={routeHref(r.route)} className="text-sea-700 hover:text-coral-500">The full 7-night route →</Link>}
                     <Link href={r.place} className="text-sea-700 hover:text-coral-500">About the area →</Link>
