@@ -10,12 +10,15 @@ import { CabinCruiseCard } from "@/components/CabinCruiseCard";
 import { NewsletterBox } from "@/components/NewsletterBox";
 import { RouteCard } from "@/components/RouteCard";
 import { YachtCard } from "@/components/YachtCard";
-import { cabinCruises } from "@/lib/cabin-cruises";
+import { cabinCruises, cabinHref } from "@/lib/cabin-cruises";
 import { FaqJsonLd } from "@/components/FaqJsonLd";
 import { bayHref, bays } from "@/lib/bays";
 import { euro, getPrice } from "@/lib/prices";
 import { countries, routeHref, countryName, getCountryPlace, placesIn, portName, routesIn, yachts } from "@/lib/content";
 import { Money } from "@/components/Money";
+
+const TR_WHEN = "\n## When is the best time for a blue cruise in Turkey?";
+const GR_PLAN = "\n## Plan Your Greek Island Adventure";
 
 export function generateStaticParams() {
   return countries.map((c) => ({ country: c.slug }));
@@ -50,9 +53,9 @@ export default async function CountryPlacesPage({ params }: PageProps<"/places-t
       />
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 lg:grid-cols-[1fr_320px]">
         <article>
-          {p && country === "turkey" && p.body.includes("\n## When to Go") ? (
+          {p && country === "turkey" && p.body.includes(TR_WHEN) ? (
             <>
-              <Prose>{p.body.split("\n## When to Go")[0]}</Prose>
+              <Prose>{p.body.split(TR_WHEN)[0]}</Prose>
               {itins.length > 0 && (
                 <>
                   <h2 className="mt-12 mb-5 font-display text-2xl font-bold text-sea-900">Popular {n} blue cruise routes</h2>
@@ -61,8 +64,19 @@ export default async function CountryPlacesPage({ params }: PageProps<"/places-t
               )}
               <TurkeyPrices />
               <div className="mt-10">
-                <Prose>{"## When to Go" + p.body.split("\n## When to Go")[1]}</Prose>
+                <Prose>{TR_WHEN.trim() + p.body.split(TR_WHEN)[1]}</Prose>
               </div>
+            </>
+          ) : p && country === "greece" && p.body.includes(GR_PLAN) ? (
+            <>
+              <Prose>{p.body.split(GR_PLAN)[0]}</Prose>
+              <h2 className="mt-12 mb-5 font-display text-2xl font-bold text-sea-900">Popular Greece blue cruise routes</h2>
+              <div className="grid gap-5 sm:grid-cols-2">{routesIn("greece").map((r) => <RouteCard key={r.slug} route={r} />)}</div>
+              <GreeceSales />
+              <div className="mt-10">
+                <Prose>{GR_PLAN.trim() + p.body.split(GR_PLAN)[1]}</Prose>
+              </div>
+              <GreeceFaq />
             </>
           ) : p ? <Prose>{p.body}</Prose> : <p className="text-lg text-slate-700">Our detailed {n} destination guides are on the way. Meanwhile, here are the yachts and routes our guests love most in {n}.</p>}
           {country === "croatia" && <CroatiaSales />}
@@ -78,7 +92,8 @@ export default async function CountryPlacesPage({ params }: PageProps<"/places-t
               ))}
             </div>
           )}
-          {country === "turkey" && <TurkeyDestinationJsonLd places={[...list, ...bays.filter((b) => b.country === "turkey").map((b) => ({ slug: b.slug, name: b.name, lat: b.lat, lng: b.lng }))]} description={p?.seoDescription ?? ""} />}
+          {country === "turkey" && <DestinationJsonLd country="turkey" places={[...list, ...bays.filter((b) => b.country === "turkey").map((b) => ({ slug: b.slug, name: b.name, lat: b.lat, lng: b.lng }))]} description={p?.seoDescription ?? ""} />}
+          {country === "greece" && <DestinationJsonLd country="greece" places={list} description={p?.seoDescription ?? ""} />}
           <div className="mt-10"><NewsletterBox source={`places-${country}`} /></div>
           {list.length > 0 && (
             <>
@@ -98,7 +113,7 @@ export default async function CountryPlacesPage({ params }: PageProps<"/places-t
               </ul>
             </>
           )}
-          {itins.length > 0 && country !== "turkey" && (
+          {itins.length > 0 && country !== "turkey" && country !== "greece" && (
             <>
               <h2 className="mt-12 mb-5 font-display text-2xl font-bold text-sea-900">Popular {n} blue cruise routes</h2>
               <div className="grid gap-5 sm:grid-cols-2">{itins.map((r) => <RouteCard key={r.slug} route={r} />)}</div>
@@ -185,21 +200,21 @@ function TurkeyPrices() {
   );
 }
 
-/** TouristDestination schema for the Turkey guide, listing the place guides on the page. */
-function TurkeyDestinationJsonLd({ places, description }: { places: { slug: string; name: string; lat?: number; lng?: number }[]; description: string }) {
+/** TouristDestination schema for a country guide, listing the place and bay guides on the page. */
+function DestinationJsonLd({ country, places, description }: { country: "turkey" | "greece"; places: { slug: string; name: string; lat?: number; lng?: number }[]; description: string }) {
   const base = "https://ebluecruise.com";
   const data = {
     "@context": "https://schema.org",
     "@type": "TouristDestination",
-    name: "Turkey blue cruise coast",
+    name: country === "turkey" ? "Turkey blue cruise coast" : "Greek islands blue cruise",
     description,
-    url: `${base}/places-to-visit/turkey`,
-    geo: { "@type": "GeoCoordinates", latitude: 36.8, longitude: 28.5 },
-    containedInPlace: { "@type": "Country", name: "Turkey" },
+    url: `${base}/places-to-visit/${country}`,
+    ...(country === "turkey" ? { geo: { "@type": "GeoCoordinates", latitude: 36.8, longitude: 28.5 } } : {}),
+    containedInPlace: { "@type": "Country", name: countryName(country) },
     includesAttraction: places.map((x) => ({
       "@type": "TouristAttraction",
       name: x.name,
-      url: `${base}/places-to-visit/turkey/${x.slug}`,
+      url: `${base}/places-to-visit/${country}/${x.slug}`,
       ...(x.lat !== undefined ? { geo: { "@type": "GeoCoordinates", latitude: x.lat, longitude: x.lng } } : {}),
     })),
   };
@@ -262,6 +277,89 @@ function CroatiaSales() {
         Our Croatia boats sail from May to October. High season runs from mid-June to the end of August, when prices are highest. The sea is warmest from July to September. May, June, September and October are quieter and usually cheaper.
       </p>
       <h2>Croatia blue cruise questions</h2>
+      {faq.map((f) => (
+        <div key={f.q}>
+          <h3>{f.q}</h3>
+          <p>{f.a}</p>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+/** Greece: weekly prices from our Greek fleet, 2027 cabin cruise prices and the season. */
+function greeceData() {
+  const priced = yachts
+    .filter((y) => y.country === "greece" && y.type === "Gulet")
+    .map((y) => getPrice(y.slug))
+    .filter((p) => p?.from)
+    .map((p) => ({ low: p!.from!, high: Math.max(p!.from!, ...p!.rows.map((r) => r.price ?? 0)) }));
+  const cabins = cabinCruises
+    .filter((c) => c.region === "Greece")
+    .map((c) => ({ c, min: Math.min(...c.departures.map((d) => d.dbl)), max: Math.max(...c.departures.map((d) => d.dbl)) }));
+  return {
+    count: priced.length,
+    min: Math.min(...priced.map((x) => x.low)),
+    max: Math.max(...priced.map((x) => x.high)),
+    cabins,
+    cabinFrom: Math.min(...cabins.map((x) => x.min)),
+  };
+}
+
+function GreeceSales() {
+  const g = greeceData();
+  return (
+    <div className="prose-ebc mt-12">
+      <h2>Greece gulet prices</h2>
+      <p>
+        From our Greek fleet of {g.count} gulets, a private week costs from <strong><Money eur={g.min} /></strong> to{" "}
+        <strong><Money eur={g.max} /></strong> for the whole boat with crew, depending on the boat and the month. In Greece, fuel and
+        port fees are always paid from an APA on top of the charter price. Read <Link href="/what-is-apa">what APA is and how it works</Link>.
+      </p>
+      <p>
+        Travelling as two? Our 2027 cabin cruises in Greece last 7 nights, with half board plus a welcome and a farewell dinner. Prices are per
+        person in a double cabin, with a port charge paid on top:
+      </p>
+      <ul>
+        {g.cabins.map(({ c, min, max }) => (
+          <li key={c.slug}>
+            <Link href={cabinHref(c)}>{c.title}</Link>: {euro(min)} to {euro(max)}, port charge {euro(c.portCharge)}
+          </li>
+        ))}
+      </ul>
+      <p>
+        Compare these with Turkey in our <Link href="/gulet-price-index">gulet price index</Link>.
+      </p>
+      <h2>When to go</h2>
+      <p>
+        The blue cruise season in Greece runs from May to October. In July and August the meltemi, a strong northerly summer wind, blows across
+        the Cyclades and the Dodecanese, so some sailing days can be windy. June and September are the most balanced months, with warm sea and
+        long days.
+      </p>
+    </div>
+  );
+}
+
+function GreeceFaq() {
+  const g = greeceData();
+  const faq = [
+    {
+      q: "When is the best time for a blue cruise in Greece?",
+      a: "June and September are the best months for most guests, with warm sea and long days. The season runs from May to October. In July and August the meltemi wind can blow strongly in the Cyclades and the Dodecanese.",
+    },
+    {
+      q: "How many days is a blue cruise in Greece?",
+      a: `Most blue cruises in Greece last 7 nights. All our Greek routes from Kos and Rhodes are one week long, and our cabin cruises from Kos, Rhodes and Corfu also run for 7 nights.`,
+    },
+    {
+      q: "Should I book a cabin cruise or a private gulet in Greece?",
+      a: `On a private gulet the whole boat is yours and you plan the route with your captain. On a cabin cruise you book one cabin and share the boat with other guests on a fixed route, from ${euro(g.cabinFrom)} per person for 7 nights.`,
+    },
+  ];
+  return (
+    <div className="prose-ebc mt-10">
+      <FaqJsonLd faq={faq} />
+      <h2>Greece blue cruise questions</h2>
       {faq.map((f) => (
         <div key={f.q}>
           <h3>{f.q}</h3>

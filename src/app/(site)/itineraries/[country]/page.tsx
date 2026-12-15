@@ -85,6 +85,12 @@ export default async function CountryItinerariesPage({ params }: PageProps<"/iti
                   {portName(p)} routes →
                 </Link>
               </div>
+              {country === "turkey" && p === "bodrum" && (
+                <p className="mb-4 text-slate-700">
+                  For gulets, weekly prices and the best bays from this port, see our{" "}
+                  <Link href="/itineraries/turkey/bodrum" className="font-semibold text-sea-700 underline">Bodrum blue cruise</Link> guide.
+                </p>
+              )}
               <div className="grid gap-4 sm:grid-cols-2">
                 {routesIn(country, p).map((r) => <RouteCard key={r.slug} route={r} />)}
               </div>

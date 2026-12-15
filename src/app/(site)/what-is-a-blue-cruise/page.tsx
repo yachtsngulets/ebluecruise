@@ -1,3 +1,4 @@
+import { QuestionAnswers, qaSchema } from "@/components/QuestionAnswers";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -60,6 +61,11 @@ const why = [
   { icon: Star, title: "Rated 4.8 on Google", text: "Guests praise the crews, the food and the planning." },
 ];
 
+const families = {
+  q: "Is a blue cruise good for families with kids?",
+  a: "Yes, a private blue cruise suits families well. The boat, the crew and the route are only for your group, so you choose the bays and how long you stay for swimming. Cabin cruises are different: our cabin cruises in Turkey do not accept children under 10. See our [Turkey blue cruise guide](/places-to-visit/turkey) for routes.",
+};
+
 const faq = [
   { q: "What is a blue cruise?", a: "A blue cruise is a holiday on a traditional wooden gulet or a crewed yacht. You sail a short distance each day along the coast of Turkey, Greece or Croatia, swim in quiet bays, eat fresh food cooked on board and sleep in your own cabin." },
   { q: "Where does the name blue cruise come from?", a: "The name comes from the Turkish 'Mavi Yolculuk'. Writers and artists from Bodrum, led by Cevat Şakir Kabaağaçlı, known as the Fisherman of Halicarnassus, made these trips on sponge divers' boats popular in the mid 20th century." },
@@ -77,7 +83,7 @@ export default function WhatIsABlueCruisePage() {
     .filter((r) => r !== undefined);
   return (
     <>
-      <FaqJsonLd faq={faq} />
+      <FaqJsonLd faq={[...faq, ...qaSchema([families])]} />
       <section className="relative overflow-hidden bg-sea-950 text-white">
         {hero && <Image src={hero} alt="A gulet at anchor on a blue cruise in Turkey" fill priority sizes="100vw" className="object-cover opacity-45" />}
         <div className="relative mx-auto max-w-6xl px-4 py-20 sm:py-28">
@@ -213,6 +219,8 @@ export default function WhatIsABlueCruisePage() {
               {boats.map((y, i) => <YachtCard key={y.slug} yacht={y} index={i} />)}
             </div>
           </section>
+
+          <QuestionAnswers items={[families]} schema={false} className="[&>section]:mt-0" />
 
           <section>
             <h2 className="font-display text-3xl font-bold text-sea-900">Blue cruise questions</h2>

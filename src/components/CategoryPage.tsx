@@ -1,4 +1,4 @@
-import { qaSchema } from "@/components/QuestionAnswers";
+import { QuestionAnswers, qaSchema } from "@/components/QuestionAnswers";
 import { InlineLinks } from "@/components/InlineLinks";
 import { euro, getPrice } from "@/lib/prices";
 import { portHubs } from "@/lib/port-hubs";
@@ -16,6 +16,11 @@ import { boatCategories, getCategory } from "@/lib/categories";
 import { countryName, yachts } from "@/lib/content";
 import type { Metadata } from "next";
 import { Money } from "@/components/Money";
+
+const bareboatLicence = {
+  q: "Do you need a licence to bareboat charter in Turkey?",
+  a: "Yes. To bareboat charter in Turkey you need a valid skipper licence, because you sail the boat yourself with no crew on board. If you do not hold one, you can add a professional skipper to your charter. Tell us your dates and sailing experience and we will match you with the right boat.",
+};
 
 export function categoryMetadata(slug: string): Metadata {
   const c = getCategory(slug)!;
@@ -63,6 +68,7 @@ export function CategoryPage({ slug }: { slug: string }) {
         />
 
         {slug === "gulet" && <GuletSalesCopy />}
+        {slug === "bareboat" && <QuestionAnswers items={[bareboatLicence]} className="max-w-3xl" />}
 
         {!list.length && (
           <div className="mt-10 rounded-2xl bg-sea-900 p-8 text-center text-white">
