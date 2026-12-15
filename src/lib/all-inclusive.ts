@@ -36,7 +36,7 @@ export const aiBoats: AiBoat[] = [
     name: "Bella Mare",
     guests: 12,
     prices: { April: 33000, May: 40000, June: 47000, July: 54000, August: 54000, September: 47000, October: 40000 },
-    pitch: "The flagship: 38 m long with a crew of seven, two master cabins and air conditioning in every cabin. For groups who want space and service.",
+    pitch: "The flagship: 38 m long with a crew of six, two master cabins and air conditioning in every cabin. For groups who want space and service.",
   },
 ];
 
