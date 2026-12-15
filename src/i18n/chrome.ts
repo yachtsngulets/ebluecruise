@@ -50,7 +50,7 @@ export const CHROME: Record<Lang, Chrome> = {
     brokerTitle: "Senior Yachtcharter-Makler",
   },
   it: {
-    nav: { home: "Home", turkey: "Crociera in caicco Turchia", gulet: "Noleggio caicco", ports: "Porti", low: "Bassa stagione", whatis: "Cos'è la crociera blu?" },
+    nav: { home: "Home", turkey: "Crociera in Turchia", gulet: "Noleggio caicco", ports: "Porti", low: "Bassa stagione", whatis: "Cos'è la crociera blu?" },
     menu: "Apri il menu",
     language: "Lingua",
     footerAbout: "Broker di yacht charter ed esperti locali della costa turca dal 2011. Crociere in caicco privato con equipaggio da Bodrum, Marmaris, Fethiye e Göcek.",
@@ -73,7 +73,7 @@ export const CHROME: Record<Lang, Chrome> = {
     brokerTitle: "Senior Yacht Charter Broker",
   },
   es: {
-    nav: { home: "Inicio", turkey: "Crucero en goleta por Turquía", gulet: "Alquiler de goleta", ports: "Puertos", low: "Temporada baja", whatis: "¿Qué es un crucero azul?" },
+    nav: { home: "Inicio", turkey: "Crucero en Turquía", gulet: "Alquiler de goleta", ports: "Puertos", low: "Temporada baja", whatis: "¿Qué es un crucero azul?" },
     menu: "Abrir el menú",
     language: "Idioma",
     footerAbout: "Brókers de alquiler de yates y expertos locales en la costa turca desde 2011. Cruceros en goleta privada con tripulación desde Bodrum, Marmaris, Fethiye y Göcek.",

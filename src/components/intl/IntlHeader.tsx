@@ -32,11 +32,11 @@ export function IntlHeader({ lang }: { lang: Lang }) {
           <span className="text-sun-400">e</span><span className="text-sea-700">blue</span><span className="text-sun-400">cruise</span><span className="text-sm font-normal text-sea-950/70">.com</span>
         </Link>
 
-        <nav className="ml-auto hidden items-center lg:flex" aria-label={c.nav.home}>
+        <nav className="ml-auto hidden items-center xl:flex" aria-label={c.nav.home}>
           <ul className="flex items-center">
             {items.map((i) => (
               <li key={i.label} className="group relative">
-                <Link href={i.href} className="whitespace-nowrap px-2 py-2 text-sm font-semibold tracking-wide text-sea-950 decoration-2 underline-offset-8 hover:underline xl:px-3">
+                <Link href={i.href} className="whitespace-nowrap px-2 py-2 text-sm font-semibold tracking-wide text-sea-950 decoration-2 underline-offset-8 hover:underline 2xl:px-3">
                   {i.label}
                 </Link>
                 {i.children && (
@@ -58,7 +58,7 @@ export function IntlHeader({ lang }: { lang: Lang }) {
           <LanguageSwitcher className="ml-2" label={c.language} />
         </nav>
 
-        <div className="flex items-center gap-1 lg:hidden">
+        <div className="flex items-center gap-1 xl:hidden">
           <CurrencySelect />
           <LanguageSwitcher label={c.language} />
           <button className="rounded p-2 text-sea-950" aria-label={c.menu} aria-expanded={open} onClick={() => setOpen((v) => !v)}>
@@ -70,7 +70,7 @@ export function IntlHeader({ lang }: { lang: Lang }) {
       </div>
 
       {open && (
-        <nav className="border-t border-sea-950/10 bg-white px-4 pb-4 lg:hidden" aria-label={c.menu}>
+        <nav className="border-t border-sea-950/10 bg-white px-4 pb-4 xl:hidden" aria-label={c.menu}>
           <Link href={quote} onClick={() => setOpen(false)} className="my-3 block rounded-full bg-sun-400 py-2 text-center font-bold uppercase text-sea-950">
             {t.getQuote}
           </Link>
