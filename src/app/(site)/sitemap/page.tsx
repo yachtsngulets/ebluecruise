@@ -51,6 +51,7 @@ export default function SitemapPage() {
     { label: "Blog", href: "/blog" },
     { label: "FAQ", href: "/faq" },
     { label: "What Is APA?", href: "/what-is-apa" },
+    { label: "Magazine 2027", href: "/magazine" },
     { label: "Booking Conditions", href: "/booking-conditions" },
     { label: "Privacy Policy", href: "/privacy-policy" },
     { label: "Cookie Policy", href: "/cookie-policy" },
