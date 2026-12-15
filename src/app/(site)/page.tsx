@@ -138,7 +138,7 @@ const orgLd = {
 function SectionTitle({ eyebrow, title }: { eyebrow?: string; title: string }) {
   return (
     <div className="mb-8 text-center">
-      {eyebrow && <p className="text-sm font-semibold uppercase tracking-widest text-coral-500">{eyebrow}</p>}
+      {eyebrow && <p className="text-sm font-semibold uppercase tracking-widest text-sea-500">{eyebrow}</p>}
       <h2 className="mt-2 font-display text-3xl font-bold text-sea-900 sm:text-4xl">{title}</h2>
     </div>
   );
@@ -152,8 +152,8 @@ export default function HomePage() {
       {/* Hero */}
       <section className="relative overflow-hidden bg-sea-900 text-white">
         <Image src={heroPhoto} alt="Bella Mare gulet on a private blue cruise in Turkey" fill priority sizes="100vw" className="object-cover" />
-        <div className="absolute inset-0 bg-gradient-to-b from-sea-950/70 via-sea-900/40 to-sea-950/80" />
-        <div className="relative mx-auto max-w-5xl px-4 pb-14 pt-12 text-center sm:pb-20 sm:pt-28">
+        <div className="absolute inset-0 bg-gradient-to-b from-sea-950/55 via-sea-950/25 to-sea-950/75" />
+        <div className="relative mx-auto max-w-5xl px-4 pb-14 pt-12 text-center [text-shadow:0_1px_12px_rgb(0_0_0/0.35)] sm:pb-20 sm:pt-28">
           <p className="font-display text-2xl italic text-cream-100 sm:text-3xl">Sail the Blue, Live the Dream</p>
           <h1 className="mt-4 font-display text-4xl font-bold leading-tight sm:text-6xl">
             Blue Cruise Holidays in the Mediterranean
@@ -161,9 +161,9 @@ export default function HomePage() {
           <p className="mx-auto mt-6 max-w-3xl text-base text-white/90 sm:text-lg">
             A blue cruise is a week-long holiday on a traditional wooden gulet, sailing between quiet bays in Turkey, Greece and Croatia
             with a private crew. You swim in hidden coves, eat meals cooked on board and sleep at anchor. Start with a{" "}
-            <Link href="/places-to-visit/turkey" className="font-semibold text-sun-400 underline">blue cruise in Turkey</Link>, the islands of{" "}
-            <Link href="/places-to-visit/greece" className="font-semibold text-sun-400 underline">Greece</Link> or the coast of{" "}
-            <Link href="/places-to-visit/croatia" className="font-semibold text-sun-400 underline">Croatia</Link>.
+            <Link href="/places-to-visit/turkey" className="font-semibold text-white underline decoration-white/60">blue cruise in Turkey</Link>, the islands of{" "}
+            <Link href="/places-to-visit/greece" className="font-semibold text-white underline decoration-white/60">Greece</Link> or the coast of{" "}
+            <Link href="/places-to-visit/croatia" className="font-semibold text-white underline decoration-white/60">Croatia</Link>.
           </p>
           <div className="mt-8 sm:mt-10">
             <YachtSearch yachts={searchBoats} />
@@ -182,7 +182,7 @@ export default function HomePage() {
       <TrustBar dark />
 
       {/* Last minute */}
-      <section className="bg-sun-400 py-6 text-center text-sea-950">
+      <section className="bg-sea-100 py-6 text-center text-sea-900">
         <p className="font-display text-2xl font-bold">
           <Link href="/cabin-charter" className="hover:underline">2027 Cabin Charter Prices Are Out →</Link>
         </p>
@@ -406,10 +406,10 @@ export default function HomePage() {
       </section>
 
       {/* CTA */}
-      <section className="bg-coral-500 py-14 text-center text-sea-950">
+      <section className="bg-sea-700 py-14 text-center text-white">
         <h2 className="font-display text-3xl font-bold">Ready to Sail?</h2>
         <p className="mt-3">Contact ebluecruise.com today to lock in your blue cruise holiday.</p>
-        <Link href="/get-a-quote" className="mt-6 inline-block rounded-full bg-sea-900 px-8 py-3 font-bold uppercase text-sun-400 hover:bg-sea-950">
+        <Link href="/get-a-quote" className="mt-6 inline-block rounded-full bg-sun-400 px-8 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">
           Get A Quote
         </Link>
       </section>
