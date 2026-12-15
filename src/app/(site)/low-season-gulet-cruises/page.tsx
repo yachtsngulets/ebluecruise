@@ -142,6 +142,13 @@ function BoatCard({ r }: { r: LowSeasonRow }) {
         <h3 className="mt-1 font-display text-2xl font-bold text-sea-900">{y.name}</h3>
         <p className="mt-2 text-slate-700"><span className="font-semibold text-sea-900">Why this boat: </span>{pick.why}</p>
         <p className="mt-2 text-sm text-slate-600"><span className="font-semibold text-sea-900">Suggested low season route: </span>{pick.routeHint}</p>
+        {pick.band === "featured" && (
+          <p className="mt-3 rounded-lg bg-cream-50 px-3 py-2 text-sm text-slate-700">
+            <span className="font-semibold text-sea-900">All inclusive on request: </span>
+            we can add all meals, soft drinks and local wine to {y.name}&apos;s week as one package, priced specially for the low season.
+            Ask for it with your quote.
+          </p>
+        )}
         <p className="mt-3 font-bold text-sea-900">
           Low season from <Money eur={r.low} /> a week{" "}
           <span className="font-normal text-slate-500">(peak <Money eur={r.peak} />)</span>
@@ -180,6 +187,10 @@ export default function LowSeasonPage() {
     {
       q: "Are restaurants and villages open in the low season?",
       a: "On the Turkish coast, yes: harbour towns and most village restaurants stay open through May and October. Some small Greek island tavernas close towards the end of October.",
+    },
+    {
+      q: "Can we make a low season week all inclusive?",
+      a: "Yes. On our four featured boats, Prenses Esila, Prenses Bugce, Kaptan Mehmet Buğra and Bella Mare, we can add a full board and drinks package to the charter at a special low season price. Ask for it when you send your dates and we quote one total.",
     },
     {
       q: "What changes on board in low season?",
