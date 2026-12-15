@@ -3,8 +3,8 @@ import { site } from "@/lib/site";
 
 export type Crumb = { label: string; href: string };
 
-export function Breadcrumbs({ items }: { items: Crumb[] }) {
-  const all = [{ label: "Home", href: "/" }, ...items];
+export function Breadcrumbs({ items, home = { label: "Home", href: "/" } }: { items: Crumb[]; home?: Crumb }) {
+  const all = [home, ...items];
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",

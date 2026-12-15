@@ -2,6 +2,8 @@
 
 import { createAdminClient } from "@/lib/supabase/admin";
 import { notifyOffice } from "@/lib/notify";
+import { isLang, LANG_META } from "@/i18n/config";
+import { FORMS } from "@/i18n/forms";
 
 export type QuoteState =
   | { status: "sent"; name: string }
@@ -34,14 +36,19 @@ export async function requestQuote(_prev: QuoteState, form: FormData): Promise<Q
     message: str(form, "message", 3000),
     sourcePage: str(form, "sourcePage", 200),
   };
+  // Language pilot: German, Italian and Spanish pages post their language so the office knows how the guest wrote.
+  const langRaw = str(form, "lang", 2);
+  const lang = isLang(langRaw) ? langRaw : "en";
+  const err = FORMS[lang].errors;
+  const langNote = lang === "en" ? "" : `${LANG_META[lang].label} (${lang.toUpperCase()}) page`;
   // Honeypot: real visitors never fill this hidden field
   if (str(form, "website")) return { status: "sent", name: v.name };
 
-  if (!v.name) return { status: "error", message: "Please tell us your name.", values: v };
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email)) return { status: "error", message: "Please enter a valid email address.", values: v };
-  if (!v.phone) return { status: "error", message: "Please enter your WhatsApp phone number.", values: v };
-  if (form.get("consent") !== "yes") return { status: "error", message: "Please tick the privacy consent box to send your request.", values: v };
-  if (v.dateFrom && v.dateTo && v.dateTo < v.dateFrom) return { status: "error", message: "The end date is before the start date.", values: v };
+  if (!v.name) return { status: "error", message: err.name, values: v };
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email)) return { status: "error", message: err.email, values: v };
+  if (!v.phone) return { status: "error", message: err.phone, values: v };
+  if (form.get("consent") !== "yes") return { status: "error", message: err.consent, values: v };
+  if (v.dateFrom && v.dateTo && v.dateTo < v.dateFrom) return { status: "error", message: err.dates, values: v };
 
   const summary = [
     `Name: ${v.name}`,
@@ -54,6 +61,7 @@ export async function requestQuote(_prev: QuoteState, form: FormData): Promise<Q
     v.guests && `Guests: ${v.guests}`,
     v.budget && `Budget: ${v.budget}`,
     v.message && `Message: ${v.message}`,
+    langNote && `Language: ${langNote}`,
   ]
     .filter(Boolean)
     .join("\n");
@@ -95,11 +103,12 @@ export async function requestQuote(_prev: QuoteState, form: FormData): Promise<Q
           ["Number of guests", v.guests],
           ["Budget", v.budget],
           ["Message", v.message],
+          ["Guest language", langNote],
         ],
       },
       { title: "Source", rows: [["Privacy consent", `Agreed on ${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC`], ["Sent from page", v.sourcePage && `https://ebluecruise.com${v.sourcePage}`, "link"]] },
     ],
-    subject: `New quote request: ${v.name}${v.interest ? ` (${v.interest})` : ""}`, text: summary, replyTo: { email: v.email, name: v.name } });
+    subject: `${lang === "en" ? "" : `[${lang.toUpperCase()}] `}New quote request: ${v.name}${v.interest ? ` (${v.interest})` : ""}`, text: summary, replyTo: { email: v.email, name: v.name } });
 
   if (saved || emailed) return { status: "sent", name: v.name };
   return { status: "manual", summary };

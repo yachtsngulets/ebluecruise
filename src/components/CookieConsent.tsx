@@ -2,7 +2,48 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { useLang } from "@/i18n/LangProvider";
+import type { AnyLang } from "@/i18n/config";
 import { CONSENT_KEY, CONSENT_VERSION, GA_ID, OPEN_CONSENT_EVENT, consentModeState, readConsent, type ConsentChoice } from "@/lib/consent";
+
+const T: Record<AnyLang, Record<string, string>> = {
+  en: {
+    region: "Cookie consent", title: "Your cookie choices",
+    body: "We use necessary cookies to run this site. With your permission, we also use analytics and marketing cookies to understand site traffic, improve our service and measure our ads. You can change your choice at any time.",
+    policy: "Cookie Policy", manage: "Manage preferences", necessary: "Necessary only", accept: "Accept all", prefs: "Cookie preferences", close: "Close",
+    choose: "Choose which cookies we may use. Read more in our", save: "Save choices",
+    nTitle: "Strictly necessary", nText: "Needed for the site to work, for example keeping you signed in to the charter portal and remembering this choice. Always on.",
+    aTitle: "Analytics", aText: "Helps us understand how visitors use the site (Google Analytics), so we can improve it. No data is collected until you allow it.",
+    mTitle: "Marketing", mText: "Lets us measure our advertising and show relevant ads on other platforms such as Google and Meta.", settings: "Cookie settings",
+  },
+  de: {
+    region: "Cookie-Einwilligung", title: "Ihre Cookie-Auswahl",
+    body: "Wir verwenden notwendige Cookies, damit diese Website funktioniert. Mit Ihrer Erlaubnis nutzen wir außerdem Analyse- und Marketing-Cookies, um die Nutzung der Website zu verstehen, unseren Service zu verbessern und unsere Werbung zu messen. Sie können Ihre Auswahl jederzeit ändern.",
+    policy: "Cookie-Richtlinie (Englisch)", manage: "Einstellungen", necessary: "Nur notwendige", accept: "Alle akzeptieren", prefs: "Cookie-Einstellungen", close: "Schließen",
+    choose: "Wählen Sie, welche Cookies wir verwenden dürfen. Mehr dazu in unserer", save: "Auswahl speichern",
+    nTitle: "Unbedingt notwendig", nText: "Für den Betrieb der Website nötig, zum Beispiel um Sie im Charter-Portal angemeldet zu halten und diese Auswahl zu speichern. Immer aktiv.",
+    aTitle: "Analyse", aText: "Hilft uns zu verstehen, wie Besucher die Website nutzen (Google Analytics), damit wir sie verbessern können. Ohne Ihre Erlaubnis werden keine Daten erhoben.",
+    mTitle: "Marketing", mText: "Ermöglicht es uns, unsere Werbung zu messen und passende Anzeigen auf Plattformen wie Google und Meta zu zeigen.", settings: "Cookie-Einstellungen",
+  },
+  it: {
+    region: "Consenso ai cookie", title: "Le tue scelte sui cookie",
+    body: "Usiamo i cookie necessari per far funzionare il sito. Con il tuo permesso usiamo anche cookie di analisi e di marketing per capire il traffico del sito, migliorare il servizio e misurare i nostri annunci. Puoi cambiare scelta in qualsiasi momento.",
+    policy: "Cookie Policy (in inglese)", manage: "Gestisci preferenze", necessary: "Solo necessari", accept: "Accetta tutti", prefs: "Preferenze cookie", close: "Chiudi",
+    choose: "Scegli quali cookie possiamo usare. Maggiori dettagli nella nostra", save: "Salva le scelte",
+    nTitle: "Strettamente necessari", nText: "Servono al funzionamento del sito, per esempio per mantenere l'accesso al portale charter e ricordare questa scelta. Sempre attivi.",
+    aTitle: "Analisi", aText: "Ci aiutano a capire come i visitatori usano il sito (Google Analytics) per migliorarlo. Nessun dato viene raccolto finché non lo permetti.",
+    mTitle: "Marketing", mText: "Ci permettono di misurare la nostra pubblicità e mostrare annunci pertinenti su piattaforme come Google e Meta.", settings: "Impostazioni cookie",
+  },
+  es: {
+    region: "Consentimiento de cookies", title: "Tus preferencias de cookies",
+    body: "Usamos cookies necesarias para que este sitio funcione. Con tu permiso, también usamos cookies de análisis y de marketing para entender el tráfico, mejorar nuestro servicio y medir nuestros anuncios. Puedes cambiar tu elección en cualquier momento.",
+    policy: "Política de cookies (en inglés)", manage: "Configurar", necessary: "Solo necesarias", accept: "Aceptar todas", prefs: "Preferencias de cookies", close: "Cerrar",
+    choose: "Elige qué cookies podemos usar. Más información en nuestra", save: "Guardar selección",
+    nTitle: "Estrictamente necesarias", nText: "Necesarias para que el sitio funcione, por ejemplo para mantener tu sesión en el portal de chárter y recordar esta elección. Siempre activas.",
+    aTitle: "Análisis", aText: "Nos ayudan a entender cómo se usa el sitio (Google Analytics) para mejorarlo. No se recoge ningún dato hasta que lo permitas.",
+    mTitle: "Marketing", mText: "Nos permiten medir nuestra publicidad y mostrar anuncios relevantes en plataformas como Google y Meta.", settings: "Configuración de cookies",
+  },
+};
 
 type Gtag = (...args: unknown[]) => void;
 declare global {
@@ -43,6 +84,7 @@ function apply(c: Pick<ConsentChoice, "analytics" | "marketing">) {
 }
 
 export function CookieConsent() {
+  const t = T[useLang()];
   const [banner, setBanner] = useState(false);
   const [panel, setPanel] = useState(false);
   const [analytics, setAnalytics] = useState(false);
@@ -98,7 +140,7 @@ export function CookieConsent() {
       {banner && !panel && (
         <section
           role="region"
-          aria-label="Cookie consent"
+          aria-label={t.region}
           className="fixed inset-x-3 bottom-3 z-[60] mx-auto max-w-6xl rounded-2xl border border-sea-100 bg-white p-4 shadow-2xl sm:p-5 lg:bottom-6"
         >
           <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:gap-8">
@@ -110,25 +152,24 @@ export function CookieConsent() {
                 </svg>
               </span>
               <div>
-                <p className="font-bold text-sea-950">Your cookie choices</p>
+                <p className="font-bold text-sea-950">{t.title}</p>
                 <p className="mt-1 text-sm leading-relaxed text-slate-600">
-                  We use necessary cookies to run this site. With your permission, we also use analytics and marketing cookies to understand
-                  site traffic, improve our service and measure our ads. You can change your choice at any time.{" "}
+                  {t.body}{" "}
                   <Link href="/cookie-policy" className="font-semibold text-sea-700 underline">
-                    Cookie Policy
+                    {t.policy}
                   </Link>
                 </p>
               </div>
             </div>
             <div className="grid shrink-0 grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:justify-end">
               <button type="button" onClick={() => setPanel(true)} className={`${secondary} col-span-2 sm:col-span-1`}>
-                Manage preferences
+                {t.manage}
               </button>
               <button type="button" onClick={() => save({ analytics: false, marketing: false })} className={primary}>
-                Necessary only
+                {t.necessary}
               </button>
               <button type="button" onClick={() => save({ analytics: true, marketing: true })} className={primary}>
-                Accept all
+                {t.accept}
               </button>
             </div>
           </div>
@@ -148,33 +189,33 @@ export function CookieConsent() {
           >
             <div className="flex items-start justify-between gap-4">
               <h2 id="cookie-prefs-title" className="font-display text-xl font-bold text-sea-950">
-                Cookie preferences
+                {t.prefs}
               </h2>
-              <button type="button" onClick={() => setPanel(false)} aria-label="Close" className="-m-1 p-1 text-2xl leading-none text-slate-400 hover:text-sea-900">
+              <button type="button" onClick={() => setPanel(false)} aria-label={t.close} className="-m-1 p-1 text-2xl leading-none text-slate-400 hover:text-sea-900">
                 ×
               </button>
             </div>
             <p className="mt-2 text-sm text-slate-600">
-              Choose which cookies we may use. Read more in our{" "}
+              {t.choose}{" "}
               <Link href="/cookie-policy" onClick={() => setPanel(false)} className="font-semibold text-sea-700 underline">
-                Cookie Policy
+                {t.policy}
               </Link>
               .
             </p>
             <ul className="mt-5 divide-y divide-sea-100 border-y border-sea-100">
-              <Category title="Strictly necessary" text="Needed for the site to work, for example keeping you signed in to the charter portal and remembering this choice. Always on." checked disabled />
-              <Category title="Analytics" text="Helps us understand how visitors use the site (Google Analytics), so we can improve it. No data is collected until you allow it." checked={analytics} onChange={setAnalytics} />
-              <Category title="Marketing" text="Lets us measure our advertising and show relevant ads on other platforms such as Google and Meta." checked={marketing} onChange={setMarketing} />
+              <Category title={t.nTitle} text={t.nText} checked disabled />
+              <Category title={t.aTitle} text={t.aText} checked={analytics} onChange={setAnalytics} />
+              <Category title={t.mTitle} text={t.mText} checked={marketing} onChange={setMarketing} />
             </ul>
             <div className="mt-5 grid grid-cols-1 gap-2 sm:grid-cols-3">
               <button type="button" onClick={() => save({ analytics: false, marketing: false })} className={secondary}>
-                Necessary only
+                {t.necessary}
               </button>
               <button type="button" onClick={() => save({ analytics, marketing })} className={secondary}>
-                Save choices
+                {t.save}
               </button>
               <button type="button" onClick={() => save({ analytics: true, marketing: true })} className={primary}>
-                Accept all
+                {t.accept}
               </button>
             </div>
           </div>
@@ -209,9 +250,10 @@ function Category({ title, text, checked, disabled, onChange }: { title: string;
 
 /** Footer link that reopens the preferences panel. */
 export function CookieSettingsButton({ className }: { className?: string }) {
+  const t = T[useLang()];
   return (
     <button type="button" onClick={() => window.dispatchEvent(new Event(OPEN_CONSENT_EVENT))} className={className}>
-      Cookie settings
+      {t.settings}
     </button>
   );
 }

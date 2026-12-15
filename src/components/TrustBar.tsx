@@ -1,9 +1,11 @@
 import { ShieldCheck, CalendarCheck, Clock, BadgePercent } from "lucide-react";
-import { trustPoints } from "@/lib/site";
+import type { AnyLang } from "@/i18n/config";
+import { ui } from "@/i18n/ui";
 
 const icons = [CalendarCheck, ShieldCheck, Clock, BadgePercent];
 
-export function TrustBar({ dark = false }: { dark?: boolean }) {
+export function TrustBar({ dark = false, lang = "en" }: { dark?: boolean; lang?: AnyLang }) {
+  const trustPoints = ui(lang).trust;
   return (
     <div className={dark ? "bg-sea-950 text-white" : "border-y border-sea-100 bg-white"}>
       <ul className="mx-auto grid max-w-6xl grid-cols-2 gap-4 px-4 py-5 lg:grid-cols-4">

@@ -72,6 +72,14 @@ export function Footer() {
         </div>
       )}
       <div className="border-t border-white/10 px-4 py-5 text-center text-xs leading-relaxed text-white/60">
+        <p className="mb-3">
+          {/* The German, Italian and Spanish pilot sections (each page also links its own translation via hreflang and the header switcher). */}
+          <a href="/de" hrefLang="de" lang="de" className="hover:text-sun-400">Blaue Reise auf Deutsch</a>
+          {" · "}
+          <a href="/it" hrefLang="it" lang="it" className="hover:text-sun-400">Crociera in caicco in italiano</a>
+          {" · "}
+          <a href="/es" hrefLang="es" lang="es" className="hover:text-sun-400">Crucero en goleta en español</a>
+        </p>
         <p className="mb-2 font-semibold text-white/80">Licensed TÜRSAB travel agency · Licence No. {site.legal.licence}</p>
         <p>© {site.since}–2026 ebluecruise.com. All rights reserved.</p>
         <p className="mt-1">
