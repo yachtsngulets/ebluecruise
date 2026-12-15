@@ -32,7 +32,7 @@ export const lowSeasonPicks: LowSeasonPick[] = [
   {
     slug: "bella-mare",
     band: "featured",
-    why: "A 38 m gulet with a crew of seven, a hostess among them, and air conditioning in every cabin and the saloon. Her size suits a longer, one-way week: in spring and autumn the service stays exactly the same while the price falls, and she is also one of the three boats with a fixed all inclusive package from Bodrum.",
+    why: "A 38 m gulet with a full crew, a hostess among them, and air conditioning in every cabin and the saloon. Her size suits a longer, one-way week: in spring and autumn the service stays exactly the same while the price falls, and she is also one of the three boats with a fixed all inclusive package from Bodrum.",
     routeHint: "One way from Bodrum through the Gulf of Hisarönü to Göcek",
   },
   {

@@ -8,7 +8,7 @@ import { euro, getPrice } from "@/lib/prices";
 import { site } from "@/lib/site";
 
 /** Update this date whenever 2027 price lists are added or changed. */
-const UPDATED = "2026-12-14";
+const UPDATED = "2026-12-15";
 const YEAR = 2027;
 
 export const metadata: Metadata = {

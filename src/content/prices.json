@@ -548,38 +548,40 @@
    }
   ],
   "from": 5000,
-  "source": "golden"
+  "source": "golden",
+  "year": 2027
  },
  "prenses-esila": {
-  "unit": "day",
+  "unit": "week",
   "rows": [
    {
     "label": "May",
-    "price": 2000
+    "price": 17500
    },
    {
     "label": "June",
-    "price": 3000
+    "price": 21000
    },
    {
     "label": "July",
-    "price": 3500
+    "price": 28000
    },
    {
     "label": "August",
-    "price": 3500
+    "price": 30100
    },
    {
     "label": "September",
-    "price": 3000
+    "price": 21000
    },
    {
     "label": "October",
-    "price": 2000
+    "price": 17500
    }
   ],
-  "from": 2000,
-  "source": "golden"
+  "from": 17500,
+  "source": "mirya",
+  "year": 2027
  },
  "ulucinar": {
   "unit": "day",
@@ -711,35 +713,36 @@
   "source": "mirya"
  },
  "prenses-bugce": {
-  "unit": "day",
+  "unit": "week",
   "rows": [
    {
     "label": "May",
-    "price": 2500
+    "price": 17500
    },
    {
     "label": "June",
-    "price": 3500
+    "price": 21000
    },
    {
     "label": "July",
-    "price": 4250
+    "price": 28000
    },
    {
     "label": "August",
-    "price": 4250
+    "price": 30100
    },
    {
     "label": "September",
-    "price": 3500
+    "price": 21000
    },
    {
     "label": "October",
-    "price": 2500
+    "price": 17500
    }
   ],
-  "from": 2500,
-  "source": "golden"
+  "from": 17500,
+  "source": "mirya",
+  "year": 2027
  },
  "coral": {
   "unit": "day",
@@ -1271,7 +1274,8 @@
    }
   ],
   "from": 3600,
-  "source": "mirya"
+  "source": "mirya",
+  "year": 2027
  },
  "ugur-2005": {
   "unit": "day",
