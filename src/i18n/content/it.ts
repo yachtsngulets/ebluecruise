@@ -471,10 +471,10 @@ const it: Content = {
     faq: ({ cabin3, cabin6 }) => [
       { q: "Cos'è la crociera blu?", a: "Una vacanza su un caicco tradizionale in legno o su uno yacht con equipaggio. Ogni giorno navighi un breve tratto lungo la costa, fai il bagno in baie tranquille, mangi piatti cucinati a bordo e dormi nella tua cabina." },
       { q: "Da dove viene il nome crociera blu?", a: "Dal turco \"Mavi Yolculuk\". Scrittori e artisti di Bodrum, guidati da Cevat Şakir Kabaağaçlı, il \"Pescatore di Alicarnasso\", resero famosi questi viaggi a metà del Novecento." },
-      { q: "Quanto costa una crociera in caicco in Turchia?", a: `Una cabina su un caicco condiviso parte da circa ${cabin3} a persona per 3 notti e ${cabin6} per 6 notti. Un caicco privato costa in genere da 5.000 € a oltre 50.000 € a settimana, secondo la barca e il mese. Prezzi tipici per porto: [crociera in caicco in Turchia](turkey).` },
+      { q: "Cosa è incluso nel prezzo di una crociera blu?", a: "Su quasi tutti i caicchi in Turchia il prezzo comprende barca, capitano, equipaggio, carburante e tasse portuali; cibo e bevande sono a parte. Su yacht a motore e alcuni grandi caicchi carburante e porti si pagano con l'APA, un fondo cassa versato al capitano. Prezzi aggiornati: [noleggio caicco in Turchia](gulet)." },
       { q: "Quanto dura una crociera blu?", a: "La formula classica è di sette notti e otto giorni, di solito da sabato a sabato. In primavera e in autunno si possono fare anche crociere brevi di tre notti." },
       { q: "La crociera blu va bene per famiglie con bambini?", a: "Sì, una crociera privata è perfetta per le famiglie: barca, equipaggio e itinerario sono solo vostri e decidete voi le baie e quanto restare in acqua. Le nostre crociere in cabina in Turchia invece non accettano bambini sotto i 10 anni." },
-      { q: "Serve esperienza di vela?", a: "No. Un capitano professionista e il suo equipaggio conducono la barca, cucinano e si prendono cura di te." },
+      { q: "Chi conduce il caicco durante la crociera blu?", a: "Un capitano professionista con il suo equipaggio. Non serve esperienza di vela: l'equipaggio cucina anche e si prende cura di te." },
     ],
     ctaTitle: "Pronto per la tua crociera blu?",
     ctaText: "Indicaci le date e quante persone siete. Entro 24 ore ricevi una breve lista di barche adatte, con prezzi chiari.",

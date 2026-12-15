@@ -472,9 +472,9 @@ const de: Content = {
     faq: ({ cabin3, cabin6 }) => [
       { q: "Was ist eine Blaue Reise?", a: "Ein Urlaub auf einer traditionellen Holz-Gulet oder einer Yacht mit Crew. Sie fahren jeden Tag ein kurzes Stück an der Küste entlang, baden in stillen Buchten, essen frisch an Bord Gekochtes und schlafen in Ihrer eigenen Kabine." },
       { q: "Woher kommt der Name Blaue Reise?", a: "Vom türkischen „Mavi Yolculuk“. Schriftsteller und Künstler aus Bodrum um Cevat Şakir Kabaağaçlı, den „Fischer von Halikarnassos“, machten diese Fahrten Mitte des 20. Jahrhunderts bekannt." },
-      { q: "Was kostet eine Blaue Reise in der Türkei?", a: `Eine Kabine auf einer geteilten Gulet kostet ab etwa ${cabin3} pro Person für 3 Nächte und ${cabin6} für 6 Nächte. Eine private Gulet kostet meist zwischen 5.000 € und über 50.000 € pro Woche, je nach Boot und Monat. Typische Preise pro Hafen: [Blaue Reise Türkei](turkey).` },
+      { q: "Was kostet eine Kabine auf einer Blauen Reise?", a: `Auf einer Kabinenfahrt in der Türkei zahlen Sie ab ${cabin3} pro Person für 3 Nächte und ${cabin6} für 6 Nächte, mit Vollpension und fester Route. Was eine private Gulet für Ihre Gruppe kostet, lesen Sie unter [Gulet mieten in der Türkei](gulet).` },
       { q: "Wie lange dauert eine Blaue Reise?", a: "Klassisch sieben Nächte und acht Tage, meist von Samstag bis Samstag. Im Frühjahr und Herbst sind auch Kurzreisen mit drei Nächten möglich." },
-      { q: "Brauche ich Segelerfahrung?", a: "Nein. Ein Berufskapitän und seine Crew fahren das Boot, kochen und kümmern sich um Sie." },
+      { q: "Wer steuert die Gulet auf einer Blauen Reise?", a: "Ein Berufskapitän mit seiner Crew. Segelerfahrung brauchen Sie nicht, die Crew kocht auch und kümmert sich um Sie." },
     ],
     ctaTitle: "Bereit für Ihre Blaue Reise?",
     ctaText: "Nennen Sie uns Reisezeit und Gruppengröße. Innerhalb von 24 Stunden erhalten Sie eine kurze Liste passender Yachten mit klaren Preisen.",
