@@ -36,14 +36,14 @@ export function Header() {
     <header className="sticky top-0 z-30 border-b border-sea-950/10 bg-white shadow-sm backdrop-blur">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4">
         <Link href="/" className="mr-6 shrink-0 font-display text-xl font-bold text-sea-950 xl:mr-12">
-          e<span className="text-sea-700">blue</span>cruise<span className="text-sm font-normal text-sea-950/70">.com</span>
+          <span className="text-sun-400">e</span><span className="text-sea-700">blue</span>cruise<span className="text-sm font-normal text-sea-950/70">.com</span>
         </Link>
 
         <nav className="ml-auto hidden items-center lg:flex" aria-label="Main">
           <ul className="flex items-center">{navLeft.map((i) => <DesktopItem key={i.href} item={i} />)}</ul>
           <Link
             href="/get-a-quote"
-            className="mx-2 whitespace-nowrap rounded-full bg-sea-900 px-4 py-2 text-sm font-bold uppercase tracking-wide text-white shadow hover:bg-sea-950 xl:mx-4 xl:px-5"
+            className="mx-2 whitespace-nowrap rounded-full bg-sun-400 px-4 py-2 text-sm font-bold uppercase tracking-wide text-sea-950 shadow hover:bg-sun-500 xl:mx-4 xl:px-5"
           >
             Get A Quote
           </Link>
@@ -71,7 +71,7 @@ export function Header() {
           <Link
             href="/get-a-quote"
             onClick={() => setOpen(false)}
-            className="my-3 block rounded-full bg-sea-900 py-2 text-center font-bold uppercase text-white"
+            className="my-3 block rounded-full bg-sun-400 py-2 text-center font-bold uppercase text-sea-950"
           >
             Get A Quote
           </Link>
