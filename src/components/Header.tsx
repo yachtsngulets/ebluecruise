@@ -36,7 +36,7 @@ export function Header() {
     <header className="sticky top-0 z-30 border-b border-sea-950/10 bg-white shadow-sm backdrop-blur">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4">
         <Link href="/" className="mr-6 shrink-0 font-display text-xl font-bold text-sea-950 xl:mr-12">
-          <span className="text-sun-400">e</span><span className="text-sea-700">blue</span>cruise<span className="text-sm font-normal text-sea-950/70">.com</span>
+          <span className="text-sun-400">e</span><span className="text-sea-700">blue</span><span className="text-sun-400">cruise</span><span className="text-sm font-normal text-sea-950/70">.com</span>
         </Link>
 
         <nav className="ml-auto hidden items-center lg:flex" aria-label="Main">
