@@ -37,6 +37,7 @@ export default function SitemapPage() {
     { label: "Get a Quote", href: "/get-a-quote" },
     { label: "3 Nights Charter", href: "/3-nights-charter" },
     { label: "All Inclusive Gulet Cruise Bodrum", href: "/all-inclusive-gulet-cruise-bodrum" },
+    { label: "Low Season Gulet Cruises", href: "/low-season-gulet-cruises" },
     { label: "Cabin Charter", href: "/cabin-charter" },
     { label: "Book a Cabin", href: "/cabin-charter/book" },
     { label: "Itineraries", href: "/itineraries" },

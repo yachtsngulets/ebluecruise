@@ -90,6 +90,7 @@ export const footerColumns: { title: string; links: NavItem[] }[] = [
       { label: "Cabin Charter", href: "/cabin-charter" },
       { label: "3 Nights Charter", href: "/3-nights-charter" },
       { label: "All Inclusive Bodrum", href: "/all-inclusive-gulet-cruise-bodrum" },
+      { label: "Low Season Cruises", href: "/low-season-gulet-cruises" },
       { label: "Get A Quote", href: "/get-a-quote" },
     ],
   },

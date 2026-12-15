@@ -104,7 +104,8 @@ export default function GuletPriceIndexPage() {
           <h2>Key findings</h2>
           <ul>
             <li>
-              High season costs {pct(t.high, t.low)}% more than low season: the median week rises from {euro(t.low)} to {euro(t.high)}.
+              High season costs {pct(t.high, t.low)}% more than low season: the median week rises from {euro(t.low)} to {euro(t.high)}. The boats with the largest drop are on our{" "}
+              <Link href="/low-season-gulet-cruises">low season gulet cruises</Link> page.
             </li>
             {short.count > 0 && long.count > 0 && (
               <li>
