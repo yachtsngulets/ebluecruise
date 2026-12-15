@@ -36,7 +36,7 @@ export function YachtCard({ yacht, index = 0 }: { yacht: Yacht; index?: number }
           <Link href={href} className="font-display text-xl font-bold text-sea-900 hover:text-sea-700">{yacht.name}</Link>
           <p className="shrink-0 text-right text-xs text-slate-500">
             {price?.from ? (
-              <>from <span className="text-base font-bold text-coral-500"><Money eur={price.from} /></span> / {price.unit}</>
+              <>from <span className="text-base font-bold text-sea-900"><Money eur={price.from} /></span> / {price.unit}</>
             ) : (
               <span className="font-semibold">Price on request</span>
             )}
@@ -48,7 +48,7 @@ export function YachtCard({ yacht, index = 0 }: { yacht: Yacht; index?: number }
           {yacht.lengthM && <li className="flex items-center gap-1.5"><Ruler size={16} className="text-sea-500" /> {yacht.lengthM} m</li>}
           <li className="flex items-center gap-1.5"><Anchor size={16} className="text-sea-500" /> {portName(yacht.port)}</li>
         </ul>
-        <Link href={href} className="mt-4 block rounded-full bg-sea-700 py-2 text-center text-sm font-bold text-white transition group-hover:bg-coral-500 group-hover:text-sea-950">
+        <Link href={href} className="mt-4 block rounded-full bg-white py-2 text-center text-sm font-bold text-sea-700 ring-2 ring-inset ring-sea-700 transition group-hover:bg-coral-500 group-hover:text-sea-950 group-hover:ring-coral-500">
           View Yacht & Check Availability
         </Link>
       </div>

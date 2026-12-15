@@ -33,7 +33,7 @@ export function Header() {
   // backdrop-blur on the header is deliberate: Safari 26 ignores sticky bars with a backdrop-filter
   // when it picks the toolbar tint, so the browser frame stays neutral instead of turning orange.
   return (
-    <header className="sticky top-0 z-30 bg-sunset-500 shadow-sm backdrop-blur">
+    <header className="sticky top-0 z-30 border-b border-sea-950/10 bg-white shadow-sm backdrop-blur">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4">
         <Link href="/" className="mr-6 shrink-0 font-display text-xl font-bold text-sea-950 xl:mr-12">
           e<span className="text-sea-700">blue</span>cruise<span className="text-sm font-normal text-sea-950/70">.com</span>
@@ -67,7 +67,7 @@ export function Header() {
       </div>
 
       {open && (
-        <nav className="border-t border-sea-950/10 bg-sunset-500 px-4 pb-4 lg:hidden" aria-label="Mobile">
+        <nav className="border-t border-sea-950/10 bg-white px-4 pb-4 lg:hidden" aria-label="Mobile">
           <Link
             href="/get-a-quote"
             onClick={() => setOpen(false)}
