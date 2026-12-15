@@ -8,7 +8,7 @@ import { euro, getPrice } from "@/lib/prices";
 import { site } from "@/lib/site";
 
 /** Update this date whenever 2027 price lists are added or changed. */
-const UPDATED = "2026-12-14";
+const UPDATED = "2026-12-15";
 const YEAR = 2027;
 
 export const metadata: Metadata = {
@@ -104,7 +104,8 @@ export default function GuletPriceIndexPage() {
           <h2>Key findings</h2>
           <ul>
             <li>
-              High season costs {pct(t.high, t.low)}% more than low season: the median week rises from {euro(t.low)} to {euro(t.high)}.
+              High season costs {pct(t.high, t.low)}% more than low season: the median week rises from {euro(t.low)} to {euro(t.high)}. The boats with the largest drop are on our{" "}
+              <Link href="/low-season-gulet-cruises">low season gulet cruises</Link> page.
             </li>
             {short.count > 0 && long.count > 0 && (
               <li>
