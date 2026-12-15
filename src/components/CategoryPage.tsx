@@ -16,6 +16,7 @@ import { boatCategories, getCategory } from "@/lib/categories";
 import { countryName, yachts } from "@/lib/content";
 import type { Metadata } from "next";
 import { Money } from "@/components/Money";
+import { alternatesFor } from "@/i18n/config";
 
 const bareboatLicence = {
   q: "Do you need a licence to bareboat charter in Turkey?",
@@ -24,7 +25,7 @@ const bareboatLicence = {
 
 export function categoryMetadata(slug: string): Metadata {
   const c = getCategory(slug)!;
-  return { title: { absolute: `${c.seoTitle} | eBlueCruise` }, description: c.seoDescription, alternates: { canonical: c.path } };
+  return { title: { absolute: `${c.seoTitle} | eBlueCruise` }, description: c.seoDescription, alternates: slug === "gulet" ? alternatesFor("gulet", "en") : { canonical: c.path } };
 }
 
 export function CategoryPage({ slug }: { slug: string }) {

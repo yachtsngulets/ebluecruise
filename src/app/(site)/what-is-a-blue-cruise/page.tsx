@@ -14,12 +14,13 @@ import { TrustBar } from "@/components/TrustBar";
 import { YachtCard } from "@/components/YachtCard";
 import { routes, yachts } from "@/lib/content";
 import { site } from "@/lib/site";
+import { alternatesFor } from "@/i18n/config";
 
 export const metadata: Metadata = {
   title: { absolute: "What Is a Blue Cruise? Meaning, History & How It Works | eBlueCruise" },
   description:
     "What a blue cruise is: a week on a wooden gulet with captain, chef and crew, sailing the bays of Turkey, Greece or Croatia. Where the name comes from and how it works.",
-  alternates: { canonical: "/what-is-a-blue-cruise" },
+  alternates: alternatesFor("whatis", "en"),
 };
 
 const day = [

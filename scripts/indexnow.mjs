@@ -33,8 +33,18 @@ async function main() {
     console.log("Deploy for", SHA, "not live after 20 minutes; skipping.");
     return;
   }
-  const xml = await fetch(`${SITE}/sitemap.xml`, { cache: "no-store" }).then((r) => r.text());
-  const paths = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(SITE, "") || "/");
+  // Main sitemap plus the language sitemaps (/de, /it, /es) listed in robots.txt.
+  const robots = await fetch(`${SITE}/robots.txt`, { cache: "no-store" }).then((r) => r.text());
+  const maps = [...robots.matchAll(/^Sitemap:\s*(\S+)/gim)].map((m) => m[1]);
+  if (!maps.length) maps.push(`${SITE}/sitemap.xml`);
+  const paths = [];
+  for (const url of maps) {
+    const xml = await fetch(url, { cache: "no-store" }).then((r) => r.text());
+    for (const m of xml.matchAll(/<loc>([^<]+)<\/loc>/g)) {
+      const p = m[1].replace(SITE, "") || "/";
+      if (!paths.includes(p)) paths.push(p);
+    }
+  }
   const file = "src/content/lastmod.json";
   const state = JSON.parse(readFileSync(file, "utf8"));
   const today = new Date().toISOString().slice(0, 10);

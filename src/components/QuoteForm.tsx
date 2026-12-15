@@ -6,24 +6,24 @@ import { requestQuote, type QuoteState } from "@/app/actions/quote";
 import { site } from "@/lib/site";
 import { PhoneField } from "@/components/PhoneField";
 import { ConsentField } from "@/components/ConsentField";
-
-const destinations = ["Turkey (Bodrum)", "Turkey (Marmaris)", "Turkey (Fethiye / Göcek)", "Greek Islands", "Croatia", "Not sure yet"];
-const boatTypes = ["Gulet", "Motorsailer", "Motor Yacht", "Trawler", "Catamaran", "Bareboat", "Cabin Charter", "Not sure yet"];
-const budgets = ["Up to €10,000 / week", "€10,000 – €25,000 / week", "€25,000 – €50,000 / week", "€50,000+ / week", "Prefer not to say"];
+import { useLang } from "@/i18n/LangProvider";
+import { BOAT_TYPES as boatTypes, BUDGETS as budgets, DESTINATIONS as destinations, FORMS } from "@/i18n/forms";
 
 const field = "w-full rounded-xl border border-sea-100 bg-white px-4 py-3 text-sea-950 outline-none focus:border-sea-500 focus:ring-2 focus:ring-sea-100";
 const label = "mb-1 block text-sm font-semibold text-sea-900";
 
 export function QuoteForm({ interest = "", sourcePage = "" }: { interest?: string; sourcePage?: string }) {
   const [state, action, pending] = useActionState<QuoteState, FormData>(requestQuote, null);
+  const lang = useLang();
+  const t = FORMS[lang];
 
   if (state?.status === "sent") {
     return (
       <div className="rounded-2xl border border-sea-100 bg-white p-8 text-center shadow-sm">
         <CheckCircle2 className="mx-auto text-sea-500" size={48} />
-        <h2 className="mt-3 font-display text-3xl font-bold text-sea-900">Thank you, {state.name.split(" ")[0]}!</h2>
+        <h2 className="mt-3 font-display text-3xl font-bold text-sea-900">{t.thanks(state.name.split(" ")[0])}</h2>
         <p className="mt-2 text-slate-600">
-          {site.broker.firstName} will reply within 24 hours with hand-picked yacht options and prices. For a faster answer, message us on WhatsApp.
+          {t.thanksText(site.broker.firstName)}
         </p>
         <a href={`https://wa.me/${site.whatsapp}`} className="mt-5 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3 font-bold text-white">
           <MessageCircle size={18} /> WhatsApp {site.phone}
@@ -33,15 +33,15 @@ export function QuoteForm({ interest = "", sourcePage = "" }: { interest?: strin
   }
 
   if (state?.status === "manual") {
-    const text = `Hello ${site.broker.firstName}, I would like a quote for a blue cruise.\n\n${state.summary}`;
+    const text = `${t.waIntro(site.broker.firstName)}\n\n${state.summary}`;
     return (
       <div className="rounded-2xl border border-sea-100 bg-white p-8 text-center shadow-sm">
         <CheckCircle2 className="mx-auto text-sea-500" size={48} />
-        <h2 className="mt-3 font-display text-3xl font-bold text-sea-900">Almost there: one tap to send</h2>
-        <p className="mt-2 text-slate-600">Tap the button below to send your request on WhatsApp. Your details are already filled in, and {site.broker.firstName} usually replies within the hour. You can also write to <strong>{site.email}</strong>.</p>
+        <h2 className="mt-3 font-display text-3xl font-bold text-sea-900">{t.almost}</h2>
+        <p className="mt-2 text-slate-600">{t.almostText(site.broker.firstName, site.email)}</p>
         <div className="mt-5 flex flex-col justify-center gap-3 sm:flex-row">
           <a href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`} className="inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3 font-bold text-white">
-            <MessageCircle size={18} /> Send via WhatsApp
+            <MessageCircle size={18} /> {t.sendWhatsapp}
           </a>
         </div>
       </div>
@@ -52,70 +52,71 @@ export function QuoteForm({ interest = "", sourcePage = "" }: { interest?: strin
   return (
     <form key={JSON.stringify(v)} action={action} className="space-y-5 rounded-2xl border border-sea-100 bg-white p-6 shadow-sm sm:p-8">
       <input type="hidden" name="sourcePage" value={sourcePage} />
+      <input type="hidden" name="lang" value={lang} />
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
 
       {interest && (
         <div>
-          <label className={label} htmlFor="interest">You are asking about</label>
+          <label className={label} htmlFor="interest">{t.askingAbout}</label>
           <input id="interest" name="interest" defaultValue={v.interest ?? interest} className={`${field} bg-cream-50 font-semibold`} />
         </div>
       )}
 
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
-          <label className={label} htmlFor="destination">Where would you like to sail?</label>
+          <label className={label} htmlFor="destination">{t.where}</label>
           <select id="destination" name="destination" defaultValue={v.destination ?? ""} className={field}>
-            <option value="">Choose a destination</option>
-            {destinations.map((d) => <option key={d}>{d}</option>)}
+            <option value="">{t.chooseDest}</option>
+            {destinations.map((d) => <option key={d} value={d}>{t.destinations[d] ?? d}</option>)}
           </select>
         </div>
         <div>
-          <label className={label} htmlFor="boatType">Boat type</label>
+          <label className={label} htmlFor="boatType">{t.boatType}</label>
           <select id="boatType" name="boatType" defaultValue={v.boatType ?? ""} className={field}>
-            <option value="">Any boat type</option>
-            {boatTypes.map((d) => <option key={d}>{d}</option>)}
+            <option value="">{t.anyType}</option>
+            {boatTypes.map((d) => <option key={d} value={d}>{t.boatTypes[d] ?? d}</option>)}
           </select>
         </div>
         <div>
-          <label className={label} htmlFor="dateFrom">From</label>
+          <label className={label} htmlFor="dateFrom">{t.from}</label>
           <input id="dateFrom" name="dateFrom" type="date" defaultValue={v.dateFrom} className={field} />
         </div>
         <div>
-          <label className={label} htmlFor="dateTo">To</label>
+          <label className={label} htmlFor="dateTo">{t.to}</label>
           <input id="dateTo" name="dateTo" type="date" defaultValue={v.dateTo} className={field} />
         </div>
         <label className="flex items-center gap-2 text-sm text-slate-700 sm:col-span-2">
-          <input type="checkbox" name="flexible" defaultChecked={Boolean(v.flexible)} className="h-4 w-4 accent-sea-700" /> My dates are flexible
+          <input type="checkbox" name="flexible" defaultChecked={Boolean(v.flexible)} className="h-4 w-4 accent-sea-700" /> {t.flexible}
         </label>
         <div>
-          <label className={label} htmlFor="guests">Number of guests</label>
-          <input id="guests" name="guests" type="number" min={1} max={60} defaultValue={v.guests} placeholder="e.g. 8" className={field} />
+          <label className={label} htmlFor="guests">{t.guests}</label>
+          <input id="guests" name="guests" type="number" min={1} max={60} defaultValue={v.guests} placeholder={t.guestsPh} className={field} />
         </div>
         <div>
-          <label className={label} htmlFor="budget">Budget (optional)</label>
+          <label className={label} htmlFor="budget">{t.budget}</label>
           <select id="budget" name="budget" defaultValue={v.budget ?? ""} className={field}>
-            <option value="">Choose a range</option>
-            {budgets.map((d) => <option key={d}>{d}</option>)}
+            <option value="">{t.chooseRange}</option>
+            {budgets.map((d) => <option key={d} value={d}>{t.budgets[d] ?? d}</option>)}
           </select>
         </div>
       </div>
 
       <div className="grid gap-5 border-t border-sea-100 pt-5 sm:grid-cols-2">
         <div>
-          <label className={label} htmlFor="name">Your name *</label>
+          <label className={label} htmlFor="name">{t.name}</label>
           <input id="name" name="name" required autoComplete="name" defaultValue={v.name} className={field} />
         </div>
         <div>
-          <label className={label} htmlFor="email">Email *</label>
+          <label className={label} htmlFor="email">{t.email}</label>
           <input id="email" name="email" type="email" required autoComplete="email" defaultValue={v.email} className={field} />
         </div>
         <div className="sm:col-span-2">
-          <label className={label} htmlFor="phone">WhatsApp phone number *</label>
+          <label className={label} htmlFor="phone">{t.phone}</label>
           <PhoneField required defaultNumber={(v.phone ?? "").replace(/^\+\d+\s*/, "")} className={field} />
         </div>
         <div className="sm:col-span-2">
-          <label className={label} htmlFor="message">Anything else? (optional)</label>
-          <textarea id="message" name="message" rows={4} defaultValue={v.message} placeholder="Occasion, children on board, food wishes, route ideas…" className={field} />
+          <label className={label} htmlFor="message">{t.message}</label>
+          <textarea id="message" name="message" rows={4} defaultValue={v.message} placeholder={t.messagePh} className={field} />
         </div>
       </div>
 
@@ -124,9 +125,10 @@ export function QuoteForm({ interest = "", sourcePage = "" }: { interest?: strin
       {state?.status === "error" && <p className="rounded-lg bg-coral-500/10 p-3 text-sm font-semibold text-coral-500">{state.message}</p>}
 
       <button disabled={pending} className="w-full rounded-full bg-sun-400 py-4 text-lg font-bold uppercase text-sea-950 transition hover:bg-sun-500 disabled:opacity-60">
-        {pending ? "Sending…" : "Get My Free Quote"}
+        {pending ? t.sending : t.submit}
       </button>
-      <p className="text-center text-xs text-slate-500">Free and without obligation. We never share your details.</p>
+      <p className="text-center text-xs text-slate-500">{t.small}</p>
+      {t.replyNote && <p className="text-center text-xs text-slate-500">{t.replyNote}</p>}
     </form>
   );
 }

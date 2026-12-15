@@ -13,6 +13,7 @@ import { getRoute, portName, routeHref } from "@/lib/content";
 import { euro } from "@/lib/prices";
 import { ALL_INCLUSIVE_HREF } from "@/lib/all-inclusive";
 import { LOW_SEASON_HREF, lowSeasonRows, lowSeasonYear, type LowSeasonRow } from "@/lib/low-season";
+import { alternatesFor } from "@/i18n/config";
 
 const rows = lowSeasonRows();
 const median = (a: number[]) => {
@@ -26,7 +27,7 @@ const cheapest = rows.reduce((a, b) => (b.low < a.low ? b : a));
 export const metadata: Metadata = {
   title: { absolute: `Low Season Gulet Cruises ${lowSeasonYear}: Best Boats for May and October | eBlueCruise` },
   description: `Private gulets in Turkey for May, early June, late September and October ${lowSeasonYear}: hand-picked boats, real weekly prices (typically ${medianSave}% below August) and the routes that suit the quiet months.`,
-  alternates: { canonical: LOW_SEASON_HREF },
+  alternates: alternatesFor("low", "en"),
 };
 
 const quote = (boat?: string) =>

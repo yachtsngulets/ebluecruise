@@ -16,6 +16,7 @@ import { bayHref, bays } from "@/lib/bays";
 import { euro, getPrice } from "@/lib/prices";
 import { countries, routeHref, countryName, getCountryPlace, placesIn, portName, routesIn, yachts } from "@/lib/content";
 import { Money } from "@/components/Money";
+import { alternatesFor } from "@/i18n/config";
 
 const TR_WHEN = "\n## When is the best time for a blue cruise in Turkey?";
 const GR_PLAN = "\n## Plan Your Greek Island Adventure";
@@ -31,7 +32,7 @@ export async function generateMetadata({ params }: PageProps<"/places-to-visit/[
   return {
     title: { absolute: country === "turkey" ? "Blue Cruise Turkey: Routes, Bays, Seasons & Gulet Charter | eBlueCruise" : `${p?.seoTitle ?? `${n} Blue Cruise Destinations`} | eBlueCruise` },
     description: p?.seoDescription ?? `The best places to visit on a blue cruise in ${n}.`,
-    alternates: { canonical: `/places-to-visit/${country}` },
+    alternates: country === "turkey" ? alternatesFor("turkey", "en") : { canonical: `/places-to-visit/${country}` },
   };
 }
 

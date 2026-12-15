@@ -1,0 +1,18 @@
+import type { ReactNode } from "react";
+import { RootDocument } from "@/components/RootDocument";
+import { IntlHeader } from "@/components/intl/IntlHeader";
+import { IntlFooter } from "@/components/intl/IntlFooter";
+import { IntlFloating } from "@/components/intl/IntlFloating";
+import type { Lang } from "@/i18n/config";
+
+/** Root document and page frame of one pilot language. */
+export function IntlShell({ lang, children }: { lang: Lang; children: ReactNode }) {
+  return (
+    <RootDocument lang={lang}>
+      <IntlHeader lang={lang} />
+      <main className="flex-1">{children}</main>
+      <IntlFooter lang={lang} />
+      <IntlFloating lang={lang} />
+    </RootDocument>
+  );
+}

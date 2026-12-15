@@ -4,12 +4,13 @@ import { Clock, ShieldCheck, Sparkles, Wallet } from "lucide-react";
 import { BrokerCard } from "@/components/BrokerCard";
 import { PageHero } from "@/components/PageHero";
 import { QuoteForm } from "@/components/QuoteForm";
+import { alternatesFor } from "@/i18n/config";
 
 export const metadata: Metadata = {
   title: "Get A Free Blue Cruise Quote | Gulet & Yacht Charter Prices",
   description:
     "Tell us your dates, group and destination. Our broker replies within 24 hours with hand-picked gulets and yachts and the best price for your blue cruise.",
-  alternates: { canonical: "/get-a-quote" },
+  alternates: alternatesFor("quote", "en"),
 };
 
 const promises = [

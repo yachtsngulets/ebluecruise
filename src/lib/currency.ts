@@ -18,7 +18,9 @@ export function convert(eur: number, cur: Currency, fx: FxRates | null): number 
   return v >= 1000 ? Math.round(v / 10) * 10 : Math.round(v);
 }
 
-export const formatMoney = (n: number, cur: Currency) => `${SYMBOL[cur]}${n.toLocaleString("en-US")}`;
+/** English pages write €12,500; the German, Italian and Spanish pages write 12.500 €. */
+export const formatMoney = (n: number, cur: Currency, lang = "en") =>
+  lang === "en" ? `${SYMBOL[cur]}${n.toLocaleString("en-US")}` : `${n.toLocaleString("de-DE")} ${SYMBOL[cur]}`;
 
 /** Reads the ECB daily reference rates XML (EUR base). Returns null if any currency is missing. */
 export function parseEcb(xml: string): FxRates | null {

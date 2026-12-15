@@ -7,6 +7,7 @@ import { cabinCruises, cabinHref } from "@/lib/cabin-cruises";
 import { postHref, postUpdated, posts } from "@/lib/blog";
 import lastmod from "@/content/lastmod.json";
 import { bayHref, bays } from "@/lib/bays";
+import { sitemapAlternates } from "@/i18n/sitemap";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
@@ -51,6 +52,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const seen = lastmod as Record<string, { lastmod: string }>;
   return paths.map((p) => {
     const d = seen[p]?.lastmod ?? postDates.get(p);
-    return { url: site.url + p, ...(d && { lastModified: d }) };
+    // Pages with German, Italian and Spanish versions list them as hreflang alternates (those live in /de|it|es/sitemap.xml).
+    return { url: site.url + p, ...(d && { lastModified: d }), ...sitemapAlternates(p) };
   });
 }

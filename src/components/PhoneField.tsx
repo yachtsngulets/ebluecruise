@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useLang } from "@/i18n/LangProvider";
+import { ui } from "@/i18n/ui";
 
 // [ISO code, country, dial code]. Most common guest countries first, then the rest A–Z.
 const TOP: [string, string, string][] = [
@@ -29,8 +31,22 @@ const flag = (iso: string) => String.fromCodePoint(...[...iso].map((c) => 0x1f1a
 const ALL = [...TOP, ...REST];
 
 /** Country code picker with flags plus the number. Posts phoneCountry (ISO) and phoneNumber; the server joins them. */
+/** Country names in the page language (English list as the fallback). */
+function regionNamer(lang: string) {
+  if (lang === "en") return (_c: string, n: string) => n;
+  try {
+    const dn = new Intl.DisplayNames([lang], { type: "region" });
+    return (c: string, n: string) => dn.of(c) ?? n;
+  } catch {
+    return (_c: string, n: string) => n;
+  }
+}
+
 export function PhoneField({ id = "phone", required = false, defaultNumber = "", className = "" }: { id?: string; required?: boolean; defaultNumber?: string; className?: string }) {
-  const [iso, setIso] = useState("GB");
+  const lang = useLang();
+  const t = ui(lang);
+  const name = regionNamer(lang);
+  const [iso, setIso] = useState(lang === "de" ? "DE" : lang === "it" ? "IT" : lang === "es" ? "ES" : "GB");
   // Guess the visitor's country from the browser language once, e.g. de-DE → Germany.
   useEffect(() => {
     const region = navigator.language.split("-")[1]?.toUpperCase();
@@ -41,15 +57,15 @@ export function PhoneField({ id = "phone", required = false, defaultNumber = "",
   return (
     <div className="flex gap-2">
       <select
-        aria-label="Country code"
+        aria-label={t.countryCode}
         name="phoneCountry"
         value={iso}
         onChange={(e) => setIso(e.target.value)}
         className={`${base} w-36 shrink-0 px-2 sm:w-44`}
       >
-        {TOP.map(([c, n, d]) => <option key={c} value={c}>{`${flag(c)} +${d} ${n}`}</option>)}
+        {TOP.map(([c, n, d]) => <option key={c} value={c}>{`${flag(c)} +${d} ${name(c, n)}`}</option>)}
         <option disabled>──────────</option>
-        {REST.map(([c, n, d]) => <option key={c} value={c}>{`${flag(c)} +${d} ${n}`}</option>)}
+        {REST.map(([c, n, d]) => <option key={c} value={c}>{`${flag(c)} +${d} ${name(c, n)}`}</option>)}
       </select>
       <input type="hidden" name="phoneDial" value={dial} />
       <input
@@ -60,7 +76,7 @@ export function PhoneField({ id = "phone", required = false, defaultNumber = "",
         autoComplete="tel-national"
         required={required}
         defaultValue={defaultNumber}
-        placeholder="Number without country code"
+        placeholder={t.phonePlaceholder}
         className={`${base} w-full min-w-0 flex-1`}
       />
     </div>

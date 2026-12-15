@@ -6,6 +6,9 @@ import { QuoteCta } from "@/components/QuoteCta";
 import { PortHubPage } from "@/components/PortHubPage";
 import { getPortHub } from "@/lib/port-hubs";
 import { countries, countryName, portName, portsIn, routesIn, yachts } from "@/lib/content";
+import { alternatesFor, PILOT_PORTS, type PilotPort } from "@/i18n/config";
+
+const isPilotPort = (p: string): p is PilotPort => (PILOT_PORTS as readonly string[]).includes(p);
 
 export function generateStaticParams() {
   return countries.flatMap((c) => portsIn(c.slug).map((port) => ({ country: c.slug, port })));
@@ -24,7 +27,7 @@ export async function generateMetadata({ params }: PageProps<"/itineraries/[coun
     return {
       title: { absolute: full },
       description: `Plan a blue cruise from ${n}: ${routesIn(country, port).length} gulet routes, boats with weekly prices, cabin options and how to reach the boat.`,
-      alternates: { canonical: `/itineraries/${country}/${port}` },
+      alternates: isPilotPort(port) ? alternatesFor(`hub:${port}`, "en") : { canonical: `/itineraries/${country}/${port}` },
     };
   }
   return {

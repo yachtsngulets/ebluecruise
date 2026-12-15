@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { navLeft, navRight, type NavItem } from "@/lib/site";
 import { CurrencySelect } from "@/components/Money";
+import { LanguageSwitcher } from "@/components/intl/LanguageSwitcher";
 
 function DesktopItem({ item }: { item: NavItem }) {
   return (
@@ -49,10 +50,13 @@ export function Header() {
           </Link>
           <ul className="flex items-center">{navRight.map((i) => <DesktopItem key={i.href} item={i} />)}</ul>
           <CurrencySelect className="ml-1 xl:ml-3" />
+          {/* No room at 1024–1279 px next to the long English menu; the footer lists the languages too. */}
+          <LanguageSwitcher className="ml-2 hidden xl:block" />
         </nav>
 
         <div className="flex items-center gap-1 lg:hidden">
         <CurrencySelect />
+        <LanguageSwitcher />
         <button
           className="rounded p-2 text-sea-950"
           aria-label="Open menu"

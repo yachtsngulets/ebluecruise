@@ -30,6 +30,9 @@ const nextConfig: NextConfig = {
     ],
   },
   partialPrefetching: true,
+  // English, the charter portal and each pilot language (de/it/es) have their own root layout, so unmatched URLs
+  // need one shared 404 document: app/global-not-found.tsx.
+  experimental: { globalNotFound: true },
   async headers() {
     // Keep the temporary *.vercel.app address out of Google; only ebluecruise.com should be indexed.
     return [

@@ -1,6 +1,8 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import { useLang } from "@/i18n/LangProvider";
+import { ui } from "@/i18n/ui";
 import { CURRENCIES, SYMBOL, convert, formatMoney, isCurrency, type Currency, type FxRates } from "@/lib/currency";
 
 /*
@@ -88,11 +90,12 @@ export function setCurrency(cur: Currency) {
 /** A euro amount. Renders "€12,500" on the server; "≈ $13,650" in the browser when another currency is chosen. */
 export function Money({ eur }: { eur: number }) {
   const { cur, fx } = useCurrency();
+  const lang = useLang();
   const shown: Currency = fx ? cur : "EUR";
-  if (shown === "EUR") return <>{formatMoney(eur, "EUR")}</>;
+  if (shown === "EUR") return <>{formatMoney(eur, "EUR", lang)}</>;
   return (
-    <span title={`${formatMoney(eur, "EUR")}: contract price in euros`} className="whitespace-nowrap">
-      ≈&nbsp;{formatMoney(convert(eur, shown, fx), shown)}
+    <span title={`${formatMoney(eur, "EUR", lang)}: ${ui(lang).contractEuro}`} className="whitespace-nowrap">
+      ≈&nbsp;{formatMoney(convert(eur, shown, fx), shown, lang)}
     </span>
   );
 }
@@ -100,10 +103,11 @@ export function Money({ eur }: { eur: number }) {
 /** Short note shown next to price tables, only while a converted currency is on screen. */
 export function FxNote({ className = "" }: { className?: string }) {
   const { cur, fx } = useCurrency();
+  const lang = useLang();
   if (cur === "EUR" || !fx) return null;
   return (
     <span className={className}>
-      {" "}Prices marked ≈ are shown in {cur} at the ECB rate of {fx.date} and are approximate. Contracts and payments are in euros.
+      {" "}{ui(lang).fxNote(cur, fx.date)}
     </span>
   );
 }
@@ -111,9 +115,10 @@ export function FxNote({ className = "" }: { className?: string }) {
 /** Compact currency picker for the header. */
 export function CurrencySelect({ className = "" }: { className?: string }) {
   const { cur } = useCurrency();
+  const lang = useLang();
   return (
     <label className={`relative inline-flex items-center ${className}`}>
-      <span className="sr-only">Currency</span>
+      <span className="sr-only">{ui(lang).currency}</span>
       <select
         value={cur}
         onChange={(e) => isCurrency(e.target.value) && setCurrency(e.target.value)}
@@ -135,8 +140,9 @@ export function CurrencySelect({ className = "" }: { className?: string }) {
 /** For client components that need plain text (e.g. inside <option>): returns a formatter like Money's. */
 export function useMoneyText() {
   const { cur, fx } = useCurrency();
+  const lang = useLang();
   const shown: Currency = fx ? cur : "EUR";
-  return (eur: number) => (shown === "EUR" ? formatMoney(eur, "EUR") : `≈ ${formatMoney(convert(eur, shown, fx), shown)}`);
+  return (eur: number) => (shown === "EUR" ? formatMoney(eur, "EUR", lang) : `≈ ${formatMoney(convert(eur, shown, fx), shown, lang)}`);
 }
 
 /** Currency code for table columns: "EUR", or e.g. "USD ≈" while a converted currency is shown. */

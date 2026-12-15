@@ -25,6 +25,7 @@ import { euro, fromLabel, getPrice } from "@/lib/prices";
 import { CurrencyCode, FxNote, Money } from "@/components/Money";
 import { InlineLinks } from "@/components/InlineLinks";
 import { getFocus, isFocusBoat } from "@/lib/boat-focus";
+import { alternatesFor, isPilotBoat } from "@/i18n/config";
 
 export function generateStaticParams() {
   return yachts.map((y) => ({ slug: y.slug }));
@@ -49,7 +50,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   return {
     title: { absolute: boatTitle(y) },
     description: `Charter ${y.name}, a ${y.type.toLowerCase()} based in ${where} (${size}). See photos, ask for this week's availability and the best price for your blue cruise.`,
-    alternates: { canonical: yachtHref(y) },
+    alternates: isPilotBoat(y.slug) ? alternatesFor(`boat:${y.slug}`, "en") : { canonical: yachtHref(y) },
     openGraph: y.images[0] ? { images: [y.images[0]] } : undefined,
   };
 }

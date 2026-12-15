@@ -16,6 +16,7 @@ import { searchBoats } from "@/components/SidebarSearch";
 import { routes, yachts } from "@/lib/content";
 import { formatPostDate, newestPosts, postHref } from "@/lib/blog";
 import { LOW_SEASON_HREF, lowSeasonRows, lowSeasonYear } from "@/lib/low-season";
+import { alternatesFor } from "@/i18n/config";
 
 // The 3 newest blog posts; updates itself with every new post in blog.json.
 const latestPosts = newestPosts.slice(0, 3);
@@ -83,7 +84,7 @@ const countries = [
 export const metadata: Metadata = {
   title: { absolute: "Blue Cruise Holidays in the Mediterranean | eBlueCruise" },
   description: "Plan your blue cruise holiday on a gulet in Turkey, Greece or Croatia. Compare boats, routes and weekly prices, with private and cabin options.",
-  alternates: { canonical: "/" },
+  alternates: alternatesFor("home", "en"),
   openGraph: { siteName: site.name, type: "website", title: "Blue Cruise Holidays in the Mediterranean | eBlueCruise", description: "Plan your blue cruise holiday on a gulet in Turkey, Greece or Croatia. Compare boats, routes and weekly prices, with private and cabin options.", images: [heroPhoto] },
   twitter: { card: "summary_large_image", title: "Blue Cruise Holidays in the Mediterranean | eBlueCruise", description: "Plan your blue cruise holiday on a gulet in Turkey, Greece or Croatia. Compare boats, routes and weekly prices, with private and cabin options.", images: [heroPhoto] },
 };

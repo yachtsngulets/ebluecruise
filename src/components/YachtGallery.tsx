@@ -4,6 +4,8 @@ import { createContext, useCallback, useContext, useEffect, useRef, useState, ty
 import Image from "next/image";
 import { ChevronLeft, ChevronRight, Images, X } from "lucide-react";
 import { YachtArt } from "@/components/YachtArt";
+import { useLang } from "@/i18n/LangProvider";
+import { ui } from "@/i18n/ui";
 
 type Ctx = { images: string[]; alt: string; open: (i: number) => void };
 const GalleryContext = createContext<Ctx | null>(null);
@@ -24,23 +26,24 @@ export function GalleryProvider({ images, alt, children }: { images: string[]; a
 /** Large photo plus four thumbnails at the top of the page. */
 export function GalleryHero() {
   const { images, alt, open } = useGallery();
+  const t = ui(useLang());
   const [main, ...thumbs] = images;
   return (
     <div className="mt-6 grid gap-2 overflow-hidden rounded-2xl md:grid-cols-4 md:grid-rows-2">
-      <button type="button" onClick={() => main && open(0)} className="relative aspect-[16/10] cursor-zoom-in md:col-span-2 md:row-span-2 md:aspect-auto md:min-h-[420px]" aria-label="Open photo gallery">
+      <button type="button" onClick={() => main && open(0)} className="relative aspect-[16/10] cursor-zoom-in md:col-span-2 md:row-span-2 md:aspect-auto md:min-h-[420px]" aria-label={t.openGallery}>
         {main ? <Image src={main} alt={alt} fill priority sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" /> : <YachtArt className="h-full w-full" />}
         {images.length > 1 && (
           <span className="absolute bottom-3 right-3 flex items-center gap-1.5 rounded-full bg-black/60 px-3 py-1.5 text-sm font-semibold text-white md:hidden">
-            <Images size={16} /> {images.length} photos
+            <Images size={16} /> {t.photos(images.length)}
           </span>
         )}
       </button>
       {thumbs.slice(0, 4).map((src, i) => (
-        <button type="button" key={src} onClick={() => open(i + 1)} className="relative hidden aspect-[4/3] cursor-zoom-in md:block" aria-label={`Open photo ${i + 2}`}>
-          <Image src={src} alt={`${alt}, photo ${i + 2}`} fill sizes="25vw" className="object-cover transition hover:brightness-110" />
+        <button type="button" key={src} onClick={() => open(i + 1)} className="relative hidden aspect-[4/3] cursor-zoom-in md:block" aria-label={t.openPhoto(i + 2)}>
+          <Image src={src} alt={`${alt}, ${t.photoN(i + 2)}`} fill sizes="25vw" className="object-cover transition hover:brightness-110" />
           {i === 3 && images.length > 5 && (
             <span className="absolute inset-0 flex items-center justify-center gap-2 bg-black/45 text-lg font-bold text-white">
-              <Images size={20} /> View all {images.length} photos
+              <Images size={20} /> {t.viewAll(images.length)}
             </span>
           )}
         </button>
@@ -50,17 +53,18 @@ export function GalleryHero() {
 }
 
 /** Every photo as a thumbnail grid, for the page body. */
-export function GalleryGrid({ title = "Photo gallery", note }: { title?: string; note?: string }) {
+export function GalleryGrid({ title, note }: { title?: string; note?: string }) {
   const { images, alt, open } = useGallery();
+  const t = ui(useLang());
   if (images.length < 2) return null;
   return (
     <section id="photos">
-      <h2 className="font-display text-3xl font-bold text-sea-900">{title}</h2>
-      <p className="mt-2 text-slate-600">{note ?? `${images.length} photos. Click any photo to see it full screen.`}</p>
+      <h2 className="font-display text-3xl font-bold text-sea-900">{title ?? t.galleryTitle}</h2>
+      <p className="mt-2 text-slate-600">{note ?? t.galleryNote(images.length)}</p>
       <div className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-3">
         {images.map((src, i) => (
-          <button type="button" key={src} onClick={() => open(i)} className="relative aspect-[4/3] cursor-zoom-in overflow-hidden rounded-lg bg-sea-100" aria-label={`Open photo ${i + 1}`}>
-            <Image src={src} alt={`${alt}, photo ${i + 1}`} fill sizes="(min-width: 1024px) 240px, (min-width: 640px) 33vw, 50vw" className="object-cover transition duration-300 hover:scale-105" />
+          <button type="button" key={src} onClick={() => open(i)} className="relative aspect-[4/3] cursor-zoom-in overflow-hidden rounded-lg bg-sea-100" aria-label={t.openPhoto(i + 1)}>
+            <Image src={src} alt={`${alt}, ${t.photoN(i + 1)}`} fill sizes="(min-width: 1024px) 240px, (min-width: 640px) 33vw, 50vw" className="object-cover transition duration-300 hover:scale-105" />
           </button>
         ))}
       </div>
@@ -70,6 +74,7 @@ export function GalleryGrid({ title = "Photo gallery", note }: { title?: string;
 
 function Lightbox({ images, alt, start, onClose }: { images: string[]; alt: string; start: number; onClose: () => void }) {
   const [i, setI] = useState(start);
+  const t = ui(useLang());
   const touchX = useRef<number | null>(null);
   const n = images.length;
   const prev = useCallback(() => setI((v) => (v - 1 + n) % n), [n]);
@@ -94,7 +99,7 @@ function Lightbox({ images, alt, start, onClose }: { images: string[]; alt: stri
     <div
       role="dialog"
       aria-modal="true"
-      aria-label="Photo gallery"
+      aria-label={t.galleryTitle}
       className="fixed inset-0 z-[100] flex flex-col bg-black/95 text-white"
       onTouchStart={(e) => (touchX.current = e.touches[0].clientX)}
       onTouchEnd={(e) => {
@@ -106,20 +111,20 @@ function Lightbox({ images, alt, start, onClose }: { images: string[]; alt: stri
     >
       <div className="flex items-center justify-between px-4 py-3">
         <span className="text-sm font-semibold tabular-nums">{i + 1} / {n}</span>
-        <button type="button" onClick={onClose} className="rounded-full p-2 hover:bg-white/10" aria-label="Close gallery"><X size={28} /></button>
+        <button type="button" onClick={onClose} className="rounded-full p-2 hover:bg-white/10" aria-label={t.closeGallery}><X size={28} /></button>
       </div>
       <div className="relative flex-1" onClick={(e) => e.target === e.currentTarget && onClose()}>
-        <Image key={images[i]} src={images[i]} alt={`${alt}, photo ${i + 1}`} fill sizes="100vw" className="object-contain" priority />
+        <Image key={images[i]} src={images[i]} alt={`${alt}, ${t.photoN(i + 1)}`} fill sizes="100vw" className="object-contain" priority />
         {n > 1 && (
           <>
-            <button type="button" onClick={prev} className="absolute left-2 top-1/2 -translate-y-1/2 rounded-full bg-black/50 p-3 hover:bg-black/80" aria-label="Previous photo"><ChevronLeft size={28} /></button>
-            <button type="button" onClick={next} className="absolute right-2 top-1/2 -translate-y-1/2 rounded-full bg-black/50 p-3 hover:bg-black/80" aria-label="Next photo"><ChevronRight size={28} /></button>
+            <button type="button" onClick={prev} className="absolute left-2 top-1/2 -translate-y-1/2 rounded-full bg-black/50 p-3 hover:bg-black/80" aria-label={t.prevPhoto}><ChevronLeft size={28} /></button>
+            <button type="button" onClick={next} className="absolute right-2 top-1/2 -translate-y-1/2 rounded-full bg-black/50 p-3 hover:bg-black/80" aria-label={t.nextPhoto}><ChevronRight size={28} /></button>
           </>
         )}
       </div>
       <div className="flex gap-2 overflow-x-auto px-4 py-3">
         {images.map((src, k) => (
-          <button type="button" key={src} onClick={() => setI(k)} className={`relative h-14 w-20 shrink-0 overflow-hidden rounded ${k === i ? "ring-2 ring-sun-400" : "opacity-60 hover:opacity-100"}`} aria-label={`Show photo ${k + 1}`}>
+          <button type="button" key={src} onClick={() => setI(k)} className={`relative h-14 w-20 shrink-0 overflow-hidden rounded ${k === i ? "ring-2 ring-sun-400" : "opacity-60 hover:opacity-100"}`} aria-label={t.openPhoto(k + 1)}>
             <Image src={src} alt="" fill sizes="80px" className="object-cover" />
           </button>
         ))}
