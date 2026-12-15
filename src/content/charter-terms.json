@@ -113,5 +113,11 @@
     "fuel": true,
     "port": false,
     "apa": false
+  },
+  "archsea": {
+    "fuel": false,
+    "port": false,
+    "apa": true,
+    "apaPercent": 40
   }
 }

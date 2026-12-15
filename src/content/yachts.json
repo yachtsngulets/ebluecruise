@@ -2521,5 +2521,26 @@
     ],
     "summary": "TanWay is a 26 m custom motor yacht built in 2024, based in Marmaris, with 4 en-suite cabins for 9 guests and a crew of 4.",
     "category": "motor-yacht"
+  },
+  {
+    "name": "Archsea",
+    "country": "turkey",
+    "port": "bodrum",
+    "cabins": 5,
+    "cabinsLabel": "5",
+    "lengthM": 31.0,
+    "guests": 9,
+    "type": "Motor Yacht",
+    "source": "ARCHSEA brochure (owner, Dec 2026)",
+    "slug": "archsea",
+    "images": [
+      "/yachts/archsea/archsea-motor-yacht-bodrum-01.webp",
+      "/yachts/archsea/archsea-motor-yacht-bodrum-02.webp",
+      "/yachts/archsea/archsea-motor-yacht-bodrum-03.webp",
+      "/yachts/archsea/archsea-motor-yacht-bodrum-04.webp",
+      "/yachts/archsea/archsea-motor-yacht-bodrum-05.webp"
+    ],
+    "summary": "Archsea is a 31 m motor yacht by HG Yachts (built 2014, refit 2020), based in Bodrum, with 5 cabins for 9 guests, a flybridge jacuzzi and a crew of 6.",
+    "category": "motor-yacht"
   }
 ]

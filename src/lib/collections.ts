@@ -34,7 +34,7 @@ export const collections: Collection[] = [
     boats: [
       "king-of-the-sea", "queen-of-salmakis", "nevra-queen", "elara-1", "esma-sultan", "queen-of-makri", "dolce-mare", "calm-down",
       "freedom", "gul-sultan", "vesta-1-sevil", "lucky-you", "gazella", "ulucinar", "good-life", "acapella", "son-de-mar", "omnia",
-      "green-ray", "navilux", "cataleya", "love-story", "rara-avis", "maia", "oriy", "ariela", "lycian-dream",
+      "green-ray", "navilux", "cataleya", "love-story", "rara-avis", "maia", "oriy", "ariela", "lycian-dream", "archsea",
     ],
   },
   {

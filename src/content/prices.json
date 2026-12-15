@@ -3095,5 +3095,37 @@
   "from": 3000,
   "source": "tanway",
   "year": 2027
+ },
+ "archsea": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "May",
+    "price": 35000
+   },
+   {
+    "label": "June",
+    "price": 46200
+   },
+   {
+    "label": "July",
+    "price": 53900
+   },
+   {
+    "label": "August",
+    "price": 53900
+   },
+   {
+    "label": "September",
+    "price": 46200
+   },
+   {
+    "label": "October",
+    "price": 35000
+   }
+  ],
+  "from": 35000,
+  "source": "owner",
+  "year": 2027
  }
 }
