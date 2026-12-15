@@ -1,3 +1,5 @@
+import { InlineLinks } from "@/components/InlineLinks";
+import { INDEX_YEAR, indexRows, indexSummary } from "@/lib/price-index";
 import { cabinFrom } from "@/lib/cabin-cruises";
 import { euro } from "@/lib/prices";
 import { QuestionAnswers, qaSchema } from "@/components/QuestionAnswers";
@@ -69,10 +71,19 @@ const families = {
   a: "Yes, a private blue cruise suits families well. The boat, the crew and the route are only for your group, so you choose the bays and how long you stay for swimming. Cabin cruises are different: our cabin cruises in Turkey do not accept children under 10. See our [Turkey blue cruise guide](/places-to-visit/turkey) for routes.",
 };
 
+function varyAnswer() {
+  const rows = indexRows();
+  const t = indexSummary(rows);
+  const short = indexSummary(rows.filter((x) => x.y.lengthM !== null && x.y.lengthM < 30));
+  const long = indexSummary(rows.filter((x) => x.y.lengthM !== null && x.y.lengthM >= 30));
+  const pct = (a: number, b: number) => Math.round((a / b - 1) * 100);
+  return `Size and season matter most. In ${INDEX_YEAR} the median high season week costs ${pct(t.high, t.low)}% more than a low season week, and gulets of 30 m and over cost about ${pct(long.low, short.low)}% more than shorter ones. The departure port and the boat's equipment play a smaller part. See the [gulet price index](/gulet-price-index).`;
+}
+
 const faq = [
   { q: "What is a blue cruise?", a: "A blue cruise is a holiday on a traditional wooden gulet or a crewed yacht. You sail a short distance each day along the coast of Turkey, Greece or Croatia, swim in quiet bays, eat fresh food cooked on board and sleep in your own cabin." },
   { q: "Where does the name blue cruise come from?", a: "The name comes from the Turkish 'Mavi Yolculuk'. Writers and artists from Bodrum, led by Cevat Şakir Kabaağaçlı, known as the Fisherman of Halicarnassus, made these trips on sponge divers' boats popular in the mid 20th century." },
-  { q: "How much does a blue cruise cost?", a: `A cabin on a shared gulet starts at about ${euro(cabinFrom(3))} per person for 3 nights and ${euro(cabinFrom(6))} per person for 6 nights in Turkey. A private gulet for a group usually costs from €5,000 to over €50,000 a week, depending on the boat and the month.` },
+  { q: "Why do gulet prices vary so much?", a: varyAnswer() },
   { q: "How long is a blue cruise?", a: "The classic blue cruise is 7 nights and 8 days, usually Saturday to Saturday. Short 3 night cruises are possible in spring and autumn." },
   { q: "When is the best time for a blue cruise?", a: "The season runs from April to November. June and September offer warm water and fewer boats, July and August are the warmest and busiest months, and May and October are ideal for quiet cruises." },
   { q: "Do I need sailing experience?", a: "No. A professional captain and crew sail the boat, cook and look after you. You only need to relax." },
@@ -86,7 +97,7 @@ export default function WhatIsABlueCruisePage() {
     .filter((r) => r !== undefined);
   return (
     <>
-      <FaqJsonLd faq={[...faq, ...qaSchema([families])]} />
+      <FaqJsonLd faq={qaSchema([...faq, families])} />
       <section className="relative overflow-hidden bg-sea-950 text-white">
         {hero && <Image src={hero} alt="A gulet at anchor on a blue cruise in Turkey" fill priority sizes="100vw" className="object-cover opacity-45" />}
         <div className="relative mx-auto max-w-6xl px-4 py-20 sm:py-28">
@@ -231,7 +242,7 @@ export default function WhatIsABlueCruisePage() {
               {faq.map((f) => (
                 <details key={f.q} className="group rounded-xl border border-sea-100 bg-white p-5">
                   <summary className="cursor-pointer list-none font-bold text-sea-900 group-open:text-coral-500">{f.q}</summary>
-                  <p className="mt-3 text-slate-700">{f.a}</p>
+                  <p className="mt-3 text-slate-700"><InlineLinks text={f.a} className="font-semibold text-sea-700 underline" /></p>
                 </details>
               ))}
             </div>

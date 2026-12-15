@@ -1,5 +1,6 @@
 import { cabinFrom } from "@/lib/cabin-cruises";
 import { euro } from "@/lib/prices";
+import { INDEX_YEAR, guletGuestRange, indexRows, indexSummary } from "@/lib/price-index";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { FaqJsonLd } from "@/components/FaqJsonLd";
@@ -89,18 +90,28 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: "Blue Cruise Holidays in the Mediterranean | eBlueCruise", description: "Plan your blue cruise holiday on a gulet in Turkey, Greece or Croatia. Compare boats, routes and weekly prices, with private and cabin options.", images: [heroPhoto] },
 };
 
-const homeFaq: { q: string; a: string; link?: { href: string; text: string } }[] = [
-  {
-    q: "What is a blue cruise?",
-    a: "A blue cruise is a holiday on a traditional wooden gulet with a captain, cook and crew, sailing from bay to bay for usually a week. The name comes from the Turkish \"Mavi Yolculuk\", the blue voyage, and today it is offered along the coasts of Turkey, Greece and Croatia.",
-    link: { href: "/what-is-a-blue-cruise", text: "Read the full guide" },
-  },
-  { q: "How much does a blue cruise cost?", a: `A cabin on a shared gulet starts at about ${euro(cabinFrom(3))} per person for 3 nights and ${euro(cabinFrom(6))} per person for 6 nights in Turkey. A private gulet for a group usually costs from €5,000 to over €50,000 a week, depending on the size of the boat and the month.` },
-  { q: "When is the best time for a blue cruise?", a: "In Turkey, Greece and Croatia the season runs from April to November, and the sea is warmest from July to September. June and September offer warm water and fewer boats, July and August are the busiest months, and May and October are ideal for short, quiet cruises." },
-  { q: "What is included in a gulet charter?", a: "A private charter includes the boat, captain and crew. On most gulets in Turkey cruising fuel and port fees are included too. On motor yachts, bareboats, catamarans and some larger gulets, and on every yacht in Greece and Croatia, fuel and port fees are extra and paid from an APA. Food and drinks are added as a package or paid on board. A cabin charter in Turkey includes full board." },
-  { q: "Where does a blue cruise start?", a: "In Turkey the main ports are Bodrum, Marmaris, Göcek and Fethiye. In Greece cruises start from Kos, Rhodes and Corfu, and in Croatia from Split and Dubrovnik." },
-  { q: "Can we choose our own route?", a: "On a private charter, yes. The captain shapes the route around your wishes and the weather. Cabin charters follow a fixed weekly route." },
-];
+const homeFaq: { q: string; a: string; link?: { href: string; text: string } }[] = (() => {
+  const t = indexSummary(indexRows());
+  const g = guletGuestRange();
+  return [
+    {
+      q: "Is a blue cruise right for me?",
+      a: "A blue cruise suits you if you like swimming, slow days at sea and meals on deck more than a busy sightseeing programme. Families, groups of friends and couples all sail with us, on a private gulet or in a single cabin.",
+      link: { href: "/what-is-a-blue-cruise", text: "Read what a blue cruise is" },
+    },
+    {
+      q: "How much does a blue cruise cost?",
+      a: `A cabin on a shared gulet starts at ${euro(cabinFrom(3))} per person for 3 nights and ${euro(cabinFrom(6))} per person for 6 nights in Turkey. A private gulet with confirmed ${INDEX_YEAR} prices costs a median ${euro(t.low)} a week in low season and ${euro(t.high)} in high season, for the whole boat.`,
+      link: { href: "/gulet-price-index", text: "See the gulet price index" },
+    },
+    {
+      q: "How many people can a gulet take?",
+      a: `Most gulets we list in Turkey take ${g.low} to ${g.high} guests. Smaller boats suit a family or two couples, larger ones a big group of friends. Every boat page shows its guests and cabins.`,
+      link: { href: "/gulet-charter", text: "Compare gulets" },
+    },
+    { q: "Where does a blue cruise start?", a: "In Turkey the main ports are Bodrum, Marmaris, Göcek and Fethiye. In Greece cruises start from Kos, Rhodes and Corfu, and in Croatia from Split and Dubrovnik." },
+  ];
+})();
 
 const orgLd = {
   "@context": "https://schema.org",
