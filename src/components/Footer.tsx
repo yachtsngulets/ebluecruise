@@ -12,7 +12,7 @@ export function Footer() {
       <div className="mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:grid-cols-2 lg:grid-cols-5">
         <div>
           <p className="font-display text-xl font-bold text-white">
-            e<span className="text-sun-400">blue</span>cruise.com
+            <span className="text-sun-400">e</span><span className="text-[#7cc4f2]">blue</span>cruise.com
           </p>
           <p className="mt-3 text-sm">
             Your yacht charter brokers and local experts since {site.since}. Blue cruise holidays in Turkey, Greece and Croatia.
