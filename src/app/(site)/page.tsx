@@ -13,6 +13,7 @@ import { collectionHref, collections, collectionYachts } from "@/lib/collections
 import { searchBoats } from "@/components/SidebarSearch";
 import { routes, yachts } from "@/lib/content";
 import { formatPostDate, newestPosts, postHref } from "@/lib/blog";
+import { LOW_SEASON_HREF, lowSeasonRows, lowSeasonYear } from "@/lib/low-season";
 
 // The 3 newest blog posts; updates itself with every new post in blog.json.
 const latestPosts = newestPosts.slice(0, 3);
@@ -26,6 +27,13 @@ const featuredYachts = [
 ]
   .map((s) => yachts.find((y) => y.slug === s))
   .filter((y) => y !== undefined);
+// Low season promo: median May/October saving vs peak week, from prices.json (same figure as the low season page).
+const lowSeasonSave = (() => {
+  const a = lowSeasonRows().map((r) => r.save).toSorted((x, y) => x - y);
+  const m = Math.floor(a.length / 2);
+  return a.length % 2 ? a[m] : Math.round((a[m - 1] + a[m]) / 2);
+})();
+const lowSeasonPhoto = yachts.find((y) => y.slug === "prenses-esila")!.images[0];
 const heroPhoto = yachts.find((y) => y.slug === "bella-mare")!.images[0];
 const featuredRoutes = ["from-bodrum-to-gokova-and-return-to-bodrum", "from-marmaris-to-fethiye", "from-fethiye-to-kas-kalkan-kekova-and-return-to-fethiye", "from-split-to-dubrovnik"]
   .map((s) => routes.find((r) => r.slug === s))
@@ -198,13 +206,41 @@ export default function HomePage() {
             Every detail of your blue cruise is personally handled, from your arrival to hidden coves across the
             Mediterranean.
           </p>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {why.map((w) => (
-              <div key={w.title} className="rounded-xl border border-sea-100 bg-cream-50 p-6">
-                <p className="font-display text-xl font-bold text-sea-700">{w.title}</p>
-                <p className="mt-3 text-sm leading-relaxed">{w.text}</p>
+          {/* 2×2 reasons on the left, low season promo on the right (Barış, 2026-12-15). Stacks on mobile. */}
+          <div className="grid gap-6 lg:grid-cols-3">
+            <div className="grid gap-6 sm:grid-cols-2 lg:col-span-2">
+              {why.map((w) => (
+                <div key={w.title} className="rounded-xl border border-sea-100 bg-cream-50 p-6">
+                  <p className="font-display text-xl font-bold text-sea-700">{w.title}</p>
+                  <p className="mt-3 text-sm leading-relaxed">{w.text}</p>
+                </div>
+              ))}
+            </div>
+            <Link
+              href={LOW_SEASON_HREF}
+              className="group flex flex-col overflow-hidden rounded-xl bg-sea-900 text-white shadow-sm hover:shadow-md"
+            >
+              <div className="relative aspect-[16/9] lg:aspect-auto lg:flex-1 lg:min-h-40">
+                <Image
+                  src={lowSeasonPhoto}
+                  alt="Prenses Esila gulet at anchor in a quiet bay"
+                  fill
+                  sizes="(min-width: 1024px) 400px, 100vw"
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                />
               </div>
-            ))}
+              <div className="flex flex-col p-6">
+                <p className="text-xs font-semibold uppercase tracking-widest text-sun-400">Low season {lowSeasonYear}</p>
+                <p className="mt-2 font-display text-2xl font-bold leading-snug">Sail in May or October and pay around {lowSeasonSave}% less</p>
+                <p className="mt-3 text-sm leading-relaxed text-white/80">
+                  Quiet bays, mild weather and the same crew service as in August. See our hand-picked gulets for the
+                  shoulder months.
+                </p>
+                <span className="mt-5 inline-block self-start rounded-full bg-sun-400 px-5 py-2.5 text-sm font-semibold text-sea-950 group-hover:bg-sun-500">
+                  See low season gulets →
+                </span>
+              </div>
+            </Link>
           </div>
         </div>
       </section>
