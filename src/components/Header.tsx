@@ -43,7 +43,7 @@ export function Header() {
           <ul className="flex items-center">{navLeft.map((i) => <DesktopItem key={i.href} item={i} />)}</ul>
           <Link
             href="/get-a-quote"
-            className="mx-2 whitespace-nowrap rounded-full bg-sun-400 px-4 py-2 text-sm font-bold uppercase tracking-wide text-sea-950 shadow hover:bg-sun-500 xl:mx-4 xl:px-5"
+            className="mx-2 whitespace-nowrap rounded-full bg-sun-400 px-4 py-2 text-sm font-bold uppercase tracking-wide text-sea-950 hover:bg-sun-500 xl:mx-4 xl:px-5"
           >
             Get A Quote
           </Link>
