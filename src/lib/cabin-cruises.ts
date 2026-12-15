@@ -460,6 +460,10 @@ export const cabinCruises: CabinCruise[] = [
   },
 ];
 
+/** Lowest 2027 per person price in a double cabin, for cruises of this length in this region. */
+export const cabinFrom = (nights: number, region: CabinCruise["region"] = "Turkey") =>
+  Math.min(...cabinCruises.filter((c) => c.region === region && c.nights === nights).flatMap((c) => c.departures.map((d) => d.dbl)));
+
 export const getCabinCruise = (slug: string) => cabinCruises.find((c) => c.slug === slug);
 export const cabinHref = (c: CabinCruise) => `/cabin-charter/${c.slug}`;
 export const fromPrice = (c: CabinCruise) => Math.min(...c.departures.map((d) => d.trp ?? d.dbl), ...c.departures.map((d) => d.dbl));

@@ -1,3 +1,5 @@
+import { cabinFrom } from "@/lib/cabin-cruises";
+import { euro } from "@/lib/prices";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BrokerCard } from "@/components/BrokerCard";
@@ -26,7 +28,7 @@ const groups: { title: string; items: { q: string; a: string }[] }[] = [
   {
     title: "Prices and payment",
     items: [
-      { q: "How much does a blue cruise cost?", a: "A cabin on a shared gulet starts at about €520 per person for 3 nights and €940 per person for 6 nights in Turkey. A private gulet for a group usually costs from €5,000 to over €50,000 a week, depending on the size of the boat and the month." },
+      { q: "How much does a blue cruise cost?", a: `A cabin on a shared gulet starts at about ${euro(cabinFrom(3))} per person for 3 nights and ${euro(cabinFrom(6))} per person for 6 nights in Turkey. A private gulet for a group usually costs from €5,000 to over €50,000 a week, depending on the size of the boat and the month.` },
       { q: "What is included in a gulet charter?", a: "A private charter includes the boat, captain and crew. On most gulets in Turkey cruising fuel and port fees are included too. On motor yachts, bareboats, catamarans and some larger gulets, and on every yacht in Greece and Croatia, fuel and port fees are extra and paid from an APA. Food and drinks are added as a package or paid on board. A cabin charter in Turkey includes full board." },
       { q: "What is not included?", a: "Usually drinks, port and marina fees outside the base port, transfers, and tips for the crew. Some yachts also charge for extra cruising beyond the standard programme. Your offer lists every item clearly." },
       { q: "How do I book and pay?", a: "A deposit confirms the booking and the balance follows as written in your contract. For cabin charters you pay a 30% deposit within 7 days and the balance 30 days before departure." },

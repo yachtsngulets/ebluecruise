@@ -1,4 +1,6 @@
 import data from "@/content/blog.json";
+import { cabinFrom } from "@/lib/cabin-cruises";
+import { euro } from "@/lib/prices";
 
 export type Post = {
   n: number;
@@ -22,7 +24,11 @@ export type Post = {
   updated?: string;
 };
 
-export const posts: Post[] = (data as Post[]).slice().sort((a, b) => a.n - b.n);
+/** Live cabin prices in post bodies: {{cabin:3}} and {{cabin:6}} (Turkey), {{cabin:gr7}} (Greece). */
+const cabinTokens = (s: string) =>
+  s.replace(/\{\{cabin:(gr)?(\d+)\}\}/g, (_, gr: string | undefined, n: string) => euro(cabinFrom(Number(n), gr ? "Greece" : "Turkey")));
+
+export const posts: Post[] = (data as Post[]).map((p) => ({ ...p, body: cabinTokens(p.body) })).sort((a, b) => a.n - b.n);
 /** Newest first (by date, then post number), so fresh articles lead lists. */
 export const newestPosts: Post[] = posts.toSorted((a, b) => b.date.localeCompare(a.date) || b.n - a.n);
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);

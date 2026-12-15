@@ -9,7 +9,7 @@ import { CabinCruiseCard } from "@/components/CabinCruiseCard";
 import { FaqJsonLd } from "@/components/FaqJsonLd";
 import { NewsletterBox } from "@/components/NewsletterBox";
 import { TrustBar } from "@/components/TrustBar";
-import { cabinCruises, cabinHref, cabinYear, eur, fromPrice, prettyDate } from "@/lib/cabin-cruises";
+import { cabinCruises, cabinFrom, cabinHref, cabinYear, eur, fromPrice, prettyDate } from "@/lib/cabin-cruises";
 import { getYacht } from "@/lib/content";
 import { Money } from "@/components/Money";
 
@@ -32,7 +32,7 @@ const why = [
 
 const faq = [
   { q: "What is a cabin charter?", a: "On a cabin charter you book one or more cabins on a gulet that sails a fixed weekly route with other guests. You get the same bays, crew and food as a private charter, but you only pay for your own cabin." },
-  { q: "How much does a cabin charter cost in 2027?", a: `Prices start at ${eur(Math.min(...cabinCruises.map(fromPrice)))} per person for a 3 night mini cruise and around €940 per person for a 6 night week in Turkey, sharing a double cabin. Single use costs more, and port charges are added. Each route page lists the price of every departure.` },
+  { q: "How much does a cabin charter cost in 2027?", a: `Prices start at ${eur(cabinFrom(3))} per person for a 3 night mini cruise and around ${eur(cabinFrom(6))} per person for a 6 night week in Turkey, sharing a double cabin. Single use costs more, and port charges are added. Each route page lists the price of every departure.` },
   { q: "Can I travel alone?", a: "Yes. Single cabins are available on every route at the single price shown in the tables. Cabin cruises are a popular choice for solo travellers." },
   { q: "Can I book the whole boat for my group?", a: "Yes. If your group fills most of the cabins, a private gulet charter is often better value and lets you choose your own dates and route. See our gulet charter page or ask us for both options." },
   { q: "Are children allowed?", a: "Children under 10 are not accepted on the Turkish cabin cruises. Families with young children usually prefer a private gulet charter." },
