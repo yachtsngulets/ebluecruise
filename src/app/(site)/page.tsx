@@ -336,6 +336,28 @@ export default function HomePage() {
           <div className="mt-8 text-center">
             <Link href="/blog" className="font-semibold text-sea-700 hover:underline">All blog posts →</Link>
           </div>
+
+          {/* Magazine promo (Barış, 2026-12-15): links to the indexable /magazine page; the PDF itself is noindex. */}
+          <div className="mt-12 grid grid-cols-[96px_1fr] items-center gap-x-5 gap-y-4 rounded-2xl border border-sea-100 bg-white p-5 shadow-sm sm:grid-cols-[150px_1fr] sm:p-6 lg:grid-cols-[170px_1fr_auto] lg:gap-x-10 lg:p-8">
+            <Link href="/magazine" className="relative block aspect-[909/1287] overflow-hidden rounded-md shadow-md ring-1 ring-sea-100" aria-label="eBlueCruise Magazine">
+              <Image src="/magazine/cover.jpg" alt="Cover of eBlueCruise Magazine, Summer 2027" fill sizes="(min-width: 1024px) 170px, (min-width: 640px) 150px, 96px" className="object-cover" />
+            </Link>
+            <div>
+              <p className="text-xs font-bold uppercase tracking-widest text-sea-500">New · Free PDF magazine</p>
+              <h2 className="mt-1 font-display text-xl font-bold leading-tight text-sea-900 sm:text-3xl">eBlueCruise Magazine: 2027 Highlights</h2>
+              <p className="mt-3 hidden max-w-2xl text-slate-700 sm:block">
+                Our favourite routes in Turkey, the Greek islands and Croatia, the quiet weeks of May and October, boats we know well
+                and what the 2027 price lists say about timing. 26 pages, free to read and share.
+              </p>
+              <p className="mt-2 text-sm text-slate-700 sm:hidden">Routes in Turkey, Greece and Croatia, the quiet weeks and boats we know. 26 free pages.</p>
+            </div>
+            <div className="col-span-2 flex flex-col gap-3 sm:col-span-1 sm:col-start-2 lg:col-start-auto">
+              <Link href="/magazine" className="rounded-full bg-sun-400 px-6 py-3 text-center font-bold text-sea-950 hover:bg-sun-500">
+                Read the magazine
+              </Link>
+              <Link href="/magazine" className="text-center text-sm font-semibold text-sea-700 hover:underline">See what&apos;s inside →</Link>
+            </div>
+          </div>
         </div>
       </section>
 
