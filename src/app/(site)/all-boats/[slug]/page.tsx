@@ -14,6 +14,7 @@ import { FaqJsonLd } from "@/components/FaqJsonLd";
 import { site } from "@/lib/site";
 import { getCategory } from "@/lib/categories";
 import { getGallery } from "@/lib/gallery";
+import { boatPhotoAlts, pageImageUrl } from "@/lib/image-alt";
 import { PriceBox } from "@/components/PriceBox";
 import { PricesLink } from "@/components/PricesLink";
 import { getTerms, type CharterTerms } from "@/lib/charter-terms";
@@ -51,7 +52,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
     title: { absolute: boatTitle(y) },
     description: `Charter ${y.name}, a ${y.type.toLowerCase()} based in ${where} (${size}). See photos, ask for this week's availability and the best price for your blue cruise.`,
     alternates: isPilotBoat(y.slug) ? alternatesFor(`boat:${y.slug}`, "en") : { canonical: yachtHref(y) },
-    openGraph: y.images[0] ? { images: [y.images[0]] } : undefined,
+    openGraph: y.images[0] ? { images: [{ url: y.images[0], alt: `${y.name} ${y.type.toLowerCase()} in ${portName(y.port)}` }] } : undefined,
   };
 }
 
@@ -95,6 +96,7 @@ export default async function YachtPage({ params }: P) {
   const similar = yachts.filter((o) => o.slug !== y.slug && o.country === y.country).toSorted((a, b) => score(a) - score(b)).slice(0, 3);
   const routes = routesIn(y.country, y.port).slice(0, 6);
   const photos = await getGallery(y);
+  const alts = boatPhotoAlts(y, photos);
   const selfSail = y.category === "bareboat" || y.category === "catamaran";
   const price = getPrice(y.slug);
   const terms = getTerms(y);
@@ -160,7 +162,8 @@ export default async function YachtPage({ params }: P) {
     category: `${y.type} charter`,
     additionalProperty: props.map((p) => ({ "@type": "PropertyValue", ...(p as object) })),
     description: getDescription(y.slug) ?? y.summary ?? `${y.type} for private blue cruise charter in ${where}.`,
-    image: photos,
+    // The same ebluecruise.com image URLs as the page and the image sitemap, so Google ties the photos to this page.
+    image: photos.map(pageImageUrl),
     brand: { "@type": "Organization", name: site.name },
     url: site.url + yachtHref(y),
     // Guest reviews shown in full on this page; no ratings, as the guests did not give a score.
@@ -193,7 +196,7 @@ export default async function YachtPage({ params }: P) {
   };
 
   return (
-    <GalleryProvider images={photos} alt={`${y.name} ${y.type.toLowerCase()} in ${where}`}>
+    <GalleryProvider images={photos} alt={alts}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <FaqJsonLd faq={boatFaq} />
       <section className="bg-gradient-to-b from-sea-900 to-sea-700 text-white">

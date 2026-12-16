@@ -6,6 +6,7 @@ import { IntlBrokerCard } from "@/components/intl/IntlBrokerCard";
 import { FaqList, IntlQuestions, WebPageLd, questionsFor, content, fmt, sec } from "@/components/intl/shared";
 import { cabinFrom } from "@/lib/cabin-cruises";
 import { yachts } from "@/lib/content";
+import { typeIn } from "@/i18n/terms";
 import { PAGE_KEYS, pathFor, type Lang, type PageKey } from "@/i18n/config";
 import { ui } from "@/i18n/ui";
 
@@ -31,7 +32,7 @@ export function IntlWhatIs({ lang }: { lang: Lang }) {
                 {s.p.map((x) => <p key={x}><Rich text={x} lang={lang} /></p>)}
                 {i === 0 && photo && (
                   <div className="not-prose relative my-6 aspect-[16/9] overflow-hidden rounded-2xl">
-                    <Image src={photo} alt="Gulet" fill sizes="(min-width: 1024px) 700px, 100vw" className="object-cover" />
+                    <Image src={photo} alt={ui(lang).cardAlt("Prenses Bugce", typeIn("Gulet", lang), "Marmaris")} fill sizes="(min-width: 1024px) 700px, 100vw" className="object-cover" />
                   </div>
                 )}
               </section>

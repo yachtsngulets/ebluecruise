@@ -538,7 +538,6 @@ const it: Content = {
     ],
     checkAvailability: "Verifica disponibilità",
     wa: (name, port) => `Buongiorno Barış, sono interessato a ${name} (${port}). È disponibile?`,
-    imgAlt: (name, type, port) => `${type} ${name} a ${port}`,
     boats: {
       "calm-down": {
         text: "Calm Down è un trawler di 30 m costruito nel 2023, con base a Bodrum e sei cabine per 12 ospiti: una master, due VIP, due matrimoniali e una doppia con letti separati. Due motori da 600 CV la spingono fino a 24 nodi, molto più veloce di un caicco classico: passi meno tempo in navigazione e più tempo all'ancora. Sul ponte superiore ci sono idromassaggio, bar e prendisole.",
