@@ -196,7 +196,7 @@ function TurkeyPrices() {
       <p>
         Across all {rows.length} priced gulets in Turkey, that works out at roughly {euro(round(ppLow, 100))} to {euro(round(ppHigh, 100))} per
         person a week on a full boat. On most gulets cruising fuel and port fees are included, while food and drinks are added as a package or
-        paid on board. {"Marina entry in Göcek is extra on many boats, and on luxury yachts (from about €40,000 a week) and motor yachts other than our trawlers every running cost, cruising fuel included, is paid from an APA."} Compare boats and prices on our <Link href="/gulet-charter">gulet charter</Link> page, or{" "}
+        paid on board. {"Marina entry in Göcek is extra on many boats. On some luxury yachts and motor yachts, and on all bareboats and catamarans, every running cost, cruising fuel included, is paid from an APA; each boat page shows which applies."} Compare boats and prices on our <Link href="/gulet-charter">gulet charter</Link> page, or{" "}
         <Link href="/gulet-price-index">see the full price index</Link> for 2027.
       </p>
     </div>
@@ -246,7 +246,7 @@ function CroatiaSales() {
   const faq = [
     {
       q: "How much does a blue cruise in Croatia cost?",
-      a: `Across the ${priced.length} boats we list in Croatia, a private week costs from ${euro(min)} to ${euro(max)} for the whole boat with crew. Half of them start at ${euro(median)} a week or less. Fuel and port fees are paid from an APA, and food and drinks are added on top.`,
+      a: `Across the ${priced.length} boats we list in Croatia, a private week costs from ${euro(min)} to ${euro(max)} for the whole boat with crew. Half of them start at ${euro(median)} a week or less. In Croatia every running cost is extra, and each boat has its own list of charges; your offer shows them.`,
     },
     {
       q: "Where does a blue cruise in Croatia start?",
@@ -275,8 +275,7 @@ function CroatiaSales() {
       <h2>Croatia gulet prices</h2>
       <p>
         Across the {priced.length} gulets, motorsailers and motor yachts we list in Croatia, a private week costs from <strong><Money eur={min} /></strong> to{" "}
-        <strong><Money eur={max} /></strong> for the whole boat with crew. Half of them start at <Money eur={median} /> a week or less. On every yacht in Croatia,
-        fuel and port fees are extra and paid from an APA, and food and drinks are added on top. Read{" "}
+        <strong><Money eur={max} /></strong> for the whole boat with crew. Half of them start at <Money eur={median} /> a week or less. {"In Croatia every running cost is extra, and each boat has its own list of charges; your offer shows them."} Read{" "}
         <Link href="/what-is-apa">what APA is and how it works</Link>. Whether you look at it as the hire cost or the rental cost of a boat in
         Croatia, these prices are always for the whole yacht with its captain and crew, never per person.
       </p>

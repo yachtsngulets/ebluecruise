@@ -74,6 +74,7 @@ const includedFor = (t: CharterTerms) =>
 
 const extraFor = (t: CharterTerms, selfSail: boolean) => {
   if (t.apaOnly && !selfSail) return "All extra costs: +APA.";
+  if (t.perBoat && !selfSail) return "Cruising fuel, port and marina fees and food and drinks are extra. In Croatia every running cost is extra, and each boat has its own list of charges; your offer shows them.";
   const items = selfSail
     ? ["fuel", "marina fees", "transit log", "final cleaning"]
     : [t.fuel ? (t.fuelNote ? "fuel above that" : null) : "cruising fuel", !t.port && "port and marina fees", "food and drinks"].filter(Boolean);

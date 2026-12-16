@@ -1,6 +1,5 @@
 import overrides from "@/content/charter-terms.json";
 import type { Yacht } from "@/lib/content";
-import { getPrice } from "@/lib/prices";
 
 /** What the charter fee covers for one yacht. Defaults follow Barış's rules; charter-terms.json holds per-yacht exceptions. */
 export type CharterTerms = {
@@ -10,6 +9,7 @@ export type CharterTerms = {
   apaPercent?: number; // APA as % of the charter fee, when known
   apaAmount?: number; // fixed APA in euros, when the yacht asks a set amount instead of a percentage
   apaOnly?: boolean; // show extra costs simply as "+APA" (Barış, 2026-12-11)
+  perBoat?: boolean; // Croatia: running costs extra, each boat with its own list of charges
   fuelNote?: string; // replaces "cruising fuel" in the Included line, e.g. "cruising fuel up to €1,500"
 };
 
@@ -20,15 +20,23 @@ export const defaultTerms = (y: Pick<Yacht, "country" | "category">): CharterTer
   return { fuel: true, port: true, apa: false };
 };
 
-/** Luxury yacht (Barış, 2026-12-16): highest weekly price on the site above this. Boats without a price are not luxury. */
-export const LUXURY_FROM = 40000;
-export const isLuxury = (y: Pick<Yacht, "slug">) => {
-  const p = getPrice(y.slug);
-  return Math.max(p?.from ?? 0, ...(p?.rows ?? []).map((r) => r.price ?? 0)) > LUXURY_FROM;
-};
+/**
+ * Boats whose every running cost, cruising fuel and port fees included, is paid from the APA (Barış's list, 2026-12-16).
+ * All bareboats and catamarans follow the same rule. Every other boat in Turkey has cruising fuel and port fees included.
+ */
+export const APA_YACHTS = [
+  "carpe-diem-v", "dragon-fly", "good-life", "virtuosso", "aegean-schatz", "mar-mar", "coral", "oguz-khan", "meira",
+  "all-about-you-2", "queen-of-makri", "boa-kingdom", "canariam", "calm-down", "archsea", "deep-water", "tanway",
+  "ariela", "sanref-falcon-115", "go", "rem",
+];
+
+const allApa = { fuel: false, port: false, apa: true, fuelNote: undefined };
 
 export const getTerms = (y: Yacht): CharterTerms => {
   const t = { ...defaultTerms(y), ...((overrides as Record<string, Override>)[y.slug] ?? {}) };
-  // On luxury yachts in Turkey every running cost, cruising fuel and port fees included, is paid from the APA.
-  return y.country === "turkey" && isLuxury(y) ? { ...t, fuel: false, port: false, apa: true, fuelNote: undefined } : t;
+  if (["bareboat", "catamaran"].includes(y.category) || APA_YACHTS.includes(y.slug)) return { ...t, ...allApa };
+  // Croatia (Barış, 2026-12-16): every running cost is extra and each boat has its own list of charges.
+  if (y.country === "croatia") return { ...t, fuel: false, port: false, fuelNote: undefined, perBoat: true };
+  if (y.country === "turkey") return { ...t, fuel: true, port: true, apa: false, fuelNote: undefined };
+  return t;
 };
