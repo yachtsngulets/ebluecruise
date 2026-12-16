@@ -49,7 +49,7 @@ export function BrokerRow({ wa, lang = "en" }: { wa: string; lang?: AnyLang }) {
   const t = boatPageText(lang);
   const b = site.broker;
   return (
-    <div className="mt-4 border-t border-sea-100 pt-4">
+    <div className="mt-3 border-t border-sea-100 pt-3">
       <div className="flex items-center gap-3">
         <Image src={b.photo} alt={b.name} width={48} height={48} className="h-12 w-12 shrink-0 rounded-full object-cover" />
         <div className="leading-tight">
@@ -59,9 +59,8 @@ export function BrokerRow({ wa, lang = "en" }: { wa: string; lang?: AnyLang }) {
       </div>
       <div className="mt-3 grid grid-cols-2 gap-2 text-sm">
         <a href={wa} className="flex items-center justify-center gap-1.5 rounded-full bg-[#25D366] py-2 font-bold text-white"><MessageCircle size={16} /> WhatsApp</a>
-        <a href={`tel:${site.phone.replace(/\s/g, "")}`} className="flex items-center justify-center gap-1.5 rounded-full border border-sea-100 py-2 font-semibold text-sea-700 hover:bg-sea-100"><Phone size={15} /> {t.call}</a>
+        <a href={`tel:${site.phone.replace(/\s/g, "")}`} title={site.phone} className="flex items-center justify-center gap-1.5 rounded-full border border-sea-100 py-2 font-semibold text-sea-700 hover:bg-sea-100"><Phone size={15} /> {t.call}</a>
       </div>
-      <p className="mt-2 text-center text-xs text-slate-500">{site.phone}</p>
     </div>
   );
 }

@@ -425,7 +425,7 @@ export default async function YachtPage({ params }: P) {
           )}
         </div>
         {/* Desktop: one sticky card with price, terms and Barış's direct contact. Phones keep the full broker card at the end. */}
-        <aside className="space-y-6 lg:sticky lg:top-32 lg:self-start">
+        <aside className="space-y-6 lg:sticky lg:top-32 lg:max-h-[calc(100vh-9rem)] lg:self-start lg:overflow-y-auto lg:[scrollbar-width:thin]">
           <PriceBox price={price} quote={quote} name={y.name} terms={terms} className="hidden lg:block" footer={<BrokerRow wa={wa} />} />
           <div className="lg:hidden"><BrokerCard /></div>
         </aside>

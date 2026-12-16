@@ -246,7 +246,7 @@ export async function IntlBoat({ lang, slug }: { lang: Lang; slug: PilotBoat }) 
             </section>
           )}
         </div>
-        <aside className="space-y-6 lg:sticky lg:top-32 lg:self-start">
+        <aside className="space-y-6 lg:sticky lg:top-32 lg:max-h-[calc(100vh-9rem)] lg:self-start lg:overflow-y-auto lg:[scrollbar-width:thin]">
           <PriceBox price={price} quote={quote} name={y.name} terms={terms} lang={lang} className="hidden lg:block" footer={<BrokerRow wa={wa} lang={lang} />} />
           <div className="lg:hidden"><IntlBrokerCard lang={lang} /></div>
         </aside>
