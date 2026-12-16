@@ -1,6 +1,7 @@
 import { QuestionAnswers, qaSchema } from "@/components/QuestionAnswers";
 import { InlineLinks } from "@/components/InlineLinks";
 import { euro, getPrice } from "@/lib/prices";
+import { INDEX_YEAR, indexRows, indexSummary } from "@/lib/price-index";
 import { portHubs } from "@/lib/port-hubs";
 import { PinImage } from "@/components/PinImage";
 import Link from "next/link";
@@ -132,6 +133,7 @@ function turkishGuletPrices() {
 
 function GuletSalesCopy() {
   const t = turkishGuletPrices();
+  const ix = indexSummary(indexRows());
   const faq = [
     {
       q: "How much does a gulet charter in Turkey cost?",
@@ -146,7 +148,7 @@ function GuletSalesCopy() {
       a: `For a luxury gulet charter, look at the larger boats over 40 metres. They have more space on deck and room for more guests. In Turkey these boats start at around ${t.bigFrom ? euro(t.bigFrom) : "the top of our price range"} a week.`,
     },
   ];
-  const included = { q: "What is included in a gulet charter price?", a: "A gulet charter price includes the boat, the captain and crew, and on most gulets in Turkey also cruising fuel and port fees. Food and drinks are usually added as a package or paid on board. On motor yachts and some larger gulets, fuel and port fees are extra and are paid from an [APA](/what-is-apa)." };
+  const included = { q: "Are gulet holidays all inclusive?", a: "No. The charter fee covers the boat, captain and crew, while food, drinks and any fuel or port fees not in the price are paid from an [APA](/what-is-apa), which is topped up if it runs out and refunded if money is left. On most gulets in Turkey cruising fuel and port fees are already included. Whether you call it gulet hire or a gulet rental, your offer lists every item. For one price for everything, see our [all inclusive gulet cruise](/all-inclusive-gulet-cruise-bodrum) from Bodrum." };
   return (
     <div className="prose-ebc mt-14 max-w-3xl">
       <FaqJsonLd faq={[...qaSchema([included]), ...faq]} />
@@ -166,6 +168,8 @@ function GuletSalesCopy() {
         Across the {t.count} private gulets we list in Turkey, a week costs from <Money eur={t.min} /> to <Money eur={t.max} /> for the whole boat with crew. Half of
         them start at <Money eur={t.median} /> a week or less. Prices rise from spring and autumn to July and August, and the size of the boat matters most.
         On most gulets in Turkey cruising fuel and port fees are included, while food and drinks are added as a package or paid on board.
+        If you want to hire a gulet for a week, the gulet rental price for the whole boat with crew has a {INDEX_YEAR} median of{" "}
+        <Money eur={ix.low} /> in low season and <Money eur={ix.high} /> in high season, based on the gulets with confirmed {INDEX_YEAR} price lists.
         For medians by season, length and port, see our <Link href="/gulet-price-index">2027 gulet price index</Link>.
       </p>
       <p>

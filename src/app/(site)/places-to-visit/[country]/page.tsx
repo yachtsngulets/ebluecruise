@@ -1,3 +1,5 @@
+import { qaSchema } from "@/components/QuestionAnswers";
+import { InlineLinks } from "@/components/InlineLinks";
 import type { Metadata } from "next";
 import { SidebarSearch } from "@/components/SidebarSearch";
 import Link from "next/link";
@@ -251,13 +253,17 @@ function CroatiaSales() {
       a: "Our Croatia routes start in Split or Dubrovnik. You can sail one way between the two cities, or take a round trip from either of them.",
     },
     {
+      q: "Do you need a licence to hire a boat in Croatia?",
+      a: "No, not for a crewed gulet or yacht: every boat we list in Croatia comes with its own captain and crew, so no licence is needed for the hire or rental. A skipper licence is only needed for a bareboat, where you sail the boat yourself. See [how to charter](/how-to-charter).",
+    },
+    {
       q: "When is the best time for a blue cruise in Croatia?",
       a: "Our Croatia boats sail from May to October. High season runs from mid-June to the end of August, and the sea is warmest from July to September. May, June, September and October are quieter and usually cheaper.",
     },
   ];
   return (
     <div className="prose-ebc mt-10">
-      <FaqJsonLd faq={faq} />
+      <FaqJsonLd faq={qaSchema(faq)} />
       <h2>Blue cruise routes in Croatia</h2>
       <ul>
         {routes.map((r) => (
@@ -271,7 +277,8 @@ function CroatiaSales() {
         Across the {priced.length} gulets, motorsailers and motor yachts we list in Croatia, a private week costs from <strong><Money eur={min} /></strong> to{" "}
         <strong><Money eur={max} /></strong> for the whole boat with crew. Half of them start at <Money eur={median} /> a week or less. On every yacht in Croatia,
         fuel and port fees are extra and paid from an APA, and food and drinks are added on top. Read{" "}
-        <Link href="/what-is-apa">what APA is and how it works</Link>.
+        <Link href="/what-is-apa">what APA is and how it works</Link>. Whether you look at it as the hire cost or the rental cost of a boat in
+        Croatia, these prices are always for the whole yacht with its captain and crew, never per person.
       </p>
       <h2>When to go</h2>
       <p>
@@ -281,7 +288,7 @@ function CroatiaSales() {
       {faq.map((f) => (
         <div key={f.q}>
           <h3>{f.q}</h3>
-          <p>{f.a}</p>
+          <p><InlineLinks text={f.a} /></p>
         </div>
       ))}
     </div>
@@ -300,6 +307,7 @@ function greeceData() {
     .map((c) => ({ c, min: Math.min(...c.departures.map((d) => d.dbl)), max: Math.max(...c.departures.map((d) => d.dbl)) }));
   return {
     count: priced.length,
+    median: priced.map((x) => x.low).toSorted((a, b) => a - b)[Math.floor(priced.length / 2)],
     min: Math.min(...priced.map((x) => x.low)),
     max: Math.max(...priced.map((x) => x.high)),
     cabins,
@@ -316,6 +324,8 @@ function GreeceSales() {
         From our Greek fleet of {g.count} gulets, a private week costs from <strong><Money eur={g.min} /></strong> to{" "}
         <strong><Money eur={g.max} /></strong> for the whole boat with crew, depending on the boat and the month. In Greece, fuel and
         port fees are always paid from an APA on top of the charter price. Read <Link href="/what-is-apa">what APA is and how it works</Link>.
+        The hire cost or rental cost of a gulet in Greece is always for the whole boat with crew: half of our Greek gulets start at{" "}
+        <Money eur={g.median} /> a week or less.
       </p>
       <p>
         Travelling as two? Our 2027 cabin cruises in Greece last 7 nights, with half board plus a welcome and a farewell dinner. Prices are per

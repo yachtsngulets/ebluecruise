@@ -89,6 +89,8 @@ export default async function CountryItinerariesPage({ params }: PageProps<"/iti
                 <p className="mb-4 text-slate-700">
                   For gulets, weekly prices and the best bays from this port, see our{" "}
                   <Link href="/itineraries/turkey/bodrum" className="font-semibold text-sea-700 underline">Bodrum blue cruise</Link> guide.
+                  Looking for boat hire in Bodrum, or a boat rental in Bodrum? A gulet is a private boat for your group with its own captain and
+                  crew, usually booked by the week and in spring and autumn also for 3 nights.
                 </p>
               )}
               <div className="grid gap-4 sm:grid-cols-2">
