@@ -2694,5 +2694,26 @@
     ],
     "summary": "Turquoise Seas is a 26 m Marmaris gulet built in 1997 and refitted in 2021, with 8 en-suite cabins for 16 guests and a crew of 4.",
     "category": "gulet"
+  },
+  {
+    "name": "Puravida",
+    "country": "turkey",
+    "port": "bodrum",
+    "cabins": 2,
+    "cabinsLabel": "2",
+    "lengthM": 18.5,
+    "guests": 4,
+    "type": "Motor Yacht",
+    "source": "https://barbarosyachting.com/yachts/puravida",
+    "slug": "puravida",
+    "images": [
+      "/yachts/puravida/puravida-motor-yacht-bodrum-01.webp",
+      "/yachts/puravida/puravida-motor-yacht-bodrum-02.webp",
+      "/yachts/puravida/puravida-motor-yacht-bodrum-03.webp",
+      "/yachts/puravida/puravida-motor-yacht-bodrum-04.webp",
+      "/yachts/puravida/puravida-motor-yacht-bodrum-05.webp"
+    ],
+    "summary": "Puravida is an 18.5 m motor yacht built in 2025, based in Bodrum, with 2 en-suite cabins for 4 guests overnight, a crew of 2 and a top speed of 25 knots.",
+    "category": "motor-yacht"
   }
 ]
