@@ -3,12 +3,12 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { boatCategories } from "@/lib/categories";
+import { GUEST_OPTIONS, filterByGuests } from "@/lib/guest-fit";
 
-export type SearchBoat = { country: string; port: string; category: string; guests: number };
+export type SearchBoat = { country: string; port: string; category: string; guests: number | null; cabins: number | null; cabinsLabel: string };
 
 const COUNTRY_NAMES: Record<string, string> = { turkey: "Turkey", greece: "Greece", croatia: "Croatia" };
 const cap = (s: string) => (s === "gocek" ? "Göcek" : s.charAt(0).toUpperCase() + s.slice(1));
-const GUESTS = [2, 4, 6, 8, 10, 12, 16];
 
 type Props = { yachts: SearchBoat[]; variant?: "hero" | "sidebar"; initialWhere?: string };
 
@@ -23,7 +23,7 @@ export function YachtSearch({ yachts, variant = "hero", initialWhere = "turkey" 
   const [country, port = ""] = where.split(":");
   const pool = yachts.filter((y) => y.country === country && (!port || y.port === port));
   const types = boatCategories.filter((c) => pool.some((y) => y.category === c.slug));
-  const count = pool.filter((y) => (!type || y.category === type) && (y.guests ?? 0) >= guests).length;
+  const count = filterByGuests(pool.filter((y) => !type || y.category === type), guests).boats.length;
 
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -80,7 +80,7 @@ export function YachtSearch({ yachts, variant = "hero", initialWhere = "turkey" 
         <span className={label}>Guests</span>
         <select value={guests} onChange={(e) => setGuests(Number(e.target.value))} className={field}>
           <option value={0}>Any number</option>
-          {GUESTS.map((n) => <option key={n} value={n}>{n}+ guests</option>)}
+          {GUEST_OPTIONS.map((n) => <option key={n} value={n}>{n} guests</option>)}
         </select>
       </label>
       <button type="submit" className={`col-span-2 rounded-xl bg-coral-500 font-bold uppercase tracking-wide text-sea-950 transition hover:brightness-95 ${side ? "py-3 text-sm" : "px-7 py-3 text-base sm:col-span-1"}`}>

@@ -2,12 +2,11 @@
 
 import { useRef, useState } from "react";
 import { YachtCard } from "@/components/YachtCard";
-import { CABIN_STEPS, COUNTRY_NAMES, FilterBar, FilterSelect, GUEST_STEPS, portLabel } from "@/components/FilterBar";
+import { CABIN_STEPS, COUNTRY_NAMES, FilterBar, FilterSelect, LargerNote, portLabel } from "@/components/FilterBar";
+import { GUEST_OPTIONS, boatCabins, filterByGuests } from "@/lib/guest-fit";
 import type { FeatureOption } from "@/components/CategoryBoats";
 import type { Yacht } from "@/lib/content";
 import { boatCategories } from "@/lib/categories";
-
-const minCabins = (y: Yacht) => (y.cabins ?? parseInt(y.cabinsLabel, 10)) || 0;
 
 type Initial = { country?: string; port?: string; type?: string; guests?: number };
 
@@ -24,7 +23,10 @@ export function BoatExplorer({ yachts, features, initial }: { yachts: Yacht[]; f
   const pool = yachts.filter((y) => (!country || y.country === country) && (!port || y.port === port));
   const types = boatCategories.filter((c) => pool.some((y) => y.category === c.slug));
   const featureBoats = new Set(features.find((f) => f.slug === feature)?.boats ?? []);
-  const list = pool.filter((y) => (!type || y.category === type) && minCabins(y) >= cabins && (y.guests ?? 0) >= guests && (!feature || featureBoats.has(y.slug)));
+  const { boats: list, larger } = filterByGuests(
+    pool.filter((y) => (!type || y.category === type) && boatCabins(y) >= cabins && (!feature || featureBoats.has(y.slug))),
+    guests,
+  );
   const active = Boolean(where || type || guests || cabins || feature);
   const reset = () => { setWhere(""); setType(""); setGuests(0); setCabins(0); setFeature(""); };
 
@@ -57,7 +59,7 @@ export function BoatExplorer({ yachts, features, initial }: { yachts: Yacht[]; f
         </FilterSelect>
         <FilterSelect label="Guests" value={guests} onChange={(v) => setGuests(Number(v))}>
           <option value={0}>Any number</option>
-          {GUEST_STEPS.map((n) => <option key={n} value={n}>{n}+ guests</option>)}
+          {GUEST_OPTIONS.map((n) => <option key={n} value={n}>{n} guests</option>)}
         </FilterSelect>
         <FilterSelect label="Cabins" value={cabins} onChange={(v) => setCabins(Number(v))}>
           <option value={0}>Any cabins</option>
@@ -70,6 +72,7 @@ export function BoatExplorer({ yachts, features, initial }: { yachts: Yacht[]; f
           </FilterSelect>
         </div>
       </FilterBar>
+      {larger && list.length > 0 && <LargerNote guests={guests} />}
       <div ref={results} className="mt-6 grid scroll-mt-24 gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {list.map((y, i) => <YachtCard key={y.slug} yacht={y} index={i} />)}
       </div>

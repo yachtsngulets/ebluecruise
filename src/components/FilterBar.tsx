@@ -46,4 +46,12 @@ export function FilterBar({ children, count, onShow, onReset, active, cols = "lg
 export const portLabel = (s: string) => (s === "gocek" ? "Göcek" : s.charAt(0).toUpperCase() + s.slice(1));
 export const COUNTRY_NAMES: Record<string, string> = { turkey: "Turkey", greece: "Greece", croatia: "Croatia" };
 export const CABIN_STEPS = [3, 4, 5, 6, 7, 8, 9];
-export const GUEST_STEPS = [2, 4, 6, 8, 10, 12, 16];
+
+/** Shown when no boat is sized for the group and the nearest larger boats are listed instead. */
+export function LargerNote({ guests }: { guests: number }) {
+  return (
+    <p className="mt-6 rounded-xl bg-sea-50 px-4 py-3 text-sm text-sea-900">
+      No boat here is sized just for {guests} guests, so these are the nearest larger boats, smallest first.
+    </p>
+  );
+}
