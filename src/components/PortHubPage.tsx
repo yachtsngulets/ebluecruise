@@ -95,7 +95,7 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
     { q: `How do I get to the boat in ${n}?`, a: hub.arrival },
     {
       q: "What is included in the weekly price?",
-      a: "On most gulets in Turkey the weekly price includes the boat, captain and crew, cruising fuel and port fees. Food and drinks are added as a package or paid on board. On motor yachts and some larger gulets, fuel and port fees are extra and paid from an APA (advance provisioning allowance).",
+      a: "On most gulets in Turkey the weekly price includes the boat, captain and crew, cruising fuel and port fees. Food and drinks are added as a package or paid on board. Marina entry in Göcek is extra on many boats, and on luxury yachts and all motor yachts every running cost, cruising fuel included, is paid from an APA.",
     },
     ...(isBodrum
       ? [{
@@ -176,7 +176,7 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
             )}
             <p>
               On most gulets in Turkey the weekly price includes the boat, the captain and crew, cruising fuel and port fees. Food and drinks are
-              added as a package or paid on board. On motor yachts and some larger gulets, fuel and port fees are extra and paid from an APA. Read{" "}
+              added as a package or paid on board. {"Marina entry in Göcek is extra on many boats, and on luxury yachts and all motor yachts every running cost, cruising fuel included, is paid from an APA."} Read{" "}
               <Link href="/what-is-apa">what APA is and how it works</Link>.
             </p>
           </div>

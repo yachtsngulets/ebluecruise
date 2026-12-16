@@ -72,7 +72,7 @@ const de: Content = {
     faq: ({ cabin3, cabin6, from }) => [
       { q: "Was kostet eine Blaue Reise?", a: `Eine private Gulet mit Crew kostet bei uns ab ${from} pro Woche für das ganze Boot, große Luxus-Gulets in der Hochsaison deutlich mehr. Auf einer Kabinenfahrt in der Türkei zahlen Sie ab etwa ${cabin3} pro Person für 3 Nächte und ${cabin6} für 6 Nächte, mit Vollpension.` },
       { q: "Wann ist die beste Reisezeit?", a: "Die Saison läuft von April bis November. Juni und September bieten warmes Wasser und weniger Boote, Juli und August sind am heißesten und am vollsten. Mai und Oktober sind ruhig und günstiger." },
-      { q: "Was ist im Preis enthalten?", a: "Bei den meisten Gulets in der Türkei sind Boot, Kapitän, Crew, Treibstoff für das normale Fahrtprogramm und Hafengebühren enthalten. Essen und Getränke kommen als Paket dazu oder werden an Bord abgerechnet. Bei Motoryachten und einigen großen Gulets zahlen Sie Treibstoff und Häfen über eine Bordkasse (APA)." },
+      { q: "Was ist im Preis enthalten?", a: "Bei den meisten Gulets in der Türkei sind Boot, Kapitän, Crew, Treibstoff für das normale Fahrtprogramm und Hafengebühren enthalten. Essen und Getränke kommen als Paket dazu oder werden an Bord abgerechnet. Bei Luxusyachten und allen Motoryachten zahlen Sie alle Nebenkosten, auch den Treibstoff, über eine Bordkasse (APA). Die Einfahrt in die Marinas von Göcek kostet auf vielen Booten extra." },
       { q: "Brauche ich Segelerfahrung?", a: "Nein. Ein Berufskapitän und seine Crew fahren das Boot, kochen und kümmern sich um alles. Sie müssen nur entspannen." },
       { q: "Können wir die Route selbst wählen?", a: "Ja, bei einer privaten Charter planen Sie die Route mit dem Kapitän, je nach Wünschen und Wetter. Nur Kabinenfahrten folgen einer festen Route." },
     ],
@@ -127,7 +127,7 @@ const de: Content = {
       "Das sind typische Wochenpreise für eine private Gulet mit Crew, für das ganze Boot. Jede Spanne reicht vom mittleren Preis der Nebensaison bis zum mittleren Preis der Hochsaison der Gulets, die wir im jeweiligen Hafen anbieten.",
     priceLine: (port, low, high, count) => `${port}: ${low} bis ${high} pro Woche (${count} Gulets)`,
     perPerson: (low, high) =>
-      `Auf alle Gäste verteilt sind das etwa ${low} bis ${high} pro Person und Woche, je nach Boot und Monat. Essen und Getränke kommen dazu; Treibstoff und Hafengebühren sind bei den meisten Gulets schon enthalten.`,
+      `Auf alle Gäste verteilt sind das etwa ${low} bis ${high} pro Person und Woche, je nach Boot und Monat. Essen und Getränke kommen dazu; Treibstoff und Hafengebühren sind bei den meisten Gulets schon enthalten, außer bei Luxus- und Motoryachten und der Marina-Einfahrt in Göcek.`,
     after: [
       {
         h: "Beste Reisezeit für die Blaue Reise",
@@ -203,7 +203,7 @@ const de: Content = {
       "Schnorchelausrüstung und Kajak oder SUP (die meisten Boote)",
     ],
     extra:
-      "Essen und Getränke kommen als Paket dazu oder werden an Bord abgerechnet. Bei Motoryachten, Trawlern und einigen großen Gulets sind Treibstoff und Häfen nicht enthalten und werden über eine Bordkasse bezahlt, die APA ([was ist APA?](/what-is-apa)). In Ihrem Angebot steht alles klar aufgeschlüsselt.",
+      "Essen und Getränke kommen als Paket dazu oder werden an Bord abgerechnet. Bei Luxusyachten, allen Motoryachten und Trawlern sind alle Nebenkosten, auch der Treibstoff, nicht enthalten und werden über eine Bordkasse bezahlt, die APA ([was ist APA?](/what-is-apa)). Die Einfahrt in die Marinas von Göcek kostet auf vielen Booten extra. In Ihrem Angebot steht alles klar aufgeschlüsselt.",
     stepsH: "So mieten Sie eine Gulet",
     steps: [
       { title: "Anfrage senden", text: "Reisezeit, Gruppengröße und Wünsche ins Formular eintragen. Das dauert zwei Minuten." },
@@ -233,7 +233,7 @@ const de: Content = {
     pricesText: (count, n) =>
       `Diese Zahlen beziehen sich auf die ${count} Boote mit Crew und Preisliste in ${n}. Die Preise gelten für das ganze Boot, nicht pro Person. Sie steigen von der Nebensaison im Frühjahr und Herbst bis zur Hochsaison im Juli und August, und am meisten zählt die Größe des Boots.`,
     includedText:
-      "Bei den meisten Gulets in der Türkei sind Boot, Kapitän und Crew, Treibstoff für das normale Fahrtprogramm und Hafengebühren im Wochenpreis enthalten. Essen und Getränke kommen als Paket dazu. Mehr zu Preisen und Leistungen: [Gulet mieten in der Türkei](gulet).",
+      "Bei den meisten Gulets in der Türkei sind Boot, Kapitän und Crew, Treibstoff für das normale Fahrtprogramm und Hafengebühren im Wochenpreis enthalten. Essen und Getränke kommen als Paket dazu. Ausnahmen sind Luxus- und Motoryachten sowie die Marina-Einfahrt in Göcek. Mehr zu Preisen und Leistungen: [Gulet mieten in der Türkei](gulet).",
     boatsEyebrow: (n) => `Chartern ab ${n}`,
     boatsH: (n) => `Gulets und Yachten für ${n}`,
     boatsText: (n) => `Eine Auswahl unserer Boote für eine Blaue Reise ab ${n}. Die Preise gelten pro Woche für das ganze Boot.`,
@@ -258,7 +258,7 @@ const de: Content = {
     faqArrival: (n) => `Wie komme ich in ${n} zum Boot?`,
     faqIncluded: {
       q: "Was ist im Wochenpreis enthalten?",
-      a: "Bei den meisten Gulets in der Türkei: Boot, Kapitän, Crew, Treibstoff für das normale Fahrtprogramm und Hafengebühren. Essen und Getränke kommen als Paket dazu oder werden an Bord abgerechnet. Bei Motoryachten und einigen großen Gulets zahlen Sie Treibstoff und Häfen über eine Bordkasse (APA).",
+      a: "Bei den meisten Gulets in der Türkei: Boot, Kapitän, Crew, Treibstoff für das normale Fahrtprogramm und Hafengebühren. Essen und Getränke kommen als Paket dazu oder werden an Bord abgerechnet. Bei Luxusyachten und allen Motoryachten zahlen Sie alle Nebenkosten, auch den Treibstoff, über eine Bordkasse (APA). Die Einfahrt in die Marinas von Göcek kostet auf vielen Booten extra.",
     },
     related: "Weitere Häfen",
     ports: {

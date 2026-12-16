@@ -168,6 +168,9 @@ export function BayPage({ bay }: { bay: Bay }) {
           <p className="mt-6 text-slate-700">
             <InlineLinks text={turkeyLink(bay)} className="font-semibold text-sea-700 underline" />
           </p>
+          {bay.port === "gocek" && (
+            <p className="mt-4 text-slate-700">Marina entry in Göcek is extra on many boats, so check your offer if your cruise starts or ends there.</p>
+          )}
           <Section s={bay.sections[last]} />
         </article>
         <aside className="space-y-6">

@@ -108,7 +108,7 @@ const faq = [
   },
   {
     q: "What is included in a 3 night charter?",
-    a: "The yacht with its captain and crew, bed linen and towels. On most gulets in Turkey cruising fuel and port fees are included; on motor yachts and some larger gulets they are extra and paid from an APA. Each boat page shows which applies. Food and drinks can be added as a full board package or paid on board, depending on the boat. Everything is listed clearly in your offer.",
+    a: "The yacht with its captain and crew, bed linen and towels. On most gulets in Turkey cruising fuel and port fees are included. Marina entry in Göcek is extra on many boats, and on luxury yachts and all motor yachts every running cost, cruising fuel included, is paid from an APA. Each boat page shows which applies. Food and drinks can be added as a full board package or paid on board, depending on the boat. Everything is listed clearly in your offer.",
   },
   {
     q: "Can we change the route?",

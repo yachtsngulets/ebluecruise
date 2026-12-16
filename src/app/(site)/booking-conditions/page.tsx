@@ -31,8 +31,8 @@ A private charter is the rental of a whole yacht with its captain and crew for y
 
 What the charter fee covers depends on the country and the yacht. Please check this line in your offer.
 
-- **Gulets and motor sailers in Turkey.** On some yachts cruising fuel and port fees are included in the price. On others they are extra and paid from the APA.
-- **Motor yachts.** On all motor yachts every running cost, including fuel and port fees, is extra and paid from the APA.
+- **Gulets and motor sailers in Turkey.** On most yachts cruising fuel and port fees are included in the price. Marina entry in Göcek is extra on many boats.
+- **Luxury yachts and all motor yachts.** Every running cost, including cruising fuel and port fees, is extra and paid from the APA.
 - **Greece.** All running costs are extra and paid from the APA.
 
 The APA is an advance amount you pay to the captain for these costs. The captain keeps a record of every expense and gives you the account at the end of the charter. Read more on our page [What is APA?](/what-is-apa)
