@@ -2648,5 +2648,47 @@
     ],
     "summary": "Didi is a 24 m Bodrum gulet built in 2010 with 4 en-suite cabins (2 master, 1 double, 1 twin) for 8 guests, a crew of 4 and unlimited air conditioning.",
     "category": "gulet"
+  },
+  {
+    "name": "Sanda Life",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 8,
+    "cabinsLabel": "8",
+    "lengthM": 25.0,
+    "guests": 16,
+    "type": "Gulet",
+    "source": "https://sandayachting.com/tr/yachts/sanda-life-gulet/",
+    "slug": "sanda-life",
+    "images": [
+      "https://sandayachting.com/wp-content/uploads/2026/02/Sanda_Life_1.webp",
+      "https://sandayachting.com/wp-content/uploads/2026/02/Sanda_Life_2.webp",
+      "https://sandayachting.com/wp-content/uploads/2026/02/Sanda_Life_7.webp",
+      "https://sandayachting.com/wp-content/uploads/2026/02/Sanda_Life_9.webp",
+      "https://sandayachting.com/wp-content/uploads/2026/02/Sanda_Life_12.webp"
+    ],
+    "summary": "Sanda Life is a 25 m Marmaris gulet built in 1997 and refitted in 2013, with 8 en-suite cabins (4 double, 4 twin) for 16 guests and a crew of 4.",
+    "category": "gulet"
+  },
+  {
+    "name": "Turquoise Seas",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 8,
+    "cabinsLabel": "8",
+    "lengthM": 26.0,
+    "guests": 16,
+    "type": "Gulet",
+    "source": "https://sandayachting.com/tr/yachts/turquoise-seas-gulet/",
+    "slug": "turquoise-seas",
+    "images": [
+      "https://sandayachting.com/wp-content/uploads/2026/02/Turquoise_Seas_1.webp",
+      "https://sandayachting.com/wp-content/uploads/2026/02/Turquoise_Seas_8.webp",
+      "https://sandayachting.com/wp-content/uploads/2026/02/Turquoise_Seas_9.webp",
+      "https://sandayachting.com/wp-content/uploads/2026/02/Turquoise_Seas_13.webp",
+      "https://sandayachting.com/wp-content/uploads/2026/02/Turquoise_Seas_6.webp"
+    ],
+    "summary": "Turquoise Seas is a 26 m Marmaris gulet built in 1997 and refitted in 2021, with 8 en-suite cabins for 16 guests and a crew of 4.",
+    "category": "gulet"
   }
 ]
