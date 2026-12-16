@@ -3127,5 +3127,101 @@
   "from": 35000,
   "source": "owner",
   "year": 2027
+ },
+ "primadonna": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1300
+   },
+   {
+    "label": "June",
+    "price": 1650
+   },
+   {
+    "label": "July",
+    "price": 2100
+   },
+   {
+    "label": "August",
+    "price": 2100
+   },
+   {
+    "label": "September",
+    "price": 1650
+   },
+   {
+    "label": "October",
+    "price": 1300
+   }
+  ],
+  "from": 1300,
+  "source": "pruva",
+  "year": 2027
+ },
+ "ros-mare": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1600
+   },
+   {
+    "label": "June",
+    "price": 2200
+   },
+   {
+    "label": "July",
+    "price": 3000
+   },
+   {
+    "label": "August",
+    "price": 3000
+   },
+   {
+    "label": "September",
+    "price": 2200
+   },
+   {
+    "label": "October",
+    "price": 1600
+   }
+  ],
+  "from": 1600,
+  "source": "pruva",
+  "year": 2027
+ },
+ "lady-christa": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 3200
+   },
+   {
+    "label": "June",
+    "price": 4400
+   },
+   {
+    "label": "July",
+    "price": 5500
+   },
+   {
+    "label": "August",
+    "price": 5500
+   },
+   {
+    "label": "September",
+    "price": 4400
+   },
+   {
+    "label": "October",
+    "price": 3200
+   }
+  ],
+  "from": 3200,
+  "source": "pruva",
+  "year": 2027
  }
 }

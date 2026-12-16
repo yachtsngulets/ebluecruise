@@ -2542,5 +2542,68 @@
     ],
     "summary": "Archsea is a 31 m motor yacht by HG Yachts (built 2014, refit 2020), based in Bodrum, with 5 cabins for 9 guests, a flybridge jacuzzi and a crew of 6.",
     "category": "motor-yacht"
+  },
+  {
+    "name": "Primadonna",
+    "country": "turkey",
+    "port": "bodrum",
+    "cabins": 3,
+    "cabinsLabel": "3",
+    "lengthM": 21.5,
+    "guests": 6,
+    "type": "Gulet",
+    "source": "https://www.pruvayachts.com/fleet/primadonna/",
+    "slug": "primadonna",
+    "images": [
+      "https://imagedelivery.net/ShLE0SC3l2BDQec9WC5Yxg/fleet_primadonna_primadonna-featured-big/public",
+      "https://imagedelivery.net/ShLE0SC3l2BDQec9WC5Yxg/fleet_primadonna_primadonna-1/public",
+      "https://imagedelivery.net/ShLE0SC3l2BDQec9WC5Yxg/fleet_primadonna_primadonna-2/public",
+      "https://imagedelivery.net/ShLE0SC3l2BDQec9WC5Yxg/fleet_primadonna_primadonna-3/public",
+      "https://imagedelivery.net/ShLE0SC3l2BDQec9WC5Yxg/fleet_primadonna_primadonna-4/public"
+    ],
+    "summary": "Primadonna is a 21.5 m ketch gulet built in 1998 and refitted in 2025, based in Bodrum, with 3 en-suite double cabins for 6 guests and a crew of 3.",
+    "category": "gulet"
+  },
+  {
+    "name": "Ros Mare",
+    "country": "turkey",
+    "port": "bodrum",
+    "cabins": 4,
+    "cabinsLabel": "4",
+    "lengthM": 27.0,
+    "guests": 8,
+    "type": "Gulet",
+    "source": "https://www.pruvayachts.com/fleet/ros-mare/",
+    "slug": "ros-mare",
+    "images": [
+      "https://imagedelivery.net/ShLE0SC3l2BDQec9WC5Yxg/fleet_ros-mare_ros-mare-featured-big/public",
+      "https://imagedelivery.net/ShLE0SC3l2BDQec9WC5Yxg/fleet_ros-mare_ros-mare-1/public",
+      "https://imagedelivery.net/ShLE0SC3l2BDQec9WC5Yxg/fleet_ros-mare_ros-mare-2/public",
+      "https://imagedelivery.net/ShLE0SC3l2BDQec9WC5Yxg/fleet_ros-mare_ros-mare-3/public",
+      "https://imagedelivery.net/ShLE0SC3l2BDQec9WC5Yxg/fleet_ros-mare_ros-mare-4/public"
+    ],
+    "summary": "Ros Mare is a 27 m gulet built in 1997 and refitted in 2024, based in Bodrum, with 4 en-suite cabins for 8 guests and a crew of 4.",
+    "category": "gulet"
+  },
+  {
+    "name": "Lady Christa",
+    "country": "turkey",
+    "port": "bodrum",
+    "cabins": 5,
+    "cabinsLabel": "5",
+    "lengthM": 36.0,
+    "guests": 10,
+    "type": "Gulet",
+    "source": "https://www.pruvayachts.com/fleet/lady-christa/",
+    "slug": "lady-christa",
+    "images": [
+      "https://imagedelivery.net/ShLE0SC3l2BDQec9WC5Yxg/fleet_lady-christa_lady-christa-featured-big/public",
+      "https://imagedelivery.net/ShLE0SC3l2BDQec9WC5Yxg/fleet_lady-christa_lady-christa-1/public",
+      "https://imagedelivery.net/ShLE0SC3l2BDQec9WC5Yxg/fleet_lady-christa_lady-christa-2/public",
+      "https://imagedelivery.net/ShLE0SC3l2BDQec9WC5Yxg/fleet_lady-christa_lady-christa-3/public",
+      "https://imagedelivery.net/ShLE0SC3l2BDQec9WC5Yxg/fleet_lady-christa_lady-christa-4/public"
+    ],
+    "summary": "Lady Christa is a 36 m ketch gulet built in 2007 and refitted in 2023, based in Bodrum, with 5 en-suite cabins for 10 guests, a crew of 6 and two Seabobs.",
+    "category": "gulet"
   }
 ]

@@ -4186,5 +4186,107 @@
    "Water toys",
    "6 m sport tender (150 hp), 4.6 m service tender (80 hp), jet ski, water skis, wakeboard, SUP, ringo, 3-person towable, snorkelling gear"
   ]
+ ],
+ "primadonna": [
+  [
+   "Yacht type",
+   "Ketch gulet"
+  ],
+  [
+   "Length / Beam",
+   "21.5 m / 5.70 m"
+  ],
+  [
+   "Built / Refit",
+   "Built 1998 in Bodrum, refitted 2025"
+  ],
+  [
+   "Guest capacity",
+   "6 guests in 3 cabins"
+  ],
+  [
+   "Cabin layout",
+   "3 double cabins, each with its own bathroom and air conditioning"
+  ],
+  [
+   "Crew",
+   "3 crew: captain and 2 crew"
+  ],
+  [
+   "Engine / Speed",
+   "360 HP Volvo, cruising at about 7 knots"
+  ],
+  [
+   "Water toys",
+   "Tender with 60 HP outboard, paddle board, 2 canoes, 2 towable rings, water ski, snorkelling and fishing gear"
+  ]
+ ],
+ "ros-mare": [
+  [
+   "Yacht type",
+   "Gulet"
+  ],
+  [
+   "Length / Beam",
+   "27 m / 6.50 m"
+  ],
+  [
+   "Built / Refit",
+   "Built 1997 in Bodrum, refitted 2024"
+  ],
+  [
+   "Guest capacity",
+   "8 guests in 4 cabins"
+  ],
+  [
+   "Cabin layout",
+   "1 master, 1 double and 2 twin cabins, each with its own bathroom and air conditioning"
+  ],
+  [
+   "Crew",
+   "4 crew: captain and 3 crew"
+  ],
+  [
+   "Engine / Speed",
+   "440 HP marine diesel, cruising at about 8 knots"
+  ],
+  [
+   "Water toys",
+   "4.20 m tender with 70 HP outboard, water ski, wakeboard, paddle board, towable ring, canoe, snorkelling gear"
+  ]
+ ],
+ "lady-christa": [
+  [
+   "Yacht type",
+   "Ketch gulet"
+  ],
+  [
+   "Length / Beam",
+   "36 m / 7.72 m"
+  ],
+  [
+   "Built / Refit",
+   "Built 2007 in Bodrum, refitted 2023"
+  ],
+  [
+   "Guest capacity",
+   "10 guests in 5 cabins"
+  ],
+  [
+   "Cabin layout",
+   "1 master, 2 double and 2 twin cabins, each with its own bathroom and air conditioning"
+  ],
+  [
+   "Crew",
+   "6 crew: captain and 5 crew"
+  ],
+  [
+   "Engine / Speed",
+   "2 × 500 HP marine diesel, cruising at about 11 knots"
+  ],
+  [
+   "Water toys",
+   "2 Seabob F5 S, 4.80 m Joker tender with 130 HP outboard, water ski, wakeboard, 2 paddle boards, 2 towable rings, Big Mable, 2 canoes, snorkelling gear"
+  ]
  ]
 }
