@@ -3349,5 +3349,45 @@
   ],
   "from": 1500,
   "source": "sanda"
+ },
+ "puravida": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 3000
+   },
+   {
+    "label": "May",
+    "price": 3000
+   },
+   {
+    "label": "June",
+    "price": 3500
+   },
+   {
+    "label": "July",
+    "price": 3750
+   },
+   {
+    "label": "August",
+    "price": 3750
+   },
+   {
+    "label": "September",
+    "price": 3500
+   },
+   {
+    "label": "October",
+    "price": 3000
+   },
+   {
+    "label": "November",
+    "price": 3000
+   }
+  ],
+  "from": 3000,
+  "source": "barbaros",
+  "year": 2027
  }
 }

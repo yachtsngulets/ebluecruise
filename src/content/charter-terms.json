@@ -119,5 +119,11 @@
     "port": false,
     "apa": true,
     "apaPercent": 40
+  },
+  "puravida": {
+    "fuel": false,
+    "port": false,
+    "apa": true,
+    "apaPercent": 30
   }
 }
