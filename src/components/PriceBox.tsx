@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 import { CalendarDays, Check, Plus, Tag } from "lucide-react";
 import type { CharterTerms } from "@/lib/charter-terms";
 import type { YachtPrice } from "@/lib/prices";
@@ -42,7 +43,7 @@ function TermsList({ terms, t, apaHref }: { terms: CharterTerms; t: Ui; apaHref:
   );
 }
 
-export function PriceBox({ price, quote, name, terms, className = "", id, lang = "en", apaHref = "/what-is-apa" }: { price?: YachtPrice; quote: string; name: string; terms?: CharterTerms; className?: string; id?: string; lang?: AnyLang; apaHref?: string }) {
+export function PriceBox({ price, quote, name, terms, className = "", id, lang = "en", apaHref = "/what-is-apa", footer }: { footer?: ReactNode; price?: YachtPrice; quote: string; name: string; terms?: CharterTerms; className?: string; id?: string; lang?: AnyLang; apaHref?: string }) {
   const t = ui(lang);
   if (!price || (!price.from && !price.rows.length)) {
     return (
@@ -52,6 +53,7 @@ export function PriceBox({ price, quote, name, terms, className = "", id, lang =
         <p className="mt-2 text-sm text-slate-600">{t.ratesDepend(name)}</p>
         {terms && <TermsList terms={terms} t={t} apaHref={apaHref} />}
         <Link href={quote} className="mt-4 block rounded-full bg-sun-400 py-2.5 text-center font-bold uppercase text-sea-950 hover:bg-sun-500">{t.getThePrice}</Link>
+        {footer}
       </div>
     );
   }
@@ -89,6 +91,7 @@ export function PriceBox({ price, quote, name, terms, className = "", id, lang =
         {lang === "en" ? <>Price for the whole yacht with crew, in euros.{price.note ? ` ${price.note}` : ""} Final rate depends on your dates, so we confirm it in your offer.</> : t.priceNote}<FxNote />
       </p>
       <Link href={quote} className="mt-4 block rounded-full bg-sun-400 py-2.5 text-center font-bold uppercase text-sea-950 hover:bg-sun-500">{t.checkAvailability}</Link>
+      {footer}
     </div>
   );
 }

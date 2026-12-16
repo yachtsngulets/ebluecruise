@@ -85,15 +85,18 @@ export function SupportChat() {
         timer = setTimeout(tryOpen, 3000);
         return;
       }
+      const desktop = window.matchMedia("(min-width: 1024px)").matches;
+      // Desktop boat pages: nothing pops up, so the price card (with Barış's WhatsApp) stays clear.
+      if (desktop && path.startsWith("/all-boats/")) return;
       try {
         sessionStorage.setItem(SHOWN_KEY, "1");
       } catch {}
-      if (window.matchMedia("(min-width: 1024px)").matches) setOpen(true);
+      if (desktop) setOpen(true);
       else setTeaser(true);
     };
     timer = setTimeout(tryOpen, AUTO_OPEN_MS);
     return () => clearTimeout(timer);
-  }, []);
+  }, [path]);
 
   const dismiss = () => {
     setOpen(false);

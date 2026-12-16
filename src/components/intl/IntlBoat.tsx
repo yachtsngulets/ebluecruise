@@ -21,6 +21,9 @@ import { PILOT_PORTS, pathFor, type Lang, type PilotBoat, type PilotPort } from 
 import { monthLabel, ui } from "@/i18n/ui";
 import { typeIn } from "@/i18n/terms";
 import { plain } from "@/components/intl/Rich";
+import { BestForSection, BoatChips, BrokerRow, crewCount } from "@/components/BoatPageParts";
+import { SectionTabs } from "@/components/SectionTabs";
+import { boatPageText } from "@/i18n/boat-page";
 
 /** Pilot hub for a boat's home port (Bozburun or other ports fall back to the Turkey page). */
 const hubKey = (y: Yacht) => ((PILOT_PORTS as readonly string[]).includes(y.port) ? (`hub:${y.port as PilotPort}` as const) : ("turkey" as const));
@@ -118,37 +121,50 @@ export async function IntlBoat({ lang, slug }: { lang: Lang; slug: PilotBoat }) 
     mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: plain(f.a) } })),
   };
   const home = { label: t.home, href: pathFor("home", lang) };
+  const bp = boatPageText(lang);
+  const tabs = [
+    { id: "overview", label: bp.tabs.overview },
+    { id: "preise", label: bp.tabs.prices },
+    { id: "included", label: bp.tabs.included },
+    photos.length > 1 && { id: "photos", label: bp.tabs.photos },
+    { id: "specs", label: bp.tabs.specs },
+    { id: "faq", label: bp.tabs.faq },
+  ].filter((x): x is { id: string; label: string } => Boolean(x));
 
   return (
     <GalleryProvider images={photos} alt={boatPhotoAlts(y, photos, lang)}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <section className="bg-gradient-to-b from-sea-900 to-sea-700 text-white">
-        <div className="mx-auto max-w-6xl px-4 pb-10 pt-8">
+        <div className="mx-auto flex max-w-6xl flex-col px-4 pb-8 pt-5 lg:pb-10 lg:pt-8">
           <Breadcrumbs home={home} items={[{ label: b.crumbBoats, href: pathFor("gulet", lang) }, { label: y.name, href: pathFor(`boat:${slug}`, lang) }]} />
-          <div className="mt-4 flex flex-wrap items-end justify-between gap-4">
+          <div className="order-3 mt-5 flex flex-wrap items-end justify-between gap-4 lg:order-none lg:mt-4">
             <div>
               <p className="text-sm font-semibold uppercase tracking-wider text-sun-400">{type} · {where}, {content(lang).common.turkey}</p>
               <h1 className="mt-1 font-display text-4xl font-bold sm:text-5xl">{type} {y.name}</h1>
+              <BoatChips y={y} crew={crewCount(specs["Crew"])} lang={lang} />
               {price?.from && (
                 <a href="#preise" className="mt-3 inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-1.5 text-sm font-bold hover:bg-white/25">
                   {t.cardFrom} <Money eur={price.from} /> {t.perWeek}
                 </a>
               )}
             </div>
-            <div className="flex flex-wrap gap-2">
+            <div className="hidden flex-wrap gap-2 lg:flex">
               <Link href={quote} className="rounded-full bg-sun-400 px-6 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">{b.checkAvailability}</Link>
               <a href={wa} className="flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-3 font-bold text-white"><MessageCircle size={18} /> WhatsApp</a>
             </div>
           </div>
-          <GalleryHero />
+          <div className="order-2 -mt-2 lg:order-none lg:mt-0">
+            <GalleryHero />
+          </div>
         </div>
       </section>
-      <TrustBar lang={lang} />
+      <SectionTabs items={tabs} label={bp.sectionsNav} />
+      <TrustBar lang={lang} licence />
 
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 lg:grid-cols-[1fr_360px]">
         <div className="space-y-10">
-          <section>
+          <section id="overview" className="scroll-mt-32">
             <h2 className="font-display text-3xl font-bold text-sea-900">{b.glance}</h2>
             <dl className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
               {facts.map((f) => (
@@ -164,7 +180,9 @@ export async function IntlBoat({ lang, slug }: { lang: Lang; slug: PilotBoat }) 
             </div>
           </section>
 
-          <section id="preise" className="scroll-mt-24">
+          <BestForSection y={y} lang={lang} />
+
+          <section id="preise" className="scroll-mt-32">
             <h2 className="font-display text-3xl font-bold text-sea-900">{b.pricesH(y.name, price?.year)}</h2>
             {priced.length > 0 ? (
               <div className="mt-5 overflow-hidden rounded-2xl border border-sea-100 bg-white">
@@ -187,7 +205,7 @@ export async function IntlBoat({ lang, slug }: { lang: Lang; slug: PilotBoat }) 
             {priced.length > 0 && <p className="mt-3 text-sm text-slate-600">{b.priceNote}<FxNote /></p>}
           </section>
 
-          <section className="rounded-2xl bg-cream-100 p-6">
+          <section id="included" className="scroll-mt-32 rounded-2xl bg-cream-100 p-6">
             <h2 className="font-display text-2xl font-bold text-sea-900">{b.includedH(y.name)}</h2>
             <ul className="mt-4 grid gap-2 sm:grid-cols-2">
               {included.map((x) => <li key={x} className="flex gap-2 text-slate-700"><CheckCircle2 size={18} className="mt-0.5 shrink-0 text-sea-500" /> {x}</li>)}
@@ -197,7 +215,9 @@ export async function IntlBoat({ lang, slug }: { lang: Lang; slug: PilotBoat }) 
             </p>
           </section>
 
-          <section>
+          <GalleryGrid />
+
+          <section id="specs" className="scroll-mt-32">
             <h2 className="font-display text-3xl font-bold text-sea-900">{b.specsH}</h2>
             <dl className="mt-5 divide-y divide-sea-100 overflow-hidden rounded-2xl border border-sea-100 bg-white">
               {specRows.map(([label, value]) => (
@@ -209,14 +229,12 @@ export async function IntlBoat({ lang, slug }: { lang: Lang; slug: PilotBoat }) 
             </dl>
           </section>
 
-          <GalleryGrid />
-
           <section>
             <h2 className={sec}>{b.routesH(where)}</h2>
             <p className="text-slate-700"><Rich text={b.hubLink(`[${hub === "turkey" ? content(lang).turkey.crumb : content(lang).hub.ports[hub.slice(4) as PilotPort].h1}](${hub})`)} lang={lang} /></p>
           </section>
 
-          <section>
+          <section id="faq" className="scroll-mt-32">
             <h2 className="font-display text-3xl font-bold text-sea-900">{content(lang).common.faqH}</h2>
             <div className="mt-5"><FaqList faq={faq} lang={lang} /></div>
           </section>
@@ -228,9 +246,9 @@ export async function IntlBoat({ lang, slug }: { lang: Lang; slug: PilotBoat }) 
             </section>
           )}
         </div>
-        <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
-          <PriceBox price={price} quote={quote} name={y.name} terms={terms} lang={lang} className="hidden lg:block" />
-          <IntlBrokerCard lang={lang} />
+        <aside className="space-y-6 lg:sticky lg:top-32 lg:max-h-[calc(100vh-9rem)] lg:self-start lg:overflow-y-auto lg:[scrollbar-width:thin]">
+          <PriceBox price={price} quote={quote} name={y.name} terms={terms} lang={lang} className="hidden lg:block" footer={<BrokerRow wa={wa} lang={lang} />} />
+          <div className="lg:hidden"><IntlBrokerCard lang={lang} /></div>
         </aside>
       </div>
     </GalleryProvider>
