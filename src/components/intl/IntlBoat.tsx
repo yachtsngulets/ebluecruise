@@ -12,6 +12,7 @@ import { FaqList, content, fmt, intlMetadata, pilotYachts, quoteHref, sec } from
 import { Rich } from "@/components/intl/Rich";
 import { getYacht, portName, type Yacht } from "@/lib/content";
 import { getGallery } from "@/lib/gallery";
+import { boatPhotoAlts, pageImageUrl } from "@/lib/image-alt";
 import { getPrice } from "@/lib/prices";
 import { getTerms } from "@/lib/charter-terms";
 import { getSpecs } from "@/lib/specs";
@@ -91,7 +92,7 @@ export async function IntlBoat({ lang, slug }: { lang: Lang; slug: PilotBoat }) 
     name: `${y.name} ${type}`,
     category: `${type} charter`,
     description: plain(bt.text),
-    image: photos,
+    image: photos.map(pageImageUrl),
     brand: { "@type": "Organization", name: site.name },
     url: site.url + pathFor(`boat:${slug}`, lang),
     inLanguage: lang,
@@ -119,7 +120,7 @@ export async function IntlBoat({ lang, slug }: { lang: Lang; slug: PilotBoat }) 
   const home = { label: t.home, href: pathFor("home", lang) };
 
   return (
-    <GalleryProvider images={photos} alt={b.imgAlt(y.name, type, where)}>
+    <GalleryProvider images={photos} alt={boatPhotoAlts(y, photos, lang)}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <section className="bg-gradient-to-b from-sea-900 to-sea-700 text-white">

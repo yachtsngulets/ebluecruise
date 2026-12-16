@@ -200,7 +200,6 @@ export type BoatText = {
   faq: (n: { name: string; guests: string; cabins: string; from?: string; high?: string; peak?: string; port: string; hub: string; apa: boolean }) => Faq[];
   checkAvailability: string;
   wa: (name: string, port: string) => string;
-  imgAlt: (name: string, type: string, port: string) => string;
   /** Per boat: description, cabin layout, crew and toys in this language (the English spec sheet stays the source). */
   boats: Record<PilotBoat, { text: string; layout: string; crew: string; toys?: string; extra?: string }>;
 };

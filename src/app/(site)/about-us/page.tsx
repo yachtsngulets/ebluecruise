@@ -6,7 +6,7 @@ import { BrokerCard } from "@/components/BrokerCard";
 import { NewsletterBox } from "@/components/NewsletterBox";
 import { PageHero } from "@/components/PageHero";
 import { TrustBar } from "@/components/TrustBar";
-import { yachts } from "@/lib/content";
+import { portName, yachts } from "@/lib/content";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -37,7 +37,7 @@ const values = [
 ];
 
 export default function AboutPage() {
-  const gallery = ["la-bella-vita", "queen-of-makri", "maia"].map((s) => yachts.find((y) => y.slug === s)?.images[0]).filter((x) => x !== undefined);
+  const gallery = ["la-bella-vita", "queen-of-makri", "maia"].map((s) => yachts.find((y) => y.slug === s)).filter((y): y is NonNullable<typeof y> => Boolean(y?.images[0]));
   return (
     <>
       <PageHero
@@ -83,9 +83,9 @@ export default function AboutPage() {
 
           {gallery.length > 0 && (
             <div className="grid grid-cols-3 gap-2 overflow-hidden rounded-2xl">
-              {gallery.map((src) => (
-                <div key={src} className="relative aspect-[4/3]">
-                  <Image src={src} alt="A yacht from our blue cruise fleet" fill sizes="33vw" className="object-cover" />
+              {gallery.map((y) => (
+                <div key={y.slug} className="relative aspect-[4/3]">
+                  <Image src={y.images[0]} alt={`${y.name} ${y.type.toLowerCase()} in ${portName(y.port)}`} fill sizes="33vw" className="object-cover" />
                 </div>
               ))}
             </div>

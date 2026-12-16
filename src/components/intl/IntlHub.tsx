@@ -6,7 +6,8 @@ import { Money } from "@/components/Money";
 import { Rich } from "@/components/intl/Rich";
 import { IntlBrokerCard } from "@/components/intl/IntlBrokerCard";
 import { FaqList, WebPageLd, content, fmt, pilotYachts, portStats, sec } from "@/components/intl/shared";
-import { routesIn, yachts } from "@/lib/content";
+import { portName, routesIn, yachts } from "@/lib/content";
+import { typeIn } from "@/i18n/terms";
 import placeMaps from "@/content/place-maps.json";
 import { PILOT_PORTS, pathFor, type Lang, type PilotPort } from "@/i18n/config";
 import { ui } from "@/i18n/ui";
@@ -88,7 +89,7 @@ export function IntlHub({ lang, port }: { lang: Lang; port: PilotPort }) {
             <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3">
               {gallery.map((y) => (
                 <div key={y.slug} className="relative aspect-[4/3] overflow-hidden rounded-xl bg-sea-100">
-                  <Image src={y.images[0]} alt={`${y.name}, ${n}`} fill loading="lazy" sizes="(min-width: 1024px) 240px, (min-width: 640px) 33vw, 50vw" className="object-cover" />
+                  <Image src={y.images[0]} alt={ui(lang).cardAlt(y.name, typeIn(y.type, lang), portName(y.port))} fill loading="lazy" sizes="(min-width: 1024px) 240px, (min-width: 640px) 33vw, 50vw" className="object-cover" />
                 </div>
               ))}
             </div>

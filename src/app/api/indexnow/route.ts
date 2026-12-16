@@ -9,7 +9,7 @@ import { submitIndexNow } from "@/lib/indexnow";
  */
 export async function GET(req: Request) {
   await connection();
-  const known = new Set(sitemap().map((e) => e.url.replace(site.url, "") || "/"));
+  const known = new Set((await sitemap()).map((e) => e.url.replace(site.url, "") || "/"));
   const asked = (new URL(req.url).searchParams.get("paths") ?? "").split(",").map((p) => p.trim()).filter(Boolean);
   const paths = [...new Set(asked)].filter((p) => known.has(p)).slice(0, 100);
   if (!paths.length) return Response.json({ error: "no known paths" }, { status: 400 });

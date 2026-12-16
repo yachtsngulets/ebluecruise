@@ -538,7 +538,6 @@ const de: Content = {
     ],
     checkAvailability: "Verfügbarkeit prüfen",
     wa: (name, port) => `Hallo Barış, ich interessiere mich für die ${name} (${port}). Ist sie frei?`,
-    imgAlt: (name, type, port) => `${type} ${name} in ${port}`,
     boats: {
       "calm-down": {
         text: "Die Calm Down ist eine 30 m lange Trawler-Yacht, gebaut 2023, mit Heimathafen Bodrum und sechs Kabinen für 12 Gäste: eine Master-, zwei VIP-, zwei Doppel- und eine Zweibettkabine. Zwei Motoren mit je 600 PS bringen sie auf bis zu 24 Knoten, viel schneller als eine klassische Gulet. So sind Sie weniger Zeit unterwegs und mehr Zeit vor Anker. Auf dem Oberdeck gibt es einen Whirlpool, eine Bar und Sonnenliegen.",
