@@ -27,7 +27,7 @@ const faq = [
   },
   {
     q: "Do all yachts charge APA?",
-    a: "No. In Turkey most gulets include cruising fuel and port fees in the price, and the APA covers only extras such as food and drinks. Marina entry in Göcek is extra on many boats. Luxury yachts, all motor yachts and charters in Greece run every cost through the APA.",
+    a: "No. In Turkey most gulets include cruising fuel and port fees in the price, and the APA covers only extras such as food and drinks. Marina entry in Göcek is extra on many boats. Luxury yachts (from about €40,000 a week), motor yachts other than our trawlers and charters in Greece run every cost through the APA.",
   },
 ];
 
@@ -68,7 +68,7 @@ On the last day the captain gives you the full account.
 It depends on the country and the yacht.
 
 - **Gulets and motor sailers in Turkey.** Most include cruising fuel and port fees in the price. On those yachts the APA covers only extras such as food and drinks. Marina entry in Göcek is extra on many boats.
-- **Luxury yachts and all motor yachts.** All running costs, cruising fuel included, are extra and paid from the APA.
+- **Luxury yachts (from about €40,000 a week) and motor yachts other than our trawlers.** All running costs, cruising fuel included, are extra and paid from the APA.
 - **Greece.** All running costs are extra and paid from the APA.
 
 See our [booking conditions](/booking-conditions) for the payment plan in each country, or [ask us](/get-a-quote) for the exact APA of the yacht you like.

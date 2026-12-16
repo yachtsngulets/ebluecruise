@@ -148,7 +148,7 @@ function GuletSalesCopy() {
       a: `For a luxury gulet charter, look at the larger boats over 40 metres. They have more space on deck and room for more guests. In Turkey these boats start at around ${t.bigFrom ? euro(t.bigFrom) : "the top of our price range"} a week.`,
     },
   ];
-  const included = { q: "Are gulet holidays all inclusive?", a: "No. On most Turkish gulets the price covers the boat, crew, cruising fuel and port fees; food and drinks are paid from an [APA](/what-is-apa), which is topped up if it runs out and refunded if money is left. Marina entry in Göcek is extra on many boats, and on luxury yachts and all motor yachts every running cost, cruising fuel included, is paid from an APA. Whether you call it gulet hire or a gulet rental, your offer lists every item. For one price for everything, see our [all inclusive gulet cruise](/all-inclusive-gulet-cruise-bodrum) from Bodrum." };
+  const included = { q: "Are gulet holidays all inclusive?", a: "No. On most Turkish gulets the price covers the boat, crew, cruising fuel and port fees; food and drinks are paid from an [APA](/what-is-apa), which is topped up if it runs out and refunded if money is left. Marina entry in Göcek is extra on many boats, and on luxury yachts (from about €40,000 a week) and motor yachts other than our trawlers every running cost, cruising fuel included, is paid from an APA. Whether you call it gulet hire or a gulet rental, your offer lists every item. For one price for everything, see our [all inclusive gulet cruise](/all-inclusive-gulet-cruise-bodrum) from Bodrum." };
   return (
     <div className="prose-ebc mt-14 max-w-3xl">
       <FaqJsonLd faq={[...qaSchema([included]), ...faq]} />
@@ -168,7 +168,7 @@ function GuletSalesCopy() {
         Across the {t.count} private gulets we list in Turkey, a week costs from <Money eur={t.min} /> to <Money eur={t.max} /> for the whole boat with crew. Half of
         them start at <Money eur={t.median} /> a week or less. Prices rise from spring and autumn to July and August, and the size of the boat matters most.
         On most gulets in Turkey cruising fuel and port fees are included, while food and drinks are added as a package or paid on board.
-        Marina entry in Göcek is extra on many boats, and on luxury yachts and all motor yachts every running cost, cruising fuel included, is paid from an APA.
+        Marina entry in Göcek is extra on many boats, and on luxury yachts (from about €40,000 a week) and motor yachts other than our trawlers every running cost, cruising fuel included, is paid from an APA.
         If you want to hire a gulet for a week, the gulet rental price for the whole boat with crew has a {INDEX_YEAR} median of{" "}
         <Money eur={ix.low} /> in low season and <Money eur={ix.high} /> in high season, based on the gulets with confirmed {INDEX_YEAR} price lists.
         For medians by season, length and port, see our <Link href="/gulet-price-index">2027 gulet price index</Link>.

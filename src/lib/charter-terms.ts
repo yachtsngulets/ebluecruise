@@ -1,5 +1,6 @@
 import overrides from "@/content/charter-terms.json";
 import type { Yacht } from "@/lib/content";
+import { getPrice } from "@/lib/prices";
 
 /** What the charter fee covers for one yacht. Defaults follow Barış's rules; charter-terms.json holds per-yacht exceptions. */
 export type CharterTerms = {
@@ -19,7 +20,15 @@ export const defaultTerms = (y: Pick<Yacht, "country" | "category">): CharterTer
   return { fuel: true, port: true, apa: false };
 };
 
-export const getTerms = (y: Yacht): CharterTerms => ({
-  ...defaultTerms(y),
-  ...((overrides as Record<string, Override>)[y.slug] ?? {}),
-});
+/** Luxury yacht (Barış, 2026-12-16): highest weekly price on the site above this. Boats without a price are not luxury. */
+export const LUXURY_FROM = 40000;
+export const isLuxury = (y: Pick<Yacht, "slug">) => {
+  const p = getPrice(y.slug);
+  return Math.max(p?.from ?? 0, ...(p?.rows ?? []).map((r) => r.price ?? 0)) > LUXURY_FROM;
+};
+
+export const getTerms = (y: Yacht): CharterTerms => {
+  const t = { ...defaultTerms(y), ...((overrides as Record<string, Override>)[y.slug] ?? {}) };
+  // On luxury yachts in Turkey every running cost, cruising fuel and port fees included, is paid from the APA.
+  return y.country === "turkey" && isLuxury(y) ? { ...t, fuel: false, port: false, apa: true, fuelNote: undefined } : t;
+};

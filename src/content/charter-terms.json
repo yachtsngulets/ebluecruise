@@ -110,9 +110,9 @@
     "apaOnly": true
   },
   "tanway": {
-    "fuel": true,
+    "fuel": false,
     "port": false,
-    "apa": false
+    "apa": true
   },
   "archsea": {
     "fuel": false,

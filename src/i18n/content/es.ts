@@ -73,7 +73,7 @@ const es: Content = {
     faq: ({ cabin3, cabin6, from }) => [
       { q: "¿Cuánto cuesta un crucero en goleta?", a: `Una goleta privada con tripulación cuesta desde ${from} por semana el barco entero; las grandes goletas de lujo en temporada alta cuestan bastante más. En un crucero por camarotes en Turquía pagas desde unos ${cabin3} por persona por 3 noches y ${cabin6} por 6 noches, con pensión completa.` },
       { q: "¿Cuál es la mejor época?", a: "La temporada va de abril a noviembre. Junio y septiembre ofrecen agua cálida y menos barcos; julio y agosto son los meses más calurosos y concurridos. Mayo y octubre son tranquilos y más baratos." },
-      { q: "¿Qué incluye el precio?", a: "En la mayoría de las goletas en Turquía se incluyen el barco, el capitán, la tripulación, el combustible para un programa normal de navegación y las tasas portuarias. La comida y la bebida se añaden como paquete o se pagan a bordo. En los yates de lujo y en todos los yates a motor, todos los gastos, combustible incluido, se pagan con un fondo de a bordo (APA). La entrada en la marina de Göcek es extra en muchos barcos." },
+      { q: "¿Qué incluye el precio?", a: "En la mayoría de las goletas en Turquía se incluyen el barco, el capitán, la tripulación, el combustible para un programa normal de navegación y las tasas portuarias. La comida y la bebida se añaden como paquete o se pagan a bordo. En los yates de lujo (desde unos 40.000 € por semana) y en los yates a motor, salvo nuestros trawlers, todos los gastos, combustible incluido, se pagan con un fondo de a bordo (APA). La entrada en la marina de Göcek es extra en muchos barcos." },
       { q: "¿Hace falta saber navegar?", a: "No. Un capitán profesional y su tripulación llevan el barco, cocinan y se ocupan de todo. Tú solo tienes que disfrutar." },
       { q: "¿Podemos elegir la ruta?", a: "Sí, en el alquiler privado decides la ruta con el capitán según tus deseos y el tiempo. Solo los cruceros por camarotes siguen una ruta fija." },
     ],
@@ -128,7 +128,7 @@ const es: Content = {
       "Estos son los precios típicos por semana de una goleta privada con tripulación, por el barco entero. Cada franja va del precio medio de temporada baja al precio medio de temporada alta de las goletas que ofrecemos en ese puerto.",
     priceLine: (port, low, high, count) => `${port}: de ${low} a ${high} por semana (${count} goletas)`,
     perPerson: (low, high) =>
-      `Repartido entre todos los invitados salen unos ${low} a ${high} por persona y semana, según el barco y el mes. La comida y la bebida van aparte; el combustible y las tasas portuarias ya están incluidos en la mayoría de las goletas, salvo en los yates de lujo y a motor y la entrada en la marina de Göcek.`,
+      `Repartido entre todos los invitados salen unos ${low} a ${high} por persona y semana, según el barco y el mes. La comida y la bebida van aparte; el combustible y las tasas portuarias ya están incluidos en la mayoría de las goletas, salvo en los yates de lujo y a motor (salvo los trawlers) y la entrada en la marina de Göcek.`,
     after: [
       {
         h: "La mejor época para un crucero en goleta",
@@ -205,7 +205,7 @@ const es: Content = {
       "Equipo de snorkel y kayak o SUP (casi todos los barcos)",
     ],
     extra:
-      "La comida y la bebida se añaden como paquete o se pagan a bordo. En los yates de lujo, en todos los yates a motor y en los trawlers, todos los gastos, también el combustible, van aparte y se pagan con un fondo de a bordo, el APA ([¿qué es el APA?](/what-is-apa)). La entrada en la marina de Göcek es extra en muchos barcos. En nuestra oferta lo verás todo indicado con claridad.",
+      "La comida y la bebida se añaden como paquete o se pagan a bordo. En los yates de lujo (desde unos 40.000 € por semana) y en los yates a motor, salvo nuestros trawlers, todos los gastos, también el combustible, van aparte y se pagan con un fondo de a bordo, el APA ([¿qué es el APA?](/what-is-apa)). La entrada en la marina de Göcek es extra en muchos barcos. En nuestra oferta lo verás todo indicado con claridad.",
     stepsH: "Cómo alquilar una goleta",
     steps: [
       { title: "Envía tu solicitud", text: "Fechas, número de personas y deseos en el formulario. Son dos minutos." },
@@ -235,7 +235,7 @@ const es: Content = {
     pricesText: (count, n) =>
       `Estos datos se refieren a los ${count} barcos con tripulación y tarifa en ${n}. Los precios son por el barco entero, no por persona. Suben desde la temporada baja de primavera y otoño hasta la temporada alta de julio y agosto, y lo que más cuenta es el tamaño del barco.`,
     includedText:
-      "En la mayoría de las goletas en Turquía el precio semanal incluye barco, capitán y tripulación, combustible para un programa normal de navegación y tasas portuarias. La comida y la bebida se añaden como paquete. Las excepciones son los yates de lujo y a motor y la entrada en la marina de Göcek. Precios y servicios: [alquiler de goleta en Turquía](gulet).",
+      "En la mayoría de las goletas en Turquía el precio semanal incluye barco, capitán y tripulación, combustible para un programa normal de navegación y tasas portuarias. La comida y la bebida se añaden como paquete. Las excepciones son los yates de lujo y a motor (salvo los trawlers) y la entrada en la marina de Göcek. Precios y servicios: [alquiler de goleta en Turquía](gulet).",
     boatsEyebrow: (n) => `Alquiler en ${n}`,
     boatsH: (n) => `Goletas y yates en ${n}`,
     boatsText: (n) => `Una selección de nuestros barcos para un crucero en goleta desde ${n}. Precios por semana para el barco entero.`,
@@ -260,7 +260,7 @@ const es: Content = {
     faqArrival: (n) => `¿Cómo se llega al barco en ${n}?`,
     faqIncluded: {
       q: "¿Qué incluye el precio semanal?",
-      a: "En la mayoría de las goletas en Turquía: barco, capitán, tripulación, combustible para un programa normal de navegación y tasas portuarias. La comida y la bebida se añaden como paquete o se pagan a bordo. En los yates de lujo y en todos los yates a motor, todos los gastos, combustible incluido, se pagan con el fondo de a bordo (APA). La entrada en la marina de Göcek es extra en muchos barcos.",
+      a: "En la mayoría de las goletas en Turquía: barco, capitán, tripulación, combustible para un programa normal de navegación y tasas portuarias. La comida y la bebida se añaden como paquete o se pagan a bordo. En los yates de lujo (desde unos 40.000 € por semana) y en los yates a motor, salvo nuestros trawlers, todos los gastos, combustible incluido, se pagan con el fondo de a bordo (APA). La entrada en la marina de Göcek es extra en muchos barcos.",
     },
     related: "Otros puertos",
     ports: {
@@ -472,7 +472,7 @@ const es: Content = {
     faq: ({ cabin3, cabin6 }) => [
       { q: "¿Qué es un crucero azul?", a: "Unas vacaciones en una goleta tradicional de madera o en un yate con tripulación. Cada día navegas un tramo corto por la costa, te bañas en calas tranquilas, comes lo que se cocina a bordo y duermes en tu camarote." },
       { q: "¿De dónde viene el nombre crucero azul?", a: "Del turco \"Mavi Yolculuk\". Escritores y artistas de Bodrum, con Cevat Şakir Kabaağaçlı, el \"Pescador de Halicarnaso\", a la cabeza, hicieron famosos estos viajes a mediados del siglo XX." },
-      { q: "¿Qué incluye el precio de un crucero azul?", a: "En casi todas las goletas en Turquía el precio incluye el barco, el capitán, la tripulación, el combustible y las tasas portuarias; la comida y la bebida van aparte. En los yates de lujo y en todos los yates a motor, todos los gastos, combustible incluido, se pagan con el APA, un fondo de a bordo; la entrada en la marina de Göcek es extra en muchos barcos. Precios actualizados: [alquiler de goleta en Turquía](gulet)." },
+      { q: "¿Qué incluye el precio de un crucero azul?", a: "En casi todas las goletas en Turquía el precio incluye el barco, el capitán, la tripulación, el combustible y las tasas portuarias; la comida y la bebida van aparte. En los yates de lujo (desde unos 40.000 € por semana) y en los yates a motor, salvo nuestros trawlers, todos los gastos, combustible incluido, se pagan con el APA, un fondo de a bordo; la entrada en la marina de Göcek es extra en muchos barcos. Precios actualizados: [alquiler de goleta en Turquía](gulet)." },
       { q: "¿Cuánto dura un crucero azul?", a: "La fórmula clásica es de siete noches y ocho días, normalmente de sábado a sábado. En primavera y otoño también hay cruceros cortos de tres noches." },
       { q: "¿El crucero azul es apto para familias con niños?", a: "Sí, un crucero privado es perfecto para familias: barco, tripulación y ruta son solo vuestros, y decidís las calas y cuánto tiempo pasáis en el agua. Nuestros cruceros por camarotes en Turquía, en cambio, no admiten niños menores de 10 años." },
       { q: "¿Hace falta experiencia en navegación?", a: "No. Un capitán profesional y su tripulación llevan el barco, cocinan y se ocupan de ti." },
@@ -514,7 +514,7 @@ const es: Content = {
     included: {
       crew: "Capitán profesional y tripulación",
       fuel: "Combustible para un programa normal de navegación",
-      port: "Tasas portuarias en Turquía",
+      port: "Tasas portuarias en Turquía (entrada en la marina de Göcek a menudo extra)",
       linen: "Sábanas y toallas, limpieza diaria de los camarotes",
       toys: "Equipo de snorkel y juguetes acuáticos a bordo",
     },

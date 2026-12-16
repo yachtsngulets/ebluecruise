@@ -67,7 +67,7 @@ const includedFor = (t: CharterTerms) =>
   [
     "Professional captain and crew",
     t.fuel && (t.fuelNote ? t.fuelNote.charAt(0).toUpperCase() + t.fuelNote.slice(1) : "Fuel for a standard cruising programme"),
-    t.port && "Port fees in Turkey",
+    t.port && "Port fees in Turkey (Göcek marina entry is often extra)",
     "Bed linen and towels, daily cabin cleaning",
     "Snorkelling gear and kayak or SUP (most boats)",
   ].filter((x): x is string => Boolean(x));

@@ -72,7 +72,7 @@ const it: Content = {
     faq: ({ cabin3, cabin6, from }) => [
       { q: "Quanto costa una crociera in caicco?", a: `Un caicco privato con equipaggio parte da ${from} a settimana per l'intera barca; i grandi caicchi di lusso in alta stagione costano molto di più. In una crociera in cabina in Turchia paghi da circa ${cabin3} a persona per 3 notti e ${cabin6} per 6 notti, in pensione completa.` },
       { q: "Qual è il periodo migliore?", a: "La stagione va da aprile a novembre. Giugno e settembre offrono acqua calda e meno barche, luglio e agosto sono i mesi più caldi e affollati. Maggio e ottobre sono tranquilli e più economici." },
-      { q: "Cosa è incluso nel prezzo?", a: "Sulla maggior parte dei caicchi in Turchia sono inclusi barca, capitano, equipaggio, carburante per un normale programma di navigazione e tasse portuali. Cibo e bevande si aggiungono come pacchetto o si pagano a bordo. Sugli yacht di lusso e su tutti gli yacht a motore tutte le spese, carburante compreso, si pagano con un fondo cassa (APA). L'ingresso in marina a Göcek è extra su molte barche." },
+      { q: "Cosa è incluso nel prezzo?", a: "Sulla maggior parte dei caicchi in Turchia sono inclusi barca, capitano, equipaggio, carburante per un normale programma di navigazione e tasse portuali. Cibo e bevande si aggiungono come pacchetto o si pagano a bordo. Sugli yacht di lusso (da circa 40.000 € a settimana) e sugli yacht a motore, esclusi i nostri trawler, tutte le spese, carburante compreso, si pagano con un fondo cassa (APA). L'ingresso in marina a Göcek è extra su molte barche." },
       { q: "Serve esperienza di vela?", a: "No. Un capitano professionista e il suo equipaggio conducono la barca, cucinano e si occupano di tutto. Tu devi solo rilassarti." },
       { q: "Possiamo scegliere l'itinerario?", a: "Sì, con il noleggio privato decidi l'itinerario con il capitano, secondo i tuoi desideri e il meteo. Solo le crociere in cabina seguono una rotta fissa." },
     ],
@@ -130,7 +130,7 @@ const it: Content = {
       "Ecco i prezzi tipici a settimana di un caicco privato con equipaggio, per l'intera barca. Ogni fascia va dal prezzo medio di bassa stagione al prezzo medio di alta stagione dei caicchi che proponiamo in quel porto.",
     priceLine: (port, low, high, count) => `${port}: da ${low} a ${high} a settimana (${count} caicchi)`,
     perPerson: (low, high) =>
-      `Diviso tra tutti gli ospiti fa circa da ${low} a ${high} a persona a settimana, secondo la barca e il mese. Cibo e bevande sono a parte; carburante e tasse portuali sono già inclusi sulla maggior parte dei caicchi, tranne sugli yacht di lusso e a motore e per l'ingresso in marina a Göcek.`,
+      `Diviso tra tutti gli ospiti fa circa da ${low} a ${high} a persona a settimana, secondo la barca e il mese. Cibo e bevande sono a parte; carburante e tasse portuali sono già inclusi sulla maggior parte dei caicchi, tranne sugli yacht di lusso e a motore (esclusi i trawler) e per l'ingresso in marina a Göcek.`,
     after: [
       {
         h: "Il periodo migliore per una crociera in caicco",
@@ -207,7 +207,7 @@ const it: Content = {
       "Attrezzatura da snorkeling e kayak o SUP (quasi tutte le barche)",
     ],
     extra:
-      "Cibo e bevande si aggiungono come pacchetto o si pagano a bordo. Sugli yacht di lusso, su tutti gli yacht a motore e sui trawler tutte le spese, carburante compreso, non sono incluse e si pagano con un fondo cassa di bordo, l'APA ([che cos'è l'APA?](/what-is-apa)). L'ingresso in marina a Göcek è extra su molte barche. Nella nostra offerta trovi tutto indicato con chiarezza.",
+      "Cibo e bevande si aggiungono come pacchetto o si pagano a bordo. Sugli yacht di lusso (da circa 40.000 € a settimana) e sugli yacht a motore, esclusi i nostri trawler, tutte le spese, carburante compreso, non sono incluse e si pagano con un fondo cassa di bordo, l'APA ([che cos'è l'APA?](/what-is-apa)). L'ingresso in marina a Göcek è extra su molte barche. Nella nostra offerta trovi tutto indicato con chiarezza.",
     stepsH: "Come noleggiare un caicco",
     steps: [
       { title: "Invia la richiesta", text: "Date, numero di persone e desideri nel modulo. Bastano due minuti." },
@@ -237,7 +237,7 @@ const it: Content = {
     pricesText: (count, n) =>
       `Questi dati riguardano le ${count} barche con equipaggio e listino a ${n}. I prezzi sono per l'intera barca, non a persona. Salgono dalla bassa stagione di primavera e autunno all'alta stagione di luglio e agosto, e conta soprattutto la dimensione della barca.`,
     includedText:
-      "Sulla maggior parte dei caicchi in Turchia il prezzo settimanale comprende barca, capitano ed equipaggio, carburante per un normale programma di navigazione e tasse portuali. Cibo e bevande si aggiungono come pacchetto. Fanno eccezione gli yacht di lusso e a motore e l'ingresso in marina a Göcek. Prezzi e servizi: [noleggio caicco in Turchia](gulet).",
+      "Sulla maggior parte dei caicchi in Turchia il prezzo settimanale comprende barca, capitano ed equipaggio, carburante per un normale programma di navigazione e tasse portuali. Cibo e bevande si aggiungono come pacchetto. Fanno eccezione gli yacht di lusso e a motore (esclusi i trawler) e l'ingresso in marina a Göcek. Prezzi e servizi: [noleggio caicco in Turchia](gulet).",
     boatsEyebrow: (n) => `Noleggio a ${n}`,
     boatsH: (n) => `Caicchi e yacht per ${n}`,
     boatsText: (n) => `Una selezione delle nostre barche per una crociera in caicco da ${n}. Prezzi a settimana per l'intera barca.`,
@@ -262,7 +262,7 @@ const it: Content = {
     faqArrival: (n) => `Come si raggiunge la barca a ${n}?`,
     faqIncluded: {
       q: "Cosa comprende il prezzo settimanale?",
-      a: "Sulla maggior parte dei caicchi in Turchia: barca, capitano, equipaggio, carburante per un normale programma di navigazione e tasse portuali. Cibo e bevande si aggiungono come pacchetto o si pagano a bordo. Sugli yacht di lusso e su tutti gli yacht a motore tutte le spese, carburante compreso, si pagano con il fondo cassa (APA). L'ingresso in marina a Göcek è extra su molte barche.",
+      a: "Sulla maggior parte dei caicchi in Turchia: barca, capitano, equipaggio, carburante per un normale programma di navigazione e tasse portuali. Cibo e bevande si aggiungono come pacchetto o si pagano a bordo. Sugli yacht di lusso (da circa 40.000 € a settimana) e sugli yacht a motore, esclusi i nostri trawler, tutte le spese, carburante compreso, si pagano con il fondo cassa (APA). L'ingresso in marina a Göcek è extra su molte barche.",
     },
     related: "Altri porti",
     ports: {
@@ -471,7 +471,7 @@ const it: Content = {
     faq: ({ cabin3, cabin6 }) => [
       { q: "Cos'è la crociera blu?", a: "Una vacanza su un caicco tradizionale in legno o su uno yacht con equipaggio. Ogni giorno navighi un breve tratto lungo la costa, fai il bagno in baie tranquille, mangi piatti cucinati a bordo e dormi nella tua cabina." },
       { q: "Da dove viene il nome crociera blu?", a: "Dal turco \"Mavi Yolculuk\". Scrittori e artisti di Bodrum, guidati da Cevat Şakir Kabaağaçlı, il \"Pescatore di Alicarnasso\", resero famosi questi viaggi a metà del Novecento." },
-      { q: "Cosa è incluso nel prezzo di una crociera blu?", a: "Su quasi tutti i caicchi in Turchia il prezzo comprende barca, capitano, equipaggio, carburante e tasse portuali; cibo e bevande sono a parte. Sugli yacht di lusso e su tutti gli yacht a motore tutte le spese, carburante compreso, si pagano con l'APA, un fondo cassa versato al capitano; l'ingresso in marina a Göcek è extra su molte barche. Prezzi aggiornati: [noleggio caicco in Turchia](gulet)." },
+      { q: "Cosa è incluso nel prezzo di una crociera blu?", a: "Su quasi tutti i caicchi in Turchia il prezzo comprende barca, capitano, equipaggio, carburante e tasse portuali; cibo e bevande sono a parte. Sugli yacht di lusso (da circa 40.000 € a settimana) e sugli yacht a motore, esclusi i nostri trawler, tutte le spese, carburante compreso, si pagano con l'APA, un fondo cassa versato al capitano; l'ingresso in marina a Göcek è extra su molte barche. Prezzi aggiornati: [noleggio caicco in Turchia](gulet)." },
       { q: "Quanto dura una crociera blu?", a: "La formula classica è di sette notti e otto giorni, di solito da sabato a sabato. In primavera e in autunno si possono fare anche crociere brevi di tre notti." },
       { q: "La crociera blu va bene per famiglie con bambini?", a: "Sì, una crociera privata è perfetta per le famiglie: barca, equipaggio e itinerario sono solo vostri e decidete voi le baie e quanto restare in acqua. Le nostre crociere in cabina in Turchia invece non accettano bambini sotto i 10 anni." },
       { q: "Chi conduce il caicco durante la crociera blu?", a: "Un capitano professionista con il suo equipaggio. Non serve esperienza di vela: l'equipaggio cucina anche e si prende cura di te." },
@@ -513,7 +513,7 @@ const it: Content = {
     included: {
       crew: "Capitano professionista ed equipaggio",
       fuel: "Carburante per un normale programma di navigazione",
-      port: "Tasse portuali in Turchia",
+      port: "Tasse portuali in Turchia (ingresso in marina a Göcek spesso extra)",
       linen: "Lenzuola e asciugamani, pulizia giornaliera delle cabine",
       toys: "Attrezzatura da snorkeling e giochi d'acqua a bordo",
     },

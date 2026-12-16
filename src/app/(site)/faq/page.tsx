@@ -30,7 +30,7 @@ const groups: { title: string; items: { q: string; a: string; hub?: boolean }[] 
     title: "Prices and payment",
     items: [
       { q: "How much does a blue cruise cost?", a: "It depends on the boat, the season and whether you book a cabin or the whole gulet. Our [blue cruise](/) page shows current cabin and private prices.", hub: true },
-      { q: "What is included in a gulet charter?", a: "The boat, captain and crew, and on most gulets in Turkey also fuel and port fees, except on luxury and motor yachts and Göcek marina entry on many boats. See [what a gulet charter price includes](/gulet-charter).", hub: true },
+      { q: "What is included in a gulet charter?", a: "The boat, captain and crew, and on most gulets in Turkey also fuel and port fees; luxury yachts and motor yachts other than trawlers pay these from an APA, and Göcek marina entry is extra on many boats. See [what a gulet charter price includes](/gulet-charter).", hub: true },
       { q: "What is not included?", a: "Usually drinks, port and marina fees outside the base port, transfers, and tips for the crew. Some yachts also charge for extra cruising beyond the standard programme. Your offer lists every item clearly." },
       { q: "How do I book and pay for a private gulet charter?", a: "A deposit confirms your private gulet and the balance follows as written in your charter contract. We send the contract with your offer. Cabin charters have their own payment terms on the [cabin charter](/cabin-charter) page." },
       { q: "Should we tip the crew?", a: "Tipping is not obligatory, but it is customary when you are happy with the service. Guests often leave around 5 to 10% of the charter price for the whole crew at the end of the week." },
