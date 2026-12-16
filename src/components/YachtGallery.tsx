@@ -67,7 +67,7 @@ export function GalleryGrid({ title, note }: { title?: string; note?: string }) 
   const t = ui(useLang());
   if (images.length < 2) return null;
   return (
-    <section id="photos">
+    <section id="photos" className="scroll-mt-32">
       <h2 className="font-display text-3xl font-bold text-sea-900">{title ?? t.galleryTitle}</h2>
       <p className="mt-2 text-slate-600">{note ?? t.galleryNote(images.length)}</p>
       <div className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-3">

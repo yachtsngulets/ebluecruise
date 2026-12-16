@@ -27,6 +27,9 @@ import { CurrencyCode, FxNote, Money } from "@/components/Money";
 import { InlineLinks } from "@/components/InlineLinks";
 import { getFocus, isFocusBoat } from "@/lib/boat-focus";
 import { alternatesFor, isPilotBoat } from "@/i18n/config";
+import { BestForSection, BoatChips, BrokerRow, crewCount } from "@/components/BoatPageParts";
+import { SectionTabs } from "@/components/SectionTabs";
+import { boatPageText } from "@/i18n/boat-page";
 
 export function generateStaticParams() {
   return yachts.map((y) => ({ slug: y.slug }));
@@ -145,6 +148,18 @@ export default async function YachtPage({ params }: P) {
     { icon: Anchor, label: "Home port", value: `${where}, ${countryName(y.country)}` },
   ].filter(Boolean) as { icon: typeof Ship; label: string; value: string }[];
 
+  const crew = crewCount(spec["Crew"]);
+  const bt = boatPageText("en");
+  const tabs = [
+    { id: "overview", label: bt.tabs.overview },
+    { id: "prices", label: bt.tabs.prices },
+    { id: "included", label: bt.tabs.included },
+    photos.length > 1 && { id: "photos", label: bt.tabs.photos },
+    { id: "cabins", label: bt.tabs.cabins },
+    specs.length > 0 && { id: "specs", label: bt.tabs.specs },
+    { id: "faq", label: bt.tabs.faq },
+  ].filter((x): x is { id: string; label: string } => Boolean(x));
+
   const guestReviews = reviewsFor(y.slug);
   const focus = getFocus(y.slug);
   const built = spec["Built / Refit"]?.match(/Built (\d{4})/)?.[1];
@@ -205,32 +220,37 @@ export default async function YachtPage({ params }: P) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <FaqJsonLd faq={boatFaq} />
       <section className="bg-gradient-to-b from-sea-900 to-sea-700 text-white">
-        <div className="mx-auto max-w-6xl px-4 pb-10 pt-8">
+        {/* Phones: photo straight under the breadcrumbs, then name, price and facts (the bottom bar holds the buttons). */}
+        <div className="mx-auto flex max-w-6xl flex-col px-4 pb-8 pt-5 lg:pb-10 lg:pt-8">
           <Breadcrumbs items={[{ label: "All Boats", href: "/all-boats" }, { label: cat.label, href: cat.path }, { label: y.name, href: yachtHref(y) }]} />
-          <div className="mt-4 flex flex-wrap items-end justify-between gap-4">
+          <div className="order-3 mt-5 flex flex-wrap items-end justify-between gap-4 lg:order-none lg:mt-4">
             <div>
               <p className="text-sm font-semibold uppercase tracking-wider text-sun-400">{y.type} · {where}, {countryName(y.country)}</p>
               <h1 className="mt-1 font-display text-4xl font-bold sm:text-5xl">{y.name} {y.category === "bareboat" ? "Sailing Yacht" : y.type}</h1>
+              <BoatChips y={y} crew={crew} where={`${where}, ${countryName(y.country)}`} />
               {priceFrom && (
                 <PricesLink className="mt-3 inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-1.5 text-sm font-bold hover:bg-white/25">
                   From <Money eur={price!.from!} /> / {price!.unit} <span className="font-semibold text-sun-400">· See all prices</span>
                 </PricesLink>
               )}
             </div>
-            <div className="flex flex-wrap gap-2">
+            <div className="hidden flex-wrap gap-2 lg:flex">
               <Link href={quote} className="rounded-full bg-sun-400 px-6 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">Check Availability</Link>
               <a href={wa} className="flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-3 font-bold text-white"><MessageCircle size={18} /> WhatsApp</a>
             </div>
           </div>
 
-          <GalleryHero />
+          <div className="order-2 -mt-2 lg:order-none lg:mt-0">
+            <GalleryHero />
+          </div>
         </div>
       </section>
-      <TrustBar />
+      <SectionTabs items={tabs} label={bt.sectionsNav} />
+      <TrustBar licence />
 
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 lg:grid-cols-[1fr_360px]">
         <div className="space-y-10">
-          <section>
+          <section id="overview" className="scroll-mt-32">
             <h2 className="font-display text-3xl font-bold text-sea-900">At a glance</h2>
             <dl className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
               {facts.map((f) => (
@@ -245,7 +265,9 @@ export default async function YachtPage({ params }: P) {
             </div>
           </section>
 
-          <section id="prices" data-price-box className="scroll-mt-24">
+          <BestForSection y={y} />
+
+          <section id="prices" data-price-box className="scroll-mt-32">
             <h2 className="font-display text-3xl font-bold text-sea-900">{y.name} {price?.year ? `${price.year} ` : ""}prices</h2>
             {pricedRows.length > 0 ? (
               <div className="mt-5 overflow-hidden rounded-2xl border border-sea-100 bg-white">
@@ -277,7 +299,7 @@ export default async function YachtPage({ params }: P) {
             <Link href={quote} className="mt-4 inline-block rounded-full bg-sun-400 px-6 py-2.5 font-bold uppercase text-sea-950 hover:bg-sun-500 lg:hidden">Check availability</Link>
           </section>
 
-          <section className="rounded-2xl bg-cream-100 p-6">
+          <section id="included" className="scroll-mt-32 rounded-2xl bg-cream-100 p-6">
             <h2 className="font-display text-2xl font-bold text-sea-900">{selfSail ? `Included in a bareboat charter of ${y.name}` : `Included in a private charter of ${y.name}`}</h2>
             <ul className="mt-4 grid gap-2 sm:grid-cols-2">
               {(selfSail ? includedBareboat : includedFor(terms)).map((t) => <li key={t} className="flex gap-2 text-slate-700"><CheckCircle2 size={18} className="mt-0.5 shrink-0 text-sea-500" /> {t}</li>)}
@@ -293,6 +315,8 @@ export default async function YachtPage({ params }: P) {
             </p>
           </section>
 
+          <GalleryGrid />
+
           {focus?.sections.map((sec) => (
             <section key={sec.h}>
               <h2 className="font-display text-3xl font-bold text-sea-900">{sec.h}</h2>
@@ -302,7 +326,7 @@ export default async function YachtPage({ params }: P) {
             </section>
           ))}
 
-          <section>
+          <section id="cabins" className="scroll-mt-32">
             <h2 className="font-display text-3xl font-bold text-sea-900">Cabin layout</h2>
             <ul className="mt-5 grid gap-3 sm:grid-cols-2">
               {[
@@ -323,7 +347,7 @@ export default async function YachtPage({ params }: P) {
 
 
           {specs.length > 0 && (
-            <section>
+            <section id="specs" className="scroll-mt-32">
               <h2 className="font-display text-3xl font-bold text-sea-900">Technical specifications</h2>
               <dl className="mt-5 divide-y divide-sea-100 overflow-hidden rounded-2xl border border-sea-100 bg-white">
                 {specs.filter(([label]) => label !== "Cabin layout" && label !== "Guest capacity").map(([label, value]) => (
@@ -335,8 +359,6 @@ export default async function YachtPage({ params }: P) {
               </dl>
             </section>
           )}
-
-          <GalleryGrid />
 
 
 
@@ -383,7 +405,7 @@ export default async function YachtPage({ params }: P) {
             </section>
           )}
 
-          <section>
+          <section id="faq" className="scroll-mt-32">
             <h2 className="font-display text-3xl font-bold text-sea-900">FAQ</h2>
             <div className="mt-5 space-y-3">
               {boatFaq.map((f) => (
@@ -402,9 +424,10 @@ export default async function YachtPage({ params }: P) {
             </section>
           )}
         </div>
-        <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
-          <PriceBox price={price} quote={quote} name={y.name} terms={terms} className="hidden lg:block" />
-          <BrokerCard />
+        {/* Desktop: one sticky card with price, terms and Barış's direct contact. Phones keep the full broker card at the end. */}
+        <aside className="space-y-6 lg:sticky lg:top-32 lg:self-start">
+          <PriceBox price={price} quote={quote} name={y.name} terms={terms} className="hidden lg:block" footer={<BrokerRow wa={wa} />} />
+          <div className="lg:hidden"><BrokerCard /></div>
         </aside>
       </div>
     </GalleryProvider>

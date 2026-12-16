@@ -88,12 +88,13 @@ export function SupportChat() {
       try {
         sessionStorage.setItem(SHOWN_KEY, "1");
       } catch {}
-      if (window.matchMedia("(min-width: 1024px)").matches) setOpen(true);
+      // Boat pages: only the small greeting bubble, so the panel never covers the price card.
+      if (window.matchMedia("(min-width: 1024px)").matches && !path.startsWith("/all-boats/")) setOpen(true);
       else setTeaser(true);
     };
     timer = setTimeout(tryOpen, AUTO_OPEN_MS);
     return () => clearTimeout(timer);
-  }, []);
+  }, [path]);
 
   const dismiss = () => {
     setOpen(false);
@@ -175,9 +176,9 @@ export function SupportChat() {
         </div>
       )}
 
-      {/* Phone greeting bubble: small, above the bottom bar, does not cover the page. */}
+      {/* Greeting bubble (phones, and desktop on boat pages): small, does not cover the page. */}
       {teaser && !open && (
-        <div className="fixed inset-x-3 bottom-20 z-50 flex items-center gap-3 rounded-2xl border border-sea-100 bg-white p-3 shadow-xl lg:hidden">
+        <div className="fixed inset-x-3 bottom-20 z-50 flex items-center gap-3 rounded-2xl border border-sea-100 bg-white p-3 shadow-xl lg:inset-x-auto lg:bottom-24 lg:right-6 lg:w-[320px]">
           <button type="button" onClick={() => { setTeaser(false); setOpen(true); }} className="flex flex-1 items-center gap-3 text-left">
             <Image src={b.photo} alt="" width={36} height={36} className="h-9 w-9 shrink-0 rounded-full object-cover" />
             <span className="text-sm leading-snug text-slate-800">
