@@ -606,7 +606,8 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/trawler-calm-down/",
     "summary": "Calm Down is a 30 m trawler yacht in Bodrum with 6 cabins for 12 guests and a crew of 6.",
-    "category": "trawler"
+    "category": "trawler",
+    "headingType": "Yacht"
   },
   {
     "name": "Carpe Diem V",
@@ -631,7 +632,7 @@
     "category": "gulet"
   },
   {
-    "name": "Queen Of Makri",
+    "name": "Queen of Makri",
     "country": "turkey",
     "port": "fethiye",
     "cabins": 6,
@@ -650,7 +651,8 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/queen-of-makri-gulet/",
     "summary": "Charter Queen of Makri, a 40m luxury gulet launched in 2020. Sleeps 12 guests in 6 cabins with jacuzzi, flybridge and water toys.",
-    "category": "motorsailer"
+    "category": "motorsailer",
+    "headingType": "Yacht"
   },
   {
     "name": "La Bella Vita",
@@ -757,7 +759,8 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/oguz-khan-gulet/",
     "summary": "Charter Oguz Khan, a new 51 m luxury motorsailer in Bodrum with 6 cabins for 12 guests and a crew of 10.",
-    "category": "motorsailer"
+    "category": "motorsailer",
+    "headingType": "Yacht"
   },
   {
     "name": "Meira",
@@ -2499,7 +2502,8 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/boa-kingdom-motorsailer/",
     "summary": "Boa Kingdom is a new 40 m luxury motorsailer from Bodrum with 5 cabins for 12 guests, a crew of 7 and a beach club.",
-    "category": "motorsailer"
+    "category": "motorsailer",
+    "headingType": "Yacht"
   },
   {
     "name": "Caferoglu 10",

@@ -38,7 +38,7 @@ export function generateStaticParams() {
 type P = PageProps<"/all-boats/[slug]">;
 
 /** "{Boat} Gulet Charter in {City}, {Country} | {Year} Prices" (year only when confirmed), with the brand when it fits in 60 characters. */
-const typeWord = (y: Yacht) => (y.category === "bareboat" ? "Sailing Yacht" : y.type);
+const typeWord = (y: Yacht) => y.headingType ?? (y.category === "bareboat" ? "Sailing Yacht" : y.type);
 function boatTitle(y: Yacht) {
   const year = getPrice(y.slug)?.year;
   const t = `${y.name} ${typeWord(y)} Charter in ${portName(y.port)}, ${countryName(y.country)} | ${year ? `${year} ` : ""}Prices`;
@@ -226,7 +226,7 @@ export default async function YachtPage({ params }: P) {
           <div className="order-3 mt-5 flex flex-wrap items-end justify-between gap-4 lg:order-none lg:mt-4">
             <div>
               <p className="text-sm font-semibold uppercase tracking-wider text-sun-400">{y.type} · {where}, {countryName(y.country)}</p>
-              <h1 className="mt-1 font-display text-4xl font-bold sm:text-5xl">{y.name} {y.category === "bareboat" ? "Sailing Yacht" : y.type}</h1>
+              <h1 className="mt-1 font-display text-4xl font-bold sm:text-5xl">{y.name} {typeWord(y)}</h1>
               <BoatChips y={y} crew={crew} />
               {priceFrom && (
                 <PricesLink className="mt-3 inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-1.5 text-sm font-bold hover:bg-white/25">

@@ -78,6 +78,8 @@ export type Yacht = {
   lengthM: number | null;
   guests: number | null;
   type: string;
+  /** Word used instead of `type` in the page title and H1 only (e.g. "Yacht" where people search "{name} yacht"). Type stays in specs and schema. */
+  headingType?: string;
   source: string | null;
   images: string[];
   category: string;

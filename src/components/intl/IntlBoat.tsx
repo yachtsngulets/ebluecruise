@@ -33,7 +33,7 @@ export function boatMetadata(lang: Lang, slug: PilotBoat): Metadata {
   const b = content(lang).boat;
   const type = typeIn(y.type, lang);
   const size = [y.lengthM && `${y.lengthM} m`, ui(lang).cabins(y.cabinsLabel), y.guests && ui(lang).guests(y.guests)].filter(Boolean).join(", ");
-  return intlMetadata(`boat:${slug}`, lang, { title: b.title(y.name, type, portName(y.port), getPrice(slug)?.year), description: b.description(y.name, type, portName(y.port), size) }, y.images[0]);
+  return intlMetadata(`boat:${slug}`, lang, { title: b.title(y.name, typeIn(y.headingType ?? y.type, lang), portName(y.port), getPrice(slug)?.year), description: b.description(y.name, type, portName(y.port), size) }, y.images[0]);
 }
 
 export async function IntlBoat({ lang, slug }: { lang: Lang; slug: PilotBoat }) {
@@ -141,7 +141,7 @@ export async function IntlBoat({ lang, slug }: { lang: Lang; slug: PilotBoat }) 
           <div className="order-3 mt-5 flex flex-wrap items-end justify-between gap-4 lg:order-none lg:mt-4">
             <div>
               <p className="text-sm font-semibold uppercase tracking-wider text-sun-400">{type} · {where}, {content(lang).common.turkey}</p>
-              <h1 className="mt-1 font-display text-4xl font-bold sm:text-5xl">{type} {y.name}</h1>
+              <h1 className="mt-1 font-display text-4xl font-bold sm:text-5xl">{typeIn(y.headingType ?? y.type, lang)} {y.name}</h1>
               <BoatChips y={y} crew={crewCount(specs["Crew"])} lang={lang} />
               {price?.from && (
                 <a href="#preise" className="mt-3 inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-1.5 text-sm font-bold hover:bg-white/25">
