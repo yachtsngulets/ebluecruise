@@ -2,8 +2,8 @@
 
 import { useRef, useState } from "react";
 import { YachtCard } from "@/components/YachtCard";
-import { CABIN_STEPS, COUNTRY_NAMES, FilterBar, FilterSelect, LargerNote, portLabel } from "@/components/FilterBar";
-import { GUEST_OPTIONS, boatCabins, filterByGuests } from "@/lib/guest-fit";
+import { COUNTRY_NAMES, FilterBar, FilterSelect, LargerNote, portLabel } from "@/components/FilterBar";
+import { CABIN_OPTIONS, GUEST_OPTIONS, cabinLabel, filterByGuests, matchesCabins } from "@/lib/guest-fit";
 import type { FeatureOption } from "@/components/CategoryBoats";
 import type { Yacht } from "@/lib/content";
 import { boatCategories } from "@/lib/categories";
@@ -24,7 +24,7 @@ export function BoatExplorer({ yachts, features, initial }: { yachts: Yacht[]; f
   const types = boatCategories.filter((c) => pool.some((y) => y.category === c.slug));
   const featureBoats = new Set(features.find((f) => f.slug === feature)?.boats ?? []);
   const { boats: list, larger } = filterByGuests(
-    pool.filter((y) => (!type || y.category === type) && boatCabins(y) >= cabins && (!feature || featureBoats.has(y.slug))),
+    pool.filter((y) => (!type || y.category === type) && matchesCabins(y, cabins) && (!feature || featureBoats.has(y.slug))),
     guests,
   );
   const active = Boolean(where || type || guests || cabins || feature);
@@ -63,7 +63,7 @@ export function BoatExplorer({ yachts, features, initial }: { yachts: Yacht[]; f
         </FilterSelect>
         <FilterSelect label="Cabins" value={cabins} onChange={(v) => setCabins(Number(v))}>
           <option value={0}>Any cabins</option>
-          {CABIN_STEPS.map((n) => <option key={n} value={n}>{n}+ cabins</option>)}
+          {CABIN_OPTIONS.map((n) => <option key={n} value={n}>{cabinLabel(n)}</option>)}
         </FilterSelect>
         <div className="col-span-2 lg:col-span-1">
           <FilterSelect label="Feature" value={feature} onChange={setFeature}>

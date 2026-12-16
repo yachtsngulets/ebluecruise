@@ -45,7 +45,6 @@ export function FilterBar({ children, count, onShow, onReset, active, cols = "lg
 
 export const portLabel = (s: string) => (s === "gocek" ? "Göcek" : s.charAt(0).toUpperCase() + s.slice(1));
 export const COUNTRY_NAMES: Record<string, string> = { turkey: "Turkey", greece: "Greece", croatia: "Croatia" };
-export const CABIN_STEPS = [3, 4, 5, 6, 7, 8, 9];
 
 /** Shown when no boat is sized for the group and the nearest larger boats are listed instead. */
 export function LargerNote({ guests }: { guests: number }) {

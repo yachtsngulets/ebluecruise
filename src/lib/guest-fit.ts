@@ -36,3 +36,9 @@ export function filterByGuests<T extends Sized>(list: T[], guests: number): { bo
   if (fit.length) return { boats: fit.toSorted(byFit), larger: false };
   return { boats: list.filter((y) => sleepsGroup(y, guests)).toSorted(byFit), larger: true };
 }
+
+/** Cabin choices in the Cabins dropdowns: exact counts, the last one means "this many or more". */
+export const CABIN_OPTIONS = [3, 4, 5, 6, 7, 8, 9, 10];
+const CABIN_TOP = CABIN_OPTIONS[CABIN_OPTIONS.length - 1];
+export const cabinLabel = (n: number) => (n === CABIN_TOP ? `${n}+ cabins` : `${n} cabins`);
+export const matchesCabins = (y: Sized, cabins: number) => !cabins || (cabins === CABIN_TOP ? boatCabins(y) >= cabins : boatCabins(y) === cabins);

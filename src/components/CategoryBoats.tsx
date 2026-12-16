@@ -3,8 +3,8 @@
 import { useRouter } from "next/navigation";
 import { useRef, useState, type ReactNode } from "react";
 import { YachtCard } from "@/components/YachtCard";
-import { CABIN_STEPS, COUNTRY_NAMES, FilterBar, FilterSelect, LargerNote, portLabel } from "@/components/FilterBar";
-import { GUEST_OPTIONS, boatCabins, filterByGuests } from "@/lib/guest-fit";
+import { COUNTRY_NAMES, FilterBar, FilterSelect, LargerNote, portLabel } from "@/components/FilterBar";
+import { CABIN_OPTIONS, GUEST_OPTIONS, cabinLabel, filterByGuests, matchesCabins } from "@/lib/guest-fit";
 import type { Yacht } from "@/lib/content";
 
 export type FeatureOption = { slug: string; title: string; boats: string[] };
@@ -42,7 +42,7 @@ export function CategoryBoats({ label, slug, types, list, features, countryNote,
       (y) =>
         (!country || y.country === country) &&
         (!port || y.port === port) &&
-        boatCabins(y) >= cabins &&
+        matchesCabins(y, cabins) &&
         (!feature || featureBoats.has(y.slug)),
     ),
     guests,
@@ -80,7 +80,7 @@ export function CategoryBoats({ label, slug, types, list, features, countryNote,
           </FilterSelect>
           <FilterSelect label="Cabins" value={cabins} onChange={(v) => setCabins(Number(v))}>
             <option value={0}>Any cabins</option>
-            {CABIN_STEPS.map((n) => <option key={n} value={n}>{n}+ cabins</option>)}
+            {CABIN_OPTIONS.map((n) => <option key={n} value={n}>{cabinLabel(n)}</option>)}
           </FilterSelect>
           {features.length > 0 && (
             <div className="col-span-2 lg:col-span-1">
