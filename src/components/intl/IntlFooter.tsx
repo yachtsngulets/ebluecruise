@@ -7,6 +7,8 @@ import { CHROME } from "@/i18n/chrome";
 import { ui } from "@/i18n/ui";
 import { typeIn } from "@/i18n/terms";
 
+const SITEMAP: Record<Lang, string> = { de: "Sitemap", it: "Mappa del sito", es: "Mapa del sitio" };
+
 const PORT_NAMES: Record<string, string> = { bodrum: "Bodrum", marmaris: "Marmaris", fethiye: "Fethiye", gocek: "Göcek" };
 
 /** Footer of the pilot pages: every translated page is linked here, so each language is one connected cluster. */
@@ -58,7 +60,11 @@ export function IntlFooter({ lang }: { lang: Lang }) {
         <p className="mb-2 font-semibold text-white/80">{c.licence} {site.legal.licence}</p>
         <p>© {site.since}–2026 ebluecruise.com. {c.rights}</p>
         <p className="mt-1">{c.owner} {site.legal.company} / {site.legal.agency}. Licence No: {site.legal.licence}</p>
-        <p className="mt-2"><CookieSettingsButton className="underline underline-offset-2 hover:text-sun-400" /></p>
+        <p className="mt-2">
+          <Link href={pathFor("sitemap", lang)} className="underline underline-offset-2 hover:text-sun-400">{SITEMAP[lang]}</Link>
+          {" · "}
+          <CookieSettingsButton className="underline underline-offset-2 hover:text-sun-400" />
+        </p>
       </div>
     </footer>
   );

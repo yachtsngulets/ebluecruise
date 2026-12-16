@@ -30,7 +30,7 @@ export const isPilotBoat = (s: string): s is PilotBoat => (PILOT_BOATS as readon
 export const PILOT_PORTS = ["bodrum", "marmaris", "fethiye", "gocek"] as const;
 export type PilotPort = (typeof PILOT_PORTS)[number];
 
-export type PageKey = "home" | "turkey" | "gulet" | "low" | "whatis" | "quote" | `hub:${PilotPort}` | `boat:${PilotBoat}`;
+export type PageKey = "home" | "turkey" | "gulet" | "low" | "whatis" | "quote" | "sitemap" | `hub:${PilotPort}` | `boat:${PilotBoat}`;
 
 const BOAT_DIR: Record<AnyLang, string> = { en: "/all-boats", de: "/de/yachten", it: "/it/barche", es: "/es/barcos" };
 
@@ -41,13 +41,14 @@ const HUB: Record<PilotPort, Record<AnyLang, string>> = {
   gocek: { en: "/itineraries/turkey/gocek", de: "/de/blaue-reise-goecek", it: "/it/caicco-gocek", es: "/es/goleta-gocek" },
 };
 
-const FIXED: Record<"home" | "turkey" | "gulet" | "low" | "whatis" | "quote", Record<AnyLang, string>> = {
+const FIXED: Record<"home" | "turkey" | "gulet" | "low" | "whatis" | "quote" | "sitemap", Record<AnyLang, string>> = {
   home: { en: "/", de: "/de", it: "/it", es: "/es" },
   turkey: { en: "/places-to-visit/turkey", de: "/de/blaue-reise-tuerkei", it: "/it/crociera-in-caicco-turchia", es: "/es/crucero-en-goleta-turquia" },
   gulet: { en: "/gulet-charter", de: "/de/gulet-mieten-tuerkei", it: "/it/noleggio-caicco-turchia", es: "/es/alquiler-goleta-turquia" },
   low: { en: "/low-season-gulet-cruises", de: "/de/gulet-nebensaison", it: "/it/caicco-bassa-stagione", es: "/es/goleta-temporada-baja" },
   whatis: { en: "/what-is-a-blue-cruise", de: "/de/was-ist-eine-blaue-reise", it: "/it/cos-e-la-crociera-blu", es: "/es/que-es-un-crucero-azul" },
   quote: { en: "/get-a-quote", de: "/de/angebot-anfordern", it: "/it/richiedi-preventivo", es: "/es/solicitar-presupuesto" },
+  sitemap: { en: "/sitemap", de: "/de/sitemap", it: "/it/sitemap", es: "/es/sitemap" },
 };
 
 export const PAGE_KEYS: PageKey[] = [

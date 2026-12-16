@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
+import { alternatesFor } from "@/i18n/config";
 import { postHref, posts } from "@/lib/blog";
 import { cabinCruises, cabinHref } from "@/lib/cabin-cruises";
 import { boatCategories } from "@/lib/categories";
@@ -9,7 +10,7 @@ import { countries, placeHref, placesIn, portName, portsIn, routeHref, routesIn,
 export const metadata: Metadata = {
   title: "Sitemap",
   description: "All pages on ebluecruise.com: boats, cabin charters, itineraries, places to visit, guides and company information.",
-  alternates: { canonical: "/sitemap" },
+  alternates: alternatesFor("sitemap", "en"),
 };
 
 type L = { label: string; href: string };
