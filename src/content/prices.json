@@ -3224,5 +3224,37 @@
   "from": 3200,
   "source": "pruva",
   "year": 2027
+ },
+ "smyrna": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 2000
+   },
+   {
+    "label": "June",
+    "price": 2500
+   },
+   {
+    "label": "July",
+    "price": 3200
+   },
+   {
+    "label": "August",
+    "price": 3200
+   },
+   {
+    "label": "September",
+    "price": 2500
+   },
+   {
+    "label": "October",
+    "price": 2000
+   }
+  ],
+  "from": 2000,
+  "source": "mirya",
+  "year": 2027
  }
 }

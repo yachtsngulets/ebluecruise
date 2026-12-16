@@ -152,6 +152,28 @@
     "category": "gulet"
   },
   {
+    "name": "Smyrna",
+    "country": "turkey",
+    "port": "bodrum",
+    "cabins": 4,
+    "cabinsLabel": "4",
+    "lengthM": 30,
+    "guests": 8,
+    "type": "Gulet",
+    "source": "https://miryaguletcharter.com/smyrna/",
+    "slug": "smyrna",
+    "images": [
+      "https://miryaguletcharter.com/wp-content/uploads/2022/10/smyra-gulet-17-1170x720-1.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2022/10/smyra-gulet-16-810x430-1.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2022/10/smyra-gulet-15-810x430-1.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2022/10/smyra-gulet-14-810x430-1.jpg",
+      "https://miryaguletcharter.com/wp-content/uploads/2022/10/smyra-gulet-13-810x430-1.jpg"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/smyrna/",
+    "summary": "Smyrna is a 30 m gulet based in Bodrum with 4 air-conditioned cabins for 8 guests and a crew of 4.",
+    "category": "gulet"
+  },
+  {
     "name": "Golden Story",
     "country": "turkey",
     "port": "bodrum",
