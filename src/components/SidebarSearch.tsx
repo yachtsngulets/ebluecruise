@@ -1,7 +1,7 @@
 import { YachtSearch, type SearchBoat } from "@/components/YachtSearch";
 import { yachts } from "@/lib/content";
 
-export const searchBoats: SearchBoat[] = yachts.map((y) => ({ country: y.country, port: y.port, category: y.category, guests: y.guests ?? 0 }));
+export const searchBoats: SearchBoat[] = yachts.map((y) => ({ country: y.country, port: y.port, category: y.category, guests: y.guests, cabins: y.cabins, cabinsLabel: y.cabinsLabel }));
 
 /** Picks the closest destination we have boats for: the port if possible, else the country. */
 export const whereFor = (country?: string, port?: string) => {

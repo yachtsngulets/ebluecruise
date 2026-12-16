@@ -3,12 +3,11 @@
 import { useRouter } from "next/navigation";
 import { useRef, useState, type ReactNode } from "react";
 import { YachtCard } from "@/components/YachtCard";
-import { CABIN_STEPS, COUNTRY_NAMES, FilterBar, FilterSelect, GUEST_STEPS, portLabel } from "@/components/FilterBar";
+import { CABIN_STEPS, COUNTRY_NAMES, FilterBar, FilterSelect, LargerNote, portLabel } from "@/components/FilterBar";
+import { GUEST_OPTIONS, boatCabins, filterByGuests } from "@/lib/guest-fit";
 import type { Yacht } from "@/lib/content";
 
 export type FeatureOption = { slug: string; title: string; boats: string[] };
-
-const minCabins = (y: Yacht) => (y.cabins ?? parseInt(y.cabinsLabel, 10)) || 0;
 
 /** Long country lists get a second newsletter and broker block after this many boats. */
 const SPLIT_AT = 18;
@@ -38,13 +37,15 @@ export function CategoryBoats({ label, slug, types, list, features, countryNote,
   const countries = Object.keys(COUNTRY_NAMES).filter((c) => list.some((y) => y.country === c));
   const [country = "", port = ""] = where.split(":");
   const featureBoats = new Set(features.find((f) => f.slug === feature)?.boats ?? []);
-  const shown = list.filter(
-    (y) =>
-      (!country || y.country === country) &&
-      (!port || y.port === port) &&
-      (y.guests ?? 0) >= guests &&
-      minCabins(y) >= cabins &&
-      (!feature || featureBoats.has(y.slug)),
+  const { boats: shown, larger } = filterByGuests(
+    list.filter(
+      (y) =>
+        (!country || y.country === country) &&
+        (!port || y.port === port) &&
+        boatCabins(y) >= cabins &&
+        (!feature || featureBoats.has(y.slug)),
+    ),
+    guests,
   );
   const groups = countries.map((k) => ({ k, items: shown.filter((y) => y.country === k) })).filter((g) => g.items.length);
   const active = Boolean(where || guests || cabins || feature);
@@ -75,7 +76,7 @@ export function CategoryBoats({ label, slug, types, list, features, countryNote,
           </div>
           <FilterSelect label="Guests" value={guests} onChange={(v) => setGuests(Number(v))}>
             <option value={0}>Any number</option>
-            {GUEST_STEPS.map((n) => <option key={n} value={n}>{n}+ guests</option>)}
+            {GUEST_OPTIONS.map((n) => <option key={n} value={n}>{n} guests</option>)}
           </FilterSelect>
           <FilterSelect label="Cabins" value={cabins} onChange={(v) => setCabins(Number(v))}>
             <option value={0}>Any cabins</option>
@@ -93,6 +94,7 @@ export function CategoryBoats({ label, slug, types, list, features, countryNote,
       </div>}
 
       <div ref={results} className="scroll-mt-28">
+        {larger && shown.length > 0 && <LargerNote guests={guests} />}
         {groups.map((g, gi) => (
           <section key={g.k} id={g.k} className="mt-12 scroll-mt-28">
             <h2 className="font-display text-3xl font-bold text-sea-900">
