@@ -3256,5 +3256,36 @@
   "from": 2000,
   "source": "mirya",
   "year": 2027
+ },
+ "didi": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 2000
+   },
+   {
+    "label": "June",
+    "price": 2500
+   },
+   {
+    "label": "July",
+    "price": 3500
+   },
+   {
+    "label": "August",
+    "price": 3500
+   },
+   {
+    "label": "September",
+    "price": 2500
+   },
+   {
+    "label": "October",
+    "price": 2000
+   }
+  ],
+  "from": 2000,
+  "source": "golden"
  }
 }
