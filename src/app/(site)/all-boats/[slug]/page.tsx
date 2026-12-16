@@ -155,17 +155,21 @@ export default async function YachtPage({ params }: P) {
     built && { name: "Year built", value: Number(built) },
     { name: "Home port", value: `${where}, ${countryName(y.country)}` },
   ].filter(Boolean);
+  // Google's product snippets need an offer or a review; a boat with neither is described as a charter Service instead,
+  // so it does not show up as an invalid Product in Search Console.
+  const asProduct = Boolean(price?.from || guestReviews.length);
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "Product",
+    "@type": asProduct ? "Product" : "Service",
     name: `${y.name} ${y.type}`,
     ...(focus?.alt.length ? { alternateName: focus.alt.map((a) => `${a} ${y.type}`) } : {}),
-    category: `${y.type} charter`,
-    additionalProperty: props.map((p) => ({ "@type": "PropertyValue", ...(p as object) })),
+    ...(asProduct
+      ? { category: `${y.type} charter`, additionalProperty: props.map((p) => ({ "@type": "PropertyValue", ...(p as object) })) }
+      : { serviceType: `${y.type} charter`, areaServed: `${where}, ${countryName(y.country)}`, provider: { "@type": "Organization", name: site.name, url: site.url } }),
     description: getDescription(y.slug) ?? y.summary ?? `${y.type} for private blue cruise charter in ${where}.`,
     // The same ebluecruise.com image URLs as the page and the image sitemap, so Google ties the photos to this page.
     image: photos.map(pageImageUrl),
-    brand: { "@type": "Organization", name: site.name },
+    ...(asProduct ? { brand: { "@type": "Organization", name: site.name } } : {}),
     url: site.url + yachtHref(y),
     // Guest reviews shown in full on this page; no ratings, as the guests did not give a score.
     ...(guestReviews.length
