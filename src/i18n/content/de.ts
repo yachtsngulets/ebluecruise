@@ -159,6 +159,8 @@ const de: Content = {
   gulet: {
     questions: (n) => [
       { q: "Was kostet eine Blaue Reise in der Türkei?", a: `Eine private Gulet mit Crew kostet ${n.year} im Median ${n.low} pro Woche in der Nebensaison und ${n.high} in der Hochsaison, für das ganze Boot. Bei voller Belegung sind das etwa ${n.ppLow} bis ${n.ppHigh} pro Person und Woche. Eine Kabine auf der Kurzfahrt ab Bodrum gibt es ab ${n.cabin3} pro Person für 3 Nächte. Günstiger reisen Sie in der [Nebensaison](low).` },
+      { q: "Kann man in Kroatien eine Gulet mieten?", a: `Ja. Wir bieten in Kroatien ${n.hrCount} Yachten mit Kapitän und Crew an, von Gulets über Motorsegler bis zu Motoryachten, deshalb brauchen Sie keinen Bootsführerschein. Die Routen starten in Split oder Dubrovnik. In Kroatien kommen alle Nebenkosten extra dazu, und jedes Boot hat seine eigene Preisliste, die in Ihrem Angebot steht: [Angebot anfordern](quote).` },
+      { q: "Gibt es die Blaue Reise auch in Griechenland?", a: `Ja. In Griechenland haben wir ${n.grCount} Gulets ab Kos, Rhodos und Athen; die Hälfte kostet ab ${n.grMedian} pro Woche oder weniger, für das ganze Boot mit Crew. Zu zweit buchen Sie eine Kabinenfahrt ab Kos, Rhodos oder Korfu, ab ${n.grCabin} pro Person für 7 Nächte mit Halbpension. Fragen Sie uns: [Angebot anfordern](quote).` },
     ],
     meta: {
       title: "Gulet mieten in der Türkei: Preise & Yachten mit Crew | eBlueCruise",

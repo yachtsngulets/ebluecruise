@@ -163,6 +163,8 @@ const it: Content = {
     questions: (n) => [
       { q: "Quanto costa una crociera in caicco in Turchia?", a: `Nel ${n.year} il prezzo mediano di un caicco privato con equipaggio è di ${n.low} a settimana in bassa stagione e ${n.high} in alta stagione, per l'intera barca. A barca piena sono circa ${n.ppLow}–${n.ppHigh} a persona. Una cabina sulla mini crociera da Bodrum parte da ${n.cabin3} a persona per 3 notti. Si spende meno in [bassa stagione](low).` },
       { q: "Quante persone può ospitare un caicco?", a: `La maggior parte dei caicchi che proponiamo in Turchia ospita da ${n.guestsLow} a ${n.guestsHigh} persone. I più piccoli sono adatti a una famiglia o a due coppie, i più grandi a gruppi di amici numerosi. Il numero esatto di ospiti e di cabine è indicato nella scheda di ogni barca, per esempio [Bella Mare](boat:bella-mare).` },
+      { q: "Si può noleggiare un caicco in Croazia?", a: `Sì. In Croazia proponiamo ${n.hrCount} barche con capitano ed equipaggio, tra caicchi, motorsailer e yacht a motore, quindi non serve la patente nautica. Gli itinerari partono da Split o Dubrovnik. In Croazia tutte le spese sono extra e ogni barca ha il proprio listino, indicato nel preventivo: [richiedi un preventivo](quote).` },
+      { q: "Si può fare una crociera in caicco in Grecia?", a: `Sì. In Grecia abbiamo ${n.grCount} caicchi con partenza da Kos, Rodi e Atene; metà partono da ${n.grMedian} a settimana o meno, per l'intera barca con equipaggio. In due potete scegliere una crociera in cabina da Kos, Rodi o Corfù, da ${n.grCabin} a persona per 7 notti in mezza pensione. [Richiedi un preventivo](quote).` },
     ],
     meta: {
       title: "Noleggio caicco in Turchia: prezzi e barche con equipaggio | eBlueCruise",

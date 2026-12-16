@@ -127,6 +127,11 @@ export function questionsFor(q: Questions | undefined, lang: Lang): Faq[] {
   if (!q) return [];
   const t = indexSummary(indexRows());
   const g = guletGuestRange();
+  // Weekly starting prices of the gulets we list in Greece.
+  const gr = yachts
+    .filter((y) => y.country === "greece" && y.type === "Gulet")
+    .map((y) => getPrice(y.slug)?.from)
+    .filter((x): x is number => !!x);
   return q({
     year: INDEX_YEAR,
     low: euroIn(t.low, lang),
@@ -137,6 +142,10 @@ export function questionsFor(q: Questions | undefined, lang: Lang): Faq[] {
     cabin3: euroIn(cabinFrom(3), lang),
     guestsLow: g.low,
     guestsHigh: g.high,
+    hrCount: yachts.filter((y) => y.country === "croatia" && crewed(y.category)).length,
+    grCount: gr.length,
+    grMedian: euroIn(gr.toSorted((a, b) => a - b)[Math.floor(gr.length / 2)] ?? 0, lang),
+    grCabin: euroIn(cabinFrom(7, "Greece"), lang),
   });
 }
 
