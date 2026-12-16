@@ -7,7 +7,9 @@
  * If nothing fits, the nearest larger boats are shown instead of an empty list.
  */
 
-type Sized = { cabins: number | null; cabinsLabel: string; guests: number | null };
+import { typeRank } from "@/lib/categories";
+
+type Sized = { cabins: number | null; cabinsLabel: string; guests: number | null; category?: string };
 
 /** Group sizes in the Guests dropdowns: exact numbers, not "N+". */
 export const GUEST_OPTIONS = [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 24, 30];
@@ -23,12 +25,13 @@ export const fitsGroup = (y: Sized, guests: number) => !guests || (sleepsGroup(y
 
 /**
  * Applies the guest filter to a list that already has the other filters applied.
- * Closest fit first (fewest spare berths, then fewest cabins); the list's own order is kept within a tie.
+ * Boat type order first (gulets first, bareboats last), then closest fit (fewest spare berths, then fewest cabins);
+ * the list's own order is kept within a tie.
  * `larger` is true when no boat fits and the nearest larger boats are returned.
  */
 export function filterByGuests<T extends Sized>(list: T[], guests: number): { boats: T[]; larger: boolean } {
   if (!guests) return { boats: list, larger: false };
-  const byFit = (a: T, b: T) => boatGuests(a) - boatGuests(b) || boatCabins(a) - boatCabins(b);
+  const byFit = (a: T, b: T) => typeRank(a.category ?? "") - typeRank(b.category ?? "") || boatGuests(a) - boatGuests(b) || boatCabins(a) - boatCabins(b);
   const fit = list.filter((y) => fitsGroup(y, guests));
   if (fit.length) return { boats: fit.toSorted(byFit), larger: false };
   return { boats: list.filter((y) => sleepsGroup(y, guests)).toSorted(byFit), larger: true };
