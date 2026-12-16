@@ -68,13 +68,10 @@ export function IntlHome({ lang }: { lang: Lang }) {
       </section>
       <TrustBar dark lang={lang} />
 
-      <section className="mx-auto max-w-4xl px-4 py-16 text-center text-lg leading-relaxed">
-        <p><Rich text={c.intro} lang={lang} /></p>
-      </section>
-
       <section className="bg-white py-16">
         <div className="mx-auto max-w-7xl px-4">
           <Title eyebrow={c.whyEyebrow} title={c.whyTitle} />
+          <p className="mx-auto mb-10 max-w-4xl text-center text-lg leading-relaxed"><Rich text={c.intro} lang={lang} /></p>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             <div className="grid gap-6 sm:col-span-2 sm:grid-cols-2">
               {c.why.map((w) => (
