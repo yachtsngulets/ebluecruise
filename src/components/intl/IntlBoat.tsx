@@ -142,7 +142,7 @@ export async function IntlBoat({ lang, slug }: { lang: Lang; slug: PilotBoat }) 
             <div>
               <p className="text-sm font-semibold uppercase tracking-wider text-sun-400">{type} · {where}, {content(lang).common.turkey}</p>
               <h1 className="mt-1 font-display text-4xl font-bold sm:text-5xl">{type} {y.name}</h1>
-              <BoatChips y={y} crew={crewCount(specs["Crew"])} where={where} lang={lang} />
+              <BoatChips y={y} crew={crewCount(specs["Crew"])} lang={lang} />
               {price?.from && (
                 <a href="#preise" className="mt-3 inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-1.5 text-sm font-bold hover:bg-white/25">
                   {t.cardFrom} <Money eur={price.from} /> {t.perWeek}

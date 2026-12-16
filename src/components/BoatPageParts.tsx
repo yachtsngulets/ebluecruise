@@ -12,10 +12,10 @@ export const crewCount = (crew?: string) => {
   return n ? Number(n) : null;
 };
 
-/** Size, cabins, guests, crew and home port as small chips under the boat name. */
-export function BoatChips({ y, crew, where, lang = "en" }: { y: Yacht; crew: number | null; where: string; lang?: AnyLang }) {
+/** Size, cabins, guests and crew as small chips under the boat name (the port is already in the line above it). */
+export function BoatChips({ y, crew, lang = "en" }: { y: Yacht; crew: number | null; lang?: AnyLang }) {
   const t = boatPageText(lang);
-  const chips = [y.lengthM && `${y.lengthM} m`, y.cabinsLabel && t.cabins(y.cabinsLabel), y.guests && t.guests(y.guests), crew && t.crew(crew), where].filter(Boolean) as string[];
+  const chips = [y.lengthM && `${y.lengthM} m`, y.cabinsLabel && t.cabins(y.cabinsLabel), y.guests && t.guests(y.guests), crew && t.crew(crew)].filter(Boolean) as string[];
   return (
     <ul className="mt-3 flex flex-wrap gap-2">
       {chips.map((c) => (
