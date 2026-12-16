@@ -9,6 +9,7 @@ const TYPES: Record<string, Partial<Record<AnyLang, string>>> = {
   Motorsailer: { de: "Motorsegler", it: "Motorsailer", es: "Motovelero" },
   Trawler: { de: "Trawler-Yacht", it: "Trawler", es: "Trawler" },
   "Motor Yacht": { de: "Motoryacht", it: "Yacht a motore", es: "Yate a motor" },
+  Yacht: { de: "Yacht", it: "Yacht", es: "Yate" },
   Catamaran: { de: "Katamaran", it: "Catamarano", es: "Catamarán" },
 };
 
