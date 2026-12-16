@@ -2627,5 +2627,26 @@
     ],
     "summary": "Lady Christa is a 36 m ketch gulet built in 2007 and refitted in 2023, based in Bodrum, with 5 en-suite cabins for 10 guests, a crew of 6 and two Seabobs.",
     "category": "gulet"
+  },
+  {
+    "name": "Didi",
+    "country": "turkey",
+    "port": "bodrum",
+    "cabins": 4,
+    "cabinsLabel": "4",
+    "lengthM": 24.0,
+    "guests": 8,
+    "type": "Gulet",
+    "source": "https://www.goldenyachting.com/tr/tekneler/gulet-didi",
+    "slug": "didi",
+    "images": [
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2019/12/24/goldenyachting_gulet-didi-(1)-jpg-c8v.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2019/12/24/goldenyachting_gulet-didi-(9)-jpg-mN0.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2019/12/24/goldenyachting_gulet-didi-(10)-jpg-C80.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2019/12/24/goldenyachting_gulet-didi-(12)-jpg-dfd.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2019/12/24/goldenyachting_gulet-didi-(6)-jpg-L0C.jpg"
+    ],
+    "summary": "Didi is a 24 m Bodrum gulet built in 2010 with 4 en-suite cabins (2 master, 1 double, 1 twin) for 8 guests, a crew of 4 and unlimited air conditioning.",
+    "category": "gulet"
   }
 ]
