@@ -202,22 +202,16 @@ export default function HomePage() {
         </p>
       </section>
 
-      {/* Intro */}
-      <section className="mx-auto max-w-4xl px-4 py-16 text-center text-lg leading-relaxed">
-        <p>
-          Welcome to ebluecruise.com. We invite you to an unforgettable blue cruise holiday across the turquoise waters of
-          Turkey, Greece and Croatia. Since 2011, our team has delivered private yacht charters, cabin cruises, last minute
-          deals and curated land experiences across the Mediterranean. We inspect every yacht in our fleet personally, so we
-          only offer verified vessels that pass our strict quality standards.
-        </p>
-      </section>
-
       {/* Why us */}
       <section className="bg-white py-16">
         <div className="mx-auto max-w-7xl px-4">
           <SectionTitle eyebrow="Why ebluecruise.com?" title="Your Yacht Charter Brokers & Local Experts Since 2011" />
-          <p className="mx-auto mb-10 max-w-3xl text-center">
-            Every detail of your blue cruise is personally handled, from your arrival to hidden coves across the
+          {/* Welcome text moved here from its own band so the boats sit higher (Barış, 2026-12-16). Merged with the old one-line subtitle. */}
+          <p className="mx-auto mb-10 max-w-4xl text-center text-lg leading-relaxed">
+            Welcome to ebluecruise.com. We invite you to an unforgettable blue cruise holiday across the turquoise waters
+            of Turkey, Greece and Croatia: private yacht charters, cabin cruises, last minute deals and curated land
+            experiences. We inspect every yacht in our fleet personally, so we only offer verified vessels that pass our
+            strict quality standards, and every detail is handled for you, from your arrival to hidden coves across the
             Mediterranean.
           </p>
           {/* 2×2 reasons on the left, then the low season and magazine promos side by side (Barış, 2026-12-15). Stacks on mobile. */}
