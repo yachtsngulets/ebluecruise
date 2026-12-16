@@ -66,31 +66,32 @@
   "rows": [
    {
     "label": "May",
-    "price": 3000
+    "price": 2000
    },
    {
     "label": "June",
-    "price": 3000
+    "price": 2250
    },
    {
     "label": "July",
-    "price": 3000
+    "price": 2500
    },
    {
     "label": "August",
-    "price": 3000
+    "price": 2500
    },
    {
     "label": "September",
-    "price": 3000
+    "price": 2250
    },
    {
     "label": "October",
-    "price": 3000
+    "price": 2000
    }
   ],
-  "from": 3000,
-  "source": "golden"
+  "from": 2000,
+  "source": "pruva",
+  "year": 2027
  },
  "blu-dream": {
   "unit": "day",
