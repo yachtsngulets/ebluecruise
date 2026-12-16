@@ -85,3 +85,10 @@ export const boatCategories: BoatCategory[] = [
 ];
 
 export const getCategory = (slug: string) => boatCategories.find((c) => c.slug === slug);
+
+/** Order of boat types in every boat list (Barış, 2026-12-16): crewed gulets first, bareboats last. */
+const TYPE_ORDER = ["gulet", "motorsailer", "trawler", "motor-yacht", "catamaran", "bareboat"];
+export const typeRank = (category: string) => {
+  const i = TYPE_ORDER.indexOf(category);
+  return i < 0 ? TYPE_ORDER.length : i;
+};

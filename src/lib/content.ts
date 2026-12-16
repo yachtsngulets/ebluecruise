@@ -66,6 +66,7 @@ export const getPlace = (country: string, slug: string) =>
 
 import yachtsData from "@/content/yachts.json";
 import { isFocusBoat } from "@/lib/boat-focus";
+import { typeRank } from "@/lib/categories";
 
 export type Yacht = {
   slug: string;
@@ -87,7 +88,9 @@ export type Yacht = {
 // Most luxurious first: boats with photos, then longest, then most cabins.
 const yachtSize = (y: Yacht) => y.lengthM ?? (y.cabins ?? (parseInt(y.cabinsLabel, 10) || 0)) * 4;
 // Name-search priority boats (src/content/boat-focus.json) come first among boats with photos.
+// Boat type order comes before everything else: gulets first, bareboats last.
 export const byLuxury = (a: Yacht, b: Yacht) =>
+  typeRank(a.category) - typeRank(b.category) ||
   Number(b.images.length > 0) - Number(a.images.length > 0) ||
   Number(isFocusBoat(b.slug)) - Number(isFocusBoat(a.slug)) ||
   yachtSize(b) - yachtSize(a) ||
@@ -104,7 +107,7 @@ export function yachtsNear(country: string, port?: string, limit = 6) {
   // Same port first, luxury order inside (yachts is pre-sorted); boats with photos before those without.
   // Then prefer a spread of sizes so the visitor sees options.
   const hasPhoto = (y: Yacht) => Number(y.images.length > 0);
-  const pick = [...atPort, ...rest].toSorted((a, b) => hasPhoto(b) - hasPhoto(a));
+  const pick = [...atPort, ...rest].toSorted((a, b) => typeRank(a.category) - typeRank(b.category) || hasPhoto(b) - hasPhoto(a));
   const out: Yacht[] = [];
   for (const y of pick) if (out.length < limit && !out.some((o) => o.cabinsLabel === y.cabinsLabel && out.length < 3)) out.push(y);
   for (const y of pick) if (out.length < limit && !out.includes(y)) out.push(y);
