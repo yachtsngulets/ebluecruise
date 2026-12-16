@@ -4368,5 +4368,105 @@
    "Connectivity",
    "Satellite TV, Wi-Fi in Turkish waters"
   ]
+ ],
+ "sanda-life": [
+  [
+   "Yacht type",
+   "Gulet"
+  ],
+  [
+   "Length / Beam",
+   "25 m / 6.50 m"
+  ],
+  [
+   "Built / Refit",
+   "Built 1997, refitted 2013"
+  ],
+  [
+   "Guest capacity",
+   "16 guests in 8 cabins"
+  ],
+  [
+   "Cabin layout",
+   "4 double and 4 twin cabins, all en-suite with shower cabin"
+  ],
+  [
+   "Crew",
+   "4 crew, including captain"
+  ],
+  [
+   "Engine",
+   "Iveco Aifo 460 HP"
+  ],
+  [
+   "Generator",
+   "32 kVA"
+  ],
+  [
+   "Air conditioning",
+   "In every cabin (8 hours a day)"
+  ],
+  [
+   "Comfort on board",
+   "Bar, music system, Wi-Fi, deck towels, hair dryers"
+  ],
+  [
+   "Galley",
+   "BBQ, oven, freezer, ice machine, microwave, dishwasher"
+  ],
+  [
+   "Water toys",
+   "Tender, sea kayak, snorkelling and fishing gear"
+  ]
+ ],
+ "turquoise-seas": [
+  [
+   "Yacht type",
+   "Gulet"
+  ],
+  [
+   "Length / Beam",
+   "26 m / 6.70 m"
+  ],
+  [
+   "Built / Refit",
+   "Built 1997, refitted 2021"
+  ],
+  [
+   "Guest capacity",
+   "16 guests in 8 cabins"
+  ],
+  [
+   "Cabin layout",
+   "Double and twin cabins, all en-suite with shower cabin"
+  ],
+  [
+   "Crew",
+   "4 crew, including captain"
+  ],
+  [
+   "Engine",
+   "MAN 500 HP"
+  ],
+  [
+   "Generator",
+   "32 kVA"
+  ],
+  [
+   "Air conditioning",
+   "In every cabin (8 hours a day)"
+  ],
+  [
+   "Comfort on board",
+   "Bar, music system, Wi-Fi, sunbeds, deck towels, hair dryers"
+  ],
+  [
+   "Galley",
+   "BBQ, oven, freezer, ice machine, microwave, dishwasher"
+  ],
+  [
+   "Water toys",
+   "Tender, sea kayak, snorkelling and fishing gear"
+  ]
  ]
 }

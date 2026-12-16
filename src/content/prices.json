@@ -3287,5 +3287,67 @@
   ],
   "from": 2000,
   "source": "golden"
+ },
+ "sanda-life": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1300
+   },
+   {
+    "label": "June",
+    "price": 1950
+   },
+   {
+    "label": "July",
+    "price": 2300
+   },
+   {
+    "label": "August",
+    "price": 2300
+   },
+   {
+    "label": "September",
+    "price": 1950
+   },
+   {
+    "label": "October",
+    "price": 1300
+   }
+  ],
+  "from": 1300,
+  "source": "sanda"
+ },
+ "turquoise-seas": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1500
+   },
+   {
+    "label": "June",
+    "price": 2100
+   },
+   {
+    "label": "July",
+    "price": 2600
+   },
+   {
+    "label": "August",
+    "price": 2600
+   },
+   {
+    "label": "September",
+    "price": 2100
+   },
+   {
+    "label": "October",
+    "price": 1500
+   }
+  ],
+  "from": 1500,
+  "source": "sanda"
  }
 }
