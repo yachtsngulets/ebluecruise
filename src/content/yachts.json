@@ -2693,5 +2693,68 @@
     ],
     "summary": "Puravida is an 18.5 m motor yacht built in 2025, based in Bodrum, with 2 en-suite cabins for 4 guests overnight, a crew of 2 and a top speed of 25 knots.",
     "category": "motor-yacht"
+  },
+  {
+    "name": "Elena",
+    "country": "turkey",
+    "port": "fethiye",
+    "cabins": 3,
+    "cabinsLabel": "3",
+    "lengthM": 23.0,
+    "guests": 6,
+    "type": "Gulet",
+    "source": "Ece Yachting 2027 booking chart and brochure (Dec 2026)",
+    "slug": "elena",
+    "images": [
+      "/yachts/elena/elena-gulet-fethiye-01.webp",
+      "/yachts/elena/elena-gulet-fethiye-02.webp",
+      "/yachts/elena/elena-gulet-fethiye-03.webp",
+      "/yachts/elena/elena-gulet-fethiye-04.webp",
+      "/yachts/elena/elena-gulet-fethiye-05.webp"
+    ],
+    "summary": "Elena is a 23 m mahogany gulet from Fethiye (built 2006, refit 2023) with 3 cabins for 6 guests, a crew of 3 and flexible start days, ideal for couples and small families.",
+    "category": "gulet"
+  },
+  {
+    "name": "Ece Arina",
+    "country": "greece",
+    "port": "rhodes",
+    "cabins": 4,
+    "cabinsLabel": "4",
+    "lengthM": 24.0,
+    "guests": 8,
+    "type": "Gulet",
+    "source": "Ece Yachting 2027 booking chart, brochure and charter terms (Dec 2026)",
+    "slug": "ece-arina",
+    "images": [
+      "/yachts/ece-arina/ece-arina-gulet-rhodes-01.webp",
+      "/yachts/ece-arina/ece-arina-gulet-rhodes-02.webp",
+      "/yachts/ece-arina/ece-arina-gulet-rhodes-03.webp",
+      "/yachts/ece-arina/ece-arina-gulet-rhodes-04.webp",
+      "/yachts/ece-arina/ece-arina-gulet-rhodes-05.webp"
+    ],
+    "summary": "Ece Arina is a 24 m Greek-flagged gulet based in Rhodes, refitted 2025, with 4 en-suite cabins for 8 guests, a crew of 4, a watermaker and flexible start days from Rhodes or Kos.",
+    "category": "gulet"
+  },
+  {
+    "name": "Grand Admiral",
+    "country": "turkey",
+    "port": "fethiye",
+    "cabins": 18,
+    "cabinsLabel": "18",
+    "lengthM": 46.0,
+    "guests": 36,
+    "type": "Gulet",
+    "source": "Ece Yachting 2027 booking chart and charter conditions (Dec 2026)",
+    "slug": "grand-admiral",
+    "images": [
+      "/yachts/grand-admiral/grand-admiral-gulet-fethiye-01.webp",
+      "/yachts/grand-admiral/grand-admiral-gulet-fethiye-02.webp",
+      "/yachts/grand-admiral/grand-admiral-gulet-fethiye-03.webp",
+      "/yachts/grand-admiral/grand-admiral-gulet-fethiye-04.webp",
+      "/yachts/grand-admiral/grand-admiral-gulet-fethiye-05.webp"
+    ],
+    "summary": "Grand Admiral is a 46 m three-masted gulet from Fethiye with 18 double cabins for up to 36 guests and a crew of 7 to 9, built for large groups, family reunions and company trips.",
+    "category": "gulet"
   }
 ]

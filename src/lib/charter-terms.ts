@@ -27,7 +27,7 @@ export const defaultTerms = (y: Pick<Yacht, "country" | "category">): CharterTer
 export const APA_YACHTS = [
   "carpe-diem-v", "dragon-fly", "good-life", "virtuosso", "aegean-schatz", "mar-mar", "coral", "oguz-khan", "meira",
   "all-about-you-2", "queen-of-makri", "boa-kingdom", "canariam", "calm-down", "archsea", "deep-water", "tanway",
-  "ariela", "sanref-falcon-115", "go", "rem", "tersane-8", "puravida",
+  "ariela", "sanref-falcon-115", "go", "rem", "tersane-8", "puravida", "grand-admiral",
 ];
 
 const allApa = { fuel: false, port: false, apa: true, fuelNote: undefined };
