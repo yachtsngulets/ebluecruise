@@ -33,6 +33,7 @@ const types = typeStats().toSorted((a, b) => typeRank(a.category) - typeRank(b.c
 const lux = luxuryYachts(9);
 const gulets = indexSummary(indexRows());
 const guestRange = guletGuestRange();
+const r50 = (n: number) => Math.round(n / 50) * 50;
 
 const TITLE = "Luxury Yacht Charter Turkey: Private Yachts & 2027 Prices | eBlueCruise";
 const DESCRIPTION = `Private yacht charter in Turkey: ${s.crewed} crewed gulets, luxury motorsailers, motor yachts and trawlers in Bodrum, Marmaris, Fethiye and Göcek, with real ${YACHT_TURKEY_YEAR} weekly prices from ${euro(s.from)}, what is included and the best routes.`;
@@ -136,7 +137,7 @@ export default function YachtCharterTurkeyPage() {
     },
     {
       q: "How much is a private yacht in Turkey per person?",
-      a: `On a full gulet, the median week works out at about ${euro(gulets.ppLow)} per person in May or October and ${euro(gulets.ppHigh)} per person in the peak weeks, before food and drinks. Luxury yachts with fewer guests cost much more per head.`,
+      a: `On a full gulet, the median week works out at about ${euro(r50(gulets.ppLow))} per person in May or October and ${euro(r50(gulets.ppHigh))} per person in the peak weeks, before food and drinks. Luxury yachts with fewer guests cost much more per head.`,
     },
     {
       q: "Can you hire a yacht with a captain and crew in Turkey?",
@@ -215,7 +216,7 @@ export default function YachtCharterTurkeyPage() {
                 </li>
               ))}
             </ul>
-            <ReadMore className="mt-6" collapsed="9.5rem">
+            <ReadMore className="mt-6" collapsed="9.5rem" fade="from-cream-50">
               <div className="prose-ebc">
                 <p>
                   A private yacht charter in Turkey means the whole boat is yours for the week: the cabins, the decks and a crew who sail, cook and
@@ -266,7 +267,7 @@ export default function YachtCharterTurkeyPage() {
                 </article>
               ))}
             </div>
-            <ReadMore className="mt-6" collapsed="6.5rem">
+            <ReadMore className="mt-6" collapsed="6.5rem" fade="from-cream-50">
               <div className="prose-ebc">
                 <p>
                   What makes a yacht &quot;luxury&quot; in Turkey is less about the length and more about the ratio of crew to guests, the finish of
@@ -322,7 +323,7 @@ export default function YachtCharterTurkeyPage() {
             </p>
             <div className="mt-6 space-y-10">
               {TURKEY_PORTS.map((port) => {
-                const p = portStats(port, 3);
+                const p = portStats(port, 4);
                 const txt = portText[port];
                 const name = portName(port);
                 return (
@@ -344,7 +345,7 @@ export default function YachtCharterTurkeyPage() {
                       ))}
                     </div>
                     {p.show.length > 0 && (
-                      <div className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+                      <div className="mt-5 grid gap-4 sm:grid-cols-2">
                         {p.show.map((y, i) => <YachtCard key={y.slug} yacht={y} index={i} />)}
                       </div>
                     )}
@@ -407,12 +408,12 @@ export default function YachtCharterTurkeyPage() {
               &quot;Typical&quot; is the median boat of each type: half cost less, half more. Low season is May and October, high season July and
               August. For gulets alone, see our <Link href="/gulet-price-index" className="underline">gulet price index</Link>.<FxNote />
             </p>
-            <ReadMore className="mt-5" collapsed="7rem">
+            <ReadMore className="mt-5" collapsed="7rem" fade="from-cream-50">
               <div className="prose-ebc">
                 <h3>Per person, a yacht can cost less than a hotel</h3>
                 <p>
-                  Split across a full boat, the median gulet works out at about {euro(gulets.ppLow)} per person for a week in May or October and{" "}
-                  {euro(gulets.ppHigh)} in the peak weeks, with a private crew, a different bay every day and no transfers between hotels. Food
+                  Split across a full boat, the median gulet works out at about {euro(r50(gulets.ppLow))} per person for a week in May or October and{" "}
+                  {euro(r50(gulets.ppHigh))} in the peak weeks, with a private crew, a different bay every day and no transfers between hotels. Food
                   and drinks come on top. Luxury yachts take fewer guests for more money, so the cost per head rises quickly.
                 </p>
                 <h3>How to pay less for the same yacht</h3>
