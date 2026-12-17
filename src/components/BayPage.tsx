@@ -9,7 +9,7 @@ import { TrustBar } from "@/components/TrustBar";
 import { YachtCard } from "@/components/YachtCard";
 import placeMaps from "@/content/place-maps.json";
 import { bayHref, bayHub, bayRoutes, bays, type Bay, type BayImage } from "@/lib/bays";
-import { countryName, getPlace, placeHref, routeHref, yachtsNear } from "@/lib/content";
+import { countryName, getPlace, placeHref, portName, routeHref, yachtsNear } from "@/lib/content";
 import { site } from "@/lib/site";
 
 const sec = "mt-12 mb-4 font-display text-2xl font-bold text-sea-900";
@@ -168,6 +168,12 @@ export function BayPage({ bay }: { bay: Bay }) {
           <p className="mt-6 text-slate-700">
             <InlineLinks text={turkeyLink(bay)} className="font-semibold text-sea-700 underline" />
           </p>
+          {["bodrum", "marmaris", "gocek", "fethiye"].includes(bay.port) && (
+            <p className="mt-4 text-slate-700">
+              {bay.name} is an easy stop on a{" "}
+              <Link href={`/itineraries/turkey/${bay.port}`} className="font-semibold text-sea-700 underline">blue voyage from {portName(bay.port)}</Link>.
+            </p>
+          )}
           {bay.port === "gocek" && (
             <p className="mt-4 text-slate-700">Marina entry in Göcek is extra on many boats, so check your offer if your cruise starts or ends there.</p>
           )}

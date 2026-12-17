@@ -134,7 +134,7 @@ export default function WhatIsABlueCruisePage() {
             </p>
             <h2>Where the name comes from: Mavi Yolculuk</h2>
             <p>
-              &ldquo;Blue cruise&rdquo; is the English name for the Turkish <em>Mavi Yolculuk</em>, the blue voyage. The term was popularised
+              &ldquo;Blue cruise&rdquo; is the English name for the Turkish <em>Mavi Yolculuk</em>, the <Link href="/">blue voyage</Link>. The term was popularised
               by the writer Cevat Şakir Kabaağaçlı, known as the &ldquo;Fisherman of Halicarnassus&rdquo;, and his circle of friends. In the
               1950s and 1960s they set out from Bodrum and sailed along the Aegean and Mediterranean coast, stopping in quiet bays to swim, talk
               and share long meals on deck.

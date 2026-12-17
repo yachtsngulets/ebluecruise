@@ -12,7 +12,7 @@ import { NewsletterBox } from "@/components/NewsletterBox";
 import { TrustBar } from "@/components/TrustBar";
 import { YachtCard } from "@/components/YachtCard";
 import { RouteCard } from "@/components/RouteCard";
-import { boatsForRoute, countryName, getRoute, portName, routeHref, routes, routesIn } from "@/lib/content";
+import { boatsForRoute, countryName, getRoute, portName, routeHref, routes, routesIn, type Route } from "@/lib/content";
 import { site } from "@/lib/site";
 import routeMaps from "@/content/route-maps.json";
 
@@ -27,6 +27,23 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const r = getRoute(country, port, slug);
   if (!r) return {};
   return { title: { absolute: `${r.seoTitle} | eBlueCruise` }, description: r.seoDescription, alternates: { canonical: routeHref(r) } };
+}
+
+/** One contextual link per route page to the page that owns its keyword, with rotating anchors. */
+const TR_LINES = [
+  "Compare it with every other [gulet cruise in Turkey](/itineraries/turkey) on our site.",
+  "See all our [Turkish gulet cruises](/itineraries/turkey) side by side.",
+  "Browse all [7-night gulet cruise routes in Turkey](/itineraries/turkey).",
+  "More routes: [gulet cruise Turkey](/itineraries/turkey) itineraries from five ports.",
+];
+const GEN_LINES = [
+  "Compare boats for [gulet cruises](/gulet-charter) in Turkey, Greece and Croatia.",
+  "Planning [a private gulet cruise](/gulet-charter)? Compare every boat we offer.",
+  "See every boat for a [gulet charter](/gulet-charter) on our site.",
+];
+function routeHubLine(r: Route) {
+  const i = routes.filter((x) => x.country === r.country).findIndex((x) => x.slug === r.slug);
+  return r.country === "turkey" ? TR_LINES[i % TR_LINES.length] : GEN_LINES[i % GEN_LINES.length];
 }
 
 export default async function RoutePage({ params }: P) {
@@ -133,6 +150,9 @@ export default async function RoutePage({ params }: P) {
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 lg:grid-cols-[1fr_340px]">
         <article>
           <h2 className="font-display text-3xl font-bold text-sea-900">Day-by-Day Itinerary</h2>
+          <p className="mt-3 text-slate-700">
+            <InlineLinks text={routeHubLine(r)} className="font-semibold text-sea-700 underline" />
+          </p>
           <ol className="mt-8 space-y-6 border-l-2 border-sun-400 pl-8">
             {r.days.slice(0, mid).map((d) => <Day key={d.day} d={d} />)}
           </ol>

@@ -131,6 +131,12 @@ export default async function PlacePage({ params }: P) {
               </ul>
             </section>
           )}
+          {country === "turkey" && ["bodrum", "marmaris", "gocek", "fethiye"].includes(p.slug) && (
+            <p className="text-slate-700">
+              Ready to sail? See the routes, boats and weekly prices for a{" "}
+              <Link href={`/itineraries/turkey/${p.slug}`} className="font-semibold text-sea-700 underline">blue voyage from {p.name}</Link>.
+            </p>
+          )}
           <ExploreLinks title={`Plan your ${p.name} blue cruise`} items={placeLinks(p)} />
         </div>
         <aside className="space-y-6">

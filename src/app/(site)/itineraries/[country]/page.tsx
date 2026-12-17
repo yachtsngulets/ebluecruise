@@ -16,7 +16,7 @@ export function generateStaticParams() {
 
 const SEO: Record<string, { title: string; description: string; h1: string }> = {
   turkey: {
-    title: "Gulet Cruise Turkey: 7-Night Routes from Bodrum, Marmaris & Fethiye",
+    title: "Gulet Cruise Turkey: 7-Night Routes from 5 Ports",
     h1: "Gulet Cruises in Turkey: 7-Night Routes",
     description: "Day-by-day 7-night gulet itineraries in Turkey from Bodrum, Marmaris, Fethiye, Göcek and Bozburun. Compare routes, then choose your boat.",
   },
@@ -61,6 +61,12 @@ export default async function CountryItinerariesPage({ params }: PageProps<"/iti
               {country === "turkey" ? "blue cruise in Turkey guide" : `blue cruise ${countryName(country)} guide`}
             </Link>{" "}
             covers the islands and bays, the best months to sail and how a gulet charter works, before you pick a route below.
+            {country !== "turkey" && (
+              <>
+                {" "}To compare boats for {country === "greece" ? "a private gulet cruise" : "gulet cruises"} in every country, see our{" "}
+                <Link href="/gulet-charter" className="font-semibold text-sea-700 underline">gulet charter</Link> page.
+              </>
+            )}
             {country === "turkey" && (
               <>
                 {" "}Not sure which week suits you? Read{" "}

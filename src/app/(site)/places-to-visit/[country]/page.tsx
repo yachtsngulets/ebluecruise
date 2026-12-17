@@ -63,6 +63,10 @@ export default async function CountryPlacesPage({ params }: PageProps<"/places-t
                 <>
                   <h2 className="mt-12 mb-5 font-display text-2xl font-bold text-sea-900">Popular {n} blue cruise routes</h2>
                   <div className="grid gap-5 sm:grid-cols-2">{itins.map((r) => <RouteCard key={r.slug} route={r} />)}</div>
+                  <p className="mt-4 text-slate-700">
+                    These are two of our{" "}
+                    <Link href="/itineraries/turkey" className="font-semibold text-sea-700 underline">7-night gulet cruise routes in Turkey</Link>; the full list starts from five ports.
+                  </p>
                 </>
               )}
               <TurkeyPrices />
