@@ -2129,41 +2129,6 @@
   "from": 1650,
   "source": "golden"
  },
- "almila": {
-  "unit": "day",
-  "rows": [
-   {
-    "label": "April",
-    "price": 4000
-   },
-   {
-    "label": "May",
-    "price": 3000
-   },
-   {
-    "label": "June",
-    "price": 4000
-   },
-   {
-    "label": "July",
-    "price": 4000
-   },
-   {
-    "label": "August",
-    "price": 4000
-   },
-   {
-    "label": "September",
-    "price": 4000
-   },
-   {
-    "label": "October",
-    "price": 3000
-   }
-  ],
-  "from": 3000,
-  "source": "golden"
- },
  "simay-s": {
   "unit": "day",
   "rows": [
