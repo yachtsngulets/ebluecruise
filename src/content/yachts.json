@@ -2013,28 +2013,6 @@
     "category": "trawler"
   },
   {
-    "slug": "almila",
-    "name": "Almila",
-    "country": "turkey",
-    "port": "marmaris",
-    "cabins": 5,
-    "lengthM": 26,
-    "guests": 11,
-    "type": "Trawler",
-    "summary": "Almila is a 26 m trawler in Marmaris with 5 cabins for 11 guests and a crew of 5.",
-    "images": [
-      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-almila-1.jpg",
-      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-almila-2.jpg",
-      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-almila-3.jpg",
-      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-almila-4.jpg",
-      "https://miryaguletcharter.com/wp-content/uploads/2026/11/trawler-almila-5.jpg"
-    ],
-    "miryaUrl": "https://miryaguletcharter.com/trawler-almila/",
-    "cabinsLabel": "5",
-    "source": null,
-    "category": "trawler"
-  },
-  {
     "slug": "simay-m",
     "name": "Simay M",
     "country": "turkey",
