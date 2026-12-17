@@ -32,7 +32,7 @@ function routeLine(r: Route) {
 }
 
 /** Prices are per week for the whole boat; median of the low-season "from" prices. */
-function priceStats(boats: { slug: string; category: string }[]) {
+export function priceStats(boats: { slug: string; category: string }[]) {
   const rows = boats
     .filter((b) => crewed(b.category))
     .map((b) => getPrice(b.slug))
@@ -63,6 +63,13 @@ function hubGallery(fleet: typeof yachts) {
     if (out.length >= GALLERY_MIN) break;
   }
   return out;
+}
+
+/** Weekly price stats of the boats shown on a hub (its own fleet, or the nearby base's). */
+export function hubPriceStats(hub: PortHub, country: string) {
+  const fleetPort = hub.fleetFrom ?? hub.port;
+  const local = hub.fleetFrom ? yachts.filter((y) => y.country === country && y.port === hub.port) : [];
+  return priceStats([...local, ...yachts.filter((y) => y.country === country && y.port === fleetPort)]);
 }
 
 export function PortHubPage({ hub, country }: { hub: PortHub; country: string }) {

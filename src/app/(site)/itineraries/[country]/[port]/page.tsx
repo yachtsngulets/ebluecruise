@@ -1,3 +1,5 @@
+import { hubPriceStats } from "@/components/PortHubPage";
+import { euro } from "@/lib/prices";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PageHero } from "@/components/PageHero";
@@ -26,7 +28,10 @@ export async function generateMetadata({ params }: PageProps<"/itineraries/[coun
     if (full.length > 60) full = full.replace(", Routes", "").replace(", Prices", "");
     return {
       title: { absolute: full },
-      description: `Plan a blue cruise from ${n}: ${routesIn(country, port).length} gulet routes, boats with weekly prices, cabin options and how to reach the boat.`,
+      description: (() => {
+        const st = hubPriceStats(hub, country);
+        return `Plan a blue cruise from ${n}: ${routesIn(country, port).length} gulet routes${st ? `, crewed boats from ${euro(st.min)} a week for the whole boat` : ", boats with weekly prices"}, cabin options and how to reach the boat.`;
+      })(),
       alternates: isPilotPort(port) ? alternatesFor(`hub:${port}`, "en") : { canonical: `/itineraries/${country}/${port}` },
     };
   }

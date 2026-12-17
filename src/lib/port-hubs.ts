@@ -72,6 +72,14 @@ export const portHubs: PortHub[] = [
     threeNights: true,
     questions: [
       {
+        q: "How long does it take to sail from Fethiye to Göcek?",
+        a: "On our gulet route, sailing one way from Fethiye to Göcek takes seven nights, with a swim stop and a night in a different bay each day. On the way you pass Ölüdeniz, [Gemiler Island](/places-to-visit/turkey/gemiler-island), Cold Water Bay and the bays of the Göcek gulf before you disembark in Göcek harbour. See the [Fethiye to Göcek route](/itineraries/turkey/fethiye/from-fethiye-to-gocek).",
+      },
+      {
+        q: "Can we visit the 12 Islands on a gulet from Fethiye?",
+        a: "Yes. Our Fethiye to Göcek Islands round trip spends most of the week among the 12 Islands, with stops at the Yassıca Islands, Tersane Island, Cleopatra's Bath, Sarsala and Bedri Rahmi. It starts with Ölüdeniz and [Gemiler Island (St Nicholas Island)](/places-to-visit/turkey/gemiler-island) and returns to Fethiye. See the [12 Islands route from Fethiye](/itineraries/turkey/fethiye/from-fethiye-to-gocek-islands-and-return-to-fethiye).",
+      },
+      {
         q: "What is the nearest airport to Fethiye?",
         a: "The nearest airport to Fethiye is Dalaman Airport (DLM), approximately 50 minutes away by road. Taxis and private transfers run between the airport and the town. Gulets board at Fethiye harbour or Ece Marina on the seafront promenade, within walking distance of the centre, and your captain confirms the exact berth before departure.",
       },
@@ -109,6 +117,16 @@ export const portHubs: PortHub[] = [
     cabinsNear: "Bodrum",
     nearCabins: ["bodrum-gokova-6-nights", "bodrum-karacasogut-3-nights"],
     threeNights: true,
+    questions: [
+      {
+        q: "Why do so many gulet cruises start in Göcek?",
+        a: "Mainly because Göcek is close to Dalaman Airport, about 25 minutes by road, and opens straight onto the sheltered bays of the 12 Islands, where the sea stays calm. Six marinas make boarding easy. Marina entry in Göcek is extra on many boats, and your offer shows whether it applies. Compare the [routes from Göcek](/itineraries/turkey/gocek/from-gocek-to-gocek).",
+      },
+      {
+        q: "Which bays near Göcek are worth a stop?",
+        a: "The best-loved stops near Göcek are the [Yassıca Islands](/places-to-visit/turkey/yassica-islands) for shallow turquoise water, [Tersane Island](/places-to-visit/turkey/tersane-island) for its ruins, [Cleopatra's Bath](/places-to-visit/turkey/cleopatras-bath), and the quiet [Sarsala](/places-to-visit/turkey/sarsala-bay) and [Bedri Rahmi](/places-to-visit/turkey/bedri-rahmi-bay) bays. All of them are within a short sail of each other, so a week from Göcek can include most of them. From Ekincik you can also visit [Dalyan](/places-to-visit/turkey/dalyan).",
+      },
+    ],
     arrival:
       "The nearest airport is Dalaman (DLM), approximately 25 minutes by road from Göcek, the shortest airport transfer of any major gulet port in Turkey. Gulets board at one of Göcek's marinas, such as D-Marin Göcek, Skopea Marina or the municipal quay, all within walking distance of the village centre.",
     weather: "Göcek has hot summers of 32 to 36°C (90–97°F) and very calm seas, as the gulf is protected from strong winds. The water stays warm well into October.",
