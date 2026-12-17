@@ -18,6 +18,7 @@ import { routes, yachts } from "@/lib/content";
 import { formatPostDate, newestPosts, postHref } from "@/lib/blog";
 import { LOW_SEASON_HREF, lowSeasonRows, lowSeasonYear } from "@/lib/low-season";
 import { alternatesFor } from "@/i18n/config";
+import { CARIBBEAN_HREF, caribbean, caribbeanFrom } from "@/lib/caribbean";
 
 // The 3 newest blog posts; updates itself with every new post in blog.json.
 const latestPosts = newestPosts.slice(0, 3);
@@ -38,6 +39,7 @@ const lowSeasonSave = (() => {
   return a.length % 2 ? a[m] : Math.round((a[m - 1] + a[m]) / 2);
 })();
 const lowSeasonPhoto = yachts.find((y) => y.slug === "prenses-esila")!.images[0];
+const caribbeanPhoto = yachts.find((y) => y.slug === caribbean.boat)!.images[0];
 const heroPhoto = yachts.find((y) => y.slug === "bella-mare")!.images[0];
 const featuredRoutes = ["from-bodrum-to-gokova-and-return-to-bodrum", "from-marmaris-to-fethiye", "from-fethiye-to-kas-kalkan-kekova-and-return-to-fethiye", "from-split-to-dubrovnik"]
   .map((s) => routes.find((r) => r.slug === s))
@@ -195,11 +197,23 @@ export default function HomePage() {
 
       <TrustBar dark />
 
-      {/* Last minute */}
-      <section className="bg-sea-100 py-6 text-center text-sea-900">
-        <p className="font-display text-2xl font-bold">
-          <Link href="/cabin-charter" className="hover:underline">2027 Cabin Charter Prices Are Out →</Link>
-        </p>
+      {/* Winter Hot Spot: replaces the cabin price strip (Barış, 2026-12-17). Cabin charter stays in the menu. */}
+      <section className="bg-sea-100 text-sea-900">
+        <Link href={CARIBBEAN_HREF} className="group mx-auto flex max-w-5xl items-center gap-4 px-4 py-4 sm:gap-6">
+          <span className="relative hidden h-16 w-28 shrink-0 overflow-hidden rounded-lg sm:block">
+            <Image src={caribbeanPhoto} alt="Oguz Khan yacht" fill sizes="112px" className="object-cover" />
+          </span>
+          <span className="min-w-0 flex-1 text-center sm:text-left">
+            <span className="block text-xs font-semibold uppercase tracking-widest text-sea-500">Winter Hot Spot · {caribbean.seasonShort}</span>
+            <span className="mt-0.5 block font-display text-xl font-bold leading-snug sm:text-2xl">
+              Caribbean Yacht Charter on Oguz Khan
+            </span>
+            <span className="mt-0.5 block text-sm text-slate-600">51 m luxury yacht · 12 guests · 10 crew · from {euro(caribbeanFrom)} / week</span>
+          </span>
+          <span className="hidden shrink-0 rounded-full bg-sun-400 px-5 py-2.5 text-sm font-bold text-sea-950 group-hover:bg-sun-500 sm:inline-block">
+            Discover →
+          </span>
+        </Link>
       </section>
 
       {/* Why us */}
