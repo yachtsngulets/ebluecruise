@@ -7,6 +7,7 @@ import { BrokerCard } from "@/components/BrokerCard";
 import { FaqJsonLd } from "@/components/FaqJsonLd";
 import { NewsletterBox } from "@/components/NewsletterBox";
 import { ReadMore } from "@/components/ReadMore";
+import { SectionTabs } from "@/components/SectionTabs";
 import { SidebarSearch } from "@/components/SidebarSearch";
 import { TrustBar } from "@/components/TrustBar";
 import { YachtCard } from "@/components/YachtCard";
@@ -86,10 +87,10 @@ const portText: Record<string, { lead: string; more: string[]; airport: string }
     airport: "Milas–Bodrum (BJV), about 40 minutes",
   },
   marmaris: {
-    lead: "Marmaris sits at the start of two quiet gulfs, Hisarönü and Bozburun, where the villages are small and the bays are deep and green. It is also the main base for motor yachts, catamarans and bareboats in Turkey.",
+    lead: "Marmaris sits at the start of two quiet gulfs, Hisarönü and Bozburun, where the villages are small and the bays are deep and green. Its fleet is strong in gulets and motorsailers, and it is the main base in Turkey for catamarans and bareboats.",
     more: [
       "A week from Marmaris usually means Selimiye, Bozburun, Kızkumu sand spit, Bencik and the Datça peninsula, with Knidos at its tip. The water here keeps its warmth late into the autumn.",
-      "Because the marinas are large and well equipped, Marmaris is where most crewed motor yachts and sailing yachts start, and where you find the boats for a sail-yourself week.",
+      "Because its marinas are large and well equipped, Marmaris is where most sailing yachts and catamarans start, so it is the place for a sail-yourself week as well as a crewed one.",
     ],
     airport: "Dalaman (DLM), about 1.5 hours",
   },
@@ -102,10 +103,10 @@ const portText: Record<string, { lead: string; more: string[]; airport: string }
     airport: "Dalaman (DLM), about 50 minutes",
   },
   gocek: {
-    lead: "Göcek is a yachting village on the calmest water of the coast, with six marinas and the 12 Islands on its doorstep. It has the shortest airport transfer of any charter port in Turkey.",
+    lead: "Göcek is a yachting village on the calmest water of the coast, with six marinas and the 12 Islands on its doorstep, and the favourite harbour of Turkey's motor yachts. It has the shortest airport transfer of any charter port in Turkey.",
     more: [
       "Short hops between pine coves make Göcek ideal for families and first-time guests: an hour under way, then a swim. Yassıca, Tersane Island, Cleopatra's Bath and Sarsala are all close together.",
-      "Only a few boats are based in Göcek itself. Most yachts that cruise the 12 Islands come from Fethiye, about an hour away by sea, and we can often arrange boarding in Göcek on request. Marina entry in Göcek is extra on many boats; your offer shows whether it applies.",
+      "Only a few of the boats on our lists are based in Göcek itself. Many yachts that cruise the 12 Islands come from Fethiye, about an hour away by sea, and we can often arrange boarding in Göcek on request. Marina entry in Göcek is extra on many boats; your offer shows whether it applies.",
     ],
     airport: "Dalaman (DLM), about 25 minutes",
   },
@@ -125,6 +126,18 @@ const groupSizes = [
   { who: "6 to 10 guests", pick: "A gulet of 24 to 30 metres with four or five cabins, or a motor yacht if speed matters.", href: "/gulet-charter" },
   { who: "12 guests", pick: "A large gulet or a luxury motorsailer. Twelve guests in six cabins is the most common layout on the top yachts.", href: "/motorsailer-charter" },
   { who: `13 to ${s.maxGuests} guests`, pick: "One of the few big gulets licensed for larger groups, with eight to eighteen cabins. Ideal for weddings, clubs and company trips.", href: "/all-boats?country=turkey&guests=16" },
+];
+
+const tabs = [
+  { id: "overview", label: "Overview" },
+  { id: "luxury", label: "Luxury yachts" },
+  { id: "types", label: "Boat types" },
+  { id: "ports", label: "Ports" },
+  { id: "prices", label: "Prices" },
+  { id: "included", label: "Included" },
+  { id: "group-size", label: "Group size" },
+  { id: "routes", label: "Routes" },
+  { id: "faq", label: "FAQ" },
 ];
 
 const heroYacht = getYacht("meira") ?? lux[0]?.y;
@@ -149,7 +162,7 @@ export default function YachtCharterTurkeyPage() {
     },
     {
       q: "Where is the best place to charter a yacht in Turkey?",
-      a: "Bodrum for the widest choice and the largest luxury yachts, Marmaris for quiet village gulfs and motor yachts, Fethiye for Lycian ruins and value, and Göcek for the calmest water and the shortest airport transfer.",
+      a: "Bodrum for the widest choice and the largest luxury yachts, Marmaris for quiet village gulfs, gulets and sail-yourself yachts, Fethiye for Lycian ruins and value, and Göcek for motor yachts, the calmest water and the shortest airport transfer.",
     },
     {
       q: "Can you charter a yacht in Turkey for less than a week?",
@@ -196,12 +209,13 @@ export default function YachtCharterTurkeyPage() {
           </div>
         </div>
       </section>
+      <SectionTabs items={tabs} label="Sections of this page" />
       <TrustBar />
 
       <div className="mx-auto grid max-w-6xl gap-12 px-4 py-12 lg:grid-cols-[1fr_340px]">
         <div className="min-w-0 space-y-14">
           {/* Quick facts */}
-          <section aria-label="Turkey yacht charter at a glance">
+          <section id="overview" className="scroll-mt-32" aria-label="Turkey yacht charter at a glance">
             <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4">
               {[
                 { icon: Ship, k: `${s.crewed}`, v: "crewed yachts in Turkey" },
@@ -240,7 +254,7 @@ export default function YachtCharterTurkeyPage() {
           </section>
 
           {/* Luxury */}
-          <section id="luxury" className="scroll-mt-28">
+          <section id="luxury" className="scroll-mt-32">
             <h2 className="font-display text-3xl font-bold text-sea-900">Luxury yachts for charter in Turkey</h2>
             <p className="mt-2 text-slate-600">
               The {lux.length} most exclusive boats on our {YACHT_TURKEY_YEAR} lists, from {euro(Math.min(...lux.map((x) => x.low)))} to{" "}
@@ -285,7 +299,7 @@ export default function YachtCharterTurkeyPage() {
           </section>
 
           {/* Types */}
-          <section>
+          <section id="types" className="scroll-mt-32">
             <h2 className="font-display text-3xl font-bold text-sea-900">Turkey charter yachts by type</h2>
             <p className="mt-2 text-slate-600">Every kind of boat we offer in Turkey, with how many we list and the {YACHT_TURKEY_YEAR} weekly price range.</p>
             <div className="mt-5 grid gap-4 sm:grid-cols-2">
@@ -314,12 +328,12 @@ export default function YachtCharterTurkeyPage() {
           </section>
 
           {/* Ports */}
-          <section>
+          <section id="ports" className="scroll-mt-32">
             <h2 className="font-display text-3xl font-bold text-sea-900">Where is the best place to charter a yacht in Turkey?</h2>
             <p className="mt-2 text-slate-700">
               It depends on what you want from the week. <strong>Bodrum</strong> has the widest choice and the largest luxury yachts,{" "}
-              <strong>Marmaris</strong> the quietest village gulfs and most motor yachts, <strong>Fethiye</strong> the Lycian ruins and the best
-              value, and <strong>Göcek</strong> the calmest water and the shortest transfer from the airport.
+              <strong>Marmaris</strong> the quietest village gulfs, gulets and sail-yourself yachts, <strong>Fethiye</strong> the Lycian ruins and the best
+              value, and <strong>Göcek</strong> the motor yacht scene, the calmest water and the shortest transfer from the airport.
             </p>
             <div className="mt-6 space-y-10">
               {TURKEY_PORTS.map((port) => {
@@ -327,7 +341,7 @@ export default function YachtCharterTurkeyPage() {
                 const txt = portText[port];
                 const name = portName(port);
                 return (
-                  <article key={port} id={port} className="scroll-mt-28 rounded-2xl border border-sea-100 bg-white p-5 sm:p-6">
+                  <article key={port} id={port} className="scroll-mt-32 rounded-2xl border border-sea-100 bg-white p-5 sm:p-6">
                     <h3 className="font-display text-2xl font-bold text-sea-900">Yacht charter in {name}</h3>
                     <p className="mt-1 flex items-center gap-1 text-sm text-slate-500"><Plane size={14} /> {txt.airport} from the airport · {p.count} boats</p>
                     <ReadMore className="mt-3" collapsed="6rem">
@@ -365,7 +379,7 @@ export default function YachtCharterTurkeyPage() {
           </section>
 
           {/* Costs */}
-          <section>
+          <section id="prices" className="scroll-mt-32">
             <h2 className="font-display text-3xl font-bold text-sea-900">How much does it cost to rent a yacht in Turkey?</h2>
             <p className="mt-2 text-slate-700">
               A week on a private crewed yacht in Turkey costs from {euro(s.from)} to {euro(s.top)} for the whole boat. Half of the boats we list
@@ -427,7 +441,7 @@ export default function YachtCharterTurkeyPage() {
           </section>
 
           {/* Included */}
-          <section>
+          <section id="included" className="scroll-mt-32">
             <h2 className="font-display text-3xl font-bold text-sea-900">What is included in a yacht charter in Turkey?</h2>
             <div className="mt-5 grid gap-4 sm:grid-cols-2">
               <div className="rounded-2xl border border-sea-100 bg-cream-50 p-5">
@@ -458,7 +472,7 @@ export default function YachtCharterTurkeyPage() {
           </section>
 
           {/* Group size */}
-          <section>
+          <section id="group-size" className="scroll-mt-32">
             <h2 className="flex items-center gap-2 font-display text-3xl font-bold text-sea-900"><Users className="text-coral-500" /> What size yacht do you need?</h2>
             <ul className="mt-5 grid gap-4 sm:grid-cols-2">
               {groupSizes.map((g) => (
@@ -487,7 +501,7 @@ export default function YachtCharterTurkeyPage() {
           </section>
 
           {/* Routes */}
-          <section>
+          <section id="routes" className="scroll-mt-32">
             <h2 className="flex items-center gap-2 font-display text-3xl font-bold text-sea-900"><Waves className="text-coral-500" /> Best routes for a yacht holiday in Turkey</h2>
             <p className="mt-2 text-slate-600">Seven-night routes that work on any type of boat. Your captain fixes the exact bays around the wind.</p>
             <div className="mt-5 grid gap-4 sm:grid-cols-2">
@@ -522,7 +536,7 @@ export default function YachtCharterTurkeyPage() {
           <NewsletterBox source="yacht-charter-turkey" />
 
           {/* FAQ */}
-          <section>
+          <section id="faq" className="scroll-mt-32">
             <h2 className="font-display text-3xl font-bold text-sea-900">Frequently asked questions</h2>
             <div className="mt-5 space-y-3">
               {faq.map((f) => (
@@ -549,7 +563,7 @@ export default function YachtCharterTurkeyPage() {
         </div>
         <aside className="space-y-6">
           <SidebarSearch country="turkey" />
-          <div className="space-y-6 lg:sticky lg:top-24">
+          <div className="space-y-6 lg:sticky lg:top-32">
             <BrokerCard />
             <Link href="/all-boats?country=turkey" className="block rounded-xl border border-sea-100 bg-white p-5 font-semibold text-sea-700 hover:shadow">
               See all {s.total} boats in Turkey →
