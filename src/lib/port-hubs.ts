@@ -110,7 +110,7 @@ export const portHubs: PortHub[] = [
     port: "gocek",
     name: "Göcek",
     intro:
-      "Göcek is a small, stylish yachting village at the head of the Gulf of Fethiye, only 20 minutes from Dalaman Airport. Six marinas, calm water and the 12 Islands on its doorstep make it one of the easiest and most sheltered places to start, especially for families. A blue cruise from Göcek can stay among the islands and bays of the gulf, or sail east along the Lycian coast to Kaş and Kekova. A Göcek gulet charter gives your group the whole boat with its captain and crew, with the shortest airport transfer of any major port in Turkey.",
+      "Göcek is a small, stylish yachting village at the head of the Gulf of Fethiye, about 25 minutes from Dalaman Airport. Six marinas, calm water and the 12 Islands on its doorstep make it one of the easiest and most sheltered places to start, especially for families. A blue cruise from Göcek can stay among the islands and bays of the gulf, or sail east along the Lycian coast to Kaş and Kekova. A Göcek gulet charter gives your group the whole boat with its captain and crew, with the shortest airport transfer of any major port in Turkey.",
     coast:
       "The 12 Islands include the Yassıca Islands with their shallow turquoise water, Tersane Island with its old ruins, Cleopatra's Bath with its sunken Roman remains, and the sheltered bays of Göbün, Sarsala and Bedri Rahmi. To the west, the Dalyan river and its rock tombs are an easy trip from Ekincik.",
     cabins: [],
