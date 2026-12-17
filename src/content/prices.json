@@ -3354,5 +3354,125 @@
   "from": 3000,
   "source": "barbaros",
   "year": 2027
+ },
+ "elena": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 1000
+   },
+   {
+    "label": "May",
+    "price": 1350
+   },
+   {
+    "label": "June",
+    "price": 1500
+   },
+   {
+    "label": "July",
+    "price": 1650
+   },
+   {
+    "label": "August",
+    "price": 1650
+   },
+   {
+    "label": "September",
+    "price": 1500
+   },
+   {
+    "label": "October",
+    "price": 1350
+   },
+   {
+    "label": "November",
+    "price": 1000
+   }
+  ],
+  "from": 1000,
+  "source": "ece",
+  "year": 2027
+ },
+ "ece-arina": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 1850
+   },
+   {
+    "label": "May",
+    "price": 2150
+   },
+   {
+    "label": "June",
+    "price": 2450
+   },
+   {
+    "label": "July",
+    "price": 2750
+   },
+   {
+    "label": "August",
+    "price": 2750
+   },
+   {
+    "label": "September",
+    "price": 2450
+   },
+   {
+    "label": "October",
+    "price": 2150
+   },
+   {
+    "label": "November",
+    "price": 1850
+   }
+  ],
+  "from": 1850,
+  "source": "ece",
+  "year": 2027
+ },
+ "grand-admiral": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "April",
+    "price": 34000
+   },
+   {
+    "label": "May",
+    "price": 38000
+   },
+   {
+    "label": "June",
+    "price": 42000
+   },
+   {
+    "label": "July",
+    "price": 46000
+   },
+   {
+    "label": "August",
+    "price": 46000
+   },
+   {
+    "label": "September",
+    "price": 42000
+   },
+   {
+    "label": "October",
+    "price": 38000
+   },
+   {
+    "label": "November",
+    "price": 34000
+   }
+  ],
+  "from": 34000,
+  "source": "ece",
+  "year": 2027
  }
 }
