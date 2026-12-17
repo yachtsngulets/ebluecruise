@@ -40,6 +40,7 @@ export default function SitemapPage() {
     { label: "All Inclusive Gulet Cruise Bodrum", href: "/all-inclusive-gulet-cruise-bodrum" },
     { label: "Low Season Gulet Cruises", href: "/low-season-gulet-cruises" },
     { label: "Caribbean Yacht Charter", href: "/caribbean-yacht-charter" },
+    { label: "Yacht Charter Turkey", href: "/yacht-charter-turkey" },
     { label: "Cabin Charter", href: "/cabin-charter" },
     { label: "Book a Cabin", href: "/cabin-charter/book" },
     { label: "Itineraries", href: "/itineraries" },

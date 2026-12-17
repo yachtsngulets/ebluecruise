@@ -309,8 +309,9 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4">
           <SectionTitle eyebrow="Tailored Charters in Turkey, Greece & Croatia" title="Hand-Picked Charter Yachts & Gulets" />
           <p className="mx-auto max-w-3xl text-center">
-            Explore our fleet of inspected Turkish gulets, motor yachts, catamarans and bareboats. Choose between private or
-            shared charter options for your ideal voyage.
+            Explore our fleet of inspected Turkish gulets, motor yachts, catamarans and bareboats, or compare them port by port and by
+            price in our guide to <Link href="/yacht-charter-turkey" className="font-semibold text-sea-700 underline">yacht charter in Turkey</Link>.
+            Choose between private or shared charter options for your ideal voyage.
           </p>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {featuredYachts.map((y, i) => <YachtCard key={y.slug} yacht={y} index={i} />)}

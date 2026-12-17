@@ -152,6 +152,12 @@ export default async function CountryPlacesPage({ params }: PageProps<"/places-t
             <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{boats.map((y, i) => <YachtCard key={y.slug} yacht={y} index={i} />)}</div>
             <div className="mt-6 text-center">
               <Link href={`/all-boats?country=${country}`} className="font-semibold text-sea-700 hover:underline">See all {fleet.length} {n} yachts →</Link>
+              {country === "turkey" && (
+                <p className="mt-2 text-sm text-slate-600">
+                  Comparing boats by port and budget? See our guide to{" "}
+                  <Link href="/yacht-charter-turkey" className="font-semibold text-sea-700 underline">private yacht charter in Turkey</Link>.
+                </p>
+              )}
             </div>
           </div>
         </section>

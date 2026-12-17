@@ -49,6 +49,12 @@ export function CategoryPage({ slug }: { slug: string }) {
             </Link>
           ))}
         </nav>
+        {["motor-yacht", "motorsailer", "trawler"].includes(slug) && countries.has("turkey") && (
+          <p className="mt-4 text-sm text-slate-600">
+            Comparing every yacht type in Turkey by port and budget? See our guide to{" "}
+            <Link href="/yacht-charter-turkey" className="font-semibold text-sea-700 underline">luxury yacht charter in Turkey</Link>.
+          </p>
+        )}
         {slug === "gulet" && countries.size > 1 && (
           <nav aria-label="Gulets by country" className="mt-4 text-sm font-semibold text-sea-700">
             {["turkey", "greece", "croatia"].filter((k) => countries.has(k)).map((k, i) => (
