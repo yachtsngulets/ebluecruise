@@ -89,7 +89,9 @@ export function boatLinks(y: Yacht): ExploreLink[] {
   const place = placeFor(y.country, y.port);
   if (place) out.push(pick(y.slug + "p", [
     { pre: "Find out what to see and where to swim around ", text: port, post: ".", href: placeHref(place) },
-    { pre: "Read our ", text: `${port} travel guide`, post: " before you sail.", href: placeHref(place) },
+    TRAVEL_PORTS.includes(place.slug)
+      ? { ...guideAnchor(port, hash(y.slug)), href: placeHref(place) }
+      : { pre: "Read our ", text: `${port} travel guide`, post: " before you sail.", href: placeHref(place) },
     { pre: "Discover the best bays near ", text: port, post: ".", href: placeHref(place) },
   ]));
   if (hasPortPage(y.country, y.port)) out.push(pick(y.slug + "r", [
@@ -164,4 +166,21 @@ export function postLinks(p: Post): ExploreLink[] {
     [{ pre: "Sharing a boat with others? A ", text: "cabin charter blue cruise", post: " is the easy way in.", href: "/cabin-charter" }, { ...countryHub("greece", p.slug), href: "/itineraries/greece" }, { ...categoryHub("gulet", "turkey", p.slug)!, href: "/gulet-charter" }],
   ];
   return [...lists[i % lists.length], { pre: "Still deciding? Read ", text: "what a blue cruise is", post: " and what it includes.", href: "/what-is-a-blue-cruise" }];
+}
+
+/** Ports whose travel guide owns the "{Port} travel" phrase. */
+export const TRAVEL_PORTS = ["bodrum", "marmaris", "gocek", "fethiye"];
+
+/**
+ * One body link to a port's travel guide. Anchors rotate by the page's position among the pages of that port,
+ * so the exact "{Port} travel" anchor is at most one in four.
+ */
+export function guideAnchor(name: string, i: number): Anchor {
+  const list: Anchor[] = [
+    { pre: "Before you board, read our ", text: `${name} travel guide`, post: " for food, markets and sights." },
+    { pre: "Arriving a day early? See our ", text: `travel tips for ${name}`, post: "." },
+    { pre: "Have time before you sail? Here are the best ", text: `things to do in ${name}`, post: "." },
+    { pre: "Planning your ", text: `${name} travel`, post: "? Our guide covers getting there, what to see and where gulets board." },
+  ];
+  return list[((i % list.length) + list.length) % list.length];
 }

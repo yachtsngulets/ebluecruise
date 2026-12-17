@@ -8,7 +8,8 @@ import { SidebarSearch } from "@/components/SidebarSearch";
 import { TrustBar } from "@/components/TrustBar";
 import { YachtCard } from "@/components/YachtCard";
 import placeMaps from "@/content/place-maps.json";
-import { bayHref, bayHub, bayRoutes, bays, type Bay, type BayImage } from "@/lib/bays";
+import { bayHref, bayHub, bayRoutes, bays, baysForGuide, type Bay, type BayImage } from "@/lib/bays";
+import { guideAnchor, TRAVEL_PORTS } from "@/lib/internal-links";
 import { countryName, getPlace, placeHref, portName, routeHref, yachtsNear } from "@/lib/content";
 import { site } from "@/lib/site";
 
@@ -174,6 +175,14 @@ export function BayPage({ bay }: { bay: Bay }) {
               <Link href={`/itineraries/turkey/${bay.port}`} className="font-semibold text-sea-700 underline">blue voyage from {portName(bay.port)}</Link>.
             </p>
           )}
+          {guide && TRAVEL_PORTS.includes(guide.slug) && !JSON.stringify(bay).includes(`](${placeHref(guide)})`) && (() => {
+            const a = guideAnchor(guide.name, baysForGuide(guide.slug).findIndex((b) => b.slug === bay.slug));
+            return (
+              <p className="mt-4 text-slate-700">
+                {a.pre}<Link href={placeHref(guide)} className="font-semibold text-sea-700 underline">{a.text}</Link>{a.post}
+              </p>
+            );
+          })()}
           {bay.port === "gocek" && (
             <p className="mt-4 text-slate-700">Marina entry in Göcek is extra on many boats, so check your offer if your cruise starts or ends there.</p>
           )}

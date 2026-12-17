@@ -12,7 +12,8 @@ import { NewsletterBox } from "@/components/NewsletterBox";
 import { TrustBar } from "@/components/TrustBar";
 import { YachtCard } from "@/components/YachtCard";
 import { RouteCard } from "@/components/RouteCard";
-import { boatsForRoute, countryName, getRoute, portName, routeHref, routes, routesIn, type Route } from "@/lib/content";
+import { guideAnchor, TRAVEL_PORTS } from "@/lib/internal-links";
+import { boatsForRoute, countryName, getPlace, placeHref, getRoute, portName, routeHref, routes, routesIn, type Route } from "@/lib/content";
 import { site } from "@/lib/site";
 import routeMaps from "@/content/route-maps.json";
 
@@ -164,6 +165,16 @@ export default async function RoutePage({ params }: P) {
             Itineraries are a guide. Your captain may adjust the daily route for weather and sea conditions, and private charters
             can be tailored to your group.
           </p>
+          {r.country === "turkey" && TRAVEL_PORTS.includes(r.port) && (() => {
+            const g = getPlace("turkey", r.port);
+            if (!g) return null;
+            const a = guideAnchor(g.name, routesIn("turkey", r.port).findIndex((x) => x.slug === r.slug) + 1);
+            return (
+              <p className="mt-4 text-slate-700">
+                {a.pre}<Link href={placeHref(g)} className="font-semibold text-sea-700 underline">{a.text}</Link>{a.post}
+              </p>
+            );
+          })()}
           <QuestionAnswers items={r.questions} />
           {reverse && (
             <p className="mt-4 text-slate-700">

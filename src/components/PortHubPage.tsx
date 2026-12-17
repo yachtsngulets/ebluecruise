@@ -275,7 +275,13 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
           <div className="prose-ebc">
             <p>{hub.arrival}</p>
             <p>
-              For the town itself, local food, markets and what to see before you board, read our <Link href={guideHref}>{n} travel guide</Link>.
+              {hub.guide === "marmaris" ? (
+                <>Before you board, see the best <Link href={guideHref}>things to do in {n}</Link>: the old town, the castle, markets and local food.</>
+              ) : ["bodrum", "fethiye"].includes(hub.guide) ? (
+                <>For the town itself, local food, markets and what to see before you board, read our <Link href={guideHref}>travel tips for {n}</Link>.</>
+              ) : (
+                <>For the town itself, local food, markets and what to see before you board, read our <Link href={guideHref}>{n} travel guide</Link>.</>
+              )}
             </p>
           </div>
           <QuestionAnswers items={hub.questions} schema={false} />
