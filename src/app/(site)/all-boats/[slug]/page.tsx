@@ -29,6 +29,7 @@ import { getFocus, isFocusBoat } from "@/lib/boat-focus";
 import { alternatesFor, isPilotBoat } from "@/i18n/config";
 import { BestForSection, BoatChips, BrokerRow, crewCount } from "@/components/BoatPageParts";
 import { SectionTabs } from "@/components/SectionTabs";
+import { CARIBBEAN_HREF, caribbean, caribbeanWinterBoats } from "@/lib/caribbean";
 import { boatPageText } from "@/i18n/boat-page";
 
 export function generateStaticParams() {
@@ -263,6 +264,16 @@ export default async function YachtPage({ params }: P) {
             <div className="prose-ebc mt-6">
               {(getDescription(y.slug) ?? y.summary) && <p>{getDescription(y.slug) ?? y.summary}</p>}
             </div>
+            {caribbeanWinterBoats.has(y.slug) && (
+              <Link href={CARIBBEAN_HREF} className="mt-5 flex items-center justify-between gap-4 rounded-xl bg-sea-900 p-5 text-white hover:bg-sea-700">
+                <span>
+                  <span className="block text-xs font-semibold uppercase tracking-widest text-cream-100">Winter Hot Spot · {caribbean.seasonShort}</span>
+                  <span className="mt-1 block font-display text-xl font-bold">In winter {y.name} charters in the Caribbean</span>
+                  <span className="mt-1 block text-sm text-white/80">Weekly winter rates, islands and season guide</span>
+                </span>
+                <span className="shrink-0 font-bold text-sun-400">See Caribbean charter →</span>
+              </Link>
+            )}
           </section>
 
           <BestForSection y={y} />
