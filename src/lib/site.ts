@@ -74,6 +74,8 @@ export const navRight: NavItem[] = [
       { label: "Turkey", href: "/places-to-visit/turkey" },
       { label: "Greece", href: "/places-to-visit/greece" },
       { label: "Croatia", href: "/places-to-visit/croatia" },
+      // Winter Hot Spot (Barış, 2026-12-17): last item of the menu.
+      { label: "Caribbean (Winter)", href: "/caribbean-yacht-charter" },
     ],
   },
 ];
