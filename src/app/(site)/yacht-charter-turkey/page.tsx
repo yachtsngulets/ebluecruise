@@ -87,10 +87,10 @@ const portText: Record<string, { lead: string; more: string[]; airport: string }
     airport: "Milas–Bodrum (BJV), about 40 minutes",
   },
   marmaris: {
-    lead: "Marmaris sits at the start of two quiet gulfs, Hisarönü and Bozburun, where the villages are small and the bays are deep and green. It is also the main base for motor yachts, catamarans and bareboats in Turkey.",
+    lead: "Marmaris sits at the start of two quiet gulfs, Hisarönü and Bozburun, where the villages are small and the bays are deep and green. Its fleet is strong in gulets and motorsailers, and it is the main base in Turkey for catamarans and bareboats.",
     more: [
       "A week from Marmaris usually means Selimiye, Bozburun, Kızkumu sand spit, Bencik and the Datça peninsula, with Knidos at its tip. The water here keeps its warmth late into the autumn.",
-      "Because the marinas are large and well equipped, Marmaris is where most crewed motor yachts and sailing yachts start, and where you find the boats for a sail-yourself week.",
+      "Because its marinas are large and well equipped, Marmaris is where most sailing yachts and catamarans start, so it is the place for a sail-yourself week as well as a crewed one.",
     ],
     airport: "Dalaman (DLM), about 1.5 hours",
   },
@@ -103,10 +103,10 @@ const portText: Record<string, { lead: string; more: string[]; airport: string }
     airport: "Dalaman (DLM), about 50 minutes",
   },
   gocek: {
-    lead: "Göcek is a yachting village on the calmest water of the coast, with six marinas and the 12 Islands on its doorstep. It has the shortest airport transfer of any charter port in Turkey.",
+    lead: "Göcek is a yachting village on the calmest water of the coast, with six marinas and the 12 Islands on its doorstep, and the favourite harbour of Turkey's motor yachts. It has the shortest airport transfer of any charter port in Turkey.",
     more: [
       "Short hops between pine coves make Göcek ideal for families and first-time guests: an hour under way, then a swim. Yassıca, Tersane Island, Cleopatra's Bath and Sarsala are all close together.",
-      "Only a few boats are based in Göcek itself. Most yachts that cruise the 12 Islands come from Fethiye, about an hour away by sea, and we can often arrange boarding in Göcek on request. Marina entry in Göcek is extra on many boats; your offer shows whether it applies.",
+      "Only a few of the boats on our lists are based in Göcek itself. Many yachts that cruise the 12 Islands come from Fethiye, about an hour away by sea, and we can often arrange boarding in Göcek on request. Marina entry in Göcek is extra on many boats; your offer shows whether it applies.",
     ],
     airport: "Dalaman (DLM), about 25 minutes",
   },
@@ -162,7 +162,7 @@ export default function YachtCharterTurkeyPage() {
     },
     {
       q: "Where is the best place to charter a yacht in Turkey?",
-      a: "Bodrum for the widest choice and the largest luxury yachts, Marmaris for quiet village gulfs and motor yachts, Fethiye for Lycian ruins and value, and Göcek for the calmest water and the shortest airport transfer.",
+      a: "Bodrum for the widest choice and the largest luxury yachts, Marmaris for quiet village gulfs, gulets and sail-yourself yachts, Fethiye for Lycian ruins and value, and Göcek for motor yachts, the calmest water and the shortest airport transfer.",
     },
     {
       q: "Can you charter a yacht in Turkey for less than a week?",
@@ -332,8 +332,8 @@ export default function YachtCharterTurkeyPage() {
             <h2 className="font-display text-3xl font-bold text-sea-900">Where is the best place to charter a yacht in Turkey?</h2>
             <p className="mt-2 text-slate-700">
               It depends on what you want from the week. <strong>Bodrum</strong> has the widest choice and the largest luxury yachts,{" "}
-              <strong>Marmaris</strong> the quietest village gulfs and most motor yachts, <strong>Fethiye</strong> the Lycian ruins and the best
-              value, and <strong>Göcek</strong> the calmest water and the shortest transfer from the airport.
+              <strong>Marmaris</strong> the quietest village gulfs, gulets and sail-yourself yachts, <strong>Fethiye</strong> the Lycian ruins and the best
+              value, and <strong>Göcek</strong> the motor yacht scene, the calmest water and the shortest transfer from the airport.
             </p>
             <div className="mt-6 space-y-10">
               {TURKEY_PORTS.map((port) => {
