@@ -16,8 +16,8 @@ export function generateStaticParams() {
 
 const SEO: Record<string, { title: string; description: string; h1: string }> = {
   turkey: {
-    title: "Turkey Gulet Itineraries: 7-Night Routes from Bodrum, Marmaris & Fethiye",
-    h1: "Turkey Gulet Itineraries: 7-Night Routes",
+    title: "Gulet Cruise Turkey: 7-Night Routes from Bodrum, Marmaris & Fethiye",
+    h1: "Gulet Cruises in Turkey: 7-Night Routes",
     description: "Day-by-day 7-night gulet itineraries in Turkey from Bodrum, Marmaris, Fethiye, Göcek and Bozburun. Compare routes, then choose your boat.",
   },
   greece: {

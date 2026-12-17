@@ -32,6 +32,9 @@ function routeLine(r: Route) {
 }
 
 /** Prices are per week for the whole boat; median of the low-season "from" prices. */
+/** Ports whose hub also targets "blue voyage {port}" (Barış, 2026-12-17). */
+export const BLUE_VOYAGE = ["bodrum", "marmaris", "gocek", "fethiye"];
+
 export function priceStats(boats: { slug: string; category: string }[]) {
   const rows = boats
     .filter((b) => crewed(b.category))
@@ -140,7 +143,10 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 lg:grid-cols-[1fr_320px]">
         <article className="min-w-0">
           <div className="prose-ebc">
-            <p>{hub.intro}</p>
+            <p>
+              {hub.intro}
+              {BLUE_VOYAGE.includes(hub.port) && ` Many guests know it as the Blue Voyage: a ${n} blue voyage and a blue voyage from ${n} mean the same week on a wooden gulet.`}
+            </p>
             <p>{hub.coast}</p>
           </div>
 

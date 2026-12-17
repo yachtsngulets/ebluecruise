@@ -1,5 +1,5 @@
 import { cabinFrom } from "@/lib/cabin-cruises";
-import { euro } from "@/lib/prices";
+import { euro, getPrice } from "@/lib/prices";
 import { INDEX_YEAR, guletGuestRange, indexRows, indexSummary } from "@/lib/price-index";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -64,6 +64,18 @@ const why = [
   },
 ];
 
+const LUX_FROM = 40000;
+/** Crewed boats whose highest weekly price is above LUX_FROM, and their lowest low season week. */
+const luxury = (() => {
+  const rows = yachts
+    .filter((y) => !["bareboat", "catamaran"].includes(y.category))
+    .map((y) => getPrice(y.slug))
+    .filter((p) => p?.from)
+    .map((p) => ({ low: p!.from!, high: Math.max(p!.from!, ...p!.rows.map((r) => r.price ?? 0)) }))
+    .filter((r) => r.high > LUX_FROM);
+  return { count: rows.length, from: Math.min(...rows.map((r) => r.low)) };
+})();
+
 const homeCollections = collections.map((c) => ({ title: c.title, href: collectionHref(c), count: collectionYachts(c).length }));
 
 const countries = [
@@ -86,10 +98,10 @@ const countries = [
 
 export const metadata: Metadata = {
   title: { absolute: "Blue Cruise Holidays in the Mediterranean | eBlueCruise" },
-  description: "Plan your blue cruise holiday on a gulet in Turkey, Greece or Croatia. Compare boats, routes and weekly prices, with private and cabin options.",
+  description: "Plan your blue cruise holiday, the Blue Voyage, on a gulet in Turkey, Greece or Croatia. Compare boats, routes and weekly prices, with private and cabin options.",
   alternates: alternatesFor("home", "en"),
-  openGraph: { siteName: site.name, type: "website", title: "Blue Cruise Holidays in the Mediterranean | eBlueCruise", description: "Plan your blue cruise holiday on a gulet in Turkey, Greece or Croatia. Compare boats, routes and weekly prices, with private and cabin options.", images: [heroPhoto] },
-  twitter: { card: "summary_large_image", title: "Blue Cruise Holidays in the Mediterranean | eBlueCruise", description: "Plan your blue cruise holiday on a gulet in Turkey, Greece or Croatia. Compare boats, routes and weekly prices, with private and cabin options.", images: [heroPhoto] },
+  openGraph: { siteName: site.name, type: "website", title: "Blue Cruise Holidays in the Mediterranean | eBlueCruise", description: "Plan your blue cruise holiday, the Blue Voyage, on a gulet in Turkey, Greece or Croatia. Compare boats, routes and weekly prices, with private and cabin options.", images: [heroPhoto] },
+  twitter: { card: "summary_large_image", title: "Blue Cruise Holidays in the Mediterranean | eBlueCruise", description: "Plan your blue cruise holiday, the Blue Voyage, on a gulet in Turkey, Greece or Croatia. Compare boats, routes and weekly prices, with private and cabin options.", images: [heroPhoto] },
 };
 
 const homeFaq: { q: string; a: string; link?: { href: string; text: string } }[] = (() => {
@@ -176,7 +188,7 @@ export default function HomePage() {
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-base text-white/90 sm:text-lg">
             A blue cruise is a week-long holiday on a traditional wooden gulet, sailing between quiet bays in Turkey, Greece and Croatia
-            with a private crew. You swim in hidden coves, eat meals cooked on board and sleep at anchor. Start with a{" "}
+            with a private crew, also called the Blue Voyage. You swim in hidden coves, eat meals cooked on board and sleep at anchor. Start with a{" "}
             <Link href="/places-to-visit/turkey" className="font-semibold text-white underline decoration-white/60">blue cruise in Turkey</Link>, the islands of{" "}
             <Link href="/places-to-visit/greece" className="font-semibold text-white underline decoration-white/60">Greece</Link> or the coast of{" "}
             <Link href="/places-to-visit/croatia" className="font-semibold text-white underline decoration-white/60">Croatia</Link>.
@@ -306,6 +318,19 @@ export default function HomePage() {
           <div className="mt-8 text-center">
             <Link href="/all-boats" className="font-semibold text-sea-700 hover:underline">See all {yachts.length} boats →</Link>
           </div>
+        </div>
+      </section>
+
+      {/* Luxury blue cruise */}
+      <section className="bg-cream-100 py-16">
+        <div className="mx-auto max-w-3xl px-4">
+          <h2 className="font-display text-3xl font-bold text-sea-900">Luxury blue cruise</h2>
+          <p className="mt-4 text-slate-700">
+            For a luxury blue cruise, choose one of our {luxury.count} largest gulets and motor yachts, with high season weeks above{" "}
+            {euro(LUX_FROM)}. In low season they start at {euro(luxury.from)} a week for the whole boat with crew. Many have a jacuzzi on deck: see
+            our <Link href="/collections/jacuzzi" className="font-semibold text-sea-700 underline">yachts with a jacuzzi</Link>, or compare every boat on
+            our <Link href="/gulet-charter" className="font-semibold text-sea-700 underline">gulet charter</Link> page.
+          </p>
         </div>
       </section>
 
