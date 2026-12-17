@@ -9,6 +9,7 @@ import { BrokerCard } from "@/components/BrokerCard";
 import { NewsletterBox } from "@/components/NewsletterBox";
 import { RouteCard } from "@/components/RouteCard";
 import { TrustBar } from "@/components/TrustBar";
+import { HomeReviews } from "@/components/HomeReviews";
 import Image from "next/image";
 import { YachtCard } from "@/components/YachtCard";
 import { YachtSearch } from "@/components/YachtSearch";
@@ -321,6 +322,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Guest reviews */}
+      <HomeReviews />
 
       {/* Luxury blue cruise */}
       <section className="bg-cream-100 py-16">
