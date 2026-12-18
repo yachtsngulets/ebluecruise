@@ -17,9 +17,9 @@ export const metadata: Metadata = {
 };
 
 const milestones = [
-  { year: "2011", text: "Barış Erdemir starts advising guests on gulet charters along the Turkish coast." },
-  { year: "2012", text: "The company is founded as YNG Yachting, focused on private gulet charters." },
-  { year: "2016", text: "We become Mirya Yachting, a fully licensed travel agency (TÜRSAB No. 11615)." },
+  { year: "2011", text: "Barış Erdemir founds the company as YNG Yachting, arranging private gulet charters on the Turkish coast." },
+  { year: "2016", text: "YNG Yachting takes its new name, Mirya Yachting, and carries on its work in the yachting sector." },
+  { year: "2022", text: "Burcu Avcı takes over the leadership of the company and runs its day-to-day operations." },
   { year: "Today", text: "Hundreds of inspected gulets and yachts in Turkey, Greece, Croatia and Italy." },
 ];
 
@@ -64,6 +64,12 @@ export default function AboutPage() {
               and motor yachts in Turkey, Greece, Croatia and Italy, for couples, families, groups of friends and companies.
             </p>
             <p>
+              Our company was founded in 2011 by <strong>Barış Erdemir</strong> under the name YNG Yachting. In 2016 it took
+              its new name, <strong>Mirya Yachting</strong>, and has continued its work in the yachting sector ever since.
+              Since 2022 the business has been run under the leadership of <strong>Burcu Avcı</strong>. Barış Erdemir
+              brings a total of 35 years of experience in tourism.
+            </p>
+            <p>
               Under the management of our director, Ms. Burcu Avcı, we work with a simple promise: we only offer boats we know,
               at honest prices, with a real person by your side.
             </p>
@@ -99,7 +105,7 @@ export default function AboutPage() {
                 <p className="text-sm font-semibold uppercase tracking-wider text-sun-400">{site.broker.title}</p>
                 <p className="font-display text-3xl font-bold">{site.broker.name}</p>
                 <p className="mt-3 text-white/85">
-                  Barış has spent around 35 years in tourism and has been advising yacht charter guests since 2011. He knows the
+                  Barış has 35 years of experience in tourism and has been advising yacht charter guests since 2011. He knows the
                   coves, the captains and the crews personally, and he will help you choose the yacht and the route that suit your
                   group, your dates and your budget.
                 </p>
