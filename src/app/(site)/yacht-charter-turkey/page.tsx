@@ -26,6 +26,7 @@ import {
   fleetSummary,
   luxuryYachts,
   portStats,
+  typePhoto,
   typeStats,
 } from "@/lib/yacht-charter-turkey";
 
@@ -39,11 +40,14 @@ const r50 = (n: number) => Math.round(n / 50) * 50;
 const TITLE = "Luxury Yacht Charter Turkey: Private Yachts & 2027 Prices | eBlueCruise";
 const DESCRIPTION = `Private yacht charter in Turkey: ${s.crewed} crewed gulets, luxury motorsailers, motor yachts and trawlers in Bodrum, Marmaris, Fethiye and Göcek, with real ${YACHT_TURKEY_YEAR} weekly prices from ${euro(s.from)}, what is included and the best routes.`;
 
+const OG_IMAGE = { url: "/og/yacht-charter-turkey.jpg", width: 1200, height: 630, alt: "Meira, a three-masted luxury motorsailer under sail for private yacht charter in Turkey" };
+
 export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: YACHT_TURKEY_HREF },
-  openGraph: { title: TITLE, description: DESCRIPTION, type: "website" },
+  openGraph: { title: TITLE, description: DESCRIPTION, type: "website", images: [OG_IMAGE] },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: [OG_IMAGE.url] },
 };
 
 const quote = (extra?: string) => `/get-a-quote?interest=${encodeURIComponent(extra ? `Yacht charter Turkey: ${extra}` : "Yacht charter Turkey")}`;
@@ -308,7 +312,15 @@ export default function YachtCharterTurkeyPage() {
                 const txt = typeText[t.category];
                 if (!c || !txt) return null;
                 return (
-                  <article key={t.category} className="flex flex-col rounded-2xl border border-sea-100 bg-white p-5">
+                  <article key={t.category} className="flex flex-col overflow-hidden rounded-2xl border border-sea-100 bg-white p-5">
+                    {(() => {
+                      const ph = typePhoto(t.category);
+                      return ph ? (
+                        <Link href={c.path} className="relative -mx-5 -mt-5 mb-4 block aspect-[16/9]">
+                          <Image src={ph.images[0]} alt={`${ph.name}, a ${c.label.toLowerCase().replace(/ charters?$/, "").replace(/s$/, "")} for private charter in ${portName(ph.port)}, Turkey`} fill sizes="(min-width: 640px) 380px, 100vw" className="object-cover" />
+                        </Link>
+                      ) : null;
+                    })()}
                     <div className="flex items-baseline justify-between gap-3">
                       <h3 className="font-display text-xl font-bold text-sea-900"><Link href={c.path} className="hover:text-sea-700">{c.label}</Link></h3>
                       <span className="text-xs font-semibold text-slate-500">{t.count} in Turkey</span>

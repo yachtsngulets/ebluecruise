@@ -92,3 +92,9 @@ export function fleetSummary() {
     maxGuests: Math.max(...crewed.map((y) => y.guests ?? 0)),
   };
 }
+
+/** One photo per boat type for the type cards: the best-priced Turkish boat of that type that has photos. */
+export function typePhoto(category: string) {
+  const ys = turkeyFleet.filter((y) => y.category === category && y.images.length > 0);
+  return ys.toSorted((a, b) => (weekRange(b.slug)?.high ?? 0) - (weekRange(a.slug)?.high ?? 0))[0];
+}

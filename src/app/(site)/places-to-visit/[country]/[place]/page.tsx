@@ -6,6 +6,8 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { BrokerCard } from "@/components/BrokerCard";
 import { FaqJsonLd } from "@/components/FaqJsonLd";
 import { InfoTiles, anchorId, tileFor } from "@/components/InfoTiles";
+import { Prose } from "@/components/Prose";
+import { ReadMore } from "@/components/ReadMore";
 import { NewsletterBox } from "@/components/NewsletterBox";
 import { RouteCard } from "@/components/RouteCard";
 import { TrustBar } from "@/components/TrustBar";
@@ -57,7 +59,7 @@ export default async function PlacePage({ params }: P) {
   const boats = [...near.slice(offset), ...near.slice(0, offset)].slice(0, 3);
   const half = Math.ceil(p.faq.length / 2);
 
-  const Section = ({ f }: { f: { q: string; a: string } }) => {
+  const Section = ({ f }: { f: { q: string; a: string; more?: string } }) => {
     const { Icon, label } = tileFor(f.q);
     return (
       <section id={anchorId(f.q)} className="scroll-mt-24 rounded-2xl border border-sea-100 bg-white p-6 shadow-sm">
@@ -66,13 +68,18 @@ export default async function PlacePage({ params }: P) {
         </p>
         <h2 className="mt-1 font-display text-2xl font-bold text-sea-900">{f.q}</h2>
         <p className="mt-3 leading-relaxed text-slate-700">{f.a}</p>
+        {f.more && (
+          <ReadMore collapsed="9rem" className="mt-3">
+            <Prose>{f.more}</Prose>
+          </ReadMore>
+        )}
       </section>
     );
   };
 
   return (
     <>
-      <FaqJsonLd faq={p.faq} />
+      <FaqJsonLd faq={p.faq.filter((f) => f.schema !== false).map(({ q, a }) => ({ q, a }))} />
       <section className="bg-gradient-to-br from-sea-950 via-sea-900 to-sea-700 text-white">
         <div className="mx-auto max-w-6xl px-4 pb-12 pt-10">
           <Breadcrumbs

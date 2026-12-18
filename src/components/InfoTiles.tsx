@@ -1,8 +1,12 @@
-import { Plane, Bus, ShoppingBag, UtensilsCrossed, Landmark, Sun, Anchor, Waves, Music, Info } from "lucide-react";
+import { Plane, Bus, ShoppingBag, UtensilsCrossed, Landmark, Sun, Anchor, Waves, Music, Info, Heart, CalendarDays, Compass, BedDouble } from "lucide-react";
 
 export const anchorId = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 const RULES: [RegExp, typeof Plane, string][] = [
+  [/worth visiting/i, Heart, "Why Go"],
+  [/how many days/i, CalendarDays, "How Long"],
+  [/day trips?/i, Compass, "Day Trips"],
+  [/where to stay/i, BedDouble, "Where to Stay"],
   [/weather|climate|temperature|best time/i, Sun, "Weather"],
   [/airport|fly|flight/i, Plane, "Airport"],
   [/transport|get around|bus|taxi/i, Bus, "Getting Around"],
