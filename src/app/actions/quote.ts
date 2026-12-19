@@ -1,7 +1,7 @@
 "use server";
 
 import { createAdminClient } from "@/lib/supabase/admin";
-import { notifyOffice } from "@/lib/notify";
+import { notifyOffice, type MailRow } from "@/lib/notify";
 import { isLang, LANG_META } from "@/i18n/config";
 import { FORMS } from "@/i18n/forms";
 
@@ -35,7 +35,19 @@ export async function requestQuote(_prev: QuoteState, form: FormData): Promise<Q
     interest: str(form, "interest", 200),
     message: str(form, "message", 3000),
     sourcePage: str(form, "sourcePage", 200),
+    // Birthday page form only (src/components/BirthdayQuoteForm.tsx).
+    occasion: str(form, "occasion", 60),
+    celebrationDate: str(form, "celebrationDate", 10),
+    month: str(form, "month", 30),
+    extras: form.getAll("extras").map((x) => String(x).slice(0, 30)).slice(0, 6).join(", "),
   };
+  const celebration = Boolean(v.occasion || v.celebrationDate || v.month || v.extras);
+  const celebrationLines = [
+    v.occasion && `Occasion: ${v.occasion}`,
+    v.celebrationDate && `Date of the birthday/event: ${v.celebrationDate}`,
+    v.month && `Preferred month: ${v.month}`,
+    v.extras && `Extras wanted: ${v.extras}`,
+  ].filter(Boolean) as string[];
   // Language pilot: German, Italian and Spanish pages post their language so the office knows how the guest wrote.
   const langRaw = str(form, "lang", 2);
   const lang = isLang(langRaw) ? langRaw : "en";
@@ -60,6 +72,7 @@ export async function requestQuote(_prev: QuoteState, form: FormData): Promise<Q
     (v.dateFrom || v.dateTo) && `Dates: ${v.dateFrom || "?"} to ${v.dateTo || "?"}${v.flexible ? " (flexible)" : ""}`,
     v.guests && `Guests: ${v.guests}`,
     v.budget && `Budget: ${v.budget}`,
+    ...celebrationLines,
     v.message && `Message: ${v.message}`,
     langNote && `Language: ${langNote}`,
   ]
@@ -80,8 +93,8 @@ export async function requestQuote(_prev: QuoteState, form: FormData): Promise<Q
       destination: v.destination || null,
       boat_type: v.boatType || null,
       budget: v.budget || null,
-      interest: v.interest || null,
-      message: v.message || null,
+      interest: [v.occasion, v.interest].filter(Boolean).join(" · ") || null,
+      message: [...celebrationLines, v.message].filter(Boolean).join("\n") || null,
       source_page: v.sourcePage || null,
     });
     saved = !error;
@@ -106,9 +119,12 @@ export async function requestQuote(_prev: QuoteState, form: FormData): Promise<Q
           ["Guest language", langNote],
         ],
       },
+      ...(celebration
+        ? [{ title: "Celebration (birthday page form)", rows: [["Occasion", v.occasion], ["Date of the birthday / event", v.celebrationDate], ["Preferred month", v.month], ["Extras wanted", v.extras]] as MailRow[] }]
+        : []),
       { title: "Source", rows: [["Privacy consent", `Agreed on ${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC`], ["Sent from page", v.sourcePage && `https://ebluecruise.com${v.sourcePage}`, "link"]] },
     ],
-    subject: `${lang === "en" ? "" : `[${lang.toUpperCase()}] `}New quote request: ${v.name}${v.interest ? ` (${v.interest})` : ""}`, text: summary, replyTo: { email: v.email, name: v.name } });
+    subject: `${lang === "en" ? "" : `[${lang.toUpperCase()}] `}${celebration ? "[Birthday page] " : ""}New quote request: ${v.name}${v.occasion || v.interest ? ` (${[v.occasion, v.interest].filter(Boolean).join(", ")})` : ""}`, text: summary, replyTo: { email: v.email, name: v.name } });
 
   if (saved || emailed) return { status: "sent", name: v.name };
   return { status: "manual", summary };
