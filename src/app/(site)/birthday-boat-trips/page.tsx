@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { Suspense } from "react";
+import { BirthdayQuoteForm } from "@/components/BirthdayQuoteForm";
 import { Anchor, CalendarDays, Gift, Ship, Thermometer, Users } from "lucide-react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { BrokerCard } from "@/components/BrokerCard";
@@ -32,8 +34,9 @@ export const metadata: Metadata = {
   alternates: { canonical: BIRTHDAY_HREF },
 };
 
-const quote = (boat?: string) =>
-  `/get-a-quote?interest=${encodeURIComponent(boat ? `Birthday charter: ${boat}` : "Birthday / celebration gulet charter")}`;
+// Every enquiry button on this page goes to the page's own form, so the office knows the request came from here.
+const FORM = "#birthday-form";
+const quote = (boat?: string) => (boat ? `${BIRTHDAY_HREF}?boat=${encodeURIComponent(boat)}${FORM}` : FORM);
 
 const milestones: { band: BirthdayBand; age: string; title: string; text: string[] }[] = [
   {
@@ -161,7 +164,7 @@ export default function BirthdayPage() {
             months in {Y} and how to plan the day itself.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <Link href={quote()} className="rounded-full bg-sun-400 px-6 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">Plan My Birthday Trip</Link>
+            <a href={quote()} className="rounded-full bg-sun-400 px-6 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">Plan My Birthday Trip</a>
             <a href="#boats" className="rounded-full border border-white/60 px-6 py-3 font-bold hover:bg-white/10">See the Boats</a>
           </div>
         </div>
@@ -193,6 +196,12 @@ export default function BirthdayPage() {
                 just as well for an anniversary, a hen or stag week, a family reunion or a retirement.
               </p>
             </div>
+          </section>
+
+          <section id="birthday-form" className="scroll-mt-28">
+            <Suspense fallback={null}>
+              <BirthdayQuoteForm />
+            </Suspense>
           </section>
 
           <section id="boats" className="scroll-mt-28 space-y-10">
@@ -252,6 +261,7 @@ export default function BirthdayPage() {
               are higher than the starting price shown here. More than 36 guests? See tandem charters below. Fewer than six? Ask about smaller boats
               or a cabin on a <Link href="/cabin-charter" className="underline">cabin charter</Link>.<FxNote />
             </p>
+            <a href={FORM} className="mt-4 inline-block rounded-full bg-sun-400 px-6 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">Ask for These Boats</a>
           </section>
 
           <section>
@@ -364,13 +374,13 @@ export default function BirthdayPage() {
               Tell us the date, the milestone and how many are coming. We check these boats and others for your week and reply within 24 hours
               with availability and the confirmed price.
             </p>
-            <Link href={quote()} className="mt-5 inline-block rounded-full bg-sun-400 px-8 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">Check My Date</Link>
+            <a href={quote()} className="mt-5 inline-block rounded-full bg-sun-400 px-8 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">Check My Date</a>
           </section>
         </div>
         <aside className="space-y-6">
           <SidebarSearch country="turkey" />
           <div className="space-y-6 lg:sticky lg:top-24">
-            <BrokerCard />
+            <BrokerCard quoteHref={FORM} />
             <Link href="/all-boats" className="block rounded-xl border border-sea-100 bg-white p-5 font-semibold text-sea-700 hover:shadow">
               See every boat →
             </Link>

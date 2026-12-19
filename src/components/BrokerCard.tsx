@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Mail, MessageCircle, Clock, Languages } from "lucide-react";
 import { site } from "@/lib/site";
 
-export function BrokerCard({ compact = false }: { compact?: boolean }) {
+export function BrokerCard({ compact = false, quoteHref = "/get-a-quote" }: { compact?: boolean; quoteHref?: string }) {
   const b = site.broker;
   return (
     <div className="overflow-hidden rounded-2xl border border-sea-100 bg-white shadow-sm">
@@ -27,7 +27,7 @@ export function BrokerCard({ compact = false }: { compact?: boolean }) {
         <p className="flex items-center gap-2 text-slate-600"><Clock size={16} className="text-sea-500" /> Replies within 24 hours</p>
         <p className="flex items-center gap-2 text-slate-600"><Languages size={16} className="text-sea-500" /> {b.languages}</p>
         <div className="grid gap-2 pt-1">
-          <Link href="/get-a-quote" className="rounded-full bg-sun-400 py-2 text-center font-bold uppercase text-sea-950 hover:bg-sun-500">
+          <Link href={quoteHref} className="rounded-full bg-sun-400 py-2 text-center font-bold uppercase text-sea-950 hover:bg-sun-500">
             Ask {b.firstName} for a Quote
           </Link>
           {site.whatsapp && (
