@@ -21,7 +21,7 @@ const EXTRAS = ["Birthday cake", "Decorations", "DJ party", "Live music"];
  * Quote form used only on the birthday page. It posts to the normal quote action with sourcePage = BIRTHDAY_HREF
  * and an "occasion" field, so the office email is marked as a birthday request.
  */
-export function BirthdayQuoteForm({ layout = "card" }: { layout?: "card" | "band" }) {
+export function BirthdayQuoteForm({ layout = "card", idPrefix = "b" }: { layout?: "card" | "band"; idPrefix?: string }) {
   const [state, action, pending] = useActionState<QuoteState, FormData>(requestQuote, null);
   const boat = (useSearchParams().get("boat") ?? "").slice(0, 80);
 
@@ -81,40 +81,40 @@ export function BirthdayQuoteForm({ layout = "card" }: { layout?: "card" | "band
 
       <div className={band ? "grid grid-cols-2 gap-3 lg:grid-cols-4" : "grid grid-cols-2 gap-3"}>
         <div className={band ? "" : "col-span-2"}>
-          <label className={lab} htmlFor="b-occasion">Celebrating</label>
-          <select id="b-occasion" name="occasion" defaultValue={v.occasion ?? ""} className={f}>
+          <label className={lab} htmlFor={`${idPrefix}-occasion`}>Celebrating</label>
+          <select id={`${idPrefix}-occasion`} name="occasion" defaultValue={v.occasion ?? ""} className={f}>
             <option value="">Choose…</option>
             {OCCASIONS.map((o) => <option key={o} value={o}>{o}</option>)}
           </select>
         </div>
         <div>
-          <label className={lab} htmlFor="b-month">Month</label>
-          <select id="b-month" name="month" defaultValue={v.month ?? ""} className={f}>
+          <label className={lab} htmlFor={`${idPrefix}-month`}>Month</label>
+          <select id={`${idPrefix}-month`} name="month" defaultValue={v.month ?? ""} className={f}>
             <option value="">Not sure yet</option>
             {MONTHS.map((m) => <option key={m} value={m}>{m}</option>)}
           </select>
         </div>
         <div>
-          <label className={lab} htmlFor="b-guests">Guests</label>
-          <input id="b-guests" name="guests" type="number" min={1} max={80} defaultValue={v.guests} placeholder="e.g. 12" className={f} />
+          <label className={lab} htmlFor={`${idPrefix}-guests`}>Guests</label>
+          <input id={`${idPrefix}-guests`} name="guests" type="number" min={1} max={80} defaultValue={v.guests} placeholder="e.g. 12" className={f} />
         </div>
         {band && (
           <div>
-            <label className={lab} htmlFor="b-date">Birthday date</label>
-            <input id="b-date" name="celebrationDate" type="date" defaultValue={v.celebrationDate} className={f} />
+            <label className={lab} htmlFor={`${idPrefix}-date`}>Birthday date</label>
+            <input id={`${idPrefix}-date`} name="celebrationDate" type="date" defaultValue={v.celebrationDate} className={f} />
           </div>
         )}
         <div>
-          <label className={lab} htmlFor="b-name">Full name</label>
-          <input id="b-name" name="name" required autoComplete="name" defaultValue={v.name} className={f} />
+          <label className={lab} htmlFor={`${idPrefix}-name`}>Full name</label>
+          <input id={`${idPrefix}-name`} name="name" required autoComplete="name" defaultValue={v.name} className={f} />
         </div>
         <div>
-          <label className={lab} htmlFor="b-email">Email</label>
-          <input id="b-email" name="email" type="email" required autoComplete="email" defaultValue={v.email} className={f} />
+          <label className={lab} htmlFor={`${idPrefix}-email`}>Email</label>
+          <input id={`${idPrefix}-email`} name="email" type="email" required autoComplete="email" defaultValue={v.email} className={f} />
         </div>
         <div className="col-span-2">
-          <label className={lab} htmlFor="b-phone">Phone / WhatsApp</label>
-          <PhoneField id="b-phone" required defaultNumber={(v.phone ?? "").replace(/^\+\d+\s*/, "")} className={f} />
+          <label className={lab} htmlFor={`${idPrefix}-phone`}>Phone / WhatsApp</label>
+          <PhoneField id={`${idPrefix}-phone`} required defaultNumber={(v.phone ?? "").replace(/^\+\d+\s*/, "")} className={f} />
         </div>
       </div>
 
@@ -126,8 +126,8 @@ export function BirthdayQuoteForm({ layout = "card" }: { layout?: "card" | "band
         <div className="mt-3 space-y-3">
           {!band && (
             <div>
-              <label className={lab} htmlFor="b-date">Date of the birthday</label>
-              <input id="b-date" name="celebrationDate" type="date" defaultValue={v.celebrationDate} className={f} />
+              <label className={lab} htmlFor={`${idPrefix}-date`}>Date of the birthday</label>
+              <input id={`${idPrefix}-date`} name="celebrationDate" type="date" defaultValue={v.celebrationDate} className={f} />
             </div>
           )}
           <fieldset>
@@ -141,8 +141,8 @@ export function BirthdayQuoteForm({ layout = "card" }: { layout?: "card" | "band
             </div>
           </fieldset>
           <div>
-            <label className={lab} htmlFor="b-message">Note</label>
-            <textarea id="b-message" name="message" rows={2} defaultValue={v.message} placeholder="Ages, children, a surprise, special diets, budget…" className={f} />
+            <label className={lab} htmlFor={`${idPrefix}-message`}>Note</label>
+            <textarea id={`${idPrefix}-message`} name="message" rows={2} defaultValue={v.message} placeholder="Ages, children, a surprise, special diets, budget…" className={f} />
           </div>
         </div>
       </details>

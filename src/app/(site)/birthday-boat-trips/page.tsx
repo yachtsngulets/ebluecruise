@@ -273,7 +273,12 @@ export default function BirthdayPage() {
               are higher than the starting price shown here. More than 36 guests? See tandem charters below. Fewer than six? Ask about smaller boats
               or a cabin on a <Link href="/cabin-charter" className="underline">cabin charter</Link>.<FxNote />
             </p>
-            <a href={FORM} className="mt-4 inline-block rounded-full bg-sun-400 px-6 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">Ask for These Boats</a>
+            {/* Second, horizontal form in the middle of the long page (Barış, 2026-12-19); same action and sourcePage as the hero form. */}
+            <div className="mt-8">
+              <Suspense fallback={null}>
+                <BirthdayQuoteForm layout="band" idPrefix="m" />
+              </Suspense>
+            </div>
           </section>
 
           <section>
