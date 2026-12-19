@@ -42,6 +42,12 @@ export const portHubs: PortHub[] = [
       "The nearest airport is Milas–Bodrum (BJV), approximately 40 minutes by road from Bodrum town by taxi, private transfer or the Havaş airport shuttle. Gulets board at Bodrum harbour below the castle or at Milta Bodrum Marina, both in the town centre. Your captain confirms the exact berth a few days before departure.",
     weather: "Bodrum has hot, dry summers with daytime temperatures of 30 to 34°C (86–93°F) and a pleasant afternoon breeze.",
     guide: "bodrum",
+    questions: [
+      {
+        q: "Can you charter gulets for a company group or event from Bodrum?",
+        a: "Yes. A small company group can charter a single gulet from Bodrum, and larger corporate or event groups can book a tandem charter, where two or more gulets sail the same 7-night Aegean route together. For a company retreat or any group quote, give your number of guests and your dates in your [quote request](/get-a-quote).",
+      },
+    ],
   },
   {
     port: "marmaris",
