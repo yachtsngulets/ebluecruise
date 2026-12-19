@@ -64,6 +64,8 @@ const nextConfig: NextConfig = {
       // Almila trawler removed at Barış's request (2026-12-17); old links go to the homepage.
       { source: "/all-boats/almila", destination: "/", statusCode: 301 },
       { source: "/blog/first-blue-cruise-turkey-how-to-pick-a-route", destination: "/blog/how-to-choose-a-7-night-gulet-route-turkey", statusCode: 301 },
+      // Birthday page slug changed so it holds no money keyword (Barış, 2026-12-19).
+      { source: "/birthday-gulet-charter", destination: "/birthday-boat-trips", statusCode: 301 },
       { source: "/last-minute-deals", destination: "/all-boats", statusCode: 301 },
       { source: "/last-minute-deals/:path*", destination: "/all-boats", statusCode: 301 },
       // Marmaris-based cabin cruises do not run in 2027 (operator notice, 2026-12-11).

@@ -39,7 +39,7 @@ export default function SitemapPage() {
     { label: "3 Nights Charter", href: "/3-nights-charter" },
     { label: "All Inclusive Gulet Cruise Bodrum", href: "/all-inclusive-gulet-cruise-bodrum" },
     { label: "Low Season Gulet Cruises", href: "/low-season-gulet-cruises" },
-    { label: "Birthday Gulet Charter", href: "/birthday-gulet-charter" },
+    { label: "Birthday Boat Trips", href: "/birthday-boat-trips" },
     { label: "Caribbean Yacht Charter", href: "/caribbean-yacht-charter" },
     { label: "Yacht Charter Turkey", href: "/yacht-charter-turkey" },
     { label: "Cabin Charter", href: "/cabin-charter" },

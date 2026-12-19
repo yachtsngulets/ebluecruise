@@ -1,7 +1,7 @@
 import { getYacht, type Yacht } from "@/lib/content";
 import { getPrice } from "@/lib/prices";
 
-export const BIRTHDAY_HREF = "/birthday-gulet-charter";
+export const BIRTHDAY_HREF = "/birthday-boat-trips";
 export const birthdayYear = 2027;
 
 /**

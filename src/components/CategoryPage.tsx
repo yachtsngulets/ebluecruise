@@ -168,7 +168,7 @@ function GuletSalesCopy() {
         sailing, the meals and the cleaning. There are no other guests, and you plan the route with your captain, stopping in the bays you like
         for as long as you like. It is the classic way to enjoy <Link href="/">blue cruise holidays</Link> with family or friends, and split between the guests it is often the best value
         way to spend a week at sea. Many groups book one for a milestone, and our guide to{" "}
-        <Link href="/birthday-gulet-charter">birthday gulet charters</Link> suggests boats for a 30th, 40th or 50th.
+        <Link href="/birthday-boat-trips">birthday boat trips</Link> suggests boats for a 30th, 40th or 50th.
       </p>
       <p>
         For a luxury gulet charter, look at the larger boats over 40 metres. They have more space on deck and room for more guests. In Turkey these boats start at around {t.bigFrom ? euro(t.bigFrom) : "the top of the range"} a week. Every boat
