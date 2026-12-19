@@ -30,6 +30,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/3-nights-charter",
     "/all-inclusive-gulet-cruise-bodrum",
     "/low-season-gulet-cruises",
+    "/birthday-gulet-charter",
     "/caribbean-yacht-charter",
     "/yacht-charter-turkey",
     "/cabin-charter",
