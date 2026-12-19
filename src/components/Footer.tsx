@@ -11,7 +11,7 @@ export function Footer() {
     <footer className="mt-auto bg-sea-950 text-white/80">
       <div className="mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:grid-cols-2 lg:grid-cols-5">
         <div>
-          <p className="font-display text-xl font-bold text-white">
+          <p className="font-logo text-xl font-bold text-white">
             <span className="text-sun-400">e</span><span className="text-[#7cc4f2]">blue</span><span className="text-sun-400">cruise</span>.com
           </p>
           <p className="mt-3 text-sm">

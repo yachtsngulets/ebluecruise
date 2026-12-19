@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
-import { Inter, Playfair_Display } from "next/font/google";
+import { Inter, Montserrat, Playfair_Display } from "next/font/google";
 import "@/app/globals.css";
 import { site } from "@/lib/site";
 import { yachts } from "@/lib/content";
@@ -20,7 +20,10 @@ const defaultImage = yachts.find((y) => y.slug === "bella-mare")!.images[0];
 
 // The latin subset already covers the accents of German, Italian and Spanish (ä ß à ñ ¿ …).
 const body = Inter({ variable: "--font-body", subsets: ["latin"] });
-const heading = Playfair_Display({ variable: "--font-heading", subsets: ["latin"] });
+// Headings: Montserrat (as on yachtsngulets.com). Body stays Inter, which reads better in long guides on phones.
+const heading = Montserrat({ variable: "--font-heading", subsets: ["latin"] });
+// The wordmark (header/footer logo) keeps the serif so the brand looks the same as the logo files.
+const wordmark = Playfair_Display({ variable: "--font-wordmark", subsets: ["latin"], weight: "700" });
 
 // Keep the browser toolbar neutral (older Safari / Chrome Android read theme-color) instead of tinting it orange.
 export const rootViewport: Viewport = { themeColor: "#ffffff" };
@@ -46,7 +49,7 @@ export function rootMetadata(lang: AnyLang = "en"): Metadata {
 
 export function RootDocument({ lang, children }: { lang: AnyLang; children: ReactNode }) {
   return (
-    <html lang={lang} className={`${body.variable} ${heading.variable} h-full antialiased`}>
+    <html lang={lang} className={`${body.variable} ${heading.variable} ${wordmark.variable} h-full antialiased`}>
       <head>
         {/* Google Consent Mode v2 defaults (all denied) must run before any tag. */}
         <script dangerouslySetInnerHTML={{ __html: consentBootstrapScript }} />
