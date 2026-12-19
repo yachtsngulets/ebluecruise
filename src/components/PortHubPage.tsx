@@ -85,6 +85,7 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
   const fleet = [...local, ...yachts.filter((y) => y.country === country && y.port === fleetPort)];
   const shown = fleet.filter((y) => y.images.length > 0).slice(0, SHOW_BOATS);
   const stats = priceStats(fleet);
+  const guletStats = priceStats(fleet.filter((y) => y.category === "gulet"));
   const gallery = hubGallery(fleet);
   const cabins = hub.cabins.map(getCabinCruise).filter(Boolean) as CabinCruise[];
   const nearCabins = cabins.length ? [] : ((hub.nearCabins ?? []).map(getCabinCruise).filter(Boolean) as CabinCruise[]);
@@ -107,6 +108,12 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
       q: "What is included in the weekly price?",
       a: "On most gulets in Turkey the weekly price includes the boat, captain and crew, cruising fuel and port fees. Food and drinks are added as a package or paid on board. Marina entry in Göcek is extra on many boats. On some luxury yachts and motor yachts, and on all bareboats and catamarans, every running cost, cruising fuel included, is paid from an APA; each boat page shows which applies.",
     },
+    ...(isBodrum && guletStats
+      ? [{
+          q: "Can you hire a private gulet in Bodrum for a week?",
+          a: `Yes, you can hire a private gulet in Bodrum for a week, with the whole boat, captain and crew to yourselves. Across the ${guletStats.count} gulets based in Bodrum with weekly prices, a week costs from ${euro(guletStats.min)} to ${euro(guletStats.max)}. On most Turkish gulets cruising fuel and port fees are included; food and drinks are added as a package or paid on board.`,
+        }]
+      : []),
     ...(isBodrum
       ? [{
           q: "Can I book an all inclusive blue cruise from Bodrum?",

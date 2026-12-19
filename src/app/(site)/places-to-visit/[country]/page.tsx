@@ -89,12 +89,12 @@ export default async function CountryPlacesPage({ params }: PageProps<"/places-t
           {country === "croatia" && <CroatiaSales />}
           {p && p.faq.length > 0 && (
             <div className="prose-ebc mt-10">
-              <FaqJsonLd faq={p.faq} />
+              <FaqJsonLd faq={qaSchema(p.faq)} />
               <h2>{n} blue cruise FAQ</h2>
               {p.faq.map((f) => (
                 <div key={f.q}>
                   <h3>{f.q}</h3>
-                  <p>{f.a}</p>
+                  <p><InlineLinks text={f.a} /></p>
                 </div>
               ))}
             </div>
@@ -267,6 +267,10 @@ function CroatiaSales() {
       a: "No, not for a crewed gulet or yacht: every boat we list in Croatia comes with its own captain and crew, so no licence is needed for the hire or rental. A skipper licence is only needed for a bareboat, where you sail the boat yourself. See [how to charter](/how-to-charter).",
     },
     {
+      q: "What is included when you hire a gulet in Croatia?",
+      a: "When you hire a gulet in Croatia, the weekly price covers the boat with its captain and crew. Every running cost is extra, including fuel, port and marina fees and food, and each boat has its own list of charges. Your offer lists every item, so you know the full cost before you book. Read [what APA is](/what-is-apa) and how it works.",
+    },
+    {
       q: "When is the best time for a blue cruise in Croatia?",
       a: "Our Croatia boats sail from May to October. High season runs from mid-June to the end of August, and the sea is warmest from July to September. May, June, September and October are quieter and usually cheaper.",
     },
@@ -372,18 +376,22 @@ function GreeceFaq() {
       a: `Most blue cruises in Greece last 7 nights. All our Greek routes from Kos and Rhodes are one week long, and our cabin cruises from Kos, Rhodes and Corfu also run for 7 nights.`,
     },
     {
+      q: "Can you hire a gulet for a Greek island holiday?",
+      a: `Yes, you can hire a private gulet for a Greek island holiday. Our ${routesIn("greece").length} Greek routes sail for 7 nights from Kos or Rhodes through the Dodecanese, with a different island or harbour most days, and the whole boat with its captain and crew is yours. Compare every [boat in Greece](/all-boats?country=greece) on our site.`,
+    },
+    {
       q: "Should I book a cabin cruise or a private gulet in Greece?",
       a: `On a private gulet the whole boat is yours and you plan the route with your captain. On a cabin cruise you book one cabin and share the boat with other guests on a fixed route, from ${euro(g.cabinFrom)} per person for 7 nights.`,
     },
   ];
   return (
     <div className="prose-ebc mt-10">
-      <FaqJsonLd faq={faq} />
+      <FaqJsonLd faq={qaSchema(faq)} />
       <h2>Greece blue cruise questions</h2>
       {faq.map((f) => (
         <div key={f.q}>
           <h3>{f.q}</h3>
-          <p>{f.a}</p>
+          <p><InlineLinks text={f.a} /></p>
         </div>
       ))}
     </div>
