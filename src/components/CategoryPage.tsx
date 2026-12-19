@@ -150,10 +150,6 @@ function GuletSalesCopy() {
       a: "On a private gulet charter the whole boat is yours and you plan the route with your captain. On a cabin charter you book a single cabin and share the boat with other guests on a fixed route.",
     },
     {
-      q: "Can you hire a gulet for a birthday or celebration?",
-      a: "Yes, you can hire a gulet for a birthday, an anniversary, a hen or stag trip or any other celebration. On a private charter the whole boat belongs to your group, with no other guests on board. Mention the occasion and your group size in your [quote request](/get-a-quote), as it helps us choose the right boat and route.",
-    },
-    {
       q: "Can you hire a private gulet for 4 days?",
       a: "Yes, from April to June and from September to November some boats accept a private charter shorter than 7 nights, such as 4 days, depending on their other bookings. In July and August private charters are almost always 7 nights. Give your dates and length in your request and we check which boats accept it, or see our [short gulet charters](/3-nights-charter).",
     },
@@ -171,7 +167,8 @@ function GuletSalesCopy() {
         On a private gulet charter the whole boat is yours: the cabins, the decks and a crew of captain, cook and deckhands who look after the
         sailing, the meals and the cleaning. There are no other guests, and you plan the route with your captain, stopping in the bays you like
         for as long as you like. It is the classic way to enjoy <Link href="/">blue cruise holidays</Link> with family or friends, and split between the guests it is often the best value
-        way to spend a week at sea.
+        way to spend a week at sea. Many groups book one for a milestone, and our guide to{" "}
+        <Link href="/birthday-gulet-charter">birthday gulet charters</Link> suggests boats for a 30th, 40th or 50th.
       </p>
       <p>
         For a luxury gulet charter, look at the larger boats over 40 metres. They have more space on deck and room for more guests. In Turkey these boats start at around {t.bigFrom ? euro(t.bigFrom) : "the top of the range"} a week. Every boat

@@ -25,7 +25,7 @@ const CATEGORY_PATHS = [
   "/catamaran-charter",
   "/bareboat-charter",
 ];
-const CHAT_PATHS = ["/", "/all-boats", "/3-nights-charter", "/all-inclusive-gulet-cruise-bodrum", "/low-season-gulet-cruises", ...CATEGORY_PATHS];
+const CHAT_PATHS = ["/", "/all-boats", "/3-nights-charter", "/all-inclusive-gulet-cruise-bodrum", "/low-season-gulet-cruises", "/birthday-gulet-charter", ...CATEGORY_PATHS];
 
 export function isChatPage(path: string) {
   return CHAT_PATHS.includes(path) || path.startsWith("/all-boats/");
@@ -42,6 +42,7 @@ function greetingFor(path: string) {
   if (path === "/3-nights-charter") return "Hi there! Planning a short 3-night blue cruise? Tell me your dates and group size.";
   if (path === "/all-inclusive-gulet-cruise-bodrum") return "Hi there! Interested in an all-inclusive gulet cruise from Bodrum? Ask me anything.";
   if (path === "/low-season-gulet-cruises") return "Hi there! Looking at May or October? Tell me your dates and I'll check which boats are free.";
+  if (path === "/birthday-gulet-charter") return "Hi there! Planning a birthday at sea? Tell me the date and how many are coming.";
   return "Hi there! Are you looking to charter a gulet or yacht?";
 }
 
