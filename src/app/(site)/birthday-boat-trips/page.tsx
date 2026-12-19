@@ -27,7 +27,7 @@ const cheapestPP = Math.min(...perPerson);
 const Y = birthdayYear;
 
 export const metadata: Metadata = {
-  title: { absolute: `Birthday Gulet Charter in Turkey: 30th, 40th & 50th Birthday Boat Trips | eBlueCruise` },
+  title: { absolute: `Birthday Boat Trips in Turkey: 30th, 40th & 50th on a Private Gulet | eBlueCruise` },
   description: `Celebrate a 30th, 40th or 50th birthday on a private gulet in Turkey. Boats picked for each milestone and group size, ${Y} weekly prices and the best months, from June ${Y} to September ${Y}.`,
   alternates: { canonical: BIRTHDAY_HREF },
 };
@@ -109,7 +109,11 @@ export default function BirthdayPage() {
   const faq = [
     {
       q: "Can you hire a gulet for a birthday or celebration?",
-      a: "Yes. On a private gulet charter the whole boat, crew and route belong to your group, with no other guests on board, so it works for a birthday, an anniversary, a hen or stag trip, a family reunion or a retirement. Tell us the occasion and the date when you ask for a quote, and we pass it to the captain and crew.",
+      a: "Yes. On a private gulet charter the whole boat, crew and route belong to your group, with no other guests on board, so it works for a birthday, an anniversary, a hen or stag trip, a family reunion or a retirement. Tell us the occasion and the date when you ask for a quote: the chef bakes the birthday cake on board and the crew can decorate the boat for the evening.",
+    },
+    {
+      q: "Can we have a birthday cake, decorations or a DJ on the boat?",
+      a: "Yes. The chef bakes the birthday cake on board, along with cakes and Turkish börek for the day, and the crew decorates the boat to your wishes. For an extra charge we can also arrange a DJ party or bring live musicians on board for the birthday night. Tell us what you have in mind and we include it in your offer.",
     },
     {
       q: "How much does a birthday gulet trip cost per person?",
@@ -148,12 +152,12 @@ export default function BirthdayPage() {
         {hero && <Image src={hero} alt="Private gulet at anchor in a quiet Turkish bay, ready for a birthday celebration at sea" fill priority sizes="100vw" className="object-cover opacity-50" />}
         <div className="absolute inset-0 bg-gradient-to-b from-sea-950/70 via-sea-900/50 to-sea-950/80" />
         <div className="relative mx-auto max-w-5xl px-4 py-16 sm:py-24">
-          <Breadcrumbs items={[{ label: "Birthday Gulet Charter", href: BIRTHDAY_HREF }]} />
+          <Breadcrumbs items={[{ label: "Birthday Boat Trips", href: BIRTHDAY_HREF }]} />
           <p className="mt-6 font-display text-xl italic text-cream-100">A whole boat, your people, one week at sea</p>
-          <h1 className="mt-2 font-display text-4xl font-bold leading-tight sm:text-5xl">Birthday Gulet Charter: Celebrate Your 30th, 40th or 50th at Sea</h1>
+          <h1 className="mt-2 font-display text-4xl font-bold leading-tight sm:text-5xl">Birthday Boat Trips: Celebrate Your 30th, 40th or 50th at Sea</h1>
           <p className="mt-4 max-w-2xl text-lg text-white/90">
             Thirty, forty and fifty are the birthdays people most often ask us to plan on a boat. A private gulet gives your group its own crew,
-            its own route and a long table on deck under the stars. Below are the boats we suggest for each milestone and group size, the best
+            its own route, a cake baked on board and a long table on deck under the stars. Below are the boats we suggest for each milestone and group size, the best
             months in {Y} and how to plan the day itself.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
@@ -313,9 +317,16 @@ export default function BirthdayPage() {
               <li><strong>Göcek</strong> and <strong>Bozburun</strong> for a relaxed dinner ashore in a smaller harbour.</li>
               <li><strong>Kos</strong> or <strong>Symi</strong> for a Greek island evening, when the route crosses the border.</li>
             </ul>
+            <h3>What the crew prepares on board</h3>
+            <ul>
+              <li><strong>A birthday cake baked on board.</strong> The chef makes the cake in the galley, along with homemade cakes and Turkish börek for the day.</li>
+              <li><strong>Decorations to your wishes.</strong> Tell us the theme, colours or the name and age to show, and the crew decorates the boat for the evening.</li>
+              <li><strong>A DJ party or live music.</strong> For an extra charge we can arrange a DJ or bring musicians on board for the birthday night.</li>
+              <li><strong>Other special requests.</strong> Ask us about anything else you have in mind; we confirm what is possible and its cost in your offer.</li>
+            </ul>
             <p>
-              When you ask for a quote, mention the occasion, the group size, any children and any special diets. What each crew can arrange on
-              board differs from boat to boat, so ask us about anything you have in mind and we confirm it in your offer before you book.
+              When you ask for a quote, mention the occasion, the group size, any children and any special diets, so we can plan the menus and the
+              evening around them.
             </p>
           </section>
 
