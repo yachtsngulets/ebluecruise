@@ -192,8 +192,8 @@
   "lastmod": "2026-12-18"
  },
  "/all-boats/freedom": {
-  "hash": "6605802a3f5a50a9d4cde0fec3e02523a3f03e13",
-  "lastmod": "2026-12-18"
+  "hash": "9b8d043fb40a71c7ac326d3ebdd0ef17bbcaf9cd",
+  "lastmod": "2026-12-19"
  },
  "/all-boats/gazella": {
   "hash": "91c77a4dbc2807cd37f4efe34a5a76e6e5b46ea3",
@@ -236,8 +236,8 @@
   "lastmod": "2026-12-18"
  },
  "/all-boats/gul-sultan": {
-  "hash": "5668db5671827865e9efa0d3a5d2195195fa58b9",
-  "lastmod": "2026-12-18"
+  "hash": "e1c94d94e8c80029db161ae2c167defef1c562b1",
+  "lastmod": "2026-12-19"
  },
  "/all-boats/gumus-1": {
   "hash": "b5d22f27b8d6ae2c308c7a9fff61bae14a46993b",
@@ -288,12 +288,12 @@
   "lastmod": "2026-12-17"
  },
  "/all-boats/larin-su": {
-  "hash": "e5d7320213deb891fba19e33d8e734db70a8453f",
-  "lastmod": "2026-12-18"
+  "hash": "a6066652d090a0e63d1b542d806cb687fffa4cab",
+  "lastmod": "2026-12-19"
  },
  "/all-boats/libra": {
-  "hash": "18ee36a15ae0db932d8e1e5f9fa9f0377a257541",
-  "lastmod": "2026-12-18"
+  "hash": "ae8bbecd7b9053fe2e94f19b738bd7782406d158",
+  "lastmod": "2026-12-19"
  },
  "/all-boats/love-boat": {
   "hash": "2fd916fcb97dd1c730a314ad764d3ea7e43c47ad",
@@ -440,8 +440,8 @@
   "lastmod": "2026-12-17"
  },
  "/all-boats/salamander": {
-  "hash": "f3a4dceaf424f3f693ed0dcb19b51d3c7b72f778",
-  "lastmod": "2026-12-18"
+  "hash": "bcf0aea2308346767b736f19cd368e3e4692ecf7",
+  "lastmod": "2026-12-19"
  },
  "/all-boats/sanda-life": {
   "hash": "c1d70d2d73be7ac9901b9c8ed40f8b0e62cce60f",
@@ -480,8 +480,8 @@
   "lastmod": "2026-12-17"
  },
  "/all-boats/sun-world-8": {
-  "hash": "e5715bb83242b9d584e07880307ab34544d22693",
-  "lastmod": "2026-12-18"
+  "hash": "27ee7063d44067b22b7beccdcb441bd082299208",
+  "lastmod": "2026-12-19"
  },
  "/all-boats/tajna-mora": {
   "hash": "5026dd730c2af74796c098e850762c71b8079b61",
@@ -932,28 +932,28 @@
   "lastmod": "2026-12-17"
  },
  "/itineraries/croatia": {
-  "hash": "ec4350efa9dbf03586447601b796a7f4ee0aa394",
-  "lastmod": "2026-12-17"
+  "hash": "524f9e66c2938bce9cd7e057ef53dad789db4944",
+  "lastmod": "2026-12-19"
  },
  "/itineraries/croatia/dubrovnik": {
-  "hash": "d2cb39ced0a8c79f72185871aa5d93d37450445d",
-  "lastmod": "2026-12-17"
+  "hash": "736a538d19bdc12c3a69e0b24feb3bb0a9207523",
+  "lastmod": "2026-12-19"
  },
  "/itineraries/croatia/dubrovnik/from-dubrovnik-to-dubrovnik": {
-  "hash": "8392d16badb1aee6fff1c92f1558f42a9c28231d",
-  "lastmod": "2026-12-17"
+  "hash": "0fe66268feeb137be1911df4d034046dd623c0ba",
+  "lastmod": "2026-12-19"
  },
  "/itineraries/croatia/dubrovnik/from-dubrovnik-to-split": {
-  "hash": "696a5cab407b706cad889dea922e15a796ba9f13",
-  "lastmod": "2026-12-17"
+  "hash": "aad0c1a24ac43c000531020c74287682d5514162",
+  "lastmod": "2026-12-19"
  },
  "/itineraries/croatia/split": {
   "hash": "73677041f5bb7624605d8f513668103a658190df",
   "lastmod": "2026-12-17"
  },
  "/itineraries/croatia/split/from-split-to-dubrovnik": {
-  "hash": "7c06fc2e9cb1cce350438df5c567cb55fddae014",
-  "lastmod": "2026-12-17"
+  "hash": "6fef2e61fe3c5ce7b64b22c606fbb2fa9c1399d9",
+  "lastmod": "2026-12-19"
  },
  "/itineraries/croatia/split/from-split-to-split": {
   "hash": "2b88587bee1c5c718ff9aeff8aae6727a221bf35",
@@ -992,8 +992,8 @@
   "lastmod": "2026-12-17"
  },
  "/itineraries/turkey/bodrum": {
-  "hash": "bfdf1e0cf5b4868398a7d6f5829a8af57417b332",
-  "lastmod": "2026-12-17"
+  "hash": "7246e8fee601473974c62c47926a4016c5b303a4",
+  "lastmod": "2026-12-19"
  },
  "/itineraries/turkey/bodrum/from-bodrum-to-bozburun": {
   "hash": "9ae70236d60a1454b6ae285d0354a456e3bff45c",
@@ -1136,20 +1136,20 @@
   "lastmod": "2026-12-17"
  },
  "/places-to-visit/croatia": {
-  "hash": "33434637c7068125c18c178d915c5c71706d0a43",
-  "lastmod": "2026-12-17"
+  "hash": "525682a7609d23bafea03d2a60de379f9d61fe8d",
+  "lastmod": "2026-12-19"
  },
  "/places-to-visit/croatia/dubrovnik": {
-  "hash": "05451dfcc0c91b15341eccbeb3d7960126890df0",
+  "hash": "db909766026bbf5829f4778dd56590f0259ee930",
   "lastmod": "2026-12-19"
  },
  "/places-to-visit/croatia/split": {
-  "hash": "e60a6baeb73528ccb7f8f6ec6a5b3cfe309ec5fc",
+  "hash": "e282b3ff980de63bd67f11e06c5330ab3856ef64",
   "lastmod": "2026-12-19"
  },
  "/places-to-visit/greece": {
-  "hash": "95797cbf778a68300897a9c42d5f32e52e0999a2",
-  "lastmod": "2026-12-17"
+  "hash": "ed04d0a82c1b7b48ca707340a1ce66b8dc2fd4ab",
+  "lastmod": "2026-12-19"
  },
  "/places-to-visit/greece/kos": {
   "hash": "b5eb08d434c8e06660c6460c70136de54606a5bd",
@@ -1172,8 +1172,8 @@
   "lastmod": "2026-12-19"
  },
  "/places-to-visit/turkey": {
-  "hash": "966266d3f0187255ca7510bc9e5fd16f6c98b6ef",
-  "lastmod": "2026-12-17"
+  "hash": "addb442059c964cc8aba90834c5ef1600906ac74",
+  "lastmod": "2026-12-19"
  },
  "/places-to-visit/turkey/bedri-rahmi-bay": {
   "hash": "be56562788f740bd641d6ad7e999ea28f0269503",
