@@ -144,7 +144,7 @@ export default async function PlacePage({ params }: P) {
               <Link href={`/itineraries/turkey/${p.slug}`} className="font-semibold text-sea-700 underline">blue voyage from {p.name}</Link>.
             </p>
           )}
-          <ExploreLinks title={`Plan your ${p.name} blue cruise`} items={placeLinks(p)} />
+          <ExploreLinks title={`Plan your cruise from ${p.name}`} items={placeLinks(p)} />
         </div>
         <aside className="space-y-6">
           <SidebarSearch country={country} />
