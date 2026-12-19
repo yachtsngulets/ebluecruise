@@ -36,6 +36,8 @@ export const metadata: Metadata = {
 
 // Every enquiry button on this page goes to the page's own form, so the office knows the request came from here.
 const FORM = "#birthday-form";
+// "card": form beside the hero text. "band": wide form panel overlapping the bottom of the hero.
+const FORM_LAYOUT = "card" as "card" | "band";
 const quote = (boat?: string) => (boat ? `${BIRTHDAY_HREF}?boat=${encodeURIComponent(boat)}${FORM}` : FORM);
 
 const milestones: { band: BirthdayBand; age: string; title: string; text: string[] }[] = [
@@ -154,7 +156,8 @@ export default function BirthdayPage() {
       <section className="relative overflow-hidden bg-sea-900 text-white">
         {hero && <Image src={hero} alt="Private gulet at anchor in a quiet Turkish bay, ready for a birthday celebration at sea" fill priority sizes="100vw" className="object-cover opacity-50" />}
         <div className="absolute inset-0 bg-gradient-to-b from-sea-950/70 via-sea-900/50 to-sea-950/80" />
-        <div className="relative mx-auto max-w-5xl px-4 py-16 sm:py-24">
+        <div className={`relative mx-auto px-4 ${FORM_LAYOUT === "card" ? "grid max-w-6xl items-center gap-10 py-12 sm:py-16 lg:grid-cols-[1fr_420px]" : "max-w-5xl py-16 pb-28 sm:py-24 sm:pb-32"}`}>
+          <div>
           <Breadcrumbs items={[{ label: "Birthday Boat Trips", href: BIRTHDAY_HREF }]} />
           <p className="mt-6 font-display text-xl italic text-cream-100">A whole boat, your people, one week at sea</p>
           <h1 className="mt-2 font-display text-4xl font-bold leading-tight sm:text-5xl">Birthday Boat Trips: Celebrate Your 30th, 40th or 50th at Sea</h1>
@@ -164,11 +167,26 @@ export default function BirthdayPage() {
             months in {Y} and how to plan the day itself.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <a href={quote()} className="rounded-full bg-sun-400 px-6 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">Plan My Birthday Trip</a>
+            {FORM_LAYOUT === "band" && <a href={quote()} className="rounded-full bg-sun-400 px-6 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">Plan My Birthday Trip</a>}
             <a href="#boats" className="rounded-full border border-white/60 px-6 py-3 font-bold hover:bg-white/10">See the Boats</a>
           </div>
+          </div>
+          {FORM_LAYOUT === "card" && (
+            <div id="birthday-form" className="scroll-mt-28">
+              <Suspense fallback={null}>
+                <BirthdayQuoteForm layout="card" />
+              </Suspense>
+            </div>
+          )}
         </div>
       </section>
+      {FORM_LAYOUT === "band" && (
+        <section id="birthday-form" className="relative z-10 mx-auto -mt-20 max-w-6xl scroll-mt-28 px-4">
+          <Suspense fallback={null}>
+            <BirthdayQuoteForm layout="band" />
+          </Suspense>
+        </section>
+      )}
       <TrustBar />
 
       <div className="mx-auto grid max-w-6xl gap-12 px-4 py-12 lg:grid-cols-[1fr_340px]">
@@ -196,12 +214,6 @@ export default function BirthdayPage() {
                 just as well for an anniversary, a hen or stag week, a family reunion or a retirement.
               </p>
             </div>
-          </section>
-
-          <section id="birthday-form" className="scroll-mt-28">
-            <Suspense fallback={null}>
-              <BirthdayQuoteForm />
-            </Suspense>
           </section>
 
           <section id="boats" className="scroll-mt-28 space-y-10">
@@ -261,7 +273,12 @@ export default function BirthdayPage() {
               are higher than the starting price shown here. More than 36 guests? See tandem charters below. Fewer than six? Ask about smaller boats
               or a cabin on a <Link href="/cabin-charter" className="underline">cabin charter</Link>.<FxNote />
             </p>
-            <a href={FORM} className="mt-4 inline-block rounded-full bg-sun-400 px-6 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">Ask for These Boats</a>
+            {/* Second, horizontal form in the middle of the long page (Barış, 2026-12-19); same action and sourcePage as the hero form. */}
+            <div className="mt-8">
+              <Suspense fallback={null}>
+                <BirthdayQuoteForm layout="band" idPrefix="m" />
+              </Suspense>
+            </div>
           </section>
 
           <section>

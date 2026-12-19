@@ -12,7 +12,6 @@ const BIRTHDAY_HREF = "/birthday-boat-trips";
 const birthdayYear = 2027;
 
 const field = "w-full rounded-xl border border-sea-100 bg-white px-4 py-3 text-sea-950 outline-none focus:border-sea-500 focus:ring-2 focus:ring-sea-100";
-const label = "mb-1 block text-sm font-semibold text-sea-900";
 
 const OCCASIONS = ["30th birthday", "40th birthday", "50th birthday", "60th birthday", "Other birthday", "Anniversary", "Other celebration"];
 const MONTHS = ["May", "June", "July", "August", "September", "October"].map((m) => `${m} ${birthdayYear}`);
@@ -22,7 +21,7 @@ const EXTRAS = ["Birthday cake", "Decorations", "DJ party", "Live music"];
  * Quote form used only on the birthday page. It posts to the normal quote action with sourcePage = BIRTHDAY_HREF
  * and an "occasion" field, so the office email is marked as a birthday request.
  */
-export function BirthdayQuoteForm() {
+export function BirthdayQuoteForm({ layout = "card", idPrefix = "b" }: { layout?: "card" | "band"; idPrefix?: string }) {
   const [state, action, pending] = useActionState<QuoteState, FormData>(requestQuote, null);
   const boat = (useSearchParams().get("boat") ?? "").slice(0, 80);
 
@@ -56,91 +55,105 @@ export function BirthdayQuoteForm() {
   }
 
   const v = state?.status === "error" ? state.values : {};
+  const band = layout === "band";
+  const f = `${field} py-2.5`;
+  const lab = "mb-1 block text-xs font-semibold uppercase tracking-wide text-sea-900";
   return (
-    <form key={JSON.stringify(v)} action={action} className="space-y-5 rounded-2xl border-2 border-sun-400 bg-white p-6 shadow-md sm:p-8">
+    <form
+      key={JSON.stringify(v)}
+      action={action}
+      className={band ? "rounded-2xl bg-white p-5 shadow-xl ring-1 ring-sea-100 sm:p-6" : "rounded-2xl bg-white/95 p-5 text-left shadow-2xl ring-1 ring-white/40 backdrop-blur sm:p-6"}
+    >
       <input type="hidden" name="sourcePage" value={BIRTHDAY_HREF} />
       <input type="hidden" name="lang" value="en" />
       <input type="hidden" name="destination" value="Turkey" />
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
 
-      <div className="flex items-start gap-3">
-        <PartyPopper className="mt-1 shrink-0 text-coral-500" size={28} />
-        <div>
-          <p className="font-display text-2xl font-bold text-sea-900">Plan your birthday trip</p>
-          <p className="text-sm text-slate-600">Tell us the milestone, the month and how many are coming. We reply within 24 hours with boats that are free.</p>
-        </div>
+      <div className={band ? "mb-4 flex flex-wrap items-end justify-between gap-2" : "mb-4"}>
+        <p className="flex items-center gap-2 font-display text-2xl font-bold text-sea-900">
+          <PartyPopper className="text-coral-500" size={24} /> Plan your birthday trip
+        </p>
+        <p className="text-sm text-slate-600">Free quote within 24 hours. No obligation.</p>
       </div>
 
-      {boat && (
-        <div>
-          <label className={label} htmlFor="b-interest">Boat you are asking about</label>
-          <input id="b-interest" name="interest" defaultValue={v.interest ?? boat} className={`${field} bg-cream-50 font-semibold`} />
-        </div>
-      )}
+      {boat && <input type="hidden" name="interest" value={boat} />}
+      {boat && <p className="mb-3 rounded-lg bg-cream-50 px-3 py-2 text-sm text-sea-900">Boat: <strong>{boat}</strong></p>}
 
-      <div className="grid gap-5 sm:grid-cols-2">
-        <div>
-          <label className={label} htmlFor="b-occasion">What are you celebrating?</label>
-          <select id="b-occasion" name="occasion" defaultValue={v.occasion ?? ""} className={field}>
+      <div className={band ? "grid grid-cols-2 gap-3 lg:grid-cols-4" : "grid grid-cols-2 gap-3"}>
+        <div className={band ? "" : "col-span-2"}>
+          <label className={lab} htmlFor={`${idPrefix}-occasion`}>Celebrating</label>
+          <select id={`${idPrefix}-occasion`} name="occasion" defaultValue={v.occasion ?? ""} className={f}>
             <option value="">Choose…</option>
             {OCCASIONS.map((o) => <option key={o} value={o}>{o}</option>)}
           </select>
         </div>
         <div>
-          <label className={label} htmlFor="b-date">Date of the birthday or event</label>
-          <input id="b-date" name="celebrationDate" type="date" defaultValue={v.celebrationDate} className={field} />
-        </div>
-        <div>
-          <label className={label} htmlFor="b-month">Preferred month</label>
-          <select id="b-month" name="month" defaultValue={v.month ?? ""} className={field}>
+          <label className={lab} htmlFor={`${idPrefix}-month`}>Month</label>
+          <select id={`${idPrefix}-month`} name="month" defaultValue={v.month ?? ""} className={f}>
             <option value="">Not sure yet</option>
             {MONTHS.map((m) => <option key={m} value={m}>{m}</option>)}
           </select>
         </div>
         <div>
-          <label className={label} htmlFor="b-guests">Number of guests</label>
-          <input id="b-guests" name="guests" type="number" min={1} max={80} defaultValue={v.guests} placeholder="e.g. 12" className={field} />
+          <label className={lab} htmlFor={`${idPrefix}-guests`}>Guests</label>
+          <input id={`${idPrefix}-guests`} name="guests" type="number" min={1} max={80} defaultValue={v.guests} placeholder="e.g. 12" className={f} />
+        </div>
+        {band && (
+          <div>
+            <label className={lab} htmlFor={`${idPrefix}-date`}>Birthday date</label>
+            <input id={`${idPrefix}-date`} name="celebrationDate" type="date" defaultValue={v.celebrationDate} className={f} />
+          </div>
+        )}
+        <div>
+          <label className={lab} htmlFor={`${idPrefix}-name`}>Full name</label>
+          <input id={`${idPrefix}-name`} name="name" required autoComplete="name" defaultValue={v.name} className={f} />
+        </div>
+        <div>
+          <label className={lab} htmlFor={`${idPrefix}-email`}>Email</label>
+          <input id={`${idPrefix}-email`} name="email" type="email" required autoComplete="email" defaultValue={v.email} className={f} />
+        </div>
+        <div className="col-span-2">
+          <label className={lab} htmlFor={`${idPrefix}-phone`}>Phone / WhatsApp</label>
+          <PhoneField id={`${idPrefix}-phone`} required defaultNumber={(v.phone ?? "").replace(/^\+\d+\s*/, "")} className={f} />
         </div>
       </div>
 
-      <fieldset>
-        <legend className={label}>Would you like any extras? <span className="font-normal text-slate-500">(optional)</span></legend>
-        <div className="mt-1 flex flex-wrap gap-x-5 gap-y-2">
-          {EXTRAS.map((x) => (
-            <label key={x} className="flex items-center gap-2 text-sm text-slate-700">
-              <input type="checkbox" name="extras" value={x} defaultChecked={(v.extras ?? "").includes(x)} className="h-4 w-4 accent-sea-700" /> {x}
-            </label>
-          ))}
+      <details className="group mt-3 text-sm" open={Boolean(v.extras || v.message || v.celebrationDate)}>
+        <summary className="cursor-pointer list-none font-semibold text-sea-700 hover:text-coral-500">
+          <span className="group-open:hidden">{band ? "+ Add extras or a note" : "+ Add the birthday date, extras or a note"}</span>
+          <span className="hidden group-open:inline">{band ? "− Extras and note" : "− Birthday date, extras and note"}</span>
+        </summary>
+        <div className="mt-3 space-y-3">
+          {!band && (
+            <div>
+              <label className={lab} htmlFor={`${idPrefix}-date`}>Date of the birthday</label>
+              <input id={`${idPrefix}-date`} name="celebrationDate" type="date" defaultValue={v.celebrationDate} className={f} />
+            </div>
+          )}
+          <fieldset>
+            <legend className={lab}>Extras</legend>
+            <div className="flex flex-wrap gap-x-4 gap-y-1 pt-1">
+              {EXTRAS.map((x) => (
+                <label key={x} className="flex items-center gap-1.5 text-sm text-slate-700">
+                  <input type="checkbox" name="extras" value={x} defaultChecked={(v.extras ?? "").includes(x)} className="h-4 w-4 accent-sea-700" /> {x}
+                </label>
+              ))}
+            </div>
+          </fieldset>
+          <div>
+            <label className={lab} htmlFor={`${idPrefix}-message`}>Note</label>
+            <textarea id={`${idPrefix}-message`} name="message" rows={2} defaultValue={v.message} placeholder="Ages, children, a surprise, special diets, budget…" className={f} />
+          </div>
         </div>
-      </fieldset>
+      </details>
 
-      <div className="grid gap-5 border-t border-sea-100 pt-5 sm:grid-cols-2">
-        <div>
-          <label className={label} htmlFor="b-name">Full name</label>
-          <input id="b-name" name="name" required autoComplete="name" defaultValue={v.name} className={field} />
-        </div>
-        <div>
-          <label className={label} htmlFor="b-email">Email</label>
-          <input id="b-email" name="email" type="email" required autoComplete="email" defaultValue={v.email} className={field} />
-        </div>
-        <div className="sm:col-span-2">
-          <label className={label} htmlFor="b-phone">Phone / WhatsApp</label>
-          <PhoneField id="b-phone" required defaultNumber={(v.phone ?? "").replace(/^\+\d+\s*/, "")} className={field} />
-        </div>
-        <div className="sm:col-span-2">
-          <label className={label} htmlFor="b-message">Anything else? <span className="font-normal text-slate-500">(optional)</span></label>
-          <textarea id="b-message" name="message" rows={3} defaultValue={v.message} placeholder="Ages, children, a surprise for someone, special diets, your budget…" className={field} />
-        </div>
+      <div className={band ? "mt-4 grid items-center gap-3 lg:grid-cols-[1fr_280px]" : "mt-4 space-y-3"}>
+        <ConsentField compact />
+        <button disabled={pending} className="w-full rounded-full bg-sun-400 py-3 font-bold uppercase text-sea-950 transition hover:bg-sun-500 disabled:opacity-60">
+          {pending ? "Sending…" : "Check Boats for My Date"}
+        </button>
       </div>
-
-      <ConsentField />
-
-      {state?.status === "error" && <p className="rounded-lg bg-coral-500/10 p-3 text-sm font-semibold text-coral-500">{state.message}</p>}
-
-      <button disabled={pending} className="w-full rounded-full bg-sun-400 py-4 text-lg font-bold uppercase text-sea-950 transition hover:bg-sun-500 disabled:opacity-60">
-        {pending ? "Sending…" : "Check Boats for My Date"}
-      </button>
-      <p className="text-center text-xs text-slate-500">Free and without obligation. We never share your details.</p>
+      {state?.status === "error" && <p className="mt-3 rounded-lg bg-coral-500/10 p-3 text-sm font-semibold text-coral-500">{state.message}</p>}
     </form>
   );
 }
