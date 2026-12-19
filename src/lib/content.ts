@@ -30,8 +30,8 @@ export type Place = {
   seoTitle: string;
   seoDescription: string;
   body: string;
-  /** `more` is extra markdown shown under the answer (clipped with "Show more"); `schema: false` keeps an item out of the FAQPage. */
-  faq: { q: string; a: string; more?: string; schema?: boolean }[];
+  /** `more` is extra markdown shown under the answer (clipped with "Show more"); `schema: false` keeps an item out of the FAQPage; `body: true` shows it as an H3 inside the matching body section instead of the FAQ list. */
+  faq: { q: string; a: string; more?: string; schema?: boolean; body?: boolean }[];
 };
 
 export const routes = routesData as Route[];

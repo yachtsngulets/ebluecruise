@@ -20,6 +20,13 @@ import { countries, routeHref, countryName, getCountryPlace, placesIn, portName,
 import { Money } from "@/components/Money";
 import { alternatesFor } from "@/i18n/config";
 
+/** Puts `body: true` FAQ items as H3s at the end of the first section of the markdown (they stay in the FAQPage). */
+const withBodyQs = (md: string, faq: { q: string; a: string; body?: boolean }[]) => {
+  const qs = faq.filter((f) => f.body).map((f) => `### ${f.q}\n\n${f.a}\n`).join("\n");
+  if (!qs) return md;
+  const i = md.indexOf("\n## ", 1);
+  return i < 0 ? `${md}\n\n${qs}` : `${md.slice(0, i)}\n\n${qs}${md.slice(i)}`;
+};
 const TR_WHEN = "\n## When is the best time for a blue cruise in Turkey?";
 const GR_PLAN = "\n## Plan Your Greek Island Adventure";
 
@@ -71,7 +78,7 @@ export default async function CountryPlacesPage({ params }: PageProps<"/places-t
               )}
               <TurkeyPrices />
               <div className="mt-10">
-                <Prose>{TR_WHEN.trim() + p.body.split(TR_WHEN)[1]}</Prose>
+                <Prose>{withBodyQs(TR_WHEN.trim() + p.body.split(TR_WHEN)[1], p.faq)}</Prose>
               </div>
             </>
           ) : p && country === "greece" && p.body.includes(GR_PLAN) ? (
@@ -91,7 +98,7 @@ export default async function CountryPlacesPage({ params }: PageProps<"/places-t
             <div className="prose-ebc mt-10">
               <FaqJsonLd faq={qaSchema(p.faq)} />
               <h2>{n} blue cruise FAQ</h2>
-              {p.faq.map((f) => (
+              {p.faq.filter((f) => !f.body).map((f) => (
                 <div key={f.q}>
                   <h3>{f.q}</h3>
                   <p><InlineLinks text={f.a} /></p>

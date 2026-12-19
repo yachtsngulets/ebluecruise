@@ -150,6 +150,14 @@ function GuletSalesCopy() {
       a: "On a private gulet charter the whole boat is yours and you plan the route with your captain. On a cabin charter you book a single cabin and share the boat with other guests on a fixed route.",
     },
     {
+      q: "Can you hire a gulet for a birthday or celebration?",
+      a: "Yes, you can hire a gulet for a birthday, an anniversary, a hen or stag trip or any other celebration. On a private charter the whole boat belongs to your group, with no other guests on board. Mention the occasion and your group size in your [quote request](/get-a-quote), as it helps us choose the right boat and route.",
+    },
+    {
+      q: "Can you hire a private gulet for 4 days?",
+      a: "Yes, from April to June and from September to November some boats accept a private charter shorter than 7 nights, such as 4 days, depending on their other bookings. In July and August private charters are almost always 7 nights. Give your dates and length in your request and we check which boats accept it, or see our [short gulet charters](/3-nights-charter).",
+    },
+    {
       q: "How big is a luxury gulet?",
       a: `For a luxury gulet charter, look at the larger boats over 40 metres. They have more space on deck and room for more guests. In Turkey these boats start at around ${t.bigFrom ? euro(t.bigFrom) : "the top of our price range"} a week.`,
     },
@@ -157,7 +165,7 @@ function GuletSalesCopy() {
   const included = { q: "Are gulet holidays all inclusive?", a: "No. On most Turkish gulets the price covers the boat, crew, cruising fuel and port fees; food and drinks are paid from an [APA](/what-is-apa), which is topped up if it runs out and refunded if money is left. Marina entry in Göcek is extra on many boats. On some luxury yachts and motor yachts, and on all bareboats and catamarans, every running cost, cruising fuel included, is paid from an APA; each boat page shows which applies. Whether you call it gulet hire or a gulet rental, your offer lists every item. For one price for everything, see our [all inclusive gulet cruise](/all-inclusive-gulet-cruise-bodrum) from Bodrum." };
   return (
     <div className="prose-ebc mt-14 max-w-3xl">
-      <FaqJsonLd faq={[...qaSchema([included]), ...faq]} />
+      <FaqJsonLd faq={qaSchema([included, ...faq])} />
       <h2>Private and luxury gulet charter</h2>
       <p>
         On a private gulet charter the whole boat is yours: the cabins, the decks and a crew of captain, cook and deckhands who look after the
@@ -191,7 +199,7 @@ function GuletSalesCopy() {
       {faq.map((f) => (
         <div key={f.q}>
           <h3>{f.q}</h3>
-          <p>{f.a}</p>
+          <p><InlineLinks text={f.a} /></p>
         </div>
       ))}
     </div>

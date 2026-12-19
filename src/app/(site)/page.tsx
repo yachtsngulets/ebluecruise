@@ -16,6 +16,7 @@ import { YachtSearch } from "@/components/YachtSearch";
 import { collectionHref, collections, collectionYachts } from "@/lib/collections";
 import { searchBoats } from "@/components/SidebarSearch";
 import { routes, yachts } from "@/lib/content";
+import { sleepsGroup } from "@/lib/guest-fit";
 import { formatPostDate, newestPosts, postHref } from "@/lib/blog";
 import { LOW_SEASON_HREF, lowSeasonRows, lowSeasonYear } from "@/lib/low-season";
 import { alternatesFor } from "@/i18n/config";
@@ -108,6 +109,7 @@ export const metadata: Metadata = {
 const homeFaq: { q: string; a: string; link?: { href: string; text: string } }[] = (() => {
   const t = indexSummary(indexRows());
   const g = guletGuestRange();
+  const big16 = yachts.filter((y) => y.country === "turkey" && sleepsGroup(y, 16)).length;
   return [
     {
       q: "Is a blue cruise right for me?",
@@ -121,8 +123,8 @@ const homeFaq: { q: string; a: string; link?: { href: string; text: string } }[]
     },
     {
       q: "How many people can a gulet take?",
-      a: `Most gulets we list in Turkey take ${g.low} to ${g.high} guests. Smaller boats suit a family or two couples, larger ones a big group of friends. Every boat page shows its guests and cabins.`,
-      link: { href: "/gulet-charter", text: "Compare gulets" },
+      a: `Most gulets we list in Turkey take ${g.low} to ${g.high} guests. Smaller boats suit a family or two couples, larger ones a big group of friends. ${big16 ? `For a group of 16 adults or more, ${big16} of the boats we list in Turkey take 16 guests or more. ` : ""}Every boat page shows its guests and cabins.`,
+      link: big16 ? { href: "/all-boats?country=turkey&guests=16", text: "See the boats for 16 or more guests" } : { href: "/gulet-charter", text: "Compare gulets" },
     },
     { q: "Where does a blue cruise start?", a: "In Turkey the main ports are Bodrum, Marmaris, Göcek and Fethiye. In Greece cruises start from Kos, Rhodes and Corfu, and in Croatia from Split and Dubrovnik." },
   ];
