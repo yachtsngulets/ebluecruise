@@ -24,7 +24,9 @@ export async function generateMetadata({ params }: PageProps<"/itineraries/[coun
     const gulets = yachts.filter((y) => y.country === country && y.port === port && y.type === "Gulet").length;
     const rounded = gulets >= 10 ? Math.floor(gulets / 10) * 10 : 5;
     const lead = gulets >= 5 ? `${rounded}+ Gulets, Routes` : "Routes, Boats, Prices";
-    let full = `${n} Blue Cruise & Gulet Charter: ${lead} | eBlueCruise`;
+    let full = hub.leadTitle
+      ? `Blue Cruise ${n}: Gulet Charter & ${port === "gocek" ? "Boat Trips" : "Cruises"} | eBlueCruise`
+      : `${n} Blue Cruise & Gulet Charter: ${lead} | eBlueCruise`;
     if (full.length > 60) full = full.replace(", Routes", "").replace(", Prices", "");
     return {
       title: { absolute: full },

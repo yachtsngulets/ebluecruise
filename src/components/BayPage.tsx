@@ -163,7 +163,7 @@ export function BayPage({ bay }: { bay: Bay }) {
             </div>
           ) : (
             <p className="text-slate-700">
-              None of our set routes includes {bay.name} yet, but your captain can add it to a private charter. See the <Link href={hub.href} className="font-semibold text-sea-700 underline">{hub.label}</Link> page for routes nearby.
+              None of our set routes includes {bay.name} yet, but your captain can add it to a private charter. See the <Link href={hub.href} className="font-semibold text-sea-700 underline">{hub.label.replace(/^(Blue|Gulet)/, (m) => m.toLowerCase())}</Link> page for routes nearby.
             </p>
           )}
           <p className="mt-6 text-slate-700">

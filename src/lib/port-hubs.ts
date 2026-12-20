@@ -26,6 +26,10 @@ export type PortHub = {
   weather: string;
   /** Slug of the place guide. */
   guide: string;
+  /** Routes from a nearby port that sail this port's waters, shown under the hub's own routes ("port/slug"). */
+  nearRoutes?: string[];
+  /** H1 and title lead with "Blue Cruise {Name}" (Barış 2026-12-20, Marmaris and Göcek). */
+  leadTitle?: boolean;
 };
 
 export const portHubs: PortHub[] = [
@@ -53,7 +57,8 @@ export const portHubs: PortHub[] = [
     port: "marmaris",
     name: "Marmaris",
     intro:
-      "Marmaris sits in a deep natural harbour ringed by pine-covered mountains, where the Aegean meets the Mediterranean. Its marinas are a major base for gulets and yachts, which makes it one of the most flexible places to start a blue cruise from Turkey. A blue cruise from Marmaris can head east to Ekincik, Dalyan and Göcek, south into the quiet gulfs of the Bozburun peninsula, or across to the Greek islands of Symi and Rhodes. A Marmaris gulet charter gives your group the whole boat with its crew, on a route you plan with your captain.",
+      "Marmaris sits in a deep natural harbour ringed by pine-covered mountains, where the Aegean meets the Mediterranean. Its marinas are a major base for gulets and yachts, which makes it one of the most flexible places to start a blue cruise from Turkey. A blue cruise from Marmaris can head east to Ekincik, Dalyan and Göcek, south into the quiet gulfs of the Bozburun peninsula, or across to the Greek islands of Symi and Rhodes. A Marmaris gulet charter gives your group the whole boat with its crew, on a route you plan with your captain. A Marmaris blue cruise usually boards at Netsel Marina or Marmaris Yacht Marina, about 1.5 hours by road from Dalaman Airport.",
+    leadTitle: true,
     coast:
       "The Hisarönü and Yeşilova gulfs around Bozburun and Selimiye are among the most sheltered waters on the coast. Heading east, you reach ancient Loryma at Bozukkale, Serçe Harbour, Ekincik and the Dalyan river, then the Göcek islands. Marmaris also has bareboat sailing yachts and catamarans for experienced sailors.",
     cabins: [],
@@ -116,7 +121,9 @@ export const portHubs: PortHub[] = [
     port: "gocek",
     name: "Göcek",
     intro:
-      "Göcek is a small, stylish yachting village at the head of the Gulf of Fethiye, about 25 minutes from Dalaman Airport. Six marinas, calm water and the 12 Islands on its doorstep make it one of the easiest and most sheltered places to start, especially for families. A blue cruise from Göcek can stay among the islands and bays of the gulf, or sail east along the Lycian coast to Kaş and Kekova. A Göcek gulet charter gives your group the whole boat with its captain and crew, with the shortest airport transfer of any major port in Turkey.",
+      "Göcek is a small, stylish yachting village at the head of the Gulf of Fethiye, about 25 minutes from Dalaman Airport. Six marinas, calm water and the 12 Islands on its doorstep make it one of the easiest and most sheltered places to start, especially for families. A blue cruise from Göcek can stay among the islands and bays of the gulf, or sail east along the Lycian coast to Kaş and Kekova. A Göcek gulet charter gives your group the whole boat with its captain and crew, with the shortest airport transfer of any major port in Turkey. A Göcek blue cruise boards at one of the village marinas, such as D-Marin Göcek or Skopea Marina.",
+    leadTitle: true,
+    nearRoutes: ["fethiye/from-fethiye-to-gocek-islands-and-return-to-fethiye", "fethiye/from-fethiye-to-gocek"],
     coast:
       "The 12 Islands include the Yassıca Islands with their shallow turquoise water, Tersane Island with its old ruins, Cleopatra's Bath with its sunken Roman remains, and the sheltered bays of Göbün, Sarsala and Bedri Rahmi. To the west, the Dalyan river and its rock tombs are an easy trip from Ekincik.",
     cabins: [],
@@ -124,6 +131,10 @@ export const portHubs: PortHub[] = [
     nearCabins: ["bodrum-gokova-6-nights", "bodrum-karacasogut-3-nights"],
     threeNights: true,
     questions: [
+      {
+        q: "What boat trips can you take from Göcek?",
+        a: "From Göcek you can take a day boat trip around the 12 Islands, a private 3 night charter in spring or autumn, or a full week by gulet. A week usually combines the Yassıca Islands, Tersane Island and Cleopatra's Bath with Fethiye, or sails east towards Kaş and Kekova. See the [Göcek to Kaş and Kekova route](/itineraries/turkey/gocek/from-gocek-to-kas-and-kekova).",
+      },
       {
         q: "Why do so many gulet cruises start in Göcek?",
         a: "Mainly because Göcek is close to Dalaman Airport, about 25 minutes by road, and opens straight onto the sheltered bays of the 12 Islands, where the sea stays calm. Six marinas make boarding easy. Marina entry in Göcek is extra on many boats, and your offer shows whether it applies. Compare the [routes from Göcek](/itineraries/turkey/gocek/from-gocek-to-gocek).",

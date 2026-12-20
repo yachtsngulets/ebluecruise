@@ -21,6 +21,12 @@ import { getTerms, type CharterTerms } from "@/lib/charter-terms";
 import { getSpecs } from "@/lib/specs";
 import { getDescription } from "@/lib/descriptions";
 import { greekClearedLine } from "@/lib/greek-islands-rule";
+
+/** Rotating anchor to the port hub, so the exact "{Port} blue cruise" phrase stays at about a quarter of the links. */
+const hubAnchor = (slug: string, where: string) => {
+  const list = [`${where} blue cruise`, `blue cruise from ${where}`, `gulet cruises from ${where}`, `all routes from ${where}`];
+  return list[[...slug].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % list.length];
+};
 import { ExploreLinks } from "@/components/ExploreLinks";
 import { boatLinks } from "@/lib/internal-links";
 import { euro, fromLabel, getPrice } from "@/lib/prices";
@@ -394,7 +400,7 @@ export default async function YachtPage({ params }: P) {
               </ul>
               <p className="mt-4 text-slate-700">
                 Routes, boats and prices for every start from {where}:{" "}
-                <Link href={`/itineraries/${y.country}/${y.port}`} className="font-semibold text-sea-700 underline">{where} blue cruise</Link>.
+                <Link href={`/itineraries/${y.country}/${y.port}`} className="font-semibold text-sea-700 underline">{hubAnchor(y.slug, where)}</Link>.
               </p>
             </section>
           )}

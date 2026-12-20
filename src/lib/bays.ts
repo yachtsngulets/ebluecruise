@@ -42,4 +42,10 @@ export const getBay = (country: string, slug: string) => bays.find((b) => b.coun
 export const bayRoutes = (b: Bay) => b.routes.map((s) => routes.find((r) => r.slug === s)).filter((r) => r !== undefined);
 export const baysForPort = (port: string) => bays.filter((b) => b.port === port || (port === "gocek" && b.guide === "gocek"));
 export const baysForGuide = (guide: string) => bays.filter((b) => b.guide === guide || (guide === "kas" && b.slug === "kekova-sunken-city"));
-export const bayHub = (b: Bay) => ({ href: `/itineraries/${b.country}/${b.port}`, label: `${portName(b.port)} blue cruise` });
+/** Link to the bay's port hub; the label rotates per bay so the exact "{Port} blue cruise" phrase is not on every bay page. */
+export const bayHub = (b: Bay) => {
+  const p = portName(b.port);
+  const labels = [`${p} blue cruise`, `Blue cruise from ${p}`, `Gulet cruises from ${p}`];
+  const i = [...b.slug].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % labels.length;
+  return { href: `/itineraries/${b.country}/${b.port}`, label: labels[i] };
+};

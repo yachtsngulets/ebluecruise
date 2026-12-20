@@ -10,7 +10,7 @@ import { SidebarSearch } from "@/components/SidebarSearch";
 import placeMaps from "@/content/place-maps.json";
 import { FaqJsonLd } from "@/components/FaqJsonLd";
 import { CabinCruiseCard } from "@/components/CabinCruiseCard";
-import { routeHref, routesIn, yachts, type Route } from "@/lib/content";
+import { getRoute, portName, routeHref, routesIn, yachts, type Route } from "@/lib/content";
 import { euro, getPrice } from "@/lib/prices";
 import { getCabinCruise, fromPrice, eur, cabinYear, type CabinCruise } from "@/lib/cabin-cruises";
 import { type PortHub } from "@/lib/port-hubs";
@@ -86,6 +86,8 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
   const shown = fleet.filter((y) => y.images.length > 0).slice(0, SHOW_BOATS);
   const stats = priceStats(fleet);
   const guletStats = priceStats(fleet.filter((y) => y.category === "gulet"));
+  const fethiyeGulets = hub.port === "gocek" ? priceStats(yachts.filter((y) => y.country === country && y.port === "fethiye" && y.category === "gulet")) : null;
+  const nearRoutes = (hub.nearRoutes ?? []).map((k) => getRoute(country, k.split("/")[0], k.split("/")[1])).filter((r): r is Route => !!r);
   const gallery = hubGallery(fleet);
   const cabins = hub.cabins.map(getCabinCruise).filter(Boolean) as CabinCruise[];
   const nearCabins = cabins.length ? [] : ((hub.nearCabins ?? []).map(getCabinCruise).filter(Boolean) as CabinCruise[]);
@@ -132,14 +134,31 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
           : []),
   ];
 
+  /** Live-priced search questions shown as H2s with the hub's own questions. */
+  const liveQs: { q: string; a: string }[] = [
+    ...(hub.port === "marmaris" && guletStats
+      ? [{
+          q: "Can you hire a gulet from Marmaris for a week?",
+          a: `Yes, you can hire a gulet from Marmaris for a week, with the whole boat, captain and crew for your group. Across the ${guletStats.count} gulets based in Marmaris with weekly prices, a week costs from ${euro(guletStats.min)} to ${euro(guletStats.max)}. On most Turkish gulets cruising fuel and port fees are included; food and drinks are added as a package or paid on board.`,
+        }]
+      : []),
+    ...(hub.port === "gocek" && fethiyeGulets
+      ? [{
+          q: "Can you hire a private gulet in Göcek?",
+          a: `Yes. Only a few boats on our site are based in Göcek itself, but many gulets from nearby Fethiye cruise the 12 Islands, and boarding in Göcek can often be arranged on request. Across the ${fethiyeGulets.count} Fethiye gulets with weekly prices, a week costs from ${euro(fethiyeGulets.min)} to ${euro(fethiyeGulets.max)}. Marina entry in Göcek is extra on many boats.`,
+        }]
+      : []),
+  ];
+  const hubQs = [...liveQs, ...(hub.questions ?? [])];
+
   const mapVersion = (placeMaps as Record<string, string>)[hub.guide];
   const sec = "mt-12 mb-5 font-display text-2xl font-bold text-sea-900";
 
   return (
     <>
-      <FaqJsonLd faq={[...faq, ...qaSchema(hub.questions ?? [])]} />
+      <FaqJsonLd faq={[...faq, ...qaSchema(hubQs)]} />
       <PageHero
-        title={`${n} Blue Cruise`}
+        title={hub.leadTitle ? `Blue Cruise ${n}` : `${n} Blue Cruise`}
         subtitle={`${list.length} gulet routes, ${hub.fleetFrom ? `boats from nearby ${fleetName}` : `${fleet.length} boats based in ${n}`} and weekly prices for a private charter.`}
         crumbs={[
           { label: "Itineraries", href: "/itineraries" },
@@ -169,6 +188,22 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
               </Link>
             ))}
           </div>
+          {nearRoutes.length > 0 && (
+            <>
+              <p className="mt-6 text-slate-700">Boats from nearby {portName(nearRoutes[0].port)} also sail these weeks through the waters around {n}:</p>
+              <div className="mt-4 grid gap-5 sm:grid-cols-2">
+                {nearRoutes.map((r) => (
+                  <Link key={r.slug} href={routeHref(r)} className="block rounded-xl border border-sea-100 bg-white p-5 shadow-sm transition hover:shadow-md">
+                    <p className="text-xs font-semibold uppercase tracking-wider text-coral-500">
+                      {r.nights} nights · {r.roundTrip ? "Round trip" : "One way"} · from {portName(r.port)}
+                    </p>
+                    <p className="mt-1 font-display text-xl font-bold text-sea-900">{r.name}</p>
+                    <p className="mt-2 text-sm text-slate-600">{routeLine(r)}</p>
+                  </Link>
+                ))}
+              </div>
+            </>
+          )}
           <PinImage id={`hub-${hub.port}`} className="mt-8" />
 
           <h2 className={sec}>{n} blue cruise prices</h2>
@@ -291,7 +326,7 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
               )}
             </p>
           </div>
-          <QuestionAnswers items={hub.questions} schema={false} />
+          <QuestionAnswers items={hubQs} schema={false} />
 
           <h2 className={sec}>Best time for a {n} blue cruise</h2>
           <div className="prose-ebc">
