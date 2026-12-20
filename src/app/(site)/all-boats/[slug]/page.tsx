@@ -20,6 +20,7 @@ import { PricesLink } from "@/components/PricesLink";
 import { getTerms, type CharterTerms } from "@/lib/charter-terms";
 import { getSpecs } from "@/lib/specs";
 import { getDescription } from "@/lib/descriptions";
+import { greekClearedLine } from "@/lib/greek-islands-rule";
 import { ExploreLinks } from "@/components/ExploreLinks";
 import { boatLinks } from "@/lib/internal-links";
 import { euro, fromLabel, getPrice } from "@/lib/prices";
@@ -263,6 +264,7 @@ export default async function YachtPage({ params }: P) {
             </dl>
             <div className="prose-ebc mt-6">
               {(getDescription(y.slug) ?? y.summary) && <p>{getDescription(y.slug) ?? y.summary}</p>}
+              {greekClearedLine(y.slug, y.name) && <p>{greekClearedLine(y.slug, y.name)}</p>}
             </div>
             {caribbeanWinterBoats.has(y.slug) && (
               <Link href={CARIBBEAN_HREF} className="mt-5 flex items-center justify-between gap-4 rounded-xl bg-sea-900 p-5 text-white hover:bg-sea-700">
