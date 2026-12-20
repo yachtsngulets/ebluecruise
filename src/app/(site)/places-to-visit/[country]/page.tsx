@@ -18,6 +18,7 @@ import { bayHref, bays } from "@/lib/bays";
 import { euro, getPrice } from "@/lib/prices";
 import { countries, routeHref, countryName, getCountryPlace, placesIn, portName, routesIn, yachts } from "@/lib/content";
 import { Money } from "@/components/Money";
+import { GREEK_ISLANDS_RULE } from "@/lib/greek-islands-rule";
 import { alternatesFor } from "@/i18n/config";
 
 /** Puts `body: true` FAQ items as H3s at the end of the first section of the markdown (they stay in the FAQPage). */
@@ -399,6 +400,7 @@ function GreeceFaq() {
         <div key={f.q}>
           <h3>{f.q}</h3>
           <p><InlineLinks text={f.a} /></p>
+          {f.q.startsWith("Can you hire a gulet for a Greek island") && <p>{GREEK_ISLANDS_RULE}</p>}
         </div>
       ))}
     </div>

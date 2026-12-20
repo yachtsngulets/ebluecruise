@@ -13,6 +13,7 @@ import { TrustBar } from "@/components/TrustBar";
 import { YachtCard } from "@/components/YachtCard";
 import { RouteCard } from "@/components/RouteCard";
 import { guideAnchor, TRAVEL_PORTS } from "@/lib/internal-links";
+import { GREEK_ISLANDS_SHORT } from "@/lib/greek-islands-rule";
 import { boatsForRoute, countryName, getPlace, placeHref, getRoute, portName, routeHref, routes, routesIn, type Route } from "@/lib/content";
 import { site } from "@/lib/site";
 import routeMaps from "@/content/route-maps.json";
@@ -161,6 +162,9 @@ export default async function RoutePage({ params }: P) {
           <ol className="space-y-6 border-l-2 border-sun-400 pl-8">
             {r.days.slice(mid).map((d) => <Day key={d.day} d={d} />)}
           </ol>
+          {r.country === "turkey" && r.slug.includes("dodecanese") && (
+            <p className="mt-8 text-slate-700">{GREEK_ISLANDS_SHORT}</p>
+          )}
           <p className="mt-8 rounded-xl bg-cream-100 p-4 text-sm">
             Itineraries are a guide. Your captain may adjust the daily route for weather and sea conditions, and private charters
             can be tailored to your group.
