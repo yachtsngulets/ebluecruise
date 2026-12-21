@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Quote, Star } from "lucide-react";
-import { GOOGLE_URL, reviews, type Review } from "@/lib/testimonials";
+import { GOOGLE_RATING, GOOGLE_URL, reviews, type Review } from "@/lib/testimonials";
 
 /**
  * Homepage guest reviews: three real quotes as cards (grid from sm, swipe row on phones).
@@ -37,7 +37,7 @@ export function HomeReviews() {
                 <Star key={i} className="h-4 w-4 fill-current" />
               ))}
             </span>
-            <span className="text-sm text-slate-600">on Google: reviews of Mirya Yachting, the company behind eBlueCruise</span>
+            <span className="text-sm text-slate-600">on Google from {GOOGLE_RATING.count} reviews of Mirya Yachting, the company behind eBlueCruise</span>
           </span>
         </a>
 

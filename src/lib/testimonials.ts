@@ -4,6 +4,9 @@ export const GOOGLE_REVIEW_URL = "https://g.page/r/CYSR4k946FhpEBM/review";
 
 export const GOOGLE_URL = "https://maps.google.com/?cid=7591072775366939012";
 
+/** Mirya Yachting's Google rating as shown on Google Maps; checked by hand, update when it changes. */
+export const GOOGLE_RATING = { score: "4.8", count: 39, checked: "2026-12-21" };
+
 export type Review = { text: string; name: string; from?: string; boat: string; slug?: string; country: string };
 
 // Verbatim from guest messages published on miryaguletcharter.com/gulet-tour-reviews and Google.

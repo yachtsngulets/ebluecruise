@@ -32,7 +32,7 @@ const de: Content = {
     whyEyebrow: "Warum ebluecruise.com?",
     whyTitle: "Ihr Ansprechpartner vor Ort seit 2011",
     why: [
-      { title: "Bestpreis-Garantie", text: "Sie buchen direkt beim Vermittler vor Ort, ohne Zwischenhändler. Die Preise auf dieser Seite sind die echten Wochenpreise für das ganze Boot." },
+      { title: "Direkte Preise", text: "Sie buchen direkt beim Vermittler vor Ort, ohne Zwischenhändler. Die Preise auf dieser Seite sind die echten Wochenpreise für das ganze Boot." },
       { title: "Persönlich geprüft", text: "Wir kennen jede Gulet, jeden Kapitän und jede Küche. Wir empfehlen nur Boote, auf denen wir selbst mitfahren würden." },
       { title: "Alles organisiert", text: "Transfer vom Flughafen, Einschiffung, Wünsche zum Essen: Ein fester Ansprechpartner kümmert sich vom ersten Kontakt bis zum letzten Tag." },
       { title: "Küche an Bord", text: "Der Koch kocht jeden Tag frisch mit Zutaten aus der Region, abgestimmt auf Ihre Gruppe, auch vegetarisch oder für Kinder." },
@@ -485,7 +485,7 @@ const de: Content = {
   quote: {
     meta: {
       title: "Angebot für Ihre Blaue Reise anfordern | eBlueCruise",
-      description: "Kostenloses Angebot für eine Gulet mit Crew in der Türkei: Reisezeit und Gruppe angeben, in 24 Stunden passende Yachten mit Verfügbarkeit und Bestpreis erhalten.",
+      description: "Kostenloses Angebot für eine Gulet mit Crew in der Türkei: Reisezeit und Gruppe angeben, in 24 Stunden passende Yachten mit Verfügbarkeit und Preisen erhalten.",
     },
     crumb: "Angebot anfordern",
     h1: "Kostenloses Angebot für Ihre Blaue Reise",

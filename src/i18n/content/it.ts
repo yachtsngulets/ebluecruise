@@ -32,7 +32,7 @@ const it: Content = {
     whyEyebrow: "Perché ebluecruise.com?",
     whyTitle: "Il tuo riferimento sul posto dal 2011",
     why: [
-      { title: "Miglior prezzo garantito", text: "Prenoti direttamente dal broker locale, senza intermediari. I prezzi su questo sito sono le tariffe settimanali reali per l'intera barca." },
+      { title: "Prezzi diretti", text: "Prenoti direttamente dal broker locale, senza intermediari. I prezzi su questo sito sono le tariffe settimanali reali per l'intera barca." },
       { title: "Barche ispezionate", text: "Conosciamo ogni caicco, ogni capitano e ogni cucina. Proponiamo solo barche su cui saliremmo noi stessi." },
       { title: "Tutto organizzato", text: "Transfer dall'aeroporto, imbarco, richieste per i pasti: un unico referente ti segue dal primo contatto all'ultimo giorno." },
       { title: "Cucina di bordo", text: "Il cuoco prepara ogni giorno piatti freschi con ingredienti locali, pensati per il tuo gruppo, anche vegetariani o per bambini." },
@@ -485,11 +485,11 @@ const it: Content = {
   quote: {
     meta: {
       title: "Richiedi un preventivo per la tua crociera in caicco | eBlueCruise",
-      description: "Preventivo gratuito per un caicco con equipaggio in Turchia: indica date e gruppo e ricevi entro 24 ore le barche adatte con disponibilità e miglior prezzo.",
+      description: "Preventivo gratuito per un caicco con equipaggio in Turchia: indica date e gruppo e ricevi entro 24 ore le barche adatte con disponibilità e prezzi.",
     },
     crumb: "Richiedi preventivo",
     h1: "Preventivo gratuito per la tua crociera in caicco",
-    sub: "Due minuti per compilarlo. Entro 24 ore ricevi le barche adatte, la disponibilità e il miglior prezzo, scelti da un broker che conosce ogni barca.",
+    sub: "Due minuti per compilarlo. Entro 24 ore ricevi le barche adatte, la disponibilità e i prezzi, scelti da un broker che conosce ogni barca.",
     sideH: "Su cosa puoi contare",
     side: [
       "Risposta entro 24 ore, da un broker in carne e ossa",

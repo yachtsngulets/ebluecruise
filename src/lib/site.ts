@@ -26,7 +26,7 @@ export const trustPoints = [
   { title: "Since 2011", text: "15 seasons of blue cruises" },
   { title: "Inspected yachts", text: "Every boat personally checked" },
   { title: "Reply in 24 hours", text: "Hand-picked options, fast" },
-  { title: "Best rate guarantee", text: "Direct, transparent pricing" },
+  { title: "Direct prices", text: "Real rates, extras listed" },
 ];
 
 export type NavItem = { label: string; href: string; children?: NavItem[]; indent?: boolean };

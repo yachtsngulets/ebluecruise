@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Anchor, BedDouble, CheckCircle2, MessageCircle, Ruler, Ship, Users } from "lucide-react";
+import { Anchor, BedDouble, CheckCircle2, MessageCircle, Ruler, Ship, Star, Users } from "lucide-react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { BrokerCard } from "@/components/BrokerCard";
 import { NewsletterBox } from "@/components/NewsletterBox";
@@ -9,7 +9,9 @@ import { TrustBar } from "@/components/TrustBar";
 import { GalleryGrid, GalleryHero, GalleryProvider } from "@/components/YachtGallery";
 import { YachtCard } from "@/components/YachtCard";
 import { countryName, getYacht, portName, routeHref, routesIn, yachtHref, yachts, type Yacht } from "@/lib/content";
-import { reviewsFor } from "@/lib/testimonials";
+import { GOOGLE_RATING, GOOGLE_URL, reviewsFor } from "@/lib/testimonials";
+import { isPick, PICKS_YEAR } from "@/lib/picks";
+import { isOwnFleet } from "@/lib/own-fleet";
 import { FaqJsonLd } from "@/components/FaqJsonLd";
 import { site } from "@/lib/site";
 import { getCategory } from "@/lib/categories";
@@ -233,6 +235,11 @@ export default async function YachtPage({ params }: P) {
           <Breadcrumbs items={[{ label: "All Boats", href: "/all-boats" }, { label: cat.label, href: cat.path }, { label: y.name, href: yachtHref(y) }]} />
           <div className="order-3 mt-5 flex flex-wrap items-end justify-between gap-4 lg:order-none lg:mt-4">
             <div>
+              {isPick(y.slug) && (
+                <Link href="/#picks-title" className="mb-2 inline-block rounded-full bg-sun-400 px-3 py-1 text-xs font-bold uppercase tracking-wider text-sea-950 hover:bg-sun-500">
+                  Our {PICKS_YEAR} pick
+                </Link>
+              )}
               <p className="text-sm font-semibold uppercase tracking-wider text-sun-400">{y.type} · {where}, {countryName(y.country)}</p>
               <h1 className="mt-1 font-display text-4xl font-bold sm:text-5xl">{y.name} {typeWord(y)}</h1>
               <BoatChips y={y} crew={crew} />
@@ -240,6 +247,16 @@ export default async function YachtPage({ params }: P) {
                 <PricesLink className="mt-3 inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-1.5 text-sm font-bold hover:bg-white/25">
                   From <Money eur={price!.from!} /> / {price!.unit} <span className="font-semibold text-sun-400">· See all prices</span>
                 </PricesLink>
+              )}
+              {/* Company rating on Google (Mirya Yachting runs eBlueCruise). Shown as a link only: no rating schema, it is not this boat's score. */}
+              <a href={GOOGLE_URL} target="_blank" rel="noopener noreferrer" className="mt-3 flex items-center gap-1.5 text-sm text-white/85 hover:text-white">
+                <Star size={15} className="fill-sun-400 text-sun-400" aria-hidden="true" />
+                <span><b className="text-white">{GOOGLE_RATING.score}</b> on Google · {GOOGLE_RATING.count} guest reviews of our company</span>
+              </a>
+              {isOwnFleet(y.slug) && (
+                <a href="#prices" className="mt-2 flex items-center gap-1.5 text-sm font-semibold text-white hover:underline">
+                  <CheckCircle2 size={15} className="text-sun-400" aria-hidden="true" /> Best rate guarantee: we run this boat ourselves
+                </a>
               )}
             </div>
             <div className="hidden flex-wrap gap-2 lg:flex">
@@ -313,6 +330,12 @@ export default async function YachtPage({ params }: P) {
             {price && (price.from || pricedRows.length > 0) && (
               <p className="mt-3 text-sm text-slate-600">
                 Prices are per week for the whole {selfSail ? "yacht" : "boat"}, in euros.{price.note ? ` ${price.note}` : ""} The final rate depends on your dates and is confirmed in your offer.<FxNote />
+              </p>
+            )}
+            {isOwnFleet(y.slug) && (
+              <p className="mt-3 rounded-xl border border-sun-400 bg-cream-50 p-4 text-sm text-slate-700">
+                <b className="text-sea-900">Best rate guarantee.</b> {y.name} is one of the gulets we operate ourselves, so you book
+                directly with the operator at the owner’s own price. It is the lowest rate you will find for this boat.
               </p>
             )}
             <Link href={quote} className="mt-4 inline-block rounded-full bg-sun-400 px-6 py-2.5 font-bold uppercase text-sea-950 hover:bg-sun-500 lg:hidden">Check availability</Link>
@@ -405,7 +428,7 @@ export default async function YachtPage({ params }: P) {
             </section>
           )}
 
-          {guestReviews.length > 0 && (
+          {guestReviews.length > 0 ? (
             <section>
               <h2 className="font-display text-3xl font-bold text-sea-900">Guest reviews</h2>
               <ul className="mt-5 grid gap-4 sm:grid-cols-2">
@@ -422,6 +445,22 @@ export default async function YachtPage({ params }: P) {
                 <Link href="/reviews/new" className="font-semibold text-sea-700 underline">Leave a review</Link>.
               </p>
             </section>
+          ) : (
+            // No review of this boat yet: point to the company's Google reviews instead of repeating other boats' quotes.
+            <aside className="rounded-2xl border border-sea-100 bg-cream-50 p-5">
+              <a href={GOOGLE_URL} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 hover:underline">
+                <span className="font-display text-3xl font-bold text-sea-900">{GOOGLE_RATING.score}</span>
+                <span className="flex text-sun-400" aria-hidden="true">
+                  {[0, 1, 2, 3, 4].map((i) => <Star key={i} size={16} className="fill-current" />)}
+                </span>
+                <span className="text-sm text-slate-600">{GOOGLE_RATING.count} reviews on Google</span>
+              </a>
+              <p className="mt-3 text-sm text-slate-700">
+                Reviews of Mirya Yachting, the company behind eBlueCruise. Guest stories from other boats are on our{" "}
+                <Link href="/testimonials" className="font-semibold text-sea-700 underline">testimonials</Link> page. Sailed on {y.name}?{" "}
+                <Link href="/reviews/new" className="font-semibold text-sea-700 underline">Leave a review</Link>.
+              </p>
+            </aside>
           )}
 
           <section id="faq" className="scroll-mt-32">
