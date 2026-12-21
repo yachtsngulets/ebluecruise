@@ -33,7 +33,7 @@ const es: Content = {
     whyEyebrow: "¿Por qué ebluecruise.com?",
     whyTitle: "Tu contacto local desde 2011",
     why: [
-      { title: "Mejor precio garantizado", text: "Reservas directamente con el bróker local, sin intermediarios. Los precios de esta web son las tarifas semanales reales del barco entero." },
+      { title: "Precios directos", text: "Reservas directamente con el bróker local, sin intermediarios. Los precios de esta web son las tarifas semanales reales del barco entero." },
       { title: "Barcos inspeccionados", text: "Conocemos cada goleta, cada capitán y cada cocina. Solo te proponemos barcos en los que navegaríamos nosotros." },
       { title: "Todo organizado", text: "Traslado desde el aeropuerto, embarque, peticiones para las comidas: una sola persona te atiende desde el primer contacto hasta el último día." },
       { title: "Cocina a bordo", text: "El cocinero prepara cada día platos frescos con productos locales, pensados para tu grupo, también vegetarianos o para niños." },
@@ -486,11 +486,11 @@ const es: Content = {
   quote: {
     meta: {
       title: "Pide presupuesto para tu crucero en goleta | eBlueCruise",
-      description: "Presupuesto gratis para una goleta con tripulación en Turquía: indica fechas y grupo y recibe en 24 horas los barcos adecuados con disponibilidad y el mejor precio.",
+      description: "Presupuesto gratis para una goleta con tripulación en Turquía: indica fechas y grupo y recibe en 24 horas los barcos adecuados con disponibilidad y precios.",
     },
     crumb: "Pedir presupuesto",
     h1: "Presupuesto gratis para tu crucero en goleta",
-    sub: "Dos minutos para rellenarlo. En 24 horas recibes los barcos adecuados, la disponibilidad y el mejor precio, elegidos por un bróker que conoce cada barco.",
+    sub: "Dos minutos para rellenarlo. En 24 horas recibes los barcos adecuados, la disponibilidad y los precios, elegidos por un bróker que conoce cada barco.",
     sideH: "Con qué puedes contar",
     side: [
       "Respuesta en 24 horas, de una persona real",

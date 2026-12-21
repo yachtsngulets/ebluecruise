@@ -11,6 +11,7 @@ import { YachtCard } from "@/components/YachtCard";
 import { countryName, getYacht, portName, routeHref, routesIn, yachtHref, yachts, type Yacht } from "@/lib/content";
 import { GOOGLE_RATING, GOOGLE_URL, reviewsFor } from "@/lib/testimonials";
 import { isPick, PICKS_YEAR } from "@/lib/picks";
+import { isOwnFleet } from "@/lib/own-fleet";
 import { FaqJsonLd } from "@/components/FaqJsonLd";
 import { site } from "@/lib/site";
 import { getCategory } from "@/lib/categories";
@@ -252,6 +253,11 @@ export default async function YachtPage({ params }: P) {
                 <Star size={15} className="fill-sun-400 text-sun-400" aria-hidden="true" />
                 <span><b className="text-white">{GOOGLE_RATING.score}</b> on Google · {GOOGLE_RATING.count} guest reviews of our company</span>
               </a>
+              {isOwnFleet(y.slug) && (
+                <a href="#prices" className="mt-2 flex items-center gap-1.5 text-sm font-semibold text-white hover:underline">
+                  <CheckCircle2 size={15} className="text-sun-400" aria-hidden="true" /> Best rate guarantee: we run this boat ourselves
+                </a>
+              )}
             </div>
             <div className="hidden flex-wrap gap-2 lg:flex">
               <Link href={quote} className="rounded-full bg-sun-400 px-6 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">Check Availability</Link>
@@ -324,6 +330,12 @@ export default async function YachtPage({ params }: P) {
             {price && (price.from || pricedRows.length > 0) && (
               <p className="mt-3 text-sm text-slate-600">
                 Prices are per week for the whole {selfSail ? "yacht" : "boat"}, in euros.{price.note ? ` ${price.note}` : ""} The final rate depends on your dates and is confirmed in your offer.<FxNote />
+              </p>
+            )}
+            {isOwnFleet(y.slug) && (
+              <p className="mt-3 rounded-xl border border-sun-400 bg-cream-50 p-4 text-sm text-slate-700">
+                <b className="text-sea-900">Best rate guarantee.</b> {y.name} is one of the gulets we operate ourselves, so you book
+                directly with the operator at the owner’s own price. It is the lowest rate you will find for this boat.
               </p>
             )}
             <Link href={quote} className="mt-4 inline-block rounded-full bg-sun-400 px-6 py-2.5 font-bold uppercase text-sea-950 hover:bg-sun-500 lg:hidden">Check availability</Link>

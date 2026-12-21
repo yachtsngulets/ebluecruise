@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 const promises = [
   { icon: Clock, title: "Reply within 24 hours", text: "A real broker answers, not a bot." },
   { icon: Sparkles, title: "Hand-picked options", text: "Boats that fit your group, dates and taste." },
-  { icon: Wallet, title: "Best rate guarantee", text: "Direct prices with no hidden extras." },
+  { icon: Wallet, title: "Direct prices", text: "Real weekly rates, every extra listed in your offer." },
   { icon: ShieldCheck, title: "Licensed agency", text: "TÜRSAB licence 11615, safe payments." },
 ];
 

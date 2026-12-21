@@ -54,8 +54,9 @@ const featuredRoutes = ["from-bodrum-to-gokova-and-return-to-bodrum", "from-marm
 
 const why = [
   {
-    title: "Best Rate Guaranteed",
-    text: "Enjoy premium charter service at guaranteed lowest market rates. You get the best price for your private blue cruise, guaranteed.",
+    // "Best rate guarantee" only for the boats we operate ourselves (Barış, 2026-12-21): see src/lib/own-fleet.ts.
+    title: "Direct, Clear Prices",
+    text: "The weekly prices on our boat pages are real rates, and every extra is listed in your offer. On the gulets we run ourselves, Kaptan Mehmet Bugra, Prenses Esila and Prenses Bugce, we guarantee the best rate.",
   },
   {
     title: "Sail & Stay Tours",
