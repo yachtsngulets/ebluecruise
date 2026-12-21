@@ -15,6 +15,11 @@ import { YachtCard } from "@/components/YachtCard";
 import { ExploreLinks } from "@/components/ExploreLinks";
 import { placeLinks } from "@/lib/internal-links";
 import placeMaps from "@/content/place-maps.json";
+import placePhotos from "@/content/place-photos.json";
+import { PhotoFigure } from "@/components/PhotoFigure";
+import type { BayImage } from "@/lib/bays";
+
+const photosFor = (slug: string) => (placePhotos as Record<string, BayImage[]>)[slug] ?? [];
 import { BayPage } from "@/components/BayPage";
 import { bayHref, bays, baysForGuide, getBay } from "@/lib/bays";
 import { countryName, getPlace, placeHref, places, placesIn, routes, yachtsNear } from "@/lib/content";
@@ -34,7 +39,13 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   if (bay) return { title: { absolute: bay.seoTitle }, description: bay.seoDescription, alternates: { canonical: bayHref(bay) } };
   const p = getPlace(country, place);
   if (!p) return {};
-  return { title: { absolute: `${p.seoTitle} | eBlueCruise` }, description: p.seoDescription, alternates: { canonical: placeHref(p) } };
+  const photo = photosFor(p.slug)[0];
+  return {
+    title: { absolute: `${p.seoTitle} | eBlueCruise` },
+    description: p.seoDescription,
+    alternates: { canonical: placeHref(p) },
+    openGraph: photo ? { images: [{ url: photo.src, width: photo.width, height: photo.height, alt: photo.alt }] } : undefined,
+  };
 }
 
 export default async function PlacePage({ params }: P) {
@@ -123,6 +134,7 @@ export default async function PlacePage({ params }: P) {
 
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 lg:grid-cols-[1fr_340px]">
         <div className="space-y-6">
+          {photosFor(p.slug)[0] && <PhotoFigure im={photosFor(p.slug)[0]} first />}
           {p.faq.slice(0, half).map((f) => <Section key={f.q} f={f} />)}
           <NewsletterBox source={`place:${p.slug}`} />
           {p.faq.slice(half).map((f) => <Section key={f.q} f={f} />)}
