@@ -1,0 +1,146 @@
+{
+ "kos": [
+  {
+   "src": "/places/kos-1.webp",
+   "alt": "Kos Town harbour on a calm morning",
+   "width": 1280,
+   "height": 852,
+   "author": "Asurnipal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kos-Harbour-05ASD.jpg"
+  }
+ ],
+ "mykonos": [
+  {
+   "src": "/places/mykonos-1.webp",
+   "alt": "The windmills above Mykonos Town seen from the sea",
+   "width": 1280,
+   "height": 799,
+   "author": "Julian Lupyan",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Windmills_of_Mykonos,_2024.jpg"
+  }
+ ],
+ "patmos": [
+  {
+   "src": "/places/patmos-1.webp",
+   "alt": "The Monastery of Saint John above the white houses of Chora, Patmos",
+   "width": 1280,
+   "height": 960,
+   "author": "Chris Vlachos",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Chora-of-Patmos.JPG"
+  }
+ ],
+ "rhodes": [
+  {
+   "src": "/places/rhodes-1.webp",
+   "alt": "Medieval walls and the Palace of the Grand Master in Rhodes Old Town",
+   "width": 1280,
+   "height": 785,
+   "author": "Julian Lupyan",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Fortifications_of_the_Medieval_City_of_Rhodes_Viewed_from_the_East.jpg"
+  }
+ ],
+ "santorini": [
+  {
+   "src": "/places/santorini-1.webp",
+   "alt": "White houses and blue domes on the caldera edge in Santorini",
+   "width": 1280,
+   "height": 918,
+   "author": "Berard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Imerovigli_02.jpg"
+  }
+ ],
+ "split": [
+  {
+   "src": "/places/split-1.webp",
+   "alt": "Aerial view of Firule beach and the Split coastline",
+   "width": 1280,
+   "height": 853,
+   "author": "dronepicr",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Firule_Beach_with_a_view_to_Marina_Zenta_in_Split,_Croatia_(48608227168).jpg"
+  }
+ ],
+ "dubrovnik": [
+  {
+   "src": "/places/dubrovnik-1.webp",
+   "alt": "Aerial view of Dubrovnik's walled old town on the Adriatic",
+   "width": 1280,
+   "height": 512,
+   "author": "Chensiyuan, edited by Bammesk",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1_dubrovnik_pano_-_edit1.jpg"
+  }
+ ],
+ "bodrum": [
+  {
+   "src": "/places/bodrum-1.webp",
+   "alt": "Gulets sailing in front of Bodrum Castle",
+   "width": 1280,
+   "height": 771,
+   "author": "Serhio Magpie",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bodrum_Castle_(2017).jpg"
+  }
+ ],
+ "gokova": [
+  {
+   "src": "/places/gokova-1.webp",
+   "alt": "Pine forest running down to clear water in the Gulf of Gökova",
+   "width": 1280,
+   "height": 855,
+   "author": "Oregon State University",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gokova_Bay,_Turkey,_marine_protected_area_(53649987193).jpg"
+  }
+ ],
+ "marmaris": [
+  {
+   "src": "/places/marmaris-1.webp",
+   "alt": "Marmaris harbour with gulets at anchor and mountains behind",
+   "width": 1280,
+   "height": 556,
+   "author": "Mstyslav Chernov",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Marmaris_harbor_(aerial_view),_Mu%C4%9Fla_Province,_southwest_Turkey,_Mediterranean.jpg"
+  }
+ ],
+ "fethiye": [
+  {
+   "src": "/places/fethiye-1.webp",
+   "alt": "Yachts and sailboats in Fethiye harbour",
+   "width": 1280,
+   "height": 853,
+   "author": "Alet123",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fethiye_bay_by_oldypak_lp_photo.jpg"
+  }
+ ],
+ "kas": [
+  {
+   "src": "/places/kas-1.webp",
+   "alt": "Boats in Kaş harbour below the mountains",
+   "width": 1280,
+   "height": 868,
+   "author": "HALUK COMERTEL",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:KA%C5%9E_-_panoramio_-_HALUK_COMERTEL_(1).jpg"
+  }
+ ]
+}

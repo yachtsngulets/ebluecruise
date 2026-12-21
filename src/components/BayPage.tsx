@@ -1,6 +1,5 @@
 import { QuestionAnswers } from "@/components/QuestionAnswers";
 import Link from "next/link";
-import Image from "next/image";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { BrokerCard } from "@/components/BrokerCard";
 import { InlineLinks } from "@/components/InlineLinks";
@@ -8,10 +7,11 @@ import { SidebarSearch } from "@/components/SidebarSearch";
 import { TrustBar } from "@/components/TrustBar";
 import { YachtCard } from "@/components/YachtCard";
 import placeMaps from "@/content/place-maps.json";
-import { bayHref, bayHub, bayRoutes, bays, baysForGuide, type Bay, type BayImage } from "@/lib/bays";
+import { bayHref, bayHub, bayRoutes, bays, baysForGuide, type Bay } from "@/lib/bays";
 import { guideAnchor, TRAVEL_PORTS } from "@/lib/internal-links";
 import { countryName, getPlace, placeHref, portName, routeHref, yachtsNear } from "@/lib/content";
 import { site } from "@/lib/site";
+import { PhotoFigure as Figure } from "@/components/PhotoFigure";
 
 const sec = "mt-12 mb-4 font-display text-2xl font-bold text-sea-900";
 
@@ -23,27 +23,6 @@ const TURKEY_LINKS = [
   "See the [Turkey destination guide](/places-to-visit/turkey) for the other regions you can combine on the same cruise.",
 ];
 const turkeyLink = (bay: Bay) => TURKEY_LINKS[Math.max(0, bays.filter((b) => b.country === "turkey").indexOf(bay)) % TURKEY_LINKS.length];
-
-function Figure({ im, first }: { im: BayImage; first?: boolean }) {
-  return (
-    <figure>
-      <Image
-        src={im.src}
-        alt={im.alt}
-        width={im.width}
-        height={im.height}
-        priority={first}
-        sizes="(min-width: 1024px) 720px, 100vw"
-        className="h-auto w-full rounded-2xl"
-      />
-      <figcaption className="mt-2 text-xs text-slate-500">
-        Photo: {im.author},{" "}
-        <a href={im.licenseUrl} target="_blank" rel="nofollow noopener noreferrer license" className="underline">{im.license}</a>, via{" "}
-        <a href={im.source} target="_blank" rel="nofollow noopener noreferrer" className="underline">Wikimedia Commons</a>
-      </figcaption>
-    </figure>
-  );
-}
 
 export function BayPage({ bay }: { bay: Bay }) {
   const country = bay.country;
