@@ -326,7 +326,7 @@ export default function HomePage() {
               crews we know and good value for what you get. Tell us your dates and we will check these first.
             </p>
           </div>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
             {pickYachts.map((y, i) => <YachtCard key={y.slug} yacht={y} index={i} />)}
           </div>
         </div>
