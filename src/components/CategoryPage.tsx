@@ -15,6 +15,9 @@ import { CategoryBoats } from "@/components/CategoryBoats";
 import { collections } from "@/lib/collections";
 import { boatCategories, getCategory } from "@/lib/categories";
 import { countryName, yachts } from "@/lib/content";
+import { boatCabins, boatGuests } from "@/lib/guest-fit";
+import { priceStats } from "@/components/PortHubPage";
+import { cabinFrom } from "@/lib/cabin-cruises";
 import type { Metadata } from "next";
 import { Money } from "@/components/Money";
 import { alternatesFor } from "@/i18n/config";
@@ -137,6 +140,21 @@ function turkishGuletPrices() {
   };
 }
 
+
+/** Live group-size facts for Turkish gulets: cabins, guests and length bands (Batch 6 questions). */
+function guletSizeFacts() {
+  const gs = yachts.filter((y) => y.country === "turkey" && y.category === "gulet");
+  const cab = (y: (typeof gs)[number]) => boatCabins(y);
+  const band = (lo: number, hi: number) => {
+    const b = gs.filter((y) => cab(y) >= lo && cab(y) <= hi);
+    const len = b.map((y) => y.lengthM).filter((x): x is number => !!x).toSorted((a, c) => a - c);
+    const guests = b.map((y) => boatGuests(y));
+    return { count: b.length, lenMin: len[0], lenMax: len[len.length - 1], gMin: Math.min(...guests), gMax: Math.max(...guests) };
+  };
+  const small = priceStats(yachts.filter((y) => y.country === "turkey" && ["gulet", "trawler", "motorsailer", "motor-yacht"].includes(y.category) && boatCabins(y) > 0 && boatCabins(y) <= 3));
+  return { total: gs.length, four: gs.filter((y) => cab(y) >= 4).length, eight: gs.filter((y) => cab(y) >= 8).length, small: band(3, 4), mid: band(5, 6), big: band(7, 8), smallFrom: small?.min ?? null };
+}
+
 function GuletSalesCopy() {
   const t = turkishGuletPrices();
   const ix = indexSummary(indexRows());
@@ -158,10 +176,29 @@ function GuletSalesCopy() {
       a: `For a luxury gulet charter, look at the larger boats over 40 metres. They have more space on deck and room for more guests. In Turkey these boats start at around ${t.bigFrom ? euro(t.bigFrom) : "the top of our price range"} a week.`,
     },
   ];
+  const z = guletSizeFacts();
+  const groupQs = [
+    {
+      q: "Is a gulet good for a group of couples?",
+      a: `Yes, a gulet suits a group of couples well, because most gulet cabins are double cabins with their own bathroom, so every couple has a private room. Four couples fit a four-cabin gulet, and ${z.four} of the ${z.total} gulets we list in Turkey have four cabins or more; ${z.eight} have eight or more, enough for eight couples. See [boats for 8 guests](/all-boats?country=turkey&guests=8).`,
+    },
+    {
+      q: "Can two people hire a private gulet?",
+      a: `Yes, two people can hire a private gulet or a small motor boat, with the whole boat and crew to themselves. The smallest crewed boats we list in Turkey, with up to three cabins, start from ${z.smallFrom ? euro(z.smallFrom) : "the lower end of our range"} a week for the whole boat. To share the cost, book a single cabin on a [cabin charter](/cabin-charter) from ${euro(cabinFrom(3))} per person for 3 nights.`,
+    },
+    {
+      q: "What size gulet do you need for your group?",
+      a: `Count about one cabin per couple or pair of friends: among the gulets we list in Turkey, those with 3 to 4 cabins take ${z.small.gMin} to ${z.small.gMax} guests and measure ${z.small.lenMin} to ${z.small.lenMax} metres; 5 to 6 cabins take ${z.mid.gMin} to ${z.mid.gMax} guests (${z.mid.lenMin} to ${z.mid.lenMax} m); 7 to 8 cabins take ${z.big.gMin} to ${z.big.gMax} guests. [Filter boats by group size](/all-boats?country=turkey&guests=12).`,
+    },
+    {
+      q: "What are the best gulet cruises in Turkey?",
+      a: "The best gulet cruises in Turkey depend on the coast you want: Bodrum and the pine bays of the Gulf of Gökova, Marmaris with the quiet villages of Bozburun and Hisarönü, or Fethiye and Göcek with the sheltered 12 Islands and the Lycian coast. Each week can be shaped around your group. Compare the routes from [Bodrum](/itineraries/turkey/bodrum), [Marmaris](/itineraries/turkey/marmaris) and [Göcek](/itineraries/turkey/gocek).",
+    },
+  ];
   const included = { q: "Are gulet holidays all inclusive?", a: "No. On most Turkish gulets the price covers the boat, crew, cruising fuel and port fees; food and drinks are paid from an [APA](/what-is-apa), which is topped up if it runs out and refunded if money is left. Marina entry in Göcek is extra on many boats. On some luxury yachts and motor yachts, and on all bareboats and catamarans, every running cost, cruising fuel included, is paid from an APA; each boat page shows which applies. Whether you call it gulet hire or a gulet rental, your offer lists every item. For one price for everything, see our [all inclusive gulet cruise](/all-inclusive-gulet-cruise-bodrum) from Bodrum." };
   return (
     <div className="prose-ebc mt-14 max-w-3xl">
-      <FaqJsonLd faq={qaSchema([included, ...faq])} />
+      <FaqJsonLd faq={qaSchema([included, ...faq, ...groupQs])} />
       <h2>Private and luxury gulet charter</h2>
       <p>
         On a private gulet charter the whole boat is yours: the cabins, the decks and a crew of captain, cook and deckhands who look after the
@@ -192,6 +229,7 @@ function GuletSalesCopy() {
       <p>
         <InlineLinks text={included.a} />
       </p>
+      <div className="not-prose"><QuestionAnswers items={groupQs} schema={false} /></div>
       <h2>Gulet charter FAQ</h2>
       {faq.map((f) => (
         <div key={f.q}>

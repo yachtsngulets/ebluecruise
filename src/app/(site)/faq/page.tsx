@@ -23,6 +23,7 @@ const groups: { title: string; items: { q: string; a: string; hub?: boolean }[] 
       { q: "When is the best time for a blue cruise in Turkey?", a: "May, June, September and October bring warm water and quieter bays. See [when to go in Turkey](/places-to-visit/turkey).", hub: true },
       { q: "Where does a blue cruise start?", a: "Mainly in Bodrum, Marmaris, Göcek and Fethiye in Turkey, Kos, Rhodes and Corfu in Greece, and Split and Dubrovnik in Croatia. Start planning on our [blue cruise](/) page.", hub: true },
       { q: "How long is a typical cruise?", a: "Most private charters are 7 nights, Saturday to Saturday. In spring and autumn many yachts also accept 3 to 5 night charters. Cabin charters run for 3, 6 or 7 nights on fixed dates." },
+      { q: "Do you work with travel agents?", a: "Yes, we work with travel agents as well as with guests who book directly. Agents can send us their clients' dates, group size and wishes, and we reply with the boats that are available. Travel agents are welcome; [send us a request](/get-a-quote)." },
       { q: "Can we choose our own route?", a: "On a private charter, yes. The captain shapes the route around your wishes and the weather. Cabin charters follow a fixed weekly route." },
     ],
   },

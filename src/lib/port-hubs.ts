@@ -83,6 +83,10 @@ export const portHubs: PortHub[] = [
     threeNights: true,
     questions: [
       {
+        q: "Can you do a one-way gulet cruise from Fethiye to Kaş?",
+        a: "A one-way gulet cruise from Fethiye to Kaş is possible only if we find a boat willing to sail one way, so it cannot be guaranteed for every date. Most boats return to Fethiye, which is why our set week is a round trip that still reaches Kaş, Kalkan and Kekova. See the [Fethiye, Kaş and Kekova route](/itineraries/turkey/fethiye/from-fethiye-to-kas-kalkan-kekova-and-return-to-fethiye).",
+      },
+      {
         q: "How long does it take to sail from Fethiye to Göcek?",
         a: "On our gulet route, sailing one way from Fethiye to Göcek takes seven nights, with a swim stop and a night in a different bay each day. On the way you pass Ölüdeniz, [Gemiler Island](/places-to-visit/turkey/gemiler-island), Cold Water Bay and the bays of the Göcek gulf before you disembark in Göcek harbour. See the [Fethiye to Göcek route](/itineraries/turkey/fethiye/from-fethiye-to-gocek).",
       },

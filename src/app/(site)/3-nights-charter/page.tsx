@@ -95,6 +95,10 @@ const faq = [
     a: "In July and August almost all gulets only take weekly charters, usually Saturday to Saturday. 3 night charters are offered in April, May, June, September, October and November. In some cases a short gap between two weekly bookings opens up in high season, so it is always worth asking.",
   },
   {
+    q: "Can you hire a gulet for 5 nights?",
+    a: "Yes, in April, May, June, September, October and November some gulets accept a private charter of 5 nights, depending on the bookings before and after. In July and August private charters are almost always 7 nights. Send us your dates and the number of nights, and we ask the boats in your area which ones accept it.",
+  },
+  {
     q: "Why can't I see a list of boats for 3 night charters?",
     a: "Each yacht owner decides week by week whether to accept a short charter, depending on the bookings before and after. Instead of showing a list that changes every day, we check the fleet for your exact dates and send you the boats that are really available.",
   },
