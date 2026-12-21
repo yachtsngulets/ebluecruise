@@ -12,6 +12,7 @@ import { TrustBar } from "@/components/TrustBar";
 import { HomeReviews } from "@/components/HomeReviews";
 import Image from "next/image";
 import { YachtCard } from "@/components/YachtCard";
+import { PICKS, PICKS_YEAR } from "@/lib/picks";
 import { YachtSearch } from "@/components/YachtSearch";
 import { collectionHref, collections, collectionYachts } from "@/lib/collections";
 import { searchBoats } from "@/components/SidebarSearch";
@@ -32,8 +33,12 @@ const featuredYachts = [
   "queen-of-salmakis", "deep-water", "king-of-the-sea",
   "rara-avis", "maia", "son-de-mar",
 ]
+  // Boats already in "Our 2027 picks" above are not repeated here.
+  .filter((s) => !PICKS.includes(s))
   .map((s) => yachts.find((y) => y.slug === s))
   .filter((y) => y !== undefined);
+// "Our 2027 picks" (Barış, 2026-12-21), in his order.
+const pickYachts = PICKS.map((s) => yachts.find((y) => y.slug === s)).filter((y) => y !== undefined);
 // Low season promo: median May/October saving vs peak week, from prices.json (same figure as the low season page).
 const lowSeasonSave = (() => {
   const a = lowSeasonRows().map((r) => r.save).toSorted((x, y) => x - y);
@@ -303,6 +308,25 @@ export default function HomePage() {
                 </span>
               </div>
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Our 2027 picks: a short editor's list chosen by Barış, so first-time visitors have a place to start. */}
+      <section className="bg-cream-100 py-16" aria-labelledby="picks-title">
+        <div className="mx-auto max-w-7xl px-4">
+          <div className="mb-10 text-center">
+            <p className="text-sm font-semibold uppercase tracking-widest text-sea-500">Our {PICKS_YEAR} Picks</p>
+            <h2 id="picks-title" className="mt-2 font-display text-3xl font-bold text-sea-900 sm:text-4xl">
+              The Boats We Would Book Ourselves in {PICKS_YEAR}
+            </h2>
+            <p className="mx-auto mt-4 max-w-3xl text-slate-700">
+              Out of every boat we list, these are the {pickYachts.length} we know best and recommend first: boats we have inspected,
+              crews we know and good value for what you get. Tell us your dates and we will check these first.
+            </p>
+          </div>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {pickYachts.map((y, i) => <YachtCard key={y.slug} yacht={y} index={i} />)}
           </div>
         </div>
       </section>
