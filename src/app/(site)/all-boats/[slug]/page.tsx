@@ -21,7 +21,7 @@ import { PriceBox } from "@/components/PriceBox";
 import { PricesLink } from "@/components/PricesLink";
 import { getTerms, type CharterTerms } from "@/lib/charter-terms";
 import { getSpecs } from "@/lib/specs";
-import { getDescription } from "@/lib/descriptions";
+import { getDescription, toParagraphs } from "@/lib/descriptions";
 import { greekClearedLine } from "@/lib/greek-islands-rule";
 
 /** Rotating anchor to the port hub, so the exact "{Port} blue cruise" phrase stays at about a quarter of the links. */
@@ -192,7 +192,7 @@ export default async function YachtPage({ params }: P) {
     ...(asProduct
       ? { category: `${y.type} charter`, additionalProperty: props.map((p) => ({ "@type": "PropertyValue", ...(p as object) })) }
       : { serviceType: `${y.type} charter`, areaServed: `${where}, ${countryName(y.country)}`, provider: { "@type": "Organization", name: site.name, url: site.url } }),
-    description: getDescription(y.slug) ?? y.summary ?? `${y.type} for private blue cruise charter in ${where}.`,
+    description: getDescription(y.slug)?.replace(/\s*\n+\s*/g, " ") ?? y.summary ?? `${y.type} for private blue cruise charter in ${where}.`,
     // The same ebluecruise.com image URLs as the page and the image sitemap, so Google ties the photos to this page.
     image: photos.map(pageImageUrl),
     ...(asProduct ? { brand: { "@type": "Organization", name: site.name } } : {}),
@@ -287,7 +287,7 @@ export default async function YachtPage({ params }: P) {
               ))}
             </dl>
             <div className="prose-ebc mt-6">
-              {(getDescription(y.slug) ?? y.summary) && <p>{getDescription(y.slug) ?? y.summary}</p>}
+              {toParagraphs(getDescription(y.slug) ?? y.summary ?? "").map((p) => <p key={p}>{p}</p>)}
               {greekClearedLine(y.slug, y.name) && <p>{greekClearedLine(y.slug, y.name)}</p>}
             </div>
             {caribbeanWinterBoats.has(y.slug) && (
