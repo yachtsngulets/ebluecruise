@@ -14,12 +14,12 @@ export function IntlFloating({ lang }: { lang: Lang }) {
         <Link href={pathFor("quote", lang)} className="flex-1 rounded-full bg-sun-400 py-3 text-center font-bold uppercase text-sea-950">
           {ui(lang).getQuote}
         </Link>
-        <a href={wa} className="rounded-full bg-[#25D366] px-5 py-3 font-bold text-white">WhatsApp</a>
+        <a href={wa} rel="nofollow noopener noreferrer" className="rounded-full bg-[#25D366] px-5 py-3 font-bold text-white">WhatsApp</a>
       </div>
       <a
         href={wa}
         target="_blank"
-        rel="noopener"
+        rel="nofollow noopener"
         aria-label={c.waLabel}
         className="fixed bottom-6 right-6 z-40 hidden h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-xl transition hover:scale-105 lg:flex"
       >

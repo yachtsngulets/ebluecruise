@@ -55,7 +55,7 @@ export default function AboutPage() {
               ebluecruise.com is run by <strong>{site.legal.company}</strong>, trading as Mirya Yachting, together with its
               travel agency <strong>{site.legal.agency}</strong>. We are licensed by TÜRSAB under licence number{" "}
               <strong>{site.legal.licence}</strong>. Mirya Yachting is the company behind eBlueCruise, so the{" "}
-              <a href="https://maps.google.com/?cid=7591072775366939012" target="_blank" rel="noopener noreferrer">Google reviews of Mirya Yachting</a> are
+              <a href="https://maps.google.com/?cid=7591072775366939012" target="_blank" rel="nofollow noopener noreferrer">Google reviews of Mirya Yachting</a> are
               reviews of the same team that plans your cruise here.
             </p>
             <p>

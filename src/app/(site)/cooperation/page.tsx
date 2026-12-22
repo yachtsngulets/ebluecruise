@@ -69,7 +69,7 @@ export default function CooperationPage() {
             <h2 className="mt-3 font-display text-3xl font-bold">Expand your business with us</h2>
             <p className="mt-2 text-white/85">Tell us about your yacht or your company. We reply within 24 hours.</p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <a href={wa} className="rounded-full bg-sun-400 px-6 py-2 font-bold uppercase text-sea-950 hover:bg-sun-500">WhatsApp</a>
+              <a href={wa} rel="nofollow noopener noreferrer" className="rounded-full bg-sun-400 px-6 py-2 font-bold uppercase text-sea-950 hover:bg-sun-500">WhatsApp</a>
               <a href={`mailto:${site.email}?subject=Cooperation`} className="rounded-full border border-white/40 px-6 py-2 font-bold uppercase hover:bg-white/10">
                 {site.email}
               </a>

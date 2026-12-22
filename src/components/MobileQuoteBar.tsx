@@ -16,7 +16,7 @@ export function MobileQuoteBar() {
         Get A Quote
       </Link>
       {site.whatsapp && (
-        <a href={`https://wa.me/${site.whatsapp}`} className="rounded-full bg-[#25D366] px-5 py-3 font-bold text-white">
+        <a href={`https://wa.me/${site.whatsapp}`} rel="nofollow noopener noreferrer" className="rounded-full bg-[#25D366] px-5 py-3 font-bold text-white">
           WhatsApp
         </a>
       )}

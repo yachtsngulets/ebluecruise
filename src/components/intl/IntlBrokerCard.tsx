@@ -28,7 +28,7 @@ export function IntlBrokerCard({ lang, compact = false }: { lang: Lang; compact?
           <Link href={pathFor("quote", lang)} className="rounded-full bg-sun-400 py-2 text-center font-bold uppercase text-sea-950 hover:bg-sun-500">
             {c.brokerAsk(b.firstName)}
           </Link>
-          <a href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(c.waText)}`} className="flex items-center justify-center gap-2 rounded-full bg-[#25D366] py-2 font-bold text-white">
+          <a href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(c.waText)}`} rel="nofollow noopener noreferrer" className="flex items-center justify-center gap-2 rounded-full bg-[#25D366] py-2 font-bold text-white">
             <MessageCircle size={16} /> WhatsApp {site.phone}
           </a>
           <a href={`mailto:${site.email}`} className="flex items-center justify-center gap-2 rounded-full border border-sea-100 py-2 font-semibold text-sea-700 hover:bg-sea-100">

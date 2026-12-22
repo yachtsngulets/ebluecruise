@@ -249,7 +249,7 @@ export default async function YachtPage({ params }: P) {
                 </PricesLink>
               )}
               {/* Company rating on Google (Mirya Yachting runs eBlueCruise). Shown as a link only: no rating schema, it is not this boat's score. */}
-              <a href={GOOGLE_URL} target="_blank" rel="noopener noreferrer" className="mt-3 flex items-center gap-1.5 text-sm text-white/85 hover:text-white">
+              <a href={GOOGLE_URL} target="_blank" rel="nofollow noopener noreferrer" className="mt-3 flex items-center gap-1.5 text-sm text-white/85 hover:text-white">
                 <Star size={15} className="fill-sun-400 text-sun-400" aria-hidden="true" />
                 <span><b className="text-white">{GOOGLE_RATING.score}</b> on Google · {GOOGLE_RATING.count} guest reviews of our company</span>
               </a>
@@ -261,7 +261,7 @@ export default async function YachtPage({ params }: P) {
             </div>
             <div className="hidden flex-wrap gap-2 lg:flex">
               <Link href={quote} className="rounded-full bg-sun-400 px-6 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">Check Availability</Link>
-              <a href={wa} className="flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-3 font-bold text-white"><MessageCircle size={18} /> WhatsApp</a>
+              <a href={wa} rel="nofollow noopener noreferrer" className="flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-3 font-bold text-white"><MessageCircle size={18} /> WhatsApp</a>
             </div>
           </div>
 
@@ -448,7 +448,7 @@ export default async function YachtPage({ params }: P) {
           ) : (
             // No review of this boat yet: point to the company's Google reviews instead of repeating other boats' quotes.
             <aside className="rounded-2xl border border-sea-100 bg-cream-50 p-5">
-              <a href={GOOGLE_URL} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 hover:underline">
+              <a href={GOOGLE_URL} target="_blank" rel="nofollow noopener noreferrer" className="flex items-center gap-3 hover:underline">
                 <span className="font-display text-3xl font-bold text-sea-900">{GOOGLE_RATING.score}</span>
                 <span className="flex text-sun-400" aria-hidden="true">
                   {[0, 1, 2, 3, 4].map((i) => <Star key={i} size={16} className="fill-current" />)}

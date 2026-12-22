@@ -27,7 +27,7 @@ export function HomeReviews() {
         <a
           href={GOOGLE_URL}
           target="_blank"
-          rel="noopener noreferrer"
+          rel="nofollow noopener noreferrer"
           className="mx-auto mb-10 flex max-w-md items-center justify-center gap-4 rounded-2xl border border-sea-100 bg-cream-50 px-5 py-4 hover:border-sea-500"
         >
           <span className="font-display text-3xl font-bold text-sea-900">4.8</span>

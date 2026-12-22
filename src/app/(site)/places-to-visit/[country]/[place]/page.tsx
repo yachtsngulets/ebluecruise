@@ -7,6 +7,7 @@ import { BrokerCard } from "@/components/BrokerCard";
 import { FaqJsonLd } from "@/components/FaqJsonLd";
 import { InfoTiles, anchorId, tileFor } from "@/components/InfoTiles";
 import { Prose } from "@/components/Prose";
+import { extRel } from "@/lib/ext-link";
 import { ReadMore } from "@/components/ReadMore";
 import { NewsletterBox } from "@/components/NewsletterBox";
 import { RouteCard } from "@/components/RouteCard";
@@ -107,7 +108,7 @@ export default async function PlacePage({ params }: P) {
               <p className="mt-4 max-w-2xl text-lg text-white/85">
                 {intro.split(/(\[[^\]]+\]\([^)]+\))/).map((part, i) => {
                   const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
-                  return m ? <Link key={i} href={m[2]} className="font-semibold text-sun-400 underline">{m[1]}</Link> : part;
+                  return m ? <Link key={i} href={m[2]} rel={extRel(m[2])} className="font-semibold text-sun-400 underline">{m[1]}</Link> : part;
                 })}
               </p>
             </div>

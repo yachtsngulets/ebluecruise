@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { extRel } from "@/lib/ext-link";
 import type { ReactNode } from "react";
 import { PAGE_KEYS, pathFor, type Lang, type PageKey } from "@/i18n/config";
 
@@ -16,7 +17,7 @@ export function Rich({ text, lang, linkClass = "font-semibold text-sea-700 under
     else {
       const target = m[3];
       if (isKey(target)) out.push(<Link key={m.index} href={pathFor(target, lang)} className={linkClass}>{m[2]}</Link>);
-      else out.push(<a key={m.index} href={target} hrefLang="en" className={linkClass}>{m[2]}</a>);
+      else out.push(<a key={m.index} href={target} rel={extRel(target)} hrefLang="en" className={linkClass}>{m[2]}</a>);
     }
     last = re.lastIndex;
   }

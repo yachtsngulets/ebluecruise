@@ -31,7 +31,7 @@ export function BrokerCard({ compact = false, quoteHref = "/get-a-quote" }: { co
             Ask {b.firstName} for a Quote
           </Link>
           {site.whatsapp && (
-            <a href={`https://wa.me/${site.whatsapp}`} className="flex items-center justify-center gap-2 rounded-full bg-[#25D366] py-2 font-bold text-white">
+            <a href={`https://wa.me/${site.whatsapp}`} rel="nofollow noopener noreferrer" className="flex items-center justify-center gap-2 rounded-full bg-[#25D366] py-2 font-bold text-white">
               <MessageCircle size={16} /> WhatsApp {site.phone}
             </a>
           )}

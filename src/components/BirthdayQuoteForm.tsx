@@ -33,7 +33,7 @@ export function BirthdayQuoteForm({ layout = "card", idPrefix = "b" }: { layout?
         <p className="mt-2 text-slate-600">
           {site.broker.firstName} will check the boats for your celebration and reply within 24 hours. For a faster answer, message us on WhatsApp.
         </p>
-        <a href={`https://wa.me/${site.whatsapp}`} className="mt-5 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3 font-bold text-white">
+        <a href={`https://wa.me/${site.whatsapp}`} rel="nofollow noopener noreferrer" className="mt-5 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3 font-bold text-white">
           <MessageCircle size={18} /> WhatsApp {site.phone}
         </a>
       </div>
@@ -47,7 +47,7 @@ export function BirthdayQuoteForm({ layout = "card", idPrefix = "b" }: { layout?
         <CheckCircle2 className="mx-auto text-sea-500" size={48} />
         <p className="mt-3 font-display text-3xl font-bold text-sea-900">Almost there</p>
         <p className="mt-2 text-slate-600">Send your request on WhatsApp or by email to {site.email} and we reply within 24 hours.</p>
-        <a href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`} className="mt-5 inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3 font-bold text-white">
+        <a href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`} rel="nofollow noopener noreferrer" className="mt-5 inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3 font-bold text-white">
           <MessageCircle size={18} /> Send on WhatsApp
         </a>
       </div>

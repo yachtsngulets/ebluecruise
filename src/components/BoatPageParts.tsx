@@ -58,7 +58,7 @@ export function BrokerRow({ wa, lang = "en" }: { wa: string; lang?: AnyLang }) {
         </div>
       </div>
       <div className="mt-3 grid grid-cols-2 gap-2 text-sm">
-        <a href={wa} className="flex items-center justify-center gap-1.5 rounded-full bg-[#25D366] py-2 font-bold text-white"><MessageCircle size={16} /> WhatsApp</a>
+        <a href={wa} rel="nofollow noopener noreferrer" className="flex items-center justify-center gap-1.5 rounded-full bg-[#25D366] py-2 font-bold text-white"><MessageCircle size={16} /> WhatsApp</a>
         <a href={`tel:${site.phone.replace(/\s/g, "")}`} title={site.phone} className="flex items-center justify-center gap-1.5 rounded-full border border-sea-100 py-2 font-semibold text-sea-700 hover:bg-sea-100"><Phone size={15} /> {t.call}</a>
       </div>
     </div>

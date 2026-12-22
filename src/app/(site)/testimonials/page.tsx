@@ -25,7 +25,7 @@ export default function TestimonialsPage() {
         <a
           href={GOOGLE_URL}
           target="_blank"
-          rel="noopener noreferrer"
+          rel="nofollow noopener noreferrer"
           className="mx-auto flex max-w-md items-center justify-center gap-4 rounded-2xl border border-sea-100 bg-white p-5 shadow-sm hover:border-sea-300"
         >
           <span className="font-display text-4xl font-bold text-sea-900">4.8</span>

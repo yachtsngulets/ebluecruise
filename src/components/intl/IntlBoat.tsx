@@ -151,7 +151,7 @@ export async function IntlBoat({ lang, slug }: { lang: Lang; slug: PilotBoat }) 
             </div>
             <div className="hidden flex-wrap gap-2 lg:flex">
               <Link href={quote} className="rounded-full bg-sun-400 px-6 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">{b.checkAvailability}</Link>
-              <a href={wa} className="flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-3 font-bold text-white"><MessageCircle size={18} /> WhatsApp</a>
+              <a href={wa} rel="nofollow noopener noreferrer" className="flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-3 font-bold text-white"><MessageCircle size={18} /> WhatsApp</a>
             </div>
           </div>
           <div className="order-2 -mt-2 lg:order-none lg:mt-0">

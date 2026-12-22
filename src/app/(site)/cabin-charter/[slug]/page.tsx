@@ -78,7 +78,7 @@ export default async function CabinCruisePage({ params }: P) {
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <span className="rounded-full bg-white/15 px-5 py-3 font-bold">from <Money eur={fromPrice(c)} /> per person</span>
             <a href="#dates" className="rounded-full bg-sun-400 px-6 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">Dates and Prices</a>
-            <a href={wa} className="flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-3 font-bold text-white"><MessageCircle size={18} /> WhatsApp</a>
+            <a href={wa} rel="nofollow noopener noreferrer" className="flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-3 font-bold text-white"><MessageCircle size={18} /> WhatsApp</a>
           </div>
         </div>
       </section>
@@ -206,7 +206,7 @@ export default async function CabinCruisePage({ params }: P) {
             </ul>
             <div className="mt-5 flex flex-wrap gap-3">
               <Link href={quote()} className="rounded-full bg-sun-400 px-6 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">Ask for a Cabin</Link>
-              <a href={wa} className="flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-3 font-bold text-white"><MessageCircle size={18} /> WhatsApp</a>
+              <a href={wa} rel="nofollow noopener noreferrer" className="flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-3 font-bold text-white"><MessageCircle size={18} /> WhatsApp</a>
             </div>
           </section>
 
