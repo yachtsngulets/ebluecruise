@@ -659,20 +659,24 @@
   "hash": "13d1620b484a8680d821507e0910a84e2700621e",
   "lastmod": "2026-12-22"
  },
+ "/collections": {
+  "hash": "8f48c50c6a2350856b9b5bcb7a0a3d5b51bbbff5",
+  "lastmod": "2026-12-22"
+ },
  "/collections/2-master-cabins": {
-  "hash": "9c1738157925d0dc80b17419d99f6408c940f779",
+  "hash": "18acfded20859bddffbf40e0b6f44d8b37e774b6",
   "lastmod": "2026-12-22"
  },
  "/collections/4-cabin-gulets": {
-  "hash": "0f3b56b5419fd3c97150c268698a91120a6e6575",
+  "hash": "16148229c8c5c840b8d64d4199bab66d0e086915",
   "lastmod": "2026-12-22"
  },
  "/collections/jacuzzi": {
-  "hash": "e50bebaf2af8a33a770ce4690788e634d3fa8a3f",
+  "hash": "fbca2d3ce0dfcb67ea4cc1384532db72fa808ab7",
   "lastmod": "2026-12-22"
  },
  "/collections/large-capacity": {
-  "hash": "c517644d06415ba83eac882b5fa280dc0ecf17b8",
+  "hash": "64394fae13e7681217ce5ee76d8303a4d62be1a7",
   "lastmod": "2026-12-22"
  },
  "/cookie-policy": {
@@ -1304,7 +1308,7 @@
   "lastmod": "2026-12-22"
  },
  "/sitemap": {
-  "hash": "6dd7e5693d460f86a121ee8fe22c5d3848ea0c64",
+  "hash": "f4e4dd9f51e1048aa68bbcba956c6a3dc044bbf0",
   "lastmod": "2026-12-22"
  },
  "/testimonials": {
