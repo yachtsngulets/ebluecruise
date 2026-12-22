@@ -81,6 +81,13 @@ const categoryHub = (category: string, country: string, seed: string): ExploreLi
   return list ? { ...pick(seed, list), href: cat.path } : { text: cat.label, href: cat.path };
 };
 
+/** Cabin counts that have their own comparison page at /collections/{n}-cabin-gulets. */
+const CABIN_SIZES = [
+  { n: 4, cabins: "four", guests: "eight" },
+  { n: 6, cabins: "six", guests: "twelve" },
+  { n: 8, cabins: "eight", guests: "sixteen" },
+];
+
 export function boatLinks(y: Yacht): ExploreLink[] {
   const out: ExploreLink[] = [];
   const port = portName(y.port);
@@ -101,13 +108,16 @@ export function boatLinks(y: Yacht): ExploreLink[] {
   else out.push({ ...countryHub(y.country, y.slug), href: `/itineraries/${y.country}` });
   const col = collections.find((c) => c.boats.includes(y.slug) || (c.slug === "large-capacity" && (y.cabins ?? 0) >= 7));
   if (col) out.push({ pre: `${y.name} is part of our `, text: col.title, post: " collection.", href: collectionHref(col) });
-  // Every crewed boat with four cabins points to the 4 cabin comparison page, with rotating anchors.
-  if (col?.slug !== "4-cabin-gulets" && collections.some((c) => c.slug === "4-cabin-gulets" && c.boats.includes(y.slug)))
-    out.push(pick(y.slug + "4", [
-      { pre: "Compare her with other ", text: "4 cabin gulets", post: ".", href: "/collections/4-cabin-gulets" },
-      { pre: "See more ", text: "boats with four cabins in Turkey", post: ", with weekly prices.", href: "/collections/4-cabin-gulets" },
-      { pre: "Travelling as eight? Compare every ", text: "4 cabin boat", post: " side by side.", href: "/collections/4-cabin-gulets" },
+  // Every crewed boat with four, six or eight cabins points to the comparison page for its size, with rotating anchors.
+  const size = CABIN_SIZES.find((k) => collections.some((c) => c.slug === `${k.n}-cabin-gulets` && c.boats.includes(y.slug)));
+  if (size && col?.slug !== `${size.n}-cabin-gulets`) {
+    const href = `/collections/${size.n}-cabin-gulets`;
+    out.push(pick(y.slug + size.n, [
+      { pre: "Compare her with other ", text: `${size.n} cabin gulets`, post: ".", href },
+      { pre: "See more ", text: `boats with ${size.cabins} cabins in Turkey`, post: ", with weekly prices.", href },
+      { pre: `Travelling as ${size.guests}? Compare every `, text: `${size.n} cabin boat`, post: " side by side.", href },
     ]));
+  }
   if (y.country === "turkey" && ["gulet", "motorsailer", "trawler"].includes(y.category))
     out.push(pick(y.slug + "s", [
       { pre: "Short on time? Ask about a ", text: "3 night gulet charter", post: ".", href: "/3-nights-charter" },

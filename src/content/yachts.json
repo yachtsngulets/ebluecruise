@@ -474,7 +474,9 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/bella-mare-gulet/",
     "summary": "Charter the 38m luxury gulet Bella Mare in Bodrum. Offers 6 cabins for 12 guests with 6 crew members.",
-    "category": "gulet"
+    "category": "gulet",
+    "seoTitle": "Bella Mare Gulet: 6 Cabin Gulet Charter in Bodrum",
+    "seoDescription": "Bella Mare is a 38 m gulet in Bodrum with 6 en-suite cabins for 12 guests and a crew of 6. See photos, 2027 weekly prices and check your dates."
   },
   {
     "name": "Prenses Esila",
@@ -496,7 +498,9 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/prenses-esila/",
     "summary": "Prenses Esila is a 32m luxury gulet in Marmaris with 6 en-suite cabins for 12 guests and 5 crew.",
-    "category": "gulet"
+    "category": "gulet",
+    "seoTitle": "Prenses Esila Gulet: 6 Cabin Gulet Charter in Marmaris",
+    "seoDescription": "Prenses Esila is a 32 m gulet in Marmaris, built in 2019, with 6 en-suite cabins for 12 guests and a crew of 5. See photos and 2027 weekly prices."
   },
   {
     "name": "Prenses Bugce",
@@ -701,10 +705,10 @@
     "name": "Coral",
     "country": "turkey",
     "port": "bodrum",
-    "cabins": 6,
-    "cabinsLabel": "6",
+    "cabins": 4,
+    "cabinsLabel": "4",
     "lengthM": 23.9,
-    "guests": 12,
+    "guests": 8,
     "type": "Gulet",
     "source": "https://deyachting.net/tr/detail/carpediem-coral-gulet",
     "slug": "coral",
@@ -1015,7 +1019,9 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/kaptan-mehmet-bugra/",
     "summary": "Kaptan Mehmet Bugra is a 34m gulet in Marmaris with 8 cabins and a crew of 7.",
-    "category": "gulet"
+    "category": "gulet",
+    "seoTitle": "Kaptan Mehmet Bugra: 8 Cabin Gulet, Marmaris & Bodrum",
+    "seoDescription": "Kaptan Mehmet Bugra is a 34 m gulet with 8 cabins for 18 guests and a crew of 7, sailing from Marmaris or Bodrum. See photos and 2027 weekly prices."
   },
   {
     "name": "Ada Deniz",
@@ -1046,7 +1052,7 @@
     "cabins": 8,
     "cabinsLabel": "8",
     "lengthM": 32.0,
-    "guests": 16,
+    "guests": 18,
     "type": "Gulet",
     "source": "https://drive.google.com/drive/folders/1K8ZreM0yraIO_alhd7JP3THLkxJ6iGC0?usp=share_link",
     "slug": "queen-of-rtt",
@@ -1090,7 +1096,7 @@
     "cabins": 8,
     "cabinsLabel": "8",
     "lengthM": 37.0,
-    "guests": 16,
+    "guests": 18,
     "type": "Gulet",
     "source": "https://drive.google.com/drive/folders/1ifahYrrRIjo3Z83EWejFllDgR8tc6Ggw?usp=share_link",
     "slug": "lycian-queen",
@@ -1125,7 +1131,9 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/gumus-1-gulet/",
     "summary": "Gumus 1 gulet is 32.5 meters in length and comprises of 8 cabins to accommodate up to 18 guests. Marmaris, Turkey",
-    "category": "gulet"
+    "category": "gulet",
+    "seoTitle": "Gumus 1 Gulet: 8 Cabin Gulet Charter in Marmaris",
+    "seoDescription": "Gumus 1 is a 32.5 m gulet in Marmaris with 8 cabins for 16 guests plus 2, a flybridge and a crew of 4. See photos, weekly prices and check your dates."
   },
   {
     "name": "Vesta 1 Sevil",
@@ -1156,7 +1164,7 @@
     "cabins": 8,
     "cabinsLabel": "8",
     "lengthM": 30.0,
-    "guests": 16,
+    "guests": 19,
     "type": "Gulet",
     "source": "https://www.goldenyachting.com/tr/gulet-sunworld-8",
     "slug": "sun-world-8",
@@ -1178,7 +1186,7 @@
     "cabins": 8,
     "cabinsLabel": "8",
     "lengthM": 34,
-    "guests": 16,
+    "guests": 17,
     "type": "Gulet",
     "source": "https://drive.google.com/drive/folders/1t5GuYvHj2FdXhS3OIYktuXb4TPew2CrB?usp=share_link",
     "slug": "parss",
@@ -1222,7 +1230,7 @@
     "cabins": 8,
     "cabinsLabel": "8",
     "lengthM": 35.0,
-    "guests": 16,
+    "guests": 21,
     "type": "Gulet",
     "source": "https://www.goldenyachting.com/tr/gulet-oguz-bey",
     "slug": "oguzbey",

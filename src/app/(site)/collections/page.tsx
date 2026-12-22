@@ -11,7 +11,7 @@ import { getPrice } from "@/lib/prices";
 
 export const metadata: Metadata = {
   title: { absolute: "Boat Collections by Cabins & Features | eBlueCruise" },
-  description: "Four hand-picked boat lists: large boats for groups, boats with a jacuzzi, boats with two master cabins and 4 cabin gulets, with weekly prices.",
+  description: "Hand-picked boat lists: 4, 6 and 8 cabin gulets, large boats for groups, boats with a jacuzzi and boats with two master cabins, with weekly prices.",
   alternates: { canonical: "/collections" },
 };
 
