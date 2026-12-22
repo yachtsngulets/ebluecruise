@@ -101,6 +101,13 @@ export function boatLinks(y: Yacht): ExploreLink[] {
   else out.push({ ...countryHub(y.country, y.slug), href: `/itineraries/${y.country}` });
   const col = collections.find((c) => c.boats.includes(y.slug) || (c.slug === "large-capacity" && (y.cabins ?? 0) >= 7));
   if (col) out.push({ pre: `${y.name} is part of our `, text: col.title, post: " collection.", href: collectionHref(col) });
+  // Every crewed boat with four cabins points to the 4 cabin comparison page, with rotating anchors.
+  if (col?.slug !== "4-cabin-gulets" && collections.some((c) => c.slug === "4-cabin-gulets" && c.boats.includes(y.slug)))
+    out.push(pick(y.slug + "4", [
+      { pre: "Compare her with other ", text: "4 cabin gulets", post: ".", href: "/collections/4-cabin-gulets" },
+      { pre: "See more ", text: "boats with four cabins in Turkey", post: ", with weekly prices.", href: "/collections/4-cabin-gulets" },
+      { pre: "Travelling as eight? Compare every ", text: "4 cabin boat", post: " side by side.", href: "/collections/4-cabin-gulets" },
+    ]));
   if (y.country === "turkey" && ["gulet", "motorsailer", "trawler"].includes(y.category))
     out.push(pick(y.slug + "s", [
       { pre: "Short on time? Ask about a ", text: "3 night gulet charter", post: ".", href: "/3-nights-charter" },

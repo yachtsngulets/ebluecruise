@@ -2756,5 +2756,28 @@
     ],
     "summary": "Grand Admiral is a 46 m three-masted gulet from Fethiye with 18 double cabins for up to 36 guests and a crew of 7 to 9, built for large groups, family reunions and company trips.",
     "category": "gulet"
+  },
+  {
+    "name": "Mio Vento",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 4,
+    "cabinsLabel": "4",
+    "lengthM": 26,
+    "guests": 8,
+    "type": "Gulet",
+    "seoTitle": "Mio Vento Gulet: 4 Cabin Gulet Charter in Marmaris",
+    "seoDescription": "Mio Vento is a 26 m gulet in Marmaris with 4 cabins for 8 guests and a crew of 5, refitted in 2025. See photos, weekly prices and check your dates.",
+    "source": "https://mioventogulet.com/",
+    "slug": "mio-vento",
+    "images": [
+      "https://mioventogulet.com/assets/gallery14-BIaVSpss.webp",
+      "https://mioventogulet.com/assets/gallery3-3HUAGSc1.webp",
+      "https://mioventogulet.com/assets/gallery4-ppd9vptS.webp",
+      "https://mioventogulet.com/assets/gallery8-CVzQ_8Bg.webp",
+      "https://mioventogulet.com/cabin/mio-vento-gulet-stateroom-luxury-interior.webp"
+    ],
+    "summary": "Mio Vento is a 26 m gulet based in Marmaris with 4 air-conditioned cabins for 8 guests and a crew of 5, refitted in 2025.",
+    "category": "gulet"
   }
 ]

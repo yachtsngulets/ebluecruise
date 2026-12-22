@@ -50,6 +50,7 @@ type P = PageProps<"/all-boats/[slug]">;
 /** "{Boat} Gulet Charter in {City}, {Country} | {Year} Prices" (year only when confirmed), with the brand when it fits in 60 characters. */
 const typeWord = (y: Yacht) => y.headingType ?? (y.category === "bareboat" ? "Sailing Yacht" : y.type);
 function boatTitle(y: Yacht) {
+  if (y.seoTitle) return y.seoTitle;
   const year = getPrice(y.slug)?.year;
   const t = `${y.name} ${typeWord(y)} Charter in ${portName(y.port)}, ${countryName(y.country)} | ${year ? `${year} ` : ""}Prices`;
   return t.length + " | eBlueCruise".length <= 60 ? `${t} | eBlueCruise` : t;
@@ -63,7 +64,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const size = [y.lengthM && `${y.lengthM} m`, `${y.cabinsLabel} cabins`, y.guests && `${y.guests} guests`].filter(Boolean).join(", ");
   return {
     title: { absolute: boatTitle(y) },
-    description: `Charter ${y.name}, a ${y.type.toLowerCase()} based in ${where} (${size}). See photos, ask for this week's availability and the best price for your blue cruise.`,
+    description: y.seoDescription ?? `Charter ${y.name}, a ${y.type.toLowerCase()} based in ${where} (${size}). See photos, ask for this week's availability and the best price for your blue cruise.`,
     alternates: isPilotBoat(y.slug) ? alternatesFor(`boat:${y.slug}`, "en") : { canonical: yachtHref(y) },
     openGraph: y.images[0] ? { images: [{ url: y.images[0], alt: `${y.name} ${y.type.toLowerCase()} in ${portName(y.port)}` }] } : undefined,
   };

@@ -3474,5 +3474,36 @@
   "from": 34000,
   "source": "ece",
   "year": 2027
+ },
+ "mio-vento": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 2000
+   },
+   {
+    "label": "June",
+    "price": 2500
+   },
+   {
+    "label": "July",
+    "price": 3000
+   },
+   {
+    "label": "August",
+    "price": 3000
+   },
+   {
+    "label": "September",
+    "price": 2500
+   },
+   {
+    "label": "October",
+    "price": 2000
+   }
+  ],
+  "from": 2000,
+  "source": "mioventogulet"
  }
 }
