@@ -3515,7 +3515,7 @@
    },
    {
     "label": "May",
-    "price": 2250
+    "price": 2000
    },
    {
     "label": "June",
@@ -3523,11 +3523,11 @@
    },
    {
     "label": "July",
-    "price": 2750
+    "price": 3000
    },
    {
     "label": "August",
-    "price": 2750
+    "price": 3000
    },
    {
     "label": "September",
@@ -3535,10 +3535,10 @@
    },
    {
     "label": "October",
-    "price": 2250
+    "price": 2000
    }
   ],
   "from": 2000,
-  "source": "maviyolculuk"
+  "source": "mukayachting"
  }
 }
