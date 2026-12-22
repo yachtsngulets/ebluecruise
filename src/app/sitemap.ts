@@ -42,6 +42,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/faq",
     "/blog",
     ...posts.map(postHref),
+    "/collections",
     ...collections.map(collectionHref),
     "/what-is-apa",
     "/gulet-price-index",
