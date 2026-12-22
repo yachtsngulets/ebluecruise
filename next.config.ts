@@ -28,8 +28,6 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "maviyolculuk.org", pathname: "/uploads/images/yacht-images/**" },
       { protocol: "https", hostname: "tanwayyachting.com", pathname: "/wp-content/uploads/**" },
       { protocol: "https", hostname: "sandayachting.com", pathname: "/wp-content/uploads/**" },
-      { protocol: "https", hostname: "mioventogulet.com", pathname: "/assets/**" },
-      { protocol: "https", hostname: "mioventogulet.com", pathname: "/cabin/**" },
       { protocol: "https", hostname: "imagedelivery.net", pathname: "/ShLE0SC3l2BDQec9WC5Yxg/**" },
     ],
   },
