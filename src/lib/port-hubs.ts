@@ -51,6 +51,10 @@ export const portHubs: PortHub[] = [
         q: "Can you charter gulets for a company group or event from Bodrum?",
         a: "Yes. A small company group can charter a single gulet from Bodrum, and larger corporate or event groups can book a tandem charter, where two or more gulets sail the same 7-night Aegean route together. For a company retreat or any group quote, give your number of guests and your dates in your [quote request](/get-a-quote).",
       },
+      {
+        q: "Which Bodrum gulets are right for a group of 12?",
+        a: "Look for six cabins. [Bella Mare](/all-boats/bella-mare) is 38 m long with two master and four double cabins and a crew of six, and there are smaller gulets for lower budgets. Compare layouts and weekly prices on our list of [6 cabin gulets](/collections/6-cabin-gulets); for 16 or more guests, see the [8 cabin gulets](/collections/8-cabin-gulets).",
+      },
     ],
   },
   {
@@ -73,6 +77,10 @@ export const portHubs: PortHub[] = [
       {
         q: "Which gulets in Marmaris have 4 cabins?",
         a: "Two of our Marmaris gulets have four cabins for eight guests: [Mio Vento](/all-boats/mio-vento), 26 m and refitted in 2025, and [Blu Dream](/all-boats/blu-dream), 25 m. For the same size from other ports, compare all [4 cabin gulets in Turkey](/collections/4-cabin-gulets).",
+      },
+      {
+        q: "Which Marmaris gulets are right for a group of 12 to 18?",
+        a: "For 12 guests, [Prenses Esila](/all-boats/prenses-esila) has six en-suite cabins, two of them triples. For 16 to 18, [Kaptan Mehmet Bugra](/all-boats/kaptan-mehmet-bugra) and [Gumus 1](/all-boats/gumus-1) each have eight cabins. To see boats from other ports as well, compare all [gulets with 6 cabins](/collections/6-cabin-gulets) or [with 8 cabins](/collections/8-cabin-gulets).",
       },
     ],
   },

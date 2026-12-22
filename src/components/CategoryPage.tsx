@@ -180,7 +180,7 @@ function GuletSalesCopy() {
   const groupQs = [
     {
       q: "Is a gulet good for a group of couples?",
-      a: `Yes, a gulet suits a group of couples well, because most gulet cabins are double cabins with their own bathroom, so every couple has a private room. Four couples fit a four-cabin gulet, and ${z.four} of the ${z.total} gulets we list in Turkey have four cabins or more; ${z.eight} have eight or more, enough for eight couples. See our [4 cabin gulets](/collections/4-cabin-gulets) for eight guests.`,
+      a: `Yes, a gulet suits a group of couples well, because most gulet cabins are double cabins with their own bathroom, so every couple has a private room. Four couples fit a four-cabin gulet, and ${z.four} of the ${z.total} gulets we list in Turkey have four cabins or more; ${z.eight} have eight or more, enough for eight couples. See our [4 cabin gulets](/collections/4-cabin-gulets) for eight guests, [6 cabin gulets](/collections/6-cabin-gulets) for twelve or [8 cabin gulets](/collections/8-cabin-gulets) for sixteen and more.`,
     },
     {
       q: "Can two people hire a private gulet?",
