@@ -2787,5 +2787,26 @@
     ],
     "summary": "Mio Vento is a 26 m gulet based in Marmaris with 4 air-conditioned cabins for 8 guests and a crew of 5, refitted in 2025.",
     "category": "gulet"
+  },
+  {
+    "name": "Remzi Yılmaz",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 6,
+    "cabinsLabel": "6",
+    "lengthM": 27,
+    "guests": 12,
+    "type": "Gulet",
+    "source": "https://maviyolculuk.org/tr/Yat/marmaris/gulet/remzi-yilmaz",
+    "slug": "remzi-yilmaz",
+    "images": [
+      "/yachts/remzi-yilmaz/remzi-yilmaz-gulet-marmaris-01.webp",
+      "/yachts/remzi-yilmaz/remzi-yilmaz-gulet-marmaris-02.webp",
+      "/yachts/remzi-yilmaz/remzi-yilmaz-gulet-marmaris-03.webp",
+      "/yachts/remzi-yilmaz/remzi-yilmaz-gulet-marmaris-04.webp",
+      "/yachts/remzi-yilmaz/remzi-yilmaz-gulet-marmaris-05.webp"
+    ],
+    "summary": "Remzi Yılmaz is a 27 m gulet from Marmaris (built 2012, refit 2021) with 6 en-suite cabins for 12 guests and a crew of 4.",
+    "category": "gulet"
   }
 ]
