@@ -81,6 +81,9 @@ export type Yacht = {
   type: string;
   /** Word used instead of `type` in the page title and H1 only (e.g. "Yacht" where people search "{name} yacht"). Type stays in specs and schema. */
   headingType?: string;
+  /** Hand-written title and meta description for the boat page, used instead of the generated ones. */
+  seoTitle?: string;
+  seoDescription?: string;
   source: string | null;
   images: string[];
   category: string;

@@ -69,6 +69,12 @@ export const portHubs: PortHub[] = [
       "The nearest airport is Dalaman (DLM), approximately 1.5 hours by road from Marmaris. Milas–Bodrum Airport is approximately 2.5 to 3 hours away. Gulets board at Marmaris harbour, Netsel Marina or Marmaris Yacht Marina. Netsel and the harbour are in the town centre, and Yacht Marina is about 10 minutes by taxi.",
     weather: "Marmaris is one of the warmest places on the coast, with summer temperatures of 32 to 36°C (90–97°F), and the bay is sheltered from strong winds.",
     guide: "marmaris",
+    questions: [
+      {
+        q: "Which gulets in Marmaris have 4 cabins?",
+        a: "Two of our Marmaris gulets have four cabins for eight guests: [Mio Vento](/all-boats/mio-vento), 26 m and refitted in 2025, and [Blu Dream](/all-boats/blu-dream), 25 m. For the same size from other ports, compare all [4 cabin gulets in Turkey](/collections/4-cabin-gulets).",
+      },
+    ],
   },
   {
     port: "fethiye",

@@ -73,7 +73,7 @@ export function CategoryPage({ slug }: { slug: string }) {
           slug={slug}
           types={boatCategories.map((o) => ({ slug: o.slug, label: o.label, path: o.path, count: yachts.filter((y) => y.category === o.slug).length }))}
           list={list}
-          features={collections.map((k) => ({ slug: k.slug, title: k.title, boats: k.boats.filter((b) => list.some((y) => y.slug === b)) })).filter((k) => k.boats.length)}
+          features={collections.filter((k) => k.filter !== false).map((k) => ({ slug: k.slug, title: k.title, boats: k.boats.filter((b) => list.some((y) => y.slug === b)) })).filter((k) => k.boats.length)}
           countryNote={slug === "gulet" ? { country: "turkey", node: <PortHubNote /> } : undefined}
           between={<div className="mt-12 grid items-stretch gap-6 lg:grid-cols-[1fr_360px]"><NewsletterBox source={`category-${slug}`} /><BrokerCard compact /></div>}
         />
@@ -180,7 +180,7 @@ function GuletSalesCopy() {
   const groupQs = [
     {
       q: "Is a gulet good for a group of couples?",
-      a: `Yes, a gulet suits a group of couples well, because most gulet cabins are double cabins with their own bathroom, so every couple has a private room. Four couples fit a four-cabin gulet, and ${z.four} of the ${z.total} gulets we list in Turkey have four cabins or more; ${z.eight} have eight or more, enough for eight couples. See [boats for 8 guests](/all-boats?country=turkey&guests=8).`,
+      a: `Yes, a gulet suits a group of couples well, because most gulet cabins are double cabins with their own bathroom, so every couple has a private room. Four couples fit a four-cabin gulet, and ${z.four} of the ${z.total} gulets we list in Turkey have four cabins or more; ${z.eight} have eight or more, enough for eight couples. See our [4 cabin gulets](/collections/4-cabin-gulets) for eight guests.`,
     },
     {
       q: "Can two people hire a private gulet?",

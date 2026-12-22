@@ -11,7 +11,7 @@ import { boatCategories } from "@/lib/categories";
 import { CollectionStrip } from "@/components/CollectionStrip";
 import { collections } from "@/lib/collections";
 
-const features = collections.map((c) => ({ slug: c.slug, title: c.title, boats: c.boats }));
+const features = collections.filter((c) => c.filter !== false).map((c) => ({ slug: c.slug, title: c.title, boats: c.boats }));
 
 export const metadata: Metadata = {
   title: "Gulet & Yacht Charter: All Boats in Turkey, Greece & Croatia",

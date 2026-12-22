@@ -1,4 +1,3 @@
-mio-vento
 kora-ege
 grand-sailor
 notus
