@@ -32,7 +32,7 @@ export default async function CollectionPage({ params }: PageProps<"/collections
   const byCountry = ["turkey", "greece", "croatia"].map((k) => ({ k, items: list.filter((y) => y.country === k) })).filter((g) => g.items.length);
   return (
     <>
-      <PageHero title={c.h1} subtitle={c.description} crumbs={[{ label: "All Boats", href: "/all-boats" }, { label: c.title, href: collectionHref(c) }]} />
+      <PageHero title={c.h1} subtitle={c.description} crumbs={[{ label: "All Boats", href: "/all-boats" }, { label: "Collections", href: "/collections" }, { label: c.title, href: collectionHref(c) }]} />
       <TrustBar />
       <div className="mx-auto max-w-6xl px-4 py-10">
         <nav aria-label="Collections" className="flex flex-wrap gap-2">

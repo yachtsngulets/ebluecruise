@@ -370,7 +370,7 @@ export default function HomePage() {
       <section className="bg-white py-16">
         <div className="mx-auto max-w-7xl px-4">
           <SectionTitle title="Curated Collections for Every Blue Voyage" />
-          <div className="grid gap-4 sm:grid-cols-3">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {homeCollections.map((c) => (
               <Link key={c.href} href={c.href} className="rounded-xl bg-sea-900 p-8 text-center font-display text-xl font-bold text-white hover:bg-sea-700">
                 {c.title}

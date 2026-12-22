@@ -5,6 +5,7 @@ import { alternatesFor } from "@/i18n/config";
 import { postHref, posts } from "@/lib/blog";
 import { cabinCruises, cabinHref } from "@/lib/cabin-cruises";
 import { boatCategories } from "@/lib/categories";
+import { collectionHref, collections } from "@/lib/collections";
 import { countries, placeHref, placesIn, portName, portsIn, routeHref, routesIn, yachtHref, yachts } from "@/lib/content";
 
 export const metadata: Metadata = {
@@ -69,6 +70,7 @@ export default function SitemapPage() {
           <Block title="Boats" links={[{ label: "All Boats", href: "/all-boats" }, ...boatCategories.map((c) => ({ label: c.label, href: c.path }))]} />
           <Block title="Company and legal" links={company} />
         </div>
+        <Block title="Boat collections" links={[{ label: "All collections", href: "/collections" }, ...collections.map((c) => ({ label: c.title, href: collectionHref(c) }))]} cols />
         <Block title="Cabin charters" links={cabinCruises.map((c) => ({ label: c.title, href: cabinHref(c) }))} cols />
         {countries.map((c) => (
           <div key={c.slug} className="space-y-8">
