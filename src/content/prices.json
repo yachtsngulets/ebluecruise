@@ -3505,5 +3505,40 @@
   ],
   "from": 2000,
   "source": "mioventogulet"
+ },
+ "remzi-yilmaz": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 2000
+   },
+   {
+    "label": "May",
+    "price": 2000
+   },
+   {
+    "label": "June",
+    "price": 2500
+   },
+   {
+    "label": "July",
+    "price": 3000
+   },
+   {
+    "label": "August",
+    "price": 3000
+   },
+   {
+    "label": "September",
+    "price": 2500
+   },
+   {
+    "label": "October",
+    "price": 2000
+   }
+  ],
+  "from": 2000,
+  "source": "mukayachting"
  }
 }
