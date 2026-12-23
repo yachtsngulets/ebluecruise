@@ -3540,5 +3540,36 @@
   ],
   "from": 2000,
   "source": "mukayachting"
+ },
+ "ubi-bene": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 6000
+   },
+   {
+    "label": "June",
+    "price": 6500
+   },
+   {
+    "label": "July",
+    "price": 7000
+   },
+   {
+    "label": "August",
+    "price": 7000
+   },
+   {
+    "label": "September",
+    "price": 6500
+   },
+   {
+    "label": "October",
+    "price": 6000
+   }
+  ],
+  "from": 6000,
+  "source": "yachtsngulets"
  }
 }
