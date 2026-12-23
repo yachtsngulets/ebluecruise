@@ -133,5 +133,21 @@
     "apa": true,
     "apaPercent": 15,
     "fuelNote": "cruising fuel for round trips from Marmaris to the Gulf of Hisarönü or the Göcek islands"
+  },
+  "remzi-yilmaz": {
+    "ownTerms": true,
+    "fuel": true,
+    "port": false,
+    "apa": true,
+    "apaPercent": 30,
+    "fuelNote": "cruising fuel for the planned route"
+  },
+  "mio-vento": {
+    "ownTerms": true,
+    "fuel": true,
+    "port": false,
+    "apa": true,
+    "apaPercent": 30,
+    "fuelNote": "cruising fuel for the planned route"
   }
 }
