@@ -10,6 +10,7 @@ export type CharterTerms = {
   apaAmount?: number; // fixed APA in euros, when the yacht asks a set amount instead of a percentage
   apaOnly?: boolean; // show extra costs simply as "+APA" (Barış, 2026-12-11)
   perBoat?: boolean; // Croatia: running costs extra, each boat with its own list of charges
+  ownTerms?: boolean; // Turkey: use this boat's own confirmed terms instead of the two standard rules below
   fuelNote?: string; // replaces "cruising fuel" in the Included line, e.g. "cruising fuel up to €1,500"
 };
 
@@ -37,6 +38,6 @@ export const getTerms = (y: Yacht): CharterTerms => {
   if (["bareboat", "catamaran"].includes(y.category) || APA_YACHTS.includes(y.slug)) return { ...t, ...allApa };
   // Croatia (Barış, 2026-12-16): every running cost is extra and each boat has its own list of charges.
   if (y.country === "croatia") return { ...t, fuel: false, port: false, fuelNote: undefined, perBoat: true };
-  if (y.country === "turkey") return { ...t, fuel: true, port: true, apa: false, fuelNote: undefined };
+  if (y.country === "turkey" && !t.ownTerms) return { ...t, fuel: true, port: true, apa: false, fuelNote: undefined };
   return t;
 };

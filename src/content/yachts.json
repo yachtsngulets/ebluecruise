@@ -2808,5 +2808,26 @@
     ],
     "summary": "Remzi Yılmaz is a 27 m gulet from Marmaris (built 2012, refit 2021 and 2025) with 6 en-suite cabins for 12 guests, a crew of 4 and permission to sail to the Greek islands.",
     "category": "gulet"
+  },
+  {
+    "name": "Ubi Bene",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 5,
+    "cabinsLabel": "5",
+    "lengthM": 44,
+    "guests": 12,
+    "type": "Sailing Yacht",
+    "source": "https://yachtsngulets.com/boats/ubi-bene/",
+    "slug": "ubi-bene",
+    "images": [
+      "/yachts/ubi-bene/ubi-bene-sailing-yacht-marmaris-01.webp",
+      "/yachts/ubi-bene/ubi-bene-sailing-yacht-marmaris-02.webp",
+      "/yachts/ubi-bene/ubi-bene-sailing-yacht-marmaris-03.webp",
+      "/yachts/ubi-bene/ubi-bene-sailing-yacht-marmaris-04.webp",
+      "/yachts/ubi-bene/ubi-bene-sailing-yacht-marmaris-05.webp"
+    ],
+    "summary": "Ubi Bene is a 44 m two-masted sailing yacht from Marmaris (built 2009, refit 2025) with 5 en-suite cabins for 12 guests and a crew of 7.",
+    "category": "motorsailer"
   }
 ]

@@ -125,5 +125,13 @@
     "port": false,
     "apa": true,
     "apaPercent": 30
+  },
+  "ubi-bene": {
+    "ownTerms": true,
+    "fuel": true,
+    "port": false,
+    "apa": true,
+    "apaPercent": 15,
+    "fuelNote": "cruising fuel for round trips from Marmaris to the Gulf of Hisarönü or the Göcek islands"
   }
 }
