@@ -10,7 +10,7 @@ import type { PilotBoat, PilotPort } from "@/i18n/config";
  */
 export type Faq = { q: string; a: string };
 /** Live figures for the search questions (Price Index medians, cabin prices, guest range), already formatted. */
-export type QNums = { year: number; low: string; high: string; ppLow: string; ppHigh: string; count: number; cabin3: string; guestsLow: number; guestsHigh: number; hrCount: number; grCount: number; grMedian: string; grCabin: string };
+export type QNums = { year: number; low: string; high: string; ppLow: string; ppHigh: string; count: number; cabin3: string; guestsLow: number; guestsHigh: number; hrCount: number; grCount: number; grMedian: string; grCabin: string; luxCount: number; luxFrom: string };
 /** Search questions shown as H2 + short answer and merged into the page's FAQPage. */
 export type Questions = (n: QNums) => Faq[];
 export type Section = { h: string; p: string[] };

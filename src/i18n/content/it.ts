@@ -85,6 +85,7 @@ const it: Content = {
   turkey: {
     questions: (n) => [
       { q: "Si può fare una crociera in caicco di 3 o 4 giorni?", a: `Sì. Da Bodrum parte una mini crociera in cabina di 3 notti (4 giorni) verso Karacasöğüt, nel golfo di Gökova, da ${n.cabin3} a persona con pensione completa. Se preferite la barca tutta per voi, molti caicchi accettano noleggi privati di 3 notti in aprile, maggio, giugno, settembre, ottobre e novembre. Partenze e barche: [crociera in caicco da Bodrum](hub:bodrum).` },
+      { q: "Com'è una crociera in caicco in Turchia ad agosto?", a: "Una crociera in caicco in Turchia ad agosto offre il mare più caldo dell'anno e giornate lunghe e assolate, ma è anche il periodo più richiesto: le baie più famose sono affollate, i prezzi sono quelli di alta stagione e i caicchi migliori si prenotano per primi. Conviene prenotare presto, oppure scegliere la [bassa stagione](low)." },
     ],
     meta: {
       title: "Crociera in caicco in Turchia: itinerari, baie e prezzi | eBlueCruise",
@@ -165,6 +166,7 @@ const it: Content = {
       { q: "Quante persone può ospitare un caicco?", a: `La maggior parte dei caicchi che proponiamo in Turchia ospita da ${n.guestsLow} a ${n.guestsHigh} persone. I più piccoli sono adatti a una famiglia o a due coppie, i più grandi a gruppi di amici numerosi. Il numero esatto di ospiti e di cabine è indicato nella scheda di ogni barca, per esempio [Bella Mare](boat:bella-mare).` },
       { q: "Si può noleggiare un caicco in Croazia?", a: `Sì. In Croazia proponiamo ${n.hrCount} barche con capitano ed equipaggio, tra caicchi, motorsailer e yacht a motore, quindi non serve la patente nautica. Gli itinerari partono da Split o Dubrovnik. In Croazia tutte le spese sono extra e ogni barca ha il proprio listino, indicato nel preventivo: [richiedi un preventivo](quote).` },
       { q: "Si può fare una crociera in caicco in Grecia?", a: `Sì. In Grecia abbiamo ${n.grCount} caicchi con partenza da Kos, Rodi e Atene; metà partono da ${n.grMedian} a settimana o meno, per l'intera barca con equipaggio. In due potete scegliere una crociera in cabina da Kos, Rodi o Corfù, da ${n.grCabin} a persona per 7 notti in mezza pensione. [Richiedi un preventivo](quote).` },
+      { q: "Esistono caicchi di lusso in Turchia?", a: `Sì: tra le barche con equipaggio che proponiamo in Turchia, ${n.luxCount} superano i 40.000 € a settimana in alta stagione, con settimane da ${n.luxFrom}. Su alcuni yacht di lusso e motor yacht tutte le spese, carburante incluso, si pagano con un APA, un fondo che viene integrato se finisce e restituito se avanza; ogni scheda barca indica cosa vale. Vedi gli [yacht con jacuzzi](/collections/jacuzzi).` },
     ],
     meta: {
       title: "Noleggio caicco in Turchia: prezzi e barche con equipaggio | eBlueCruise",

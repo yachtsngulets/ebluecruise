@@ -132,6 +132,13 @@ export function questionsFor(q: Questions | undefined, lang: Lang): Faq[] {
     .filter((y) => y.country === "greece" && y.type === "Gulet")
     .map((y) => getPrice(y.slug)?.from)
     .filter((x): x is number => !!x);
+  // Turkish crewed boats whose high-season week is above €40,000 (same rule as the English home page's luxury section).
+  const lux = yachts
+    .filter((y) => y.country === "turkey" && crewed(y.category))
+    .map((y) => getPrice(y.slug))
+    .filter((p) => p?.from)
+    .map((p) => ({ low: p!.from!, high: Math.max(p!.from!, ...p!.rows.map((r) => r.price ?? 0)) }))
+    .filter((r) => r.high > 40000);
   return q({
     year: INDEX_YEAR,
     low: euroIn(t.low, lang),
@@ -146,6 +153,8 @@ export function questionsFor(q: Questions | undefined, lang: Lang): Faq[] {
     grCount: gr.length,
     grMedian: euroIn(gr.toSorted((a, b) => a - b)[Math.floor(gr.length / 2)] ?? 0, lang),
     grCabin: euroIn(cabinFrom(7, "Greece"), lang),
+    luxCount: lux.length,
+    luxFrom: euroIn(Math.min(...lux.map((x) => x.low)), lang),
   });
 }
 

@@ -161,6 +161,7 @@ const de: Content = {
       { q: "Was kostet eine Blaue Reise in der Türkei?", a: `Eine private Gulet mit Crew kostet ${n.year} im Median ${n.low} pro Woche in der Nebensaison und ${n.high} in der Hochsaison, für das ganze Boot. Bei voller Belegung sind das etwa ${n.ppLow} bis ${n.ppHigh} pro Person und Woche. Eine Kabine auf der Kurzfahrt ab Bodrum gibt es ab ${n.cabin3} pro Person für 3 Nächte. Günstiger reisen Sie in der [Nebensaison](low).` },
       { q: "Kann man in Kroatien eine Gulet mieten?", a: `Ja. Wir bieten in Kroatien ${n.hrCount} Yachten mit Kapitän und Crew an, von Gulets über Motorsegler bis zu Motoryachten, deshalb brauchen Sie keinen Bootsführerschein. Die Routen starten in Split oder Dubrovnik. In Kroatien kommen alle Nebenkosten extra dazu, und jedes Boot hat seine eigene Preisliste, die in Ihrem Angebot steht: [Angebot anfordern](quote).` },
       { q: "Gibt es die Blaue Reise auch in Griechenland?", a: `Ja. In Griechenland haben wir ${n.grCount} Gulets ab Kos, Rhodos und Athen; die Hälfte kostet ab ${n.grMedian} pro Woche oder weniger, für das ganze Boot mit Crew. Zu zweit buchen Sie eine Kabinenfahrt ab Kos, Rhodos oder Korfu, ab ${n.grCabin} pro Person für 7 Nächte mit Halbpension. Fragen Sie uns: [Angebot anfordern](quote).` },
+      { q: "Wann sollte man eine Blaue Reise für 2027 buchen?", a: "Für Juli und August 2027 buchen Sie Ihre Blaue Reise am besten so früh wie möglich, denn das ist die gefragteste Zeit, und die beliebten und großen Gulets sind zuerst ausgebucht. Für Mai, Juni, September und Oktober gibt es meist auch kurzfristig noch mehr Auswahl, zu niedrigeren Preisen. Mehr dazu in der [Nebensaison](low)." },
     ],
     meta: {
       title: "Gulet mieten in der Türkei: Preise & Yachten mit Crew | eBlueCruise",
@@ -428,6 +429,7 @@ const de: Content = {
   whatis: {
     questions: (n) => [
       { q: "Ist eine Blaue Reise mit Kindern geeignet?", a: `Ja, eine private Blaue Reise eignet sich sehr gut für Familien mit Kindern. Boot, Crew und Route gehören nur Ihrer Gruppe, und Sie bestimmen, welche Buchten Sie ansteuern und wie lange gebadet wird. Unsere Kabinenfahrten in der Türkei nehmen dagegen keine Kinder unter 10 Jahren auf. Passende Boote finden Sie unter [Gulet mieten in der Türkei](gulet).` },
+      { q: "Wie läuft ein Tag auf einer Gulet-Reise ab?", a: "Ein Tag auf einer Gulet-Reise beginnt mit dem Frühstück an Deck in einer ruhigen Bucht und einem ersten Bad im Meer; danach fährt die Gulet ein Stück weiter zur nächsten Bucht. Mittags kocht die Crew, am Nachmittag wird geschwommen, geschnorchelt oder ein Dorf besucht, und abends ankert das Boot über Nacht. Beispiele finden Sie bei der [Blauen Reise in der Türkei](turkey)." },
     ],
     meta: {
       title: "Was ist eine Blaue Reise? Bedeutung, Ablauf & Kosten | eBlueCruise",
