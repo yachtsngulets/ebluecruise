@@ -95,7 +95,7 @@ export const collections: Collection[] = [
     filter: false,
     intro: [
       `A 4 cabin gulet is the natural size for two families or four couples: small enough to anchor in narrow bays, big enough for a full crew and a proper dining deck. We list ${four.tr.length} crewed boats with four cabins in Turkey: ${four.inPort("bodrum")} in Bodrum, ${four.inPort("fethiye")} in Fethiye and ${four.inPort("marmaris")} in Marmaris.`,
-      "Most of them are classic wooden gulets; a few are trawlers or motor yachts with the same number of cabins. In Marmaris, start with [Mio Vento](/all-boats/mio-vento), a 26 m gulet refitted in 2025, and [Blu Dream](/all-boats/blu-dream).",
+      "Most of them are classic wooden gulets; a few are trawlers or motor yachts with the same number of cabins.",
     ],
     table: "Compare 4 cabin boats and weekly prices",
     faq: [
@@ -113,7 +113,7 @@ export const collections: Collection[] = [
       },
       {
         q: "Do all four cabins have their own bathroom?",
-        a: "On most boats yes, but not on all. On Mio Vento, for example, the two master cabins have their own bathroom and the two guest cabins share one. Check the cabin layout on the boat page, or ask us before you book.",
+        a: "On most boats yes, but not on all. On some, the master cabins have their own bathroom and the smaller cabins share one. Check the cabin layout on the boat page, or ask us before you book.",
       },
     ],
     boats: four.boats,
