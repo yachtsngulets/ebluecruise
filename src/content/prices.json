@@ -3573,5 +3573,37 @@
   ],
   "from": 6000,
   "source": "yachtsngulets"
+ },
+ "caferoglu-10": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "May",
+    "price": 12250
+   },
+   {
+    "label": "June",
+    "price": 14000
+   },
+   {
+    "label": "July",
+    "price": 15750
+   },
+   {
+    "label": "August",
+    "price": 15750
+   },
+   {
+    "label": "September",
+    "price": 14000
+   },
+   {
+    "label": "October",
+    "price": 12250
+   }
+  ],
+  "from": 12250,
+  "source": "owner",
+  "year": 2027
  }
 }
