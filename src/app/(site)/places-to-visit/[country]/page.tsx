@@ -280,6 +280,14 @@ function CroatiaSales() {
       a: "When you hire a gulet in Croatia, the weekly price covers the boat with its captain and crew. Every running cost is extra, including fuel, port and marina fees and food, and each boat has its own list of charges. Your offer lists every item, so you know the full cost before you book. Read [what APA is](/what-is-apa) and how it works.",
     },
     {
+      q: "Does Croatia use the euro?",
+      a: "Yes, Croatia uses the euro: it replaced the Croatian kuna on 1 January 2023, when Croatia joined the euro area. Prices on board, in marinas and ashore are in euros, and the weekly prices of all the boats we list in Croatia are shown in euros too. Compare every [gulet route in Croatia](/itineraries/croatia).",
+    },
+    {
+      q: "What food is Croatia famous for?",
+      a: "Croatia is famous for Dalmatian dishes such as pašticada, a slow-cooked beef stew served with gnocchi, black risotto made with squid ink, and peka, meat or seafood slow-cooked under an iron bell, as well as grilled fish with local olive oil and garlic. Read more in our [Dubrovnik guide](/places-to-visit/croatia/dubrovnik).",
+    },
+    {
       q: "When is the best time for a blue cruise in Croatia?",
       a: "Our Croatia boats sail from May to October. High season runs from mid-June to the end of August, and the sea is warmest from July to September. May, June, September and October are quieter and usually cheaper.",
     },
