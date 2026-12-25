@@ -1,7 +1,7 @@
 {
  "/": {
-  "hash": "d08e481e3bc1896be3b3176d441989a56e6becc2",
-  "lastmod": "2026-12-24"
+  "hash": "1b3f5c74210063321cbaa77a48c0ad5d39d110b7",
+  "lastmod": "2026-12-25"
  },
  "/3-nights-charter": {
   "hash": "5121cd0f7438b63153fd46313fc8cb684b97c07d",
@@ -552,12 +552,12 @@
   "lastmod": "2026-12-23"
  },
  "/blog": {
-  "hash": "77db84f88d1f9a78cf7aa24d12d20032909bb22e",
-  "lastmod": "2026-12-24"
+  "hash": "86f712368645ac69d978f1e64a73a1d43c075857",
+  "lastmod": "2026-12-25"
  },
  "/blog/a-day-on-a-gulet-hour-by-hour": {
-  "hash": "3c22eb770b99db7e28f2d78527091e3a4efb20ca",
-  "lastmod": "2026-12-24"
+  "hash": "a9c9ddedbfdccfb07eae087a126b033222bd436d",
+  "lastmod": "2026-12-25"
  },
  "/blog/best-time-for-a-blue-cruise-month-by-month": {
   "hash": "496dca49d1ec6ff9c808244eff033904de6b4f7d",
@@ -568,8 +568,8 @@
   "lastmod": "2026-12-23"
  },
  "/blog/bodrum-to-kos-and-patmos-one-week-two-countries": {
-  "hash": "233c5bf6c12d85f29870b227d1e37317e5610765",
-  "lastmod": "2026-12-24"
+  "hash": "86aba02bdfc51af7409044927f1040c1e5828b9f",
+  "lastmod": "2026-12-25"
  },
  "/blog/christmas-gift-gulet-week-summer-2027": {
   "hash": "66a883dd8ba7d5f4d9a6637dc039d1e1991070e7",
@@ -600,8 +600,12 @@
   "lastmod": "2026-12-23"
  },
  "/blog/sailing-over-a-sunken-city-kekova": {
-  "hash": "97a501ec3dfa38b16a6fdeedba4d15c757d063a5",
-  "lastmod": "2026-12-24"
+  "hash": "a2fed4630b06db69547ecc2fb704db4e3094a7bb",
+  "lastmod": "2026-12-25"
+ },
+ "/blog/shared-cabin-or-the-whole-boat-choosing-your-week-at-sea": {
+  "hash": "5fde07d12bc2e4e337171d37bb26ef816de31a11",
+  "lastmod": "2026-12-25"
  },
  "/blog/turkey-greece-or-croatia-2027-honest-comparison": {
   "hash": "b3a0cfc7312bbd9a3875023fd0839d9177b375c3",
@@ -1184,32 +1188,32 @@
   "lastmod": "2026-12-24"
  },
  "/places-to-visit/croatia/split": {
-  "hash": "4d81af1a551cdcefeb43f5a3cbe1f212ace5350b",
-  "lastmod": "2026-12-24"
+  "hash": "11d91b4b144e4a789539910024b4d771c19a2ce3",
+  "lastmod": "2026-12-25"
  },
  "/places-to-visit/greece": {
   "hash": "edb7ea67db448c14e8d7ed389e6c732ffedc795d",
   "lastmod": "2026-12-23"
  },
  "/places-to-visit/greece/kos": {
-  "hash": "9883ac1b423150647063c276e92d12a0914c65c0",
-  "lastmod": "2026-12-24"
+  "hash": "b4d12f4d39136b769f0d21e28dc7dc39d279ceb7",
+  "lastmod": "2026-12-25"
  },
  "/places-to-visit/greece/mykonos": {
-  "hash": "564b3a0a28b3d0c8e3b1d43517201961a8dedf19",
-  "lastmod": "2026-12-24"
+  "hash": "02387152b94d497a5e806de35b642b1ab5c16e74",
+  "lastmod": "2026-12-25"
  },
  "/places-to-visit/greece/patmos": {
-  "hash": "0ce229a0dccbc886a36ae222c28728603d8fa3b5",
-  "lastmod": "2026-12-24"
+  "hash": "faa038cad322962958cd7a736a4969b2ea396aff",
+  "lastmod": "2026-12-25"
  },
  "/places-to-visit/greece/rhodes": {
-  "hash": "ee3bc5586233d18d62c01d1795d105f55d52e7a0",
-  "lastmod": "2026-12-24"
+  "hash": "b80cb9e6e8e170db93240487250be2ad9419555f",
+  "lastmod": "2026-12-25"
  },
  "/places-to-visit/greece/santorini": {
-  "hash": "23dcb486f0ddd16ace55d112fe9e8428184f6cf1",
-  "lastmod": "2026-12-24"
+  "hash": "f483ef9f0e44e9fcfb0cabeadf2aca601b9a1660",
+  "lastmod": "2026-12-25"
  },
  "/places-to-visit/turkey": {
   "hash": "adc6728f8ac18ac53db1dbda5dda540bdd6c910b",
@@ -1264,16 +1268,16 @@
   "lastmod": "2026-12-24"
  },
  "/places-to-visit/turkey/gokova": {
-  "hash": "590ee24cde4f9562a4751b25a00e2ba6856b5fa8",
-  "lastmod": "2026-12-24"
+  "hash": "afea675ecb03dc36014313b46f34a8eac26845fe",
+  "lastmod": "2026-12-25"
  },
  "/places-to-visit/turkey/karaada": {
   "hash": "6abcdaa924e8aefdab5787ddd4c821917b74b549",
   "lastmod": "2026-12-23"
  },
  "/places-to-visit/turkey/kas": {
-  "hash": "91b94907487696ee48f993e8305aa8056269a287",
-  "lastmod": "2026-12-24"
+  "hash": "d0f96e5892c2c775ec8f3d4d426a984d4e766209",
+  "lastmod": "2026-12-25"
  },
  "/places-to-visit/turkey/kekova-sunken-city": {
   "hash": "80861476ffdfc7b9fb88175ec28d8f795b0e6da9",
@@ -1328,8 +1332,8 @@
   "lastmod": "2026-12-23"
  },
  "/sitemap": {
-  "hash": "a399c9fdeed4567704be84f0821e2d2752eefda3",
-  "lastmod": "2026-12-24"
+  "hash": "f9838b8ee62aa838b35ab7be372bed2c79361694",
+  "lastmod": "2026-12-25"
  },
  "/testimonials": {
   "hash": "d1777e5f5b8e48599590007b63e475c19b40ddb6",
