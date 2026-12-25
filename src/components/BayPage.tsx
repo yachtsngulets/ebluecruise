@@ -53,6 +53,8 @@ export function BayPage({ bay }: { bay: Bay }) {
             height: im.height,
             creator: { "@type": "Person", name: im.author },
             creditText: `${im.author} / Wikimedia Commons, ${im.license}`,
+            // CC0 authors have waived copyright, so those photos must not carry a © claim.
+            copyrightNotice: im.license.startsWith("CC0") ? `Public domain (${im.license}), ${im.author}` : `© ${im.author}, ${im.license}`,
             license: im.licenseUrl,
             acquireLicensePage: im.source,
           })),
