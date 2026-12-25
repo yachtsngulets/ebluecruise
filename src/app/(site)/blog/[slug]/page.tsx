@@ -92,6 +92,12 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
           </p>
           <Prose>{p.body}</Prose>
           <QuestionAnswers items={p.questions} />
+          {p.pin && (
+            <figure className="mx-auto mt-10 max-w-[320px] text-center">
+              <Image src={p.pin} alt={p.pinAlt ?? p.title} width={1000} height={1500} unoptimized loading="lazy" data-pin-description={p.pinAlt ?? p.title} className="h-auto w-full rounded-2xl" />
+              <figcaption className="mt-2 text-sm text-slate-500">Save this guide for later</figcaption>
+            </figure>
+          )}
           <ExploreLinks title="Plan your own cruise" items={postLinks(p)} className="mt-10" />
         </article>
         <aside className="space-y-6">

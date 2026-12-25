@@ -18,6 +18,9 @@ export type Post = {
   imageAlt: string;
   /** Tall infographic: shown whole at up to 500px wide instead of cropped to 16:9. */
   imagePortrait?: boolean;
+  /** Tall 2:3 image (1000×1500) in public/blog/pins, shown at the end of the post so it can be saved to Pinterest. */
+  pin?: string;
+  pinAlt?: string;
   /** First published, YYYY-MM-DD. */
   date: string;
   /** Last meaningful edit, YYYY-MM-DD. Defaults to date. */
