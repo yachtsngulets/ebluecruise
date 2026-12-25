@@ -200,6 +200,10 @@ function GuletSalesCopy() {
       q: "What are the best gulet cruises in Turkey?",
       a: "The best gulet cruises in Turkey depend on the coast you want: Bodrum and the pine bays of the Gulf of Gökova, Marmaris with the quiet villages of Bozburun and Hisarönü, or Fethiye and Göcek with the sheltered 12 Islands and the Lycian coast. Each week can be shaped around your group. Compare the routes from [Bodrum](/itineraries/turkey/bodrum), [Marmaris](/itineraries/turkey/marmaris) and [Göcek](/itineraries/turkey/gocek).",
     },
+    {
+      q: "Can the chef cook gluten-free or for other diets?",
+      a: "Yes, the cook plans the menus around your group's dietary needs, including gluten-free, vegetarian and vegan guests. Tell us when you book, and gluten-free products are bought from local markets before the cruise. A gulet galley is small, so coeliac guests should discuss their needs with us before booking. See [how to charter](/how-to-charter).",
+    },
   ];
   const included = { q: "Are gulet holidays all inclusive?", a: "No. On most Turkish gulets the price covers the boat, crew, cruising fuel and port fees; food and drinks are paid from an [APA](/what-is-apa), which is topped up if it runs out and refunded if money is left. Marina entry in Göcek is extra on many boats. On some luxury yachts and motor yachts, and on all bareboats and catamarans, every running cost, cruising fuel included, is paid from an APA; each boat page shows which applies. Whether you call it gulet hire or a gulet rental, your offer lists every item. For one price for everything, see our [all inclusive gulet cruise](/all-inclusive-gulet-cruise-bodrum) from Bodrum." };
   return (

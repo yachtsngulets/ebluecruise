@@ -95,7 +95,7 @@ export const collections: Collection[] = [
     filter: false,
     intro: [
       `A 4 cabin gulet is the natural size for two families or four couples: small enough to anchor in narrow bays, big enough for a full crew and a proper dining deck. We list ${four.tr.length} crewed boats with four cabins in Turkey: ${four.inPort("bodrum")} in Bodrum, ${four.inPort("fethiye")} in Fethiye and ${four.inPort("marmaris")} in Marmaris.`,
-      "Most of them are classic wooden gulets; a few are trawlers or motor yachts with the same number of cabins.",
+      "Most of them are classic wooden gulets; a few are trawlers or motor yachts with the same number of cabins. With room for eight, a 4 cabin boat also works as a private crewed gulet for a small group of four to six adults who like a spare cabin and plenty of deck space.",
     ],
     table: "Compare 4 cabin boats and weekly prices",
     faq: [
