@@ -3,7 +3,9 @@ import data from "@/content/prices.json";
 export type PriceRow = { label: string; price: number | null };
 export type YachtPrice = { unit: "day" | "week"; rows: PriceRow[]; from: number | null; source: string; note?: string;
   /** Season the prices are confirmed for (set only for boats updated from the supplier charts). */
-  year?: number };
+  year?: number;
+  /** Mandatory extra in euros on top of the charter price, only for Greek islands cruises in these months (labels as in rows). */
+  greekSurcharge?: { amount: number; months: string[] } };
 
 const prices = data as Record<string, YachtPrice>;
 
