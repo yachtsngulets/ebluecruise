@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { CalendarDays, Check, Plus, Tag } from "lucide-react";
 import type { CharterTerms } from "@/lib/charter-terms";
 import type { YachtPrice } from "@/lib/prices";
+import { GreekSurcharge } from "@/components/GreekSurcharge";
 import { FxNote, Money } from "@/components/Money";
 import type { AnyLang } from "@/i18n/config";
 import { monthLabel, ui, type Ui } from "@/i18n/ui";
@@ -86,6 +87,7 @@ export function PriceBox({ price, quote, name, terms, className = "", id, lang =
           </tbody>
         </table>
       )}
+      <GreekSurcharge price={price} lang={lang} className="mt-4 p-3 text-xs" />
       {terms && <TermsList terms={terms} t={t} apaHref={apaHref} />}
       <p className="mt-3 text-xs text-slate-500">
         {lang === "en" ? <>Price for the whole yacht with crew, in euros.{price.note ? ` ${price.note}` : ""} Final rate depends on your dates, so we confirm it in your offer.</> : t.priceNote}<FxNote />

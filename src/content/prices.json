@@ -743,7 +743,11 @@
   ],
   "from": 17500,
   "source": "mirya",
-  "year": 2027
+  "year": 2027,
+  "greekSurcharge": {
+   "amount": 3000,
+   "months": ["May", "June", "September", "October"]
+  }
  },
  "coral": {
   "unit": "day",

@@ -6,6 +6,7 @@ import { TrustBar } from "@/components/TrustBar";
 import { GalleryGrid, GalleryHero, GalleryProvider } from "@/components/YachtGallery";
 import { YachtCard } from "@/components/YachtCard";
 import { PriceBox } from "@/components/PriceBox";
+import { GreekSurcharge } from "@/components/GreekSurcharge";
 import { CurrencyCode, FxNote, Money } from "@/components/Money";
 import { IntlBrokerCard } from "@/components/intl/IntlBrokerCard";
 import { FaqList, content, fmt, intlMetadata, pilotYachts, quoteHref, sec } from "@/components/intl/shared";
@@ -202,6 +203,7 @@ export async function IntlBoat({ lang, slug }: { lang: Lang; slug: PilotBoat }) 
             ) : (
               <p className="mt-4 text-slate-700">{b.onRequestText(y.name)}</p>
             )}
+            <GreekSurcharge price={price} lang={lang} className="mt-4 p-4 text-sm" />
             {priced.length > 0 && <p className="mt-3 text-sm text-slate-600">{b.priceNote}<FxNote /></p>}
           </section>
 
