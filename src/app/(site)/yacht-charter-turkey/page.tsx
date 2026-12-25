@@ -24,6 +24,7 @@ import {
   YACHT_TURKEY_HREF,
   YACHT_TURKEY_YEAR,
   fleetSummary,
+  groupGulets,
   luxuryYachts,
   portStats,
   typePhoto,
@@ -35,6 +36,8 @@ const types = typeStats().toSorted((a, b) => typeRank(a.category) - typeRank(b.c
 const lux = luxuryYachts(9);
 const gulets = indexSummary(indexRows());
 const guestRange = guletGuestRange();
+const grp = groupGulets();
+const nDodec = getRoute("turkey", "bodrum", "from-bodrum-to-north-dodecanese-and-return-to-bodrum");
 const r50 = (n: number) => Math.round(n / 50) * 50;
 
 const TITLE = "Luxury Yacht Charter Turkey: Private Yachts & 2027 Prices | eBlueCruise";
@@ -182,6 +185,14 @@ export default function YachtCharterTurkeyPage() {
     },
   ];
 
+  /** Questions answered as H2 sections in the body; they join the FAQPage with the accordion questions. */
+  const luxAnswer = `In Bodrum first: it is home to most of Turkey's luxury motorsailers, with big crews, jacuzzis and water toys. Marmaris has the next largest choice and Fethiye a few, and many of these yachts can also board in Göcek on request for a week in the 12 Islands. We list ${s.luxuryCount} luxury yachts in Turkey with a top week of €40,000 or more.`;
+  const groupAnswer = `Yes. For 10 to 14 guests, the usual choice is a private gulet with six to eight cabins and a full crew of captain, cook and deckhands. We list ${grp.count} of them in Turkey, sleeping ${grp.low} to ${grp.high} guests, mostly in Bodrum, Marmaris and Fethiye.`;
+  const bodyQs = [
+    { q: "Where can I charter a luxury yacht in Turkey?", a: luxAnswer },
+    { q: "Can you charter a private crewed yacht for 10–14 guests in Turkey?", a: groupAnswer },
+  ];
+
   const itemList = {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -191,7 +202,7 @@ export default function YachtCharterTurkeyPage() {
 
   return (
     <>
-      <FaqJsonLd faq={faq} />
+      <FaqJsonLd faq={[...bodyQs, ...faq]} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemList) }} />
 
       <section className="relative overflow-hidden bg-sea-900 text-white">
@@ -300,6 +311,14 @@ export default function YachtCharterTurkeyPage() {
                 </p>
               </div>
             </ReadMore>
+          </section>
+
+          <section className="scroll-mt-32">
+            <h2 className="font-display text-3xl font-bold text-sea-900">Where can I charter a luxury yacht in Turkey?</h2>
+            <p className="mt-3 text-slate-700">
+              {luxAnswer} Ask for the <Link href="/motorsailer-charter">motorsailers</Link> if you want the classic Turkish style, or a{" "}
+              <Link href="/motor-yacht-charter">motor yacht</Link> if you want speed.
+            </p>
           </section>
 
           {/* Types */}
@@ -496,6 +515,16 @@ export default function YachtCharterTurkeyPage() {
               ))}
             </ul>
             <p className="mt-3 text-sm text-slate-500">Most of our {guestRange.count} gulets in Turkey with a known capacity sleep {guestRange.low} to {guestRange.high} guests.</p>
+          </section>
+
+          <section className="scroll-mt-32">
+            <h2 className="font-display text-3xl font-bold text-sea-900">Can you charter a private crewed yacht for 10–14 guests in Turkey?</h2>
+            <p className="mt-3 text-slate-700">
+              {groupAnswer} Compare layouts on our <Link href="/collections/8-cabin-gulets">8 cabin gulets</Link> list, or join the Greek
+              islands on the{" "}
+              {nDodec ? <Link href={routeHref(nDodec)}>Bodrum and North Dodecanese round trip</Link> : "North Dodecanese round trip from Bodrum"}. For more
+              than 12 guests in Greek waters, the boat must also hold Lloyd&apos;s papers.
+            </p>
           </section>
 
           {/* Crew vs bareboat */}

@@ -39,7 +39,7 @@ export const portHubs: PortHub[] = [
     intro:
       "Bodrum is the best-known place to start a blue cruise from Turkey's Aegean coast. White houses climb around two bays below the Castle of St Peter, the harbour is lined with classic wooden gulets, and within a few hours you are anchored in a quiet pine bay. A blue cruise from Bodrum can stay in the sheltered Gulf of Gökova, cross to the Greek islands of the North Dodecanese, or sail one way along the coast to Bozburun, Marmaris, Göcek or Fethiye. A Bodrum gulet charter gives your group the whole boat with its captain and crew, and the route is shaped around you.",
     coast:
-      "To the east lies the Gulf of Gökova, with Orak Island, the fishing village of Çökertme, the Seven Islands, Longoz and Tuzla bays, Sedir (Cleopatra) Island and English Harbour. To the west, Kos and the islands of the North Dodecanese are a short sail away. Bodrum also has the largest fleet on this site, so there is a wide choice of boat sizes and budgets.",
+      "To the east lies the Gulf of Gökova, with Orak Island, the fishing village of Çökertme, the Seven Islands, Longoz and Tuzla bays, Sedir (Cleopatra) Island and English Harbour. To the west, Kos and the islands of the North Dodecanese are a short sail away. Bodrum also has the largest fleet on this site, so there is a wide choice of boat sizes and budgets, up to the [luxury yachts of Turkey](/yacht-charter-turkey) with big crews and water toys.",
     cabins: ["bodrum-gokova-premium-6-nights", "bodrum-gokova-6-nights", "bodrum-karacasogut-3-nights"],
     threeNights: true,
     arrival:

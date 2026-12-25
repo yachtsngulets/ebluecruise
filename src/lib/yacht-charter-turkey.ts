@@ -77,6 +77,14 @@ export function luxuryYachts(limit = 9) {
     .slice(0, limit);
 }
 
+/** Turkish gulets with 6 to 8 cabins: how many we list and how many guests they sleep, for the 10–14 guest question. */
+export function groupGulets() {
+  const cab = (y: Yacht) => y.cabins ?? (parseInt(y.cabinsLabel, 10) || 0);
+  const ys = turkeyFleet.filter((y) => y.category === "gulet" && cab(y) >= 6 && cab(y) <= 8 && (y.guests ?? 0) > 0);
+  const g = ys.map((y) => y.guests as number);
+  return { count: ys.length, low: Math.min(...g), high: Math.max(...g) };
+}
+
 /** Headline numbers for the hero and the first answer. */
 export function fleetSummary() {
   const crewed = turkeyFleet.filter((y) => y.category !== "bareboat" && y.category !== "catamaran");

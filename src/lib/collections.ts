@@ -168,7 +168,7 @@ export const collections: Collection[] = [
     filter: false,
     lead: ["kaptan-mehmet-bugra", "gumus-1"],
     intro: [
-      `An 8 cabin gulet keeps a group of sixteen or more on one boat, around one table, instead of splitting it over two. We list ${eight.tr.length} of them in Turkey: ${eight.inPort("bodrum")} in Bodrum, ${eight.inPort("marmaris")} in Marmaris and ${eight.inPort("fethiye")} in Fethiye, all chartered privately with captain, cook and crew.`,
+      `An 8 cabin gulet keeps a group of sixteen or more on one boat, around one table, instead of splitting it over two. We list ${eight.tr.length} of them in Turkey: ${eight.inPort("bodrum")} in Bodrum, ${eight.inPort("marmaris")} in Marmaris and ${eight.inPort("fethiye")} in Fethiye, all chartered privately as fully crewed gulets with captain, cook and deckhands. They suit groups of 16 or more, and smaller groups of 10 to 14 can choose one too when they want more cabins and space.`,
       `Two to start with, both with two master, four double and two triple cabins: [Kaptan Mehmet Bugra](/all-boats/kaptan-mehmet-bugra), 34 m, for 18 guests with a crew of seven, from ${weekFrom("kaptan-mehmet-bugra")} a week, and [Gumus 1](/all-boats/gumus-1), 32.5 m, based in Marmaris with a flybridge, from ${weekFrom("gumus-1")} a week.`,
     ],
     table: "Compare 8 cabin gulets and weekly prices",

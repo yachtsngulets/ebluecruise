@@ -58,6 +58,12 @@ export function CategoryPage({ slug }: { slug: string }) {
             <Link href="/yacht-charter-turkey" className="font-semibold text-sea-700 underline">luxury yacht charter in Turkey</Link>.
           </p>
         )}
+        {slug === "gulet" && countries.has("turkey") && (
+          <p className="mt-4 text-sm text-slate-600">
+            Want more crew, a jacuzzi or a faster boat? Compare gulets with motorsailers and motor yachts in our guide to{" "}
+            <Link href="/yacht-charter-turkey" className="font-semibold text-sea-700 underline">private yachts in Turkey</Link>.
+          </p>
+        )}
         {slug === "gulet" && countries.size > 1 && (
           <nav aria-label="Gulets by country" className="mt-4 text-sm font-semibold text-sea-700">
             {["turkey", "greece", "croatia"].filter((k) => countries.has(k)).map((k, i) => (

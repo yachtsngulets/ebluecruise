@@ -24,6 +24,12 @@ import { getSpecs } from "@/lib/specs";
 import { getDescription, toParagraphs } from "@/lib/descriptions";
 import { greekClearedLine } from "@/lib/greek-islands-rule";
 
+/** Luxury / APA boats in Turkey link the yacht charter Turkey page; the anchor rotates so the exact phrase stays at a quarter. */
+const yachtTurkeyAnchor = (slug: string) => {
+  const list = ["luxury yacht charter in Turkey", "other luxury yachts in Turkey", "compare private yachts in Turkey", "our Turkey yacht guide"];
+  return list[[...slug].reduce((h, c) => (h * 17 + c.charCodeAt(0)) >>> 0, 3) % list.length];
+};
+
 /** Rotating anchor to the port hub, so the exact "{Port} blue cruise" phrase stays at about a quarter of the links. */
 const hubAnchor = (slug: string, where: string) => {
   const list = [`${where} blue cruise`, `blue cruise from ${where}`, `gulet cruises from ${where}`, `all routes from ${where}`];
@@ -289,6 +295,12 @@ export default async function YachtPage({ params }: P) {
             <div className="prose-ebc mt-6">
               {toParagraphs(getDescription(y.slug) ?? y.summary ?? "").map((p) => <p key={p}>{p}</p>)}
               {greekClearedLine(y.slug, y.name) && <p>{greekClearedLine(y.slug, y.name)}</p>}
+              {y.country === "turkey" && terms.apa && y.category !== "bareboat" && y.category !== "catamaran" && (
+                <p>
+                  Weighing {y.name} against other top boats by port, crew and weekly price? See{" "}
+                  <Link href="/yacht-charter-turkey">{yachtTurkeyAnchor(y.slug)}</Link>.
+                </p>
+              )}
             </div>
             {caribbeanWinterBoats.has(y.slug) && (
               <Link href={CARIBBEAN_HREF} className="mt-5 flex items-center justify-between gap-4 rounded-xl bg-sea-900 p-5 text-white hover:bg-sea-700">

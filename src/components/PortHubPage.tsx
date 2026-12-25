@@ -1,3 +1,4 @@
+import { InlineLinks } from "@/components/InlineLinks";
 import { QuestionAnswers, qaSchema } from "@/components/QuestionAnswers";
 import Link from "next/link";
 import Image from "next/image";
@@ -173,7 +174,7 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
               {hub.intro}
               {BLUE_VOYAGE.includes(hub.port) && ` Many guests know it as the Blue Voyage: a ${n} blue voyage and a blue voyage from ${n} mean the same week on a wooden gulet.`}
             </p>
-            <p>{hub.coast}</p>
+            <p><InlineLinks text={hub.coast} /></p>
           </div>
 
           <h2 className={sec}>Routes from {n}</h2>
