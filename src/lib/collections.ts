@@ -81,7 +81,7 @@ export const collections: Collection[] = [
       "queen-of-makri", "la-bella-vita", "dolce-mare", "carpe-diem-v", "sema-tuana", "virtuosso", "dea-del-mare", "mehmet-ayaz",
       "optimist", "blu-dream", "maya", "eagle-eyes", "simay-s", "simay-f", "compass", "floki",
       "bella-mare", "prenses-esila", "kaptan-mehmet-bugra", "de-love",
-      "mio-vento", "libra", "oriy", "love-story", "acapella", "lycian-dream", "diva-deniz", "aegean-schatz",
+      "mio-vento", "libra", "oriy", "love-story", "acapella", "lycian-dream", "diva-deniz", "aegean-schatz", "belleza-del-mar",
     ],
   },
   {
