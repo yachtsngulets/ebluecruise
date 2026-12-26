@@ -3647,30 +3647,31 @@
   "rows": [
    {
     "label": "May",
-    "price": 1950
+    "price": 2000
    },
    {
     "label": "June",
-    "price": 2650
+    "price": 3250
    },
    {
     "label": "July",
-    "price": 2900
+    "price": 3500
    },
    {
     "label": "August",
-    "price": 2900
+    "price": 3500
    },
    {
     "label": "September",
-    "price": 2650
+    "price": 3250
    },
    {
     "label": "October",
-    "price": 1950
+    "price": 2000
    }
   ],
-  "from": 1950,
-  "source": "golden"
+  "from": 2000,
+  "source": "deyachting",
+  "year": 2027
  }
 }
