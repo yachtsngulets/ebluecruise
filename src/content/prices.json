@@ -423,12 +423,16 @@
   "unit": "day",
   "rows": [
    {
+    "label": "April",
+    "price": 1500
+   },
+   {
     "label": "May",
-    "price": 1320
+    "price": 1900
    },
    {
     "label": "June",
-    "price": 1980
+    "price": 2000
    },
    {
     "label": "July",
@@ -440,15 +444,16 @@
    },
    {
     "label": "September",
-    "price": 1980
+    "price": 2000
    },
    {
     "label": "October",
-    "price": 1320
+    "price": 1900
    }
   ],
-  "from": 1320,
-  "source": "golden"
+  "from": 1500,
+  "source": "ece",
+  "kekovaFuelSurcharge": 1000
  },
  "ece-berrak": {
   "unit": "day",

@@ -5,7 +5,9 @@ export type YachtPrice = { unit: "day" | "week"; rows: PriceRow[]; from: number 
   /** Season the prices are confirmed for (set only for boats updated from the supplier charts). */
   year?: number;
   /** Mandatory extra in euros on top of the charter price, only for Greek islands cruises in these months (labels as in rows). */
-  greekSurcharge?: { amount: number; months: string[] } };
+  greekSurcharge?: { amount: number; months: string[] };
+  /** Mandatory extra fuel charge in euros on top of the charter price, only for cruises on the Kekova route. */
+  kekovaFuelSurcharge?: number };
 
 const prices = data as Record<string, YachtPrice>;
 
