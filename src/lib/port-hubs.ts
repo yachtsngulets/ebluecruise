@@ -53,7 +53,7 @@ export const portHubs: PortHub[] = [
       },
       {
         q: "Which Bodrum gulets are right for a group of 12?",
-        a: "Look for six cabins. [Bella Mare](/all-boats/bella-mare) is 38 m long with two master and four double cabins and a crew of six, and there are smaller gulets for lower budgets. Compare layouts and weekly prices on our list of [6 cabin gulets](/collections/6-cabin-gulets); for 16 or more guests, see the [8 cabin gulets](/collections/8-cabin-gulets).",
+        a: "Look for six cabins. [Bella Mare](/all-boats/bella-mare) is 38 m long with two master and four double cabins and a crew of six, and there are smaller gulets for lower budgets. Compare layouts and weekly prices on our list of [6 cabin gulets](/collections/6-cabin-gulets); for 16 or more guests, see the [8 cabin gulets](/collections/8-cabin-gulets), and for a group of up to 24 there is [Elara 1](/all-boats/elara-1), 42 m with twelve cabins.",
       },
     ],
   },

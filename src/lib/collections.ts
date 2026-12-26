@@ -191,7 +191,7 @@ export const collections: Collection[] = [
       },
       {
         q: "What if our group is too big for eight cabins?",
-        a: "Look at the gulets with [7 or more cabins](/collections/large-capacity), where the largest boats are listed, or charter two gulets that sail the same route together.",
+        a: "Look at the gulets with [7 or more cabins](/collections/large-capacity), where the largest boats are listed, such as the [Elara 1 gulet](/all-boats/elara-1) from Bodrum with twelve cabins for 24 guests, also cleared for Greek-island cruises with more than 12 guests. Or charter two gulets that sail the same route together.",
       },
     ],
     boats: eight.boats,
