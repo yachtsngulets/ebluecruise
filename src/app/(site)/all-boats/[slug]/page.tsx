@@ -19,6 +19,7 @@ import { getGallery } from "@/lib/gallery";
 import { boatPhotoAlts, pageImageUrl } from "@/lib/image-alt";
 import { PriceBox } from "@/components/PriceBox";
 import { GreekSurcharge } from "@/components/GreekSurcharge";
+import { KekovaSurcharge } from "@/components/KekovaSurcharge";
 import { PricesLink } from "@/components/PricesLink";
 import { getTerms, type CharterTerms } from "@/lib/charter-terms";
 import { getSpecs } from "@/lib/specs";
@@ -342,6 +343,7 @@ export default async function YachtPage({ params }: P) {
               <p className="mt-4 text-slate-700">Prices for {y.name} are on request. Send us your dates and we reply with the exact weekly price within 24 hours.</p>
             )}
             <GreekSurcharge price={price} className="mt-4 p-4 text-sm" />
+            <KekovaSurcharge price={price} className="mt-4 p-4 text-sm" />
             {price && (price.from || pricedRows.length > 0) && (
               <p className="mt-3 text-sm text-slate-600">
                 Prices are per week for the whole {selfSail ? "yacht" : "boat"}, in euros.{price.note ? ` ${price.note}` : ""} The final rate depends on your dates and is confirmed in your offer.<FxNote />
