@@ -2514,6 +2514,27 @@
     "category": "gulet"
   },
   {
+    "name": "Belleza Del Mar",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 6,
+    "cabinsLabel": "6",
+    "lengthM": 24.0,
+    "guests": 12,
+    "type": "Gulet",
+    "source": "Gulet Point 2027 chart and technical sheet (Dec 2026)",
+    "slug": "belleza-del-mar",
+    "images": [
+      "/yachts/belleza-del-mar/belleza-del-mar-gulet-marmaris-01.webp",
+      "/yachts/belleza-del-mar/belleza-del-mar-gulet-marmaris-02.webp",
+      "/yachts/belleza-del-mar/belleza-del-mar-gulet-marmaris-03.webp",
+      "/yachts/belleza-del-mar/belleza-del-mar-gulet-marmaris-04.webp",
+      "/yachts/belleza-del-mar/belleza-del-mar-gulet-marmaris-05.webp"
+    ],
+    "summary": "Belleza Del Mar is a new 24 m gulet from Marmaris, built in 2026, with 6 air-conditioned cabins (2 master, 3 double, 1 twin) for 12 guests and a crew of 4.",
+    "category": "gulet"
+  },
+  {
     "name": "TanWay",
     "country": "turkey",
     "port": "marmaris",
