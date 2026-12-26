@@ -3641,5 +3641,36 @@
   "from": 2000,
   "source": "guletpoint",
   "year": 2027
+ },
+ "maske-5": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1950
+   },
+   {
+    "label": "June",
+    "price": 2650
+   },
+   {
+    "label": "July",
+    "price": 2900
+   },
+   {
+    "label": "August",
+    "price": 2900
+   },
+   {
+    "label": "September",
+    "price": 2650
+   },
+   {
+    "label": "October",
+    "price": 1950
+   }
+  ],
+  "from": 1950,
+  "source": "golden"
  }
 }

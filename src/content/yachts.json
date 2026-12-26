@@ -2724,6 +2724,27 @@
     "category": "motor-yacht"
   },
   {
+    "name": "Maske 5",
+    "country": "turkey",
+    "port": "fethiye",
+    "cabins": 6,
+    "cabinsLabel": "6",
+    "lengthM": 26.0,
+    "guests": 12,
+    "type": "Gulet",
+    "source": "Golden Yachting boat page (Dec 2026)",
+    "slug": "maske-5",
+    "images": [
+      "/yachts/maske-5/maske-5-gulet-fethiye-01.webp",
+      "/yachts/maske-5/maske-5-gulet-fethiye-02.webp",
+      "/yachts/maske-5/maske-5-gulet-fethiye-03.webp",
+      "/yachts/maske-5/maske-5-gulet-fethiye-04.webp",
+      "/yachts/maske-5/maske-5-gulet-fethiye-05.webp"
+    ],
+    "summary": "Maske 5 is a modern 26 m gulet from Fethiye with a flybridge and 6 en-suite cabins (1 master, 4 double, 1 bunk) for 12 guests, with a crew of 4.",
+    "category": "gulet"
+  },
+  {
     "name": "Elena",
     "country": "turkey",
     "port": "fethiye",
