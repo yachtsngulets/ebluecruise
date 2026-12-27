@@ -4,31 +4,32 @@
   "rows": [
    {
     "label": "May",
-    "price": 1700
+    "price": 1500
    },
    {
     "label": "June",
-    "price": null
+    "price": 1800
    },
    {
     "label": "July",
-    "price": null
+    "price": 2200
    },
    {
     "label": "August",
-    "price": null
+    "price": 2200
    },
    {
     "label": "September",
-    "price": null
+    "price": 1900
    },
    {
     "label": "October",
-    "price": 1700
+    "price": 1500
    }
   ],
-  "from": 1700,
-  "source": "mirya"
+  "from": 1500,
+  "source": "deyachting",
+  "year": 2027
  },
  "maya": {
   "unit": "day",
