@@ -1,6 +1,6 @@
 {
  "/": {
-  "hash": "54420adbdc2536ac01c60b407169d521fdc2a1c8",
+  "hash": "105abd08b2accd206d6642212b58979e9f811852",
   "lastmod": "2026-12-27"
  },
  "/3-nights-charter": {
@@ -12,7 +12,7 @@
   "lastmod": "2026-12-23"
  },
  "/all-boats": {
-  "hash": "e1fd0da42d6c23eb9c27e3a8233c33a9ba5e8768",
+  "hash": "b2f5d0eedd6e67cd00c1a94a17a34e0dbd069793",
   "lastmod": "2026-12-27"
  },
  "/all-boats/acapella": {
@@ -32,12 +32,12 @@
   "lastmod": "2026-12-27"
  },
  "/all-boats/all-about-you-2": {
-  "hash": "98e714b6034108ab86048323a73253e88b4e78ad",
-  "lastmod": "2026-12-25"
+  "hash": "8750e11713fc53bb6fccc39c5dec89c336c9ed40",
+  "lastmod": "2026-12-27"
  },
  "/all-boats/archsea": {
-  "hash": "7be6fffcd4d07d3068e0f2c2eff12c69167e0c0c",
-  "lastmod": "2026-12-25"
+  "hash": "bd01786c735b51b575385bd24643a7e2bcc9be3a",
+  "lastmod": "2026-12-27"
  },
  "/all-boats/ariela": {
   "hash": "dca2e4e7d531c5a411ac9bd2444a80c1e4589382",
@@ -132,16 +132,16 @@
   "lastmod": "2026-12-23"
  },
  "/all-boats/de-love": {
-  "hash": "d891a35032d13bbd1a4c6d6d64da8e1c71035b6d",
-  "lastmod": "2026-12-23"
+  "hash": "7289dd6e3f9601770607ae71a5de00ed08e0e7d8",
+  "lastmod": "2026-12-27"
  },
  "/all-boats/dea-del-mare": {
   "hash": "fbb5dd3c92ac9cd6b867308d5b6162c1207362f5",
   "lastmod": "2026-12-23"
  },
  "/all-boats/deep-water": {
-  "hash": "7ec3ef42408e30191dbfc3b50e665aec49505834",
-  "lastmod": "2026-12-25"
+  "hash": "34d4076c19617932190cbc05e2c09ac6ee9280a2",
+  "lastmod": "2026-12-27"
  },
  "/all-boats/desperado": {
   "hash": "82cba55467d492639678d787dc36f2e3c9104c8a",
@@ -284,8 +284,8 @@
   "lastmod": "2026-12-23"
  },
  "/all-boats/king-of-the-sea": {
-  "hash": "c36726c49a5b1afdbf8cf1ca0d2bb2e1b112ff30",
-  "lastmod": "2026-12-23"
+  "hash": "ac11db7d29bd28904e3fef581395ab89af1ad5a8",
+  "lastmod": "2026-12-27"
  },
  "/all-boats/la-bella-vita": {
   "hash": "9b7bd9eb7f0f743c14b3bafa7300993652ad836f",
@@ -352,8 +352,8 @@
   "lastmod": "2026-12-26"
  },
  "/all-boats/meira": {
-  "hash": "b80502be055877b3b1100c0fed63e3b711275dc6",
-  "lastmod": "2026-12-25"
+  "hash": "45a405ae9f0fb97918bd2c2109945354e992dbcc",
+  "lastmod": "2026-12-27"
  },
  "/all-boats/mio-vento": {
   "hash": "2488a8b7a366ebf8a6af0af87632fd9d09ccd4b5",
@@ -380,8 +380,8 @@
   "lastmod": "2026-12-27"
  },
  "/all-boats/oguz-khan": {
-  "hash": "be564f1474ff1b112ed52f75e611406e14aaada4",
-  "lastmod": "2026-12-25"
+  "hash": "d72cd4b4dc3873db42b42cc81a5ecd7d67ef1be3",
+  "lastmod": "2026-12-27"
  },
  "/all-boats/oguzbey": {
   "hash": "3248a5033cfec547edd15ed9ead8cd4d92a0038e",
@@ -524,8 +524,8 @@
   "lastmod": "2026-12-23"
  },
  "/all-boats/ubi-bene": {
-  "hash": "f35abca7dfcdf4f97ffc16d1d7b31190814c145e",
-  "lastmod": "2026-12-25"
+  "hash": "a56fe1fbcd0ec9c847b91c91ec91afbb97d91418",
+  "lastmod": "2026-12-27"
  },
  "/all-boats/ugur-2005": {
   "hash": "36a9be605d2b7453de684f14ae0f0be00330e23c",
@@ -700,7 +700,7 @@
   "lastmod": "2026-12-27"
  },
  "/collections/2-master-cabins": {
-  "hash": "4133b0feee74f3ece00078bf69cda6a9ad7341a5",
+  "hash": "0855dd9da268870ce1ee8ff9befa723baa2718e6",
   "lastmod": "2026-12-27"
  },
  "/collections/4-cabin-gulets": {
@@ -720,7 +720,7 @@
   "lastmod": "2026-12-27"
  },
  "/collections/large-capacity": {
-  "hash": "dcfef37944bd096ba1451546cc2559ef435405a2",
+  "hash": "eed687faf81b24ab00719254d9bd1c126523f4c4",
   "lastmod": "2026-12-27"
  },
  "/cookie-policy": {
@@ -1164,12 +1164,12 @@
   "lastmod": "2026-12-26"
  },
  "/itineraries/turkey/marmaris/from-marmaris-to-bozburun": {
-  "hash": "7f44f5fdd023bc1d7116748095f7ea40c598d28f",
-  "lastmod": "2026-12-26"
+  "hash": "c1582c72a144e21c4d015d1634b1afa206404003",
+  "lastmod": "2026-12-27"
  },
  "/itineraries/turkey/marmaris/from-marmaris-to-fethiye": {
-  "hash": "41625f8ebe39b600b7aa83c1c56db42f28ea00dc",
-  "lastmod": "2026-12-26"
+  "hash": "aa337f363b737224085f11b22b3ae2edf5d1cecc",
+  "lastmod": "2026-12-27"
  },
  "/itineraries/turkey/marmaris/from-marmaris-to-marmaris": {
   "hash": "07bf423ab566988f08fd23ecbd5e38828e52f697",
@@ -1192,7 +1192,7 @@
   "lastmod": "2026-12-27"
  },
  "/motorsailer-charter": {
-  "hash": "f004f9e65a7c4c2f6464011f73debe95406f6639",
+  "hash": "f1d0214deea2c64c82ab30f05cc090aabcd5e67b",
   "lastmod": "2026-12-27"
  },
  "/places-to-visit": {
@@ -1312,8 +1312,8 @@
   "lastmod": "2026-12-27"
  },
  "/places-to-visit/turkey/oludeniz": {
-  "hash": "fb1941971d0b4fab77af5fecb6998c59c5f557c3",
-  "lastmod": "2026-12-26"
+  "hash": "54ca2980220bbf749bc0387924c1901f010458ca",
+  "lastmod": "2026-12-27"
  },
  "/places-to-visit/turkey/orak-island": {
   "hash": "bb9889cece5f894ec4eeb5476193ca9799808ccf",
@@ -1372,7 +1372,7 @@
   "lastmod": "2026-12-27"
  },
  "/yacht-charter-turkey": {
-  "hash": "89ee66849c4c2b273494d8fc65515e7f2d211647",
+  "hash": "f3ab50c5f3175286a8074b2b27b50da9222934fb",
   "lastmod": "2026-12-27"
  }
 }
