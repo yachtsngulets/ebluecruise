@@ -1,7 +1,9 @@
 "use server";
 
+import { after } from "next/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { cabinYear, eur, getCabinCruise } from "@/lib/cabin-cruises";
+import { logEnquiry, parseTrail } from "@/lib/enquiry-log";
 import { notifyOffice } from "@/lib/notify";
 
 export type CabinState =
@@ -67,6 +69,22 @@ export async function requestCabin(_prev: CabinState, form: FormData): Promise<C
   ]
     .filter(Boolean)
     .join("\n");
+
+  // Statistics only (no name or contact details); runs after the reply, so the guest never waits for it.
+  after(() =>
+    logEnquiry({
+      kind: "cabin",
+      interest: c.title,
+      page: `/cabin-charter/${c.slug}`,
+      ...parseTrail(form.get("trail")),
+      country: str(form, "phoneCountry", 2),
+      guests,
+      dateFrom: `${cabinYear}-${m}-${d}`,
+      dateTo: `${cabinYear}-${m2}-${d2}`,
+      destination: c.area,
+      boatType: "Cabin Charter",
+    }),
+  );
 
   let saved = false;
   const db = createAdminClient();

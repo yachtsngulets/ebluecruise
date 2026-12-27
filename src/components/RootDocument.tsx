@@ -1,11 +1,12 @@
 import type { Metadata, Viewport } from "next";
-import type { ReactNode } from "react";
+import { Suspense, type ReactNode } from "react";
 import { Inter, Playfair_Display } from "next/font/google";
 import "@/app/globals.css";
 import { site } from "@/lib/site";
 import { yachts } from "@/lib/content";
 import { consentBootstrapScript } from "@/lib/consent";
 import { CookieConsent } from "@/components/CookieConsent";
+import { VisitTrail } from "@/components/VisitTrail";
 import { LangProvider } from "@/i18n/LangProvider";
 import { LANG_META, type AnyLang } from "@/i18n/config";
 
@@ -55,6 +56,9 @@ export function RootDocument({ lang, children }: { lang: AnyLang; children: Reac
         <LangProvider lang={lang}>
           {children}
           <CookieConsent />
+          <Suspense fallback={null}>
+            <VisitTrail />
+          </Suspense>
         </LangProvider>
       </body>
     </html>

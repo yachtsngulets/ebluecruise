@@ -7,6 +7,7 @@ import { requestQuote, type QuoteState } from "@/app/actions/quote";
 import { site } from "@/lib/site";
 import { PhoneField } from "@/components/PhoneField";
 import { ConsentField } from "@/components/ConsentField";
+import { TrailField } from "@/components/VisitTrail";
 // Kept here (not imported from lib/birthday) so the boat data stays out of the browser bundle.
 const BIRTHDAY_HREF = "/birthday-boat-trips";
 const birthdayYear = 2027;
@@ -68,6 +69,7 @@ export function BirthdayQuoteForm({ layout = "card", idPrefix = "b" }: { layout?
       <input type="hidden" name="lang" value="en" />
       <input type="hidden" name="destination" value="Turkey" />
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
+      <TrailField />
 
       <div className={band ? "mb-4 flex flex-wrap items-end justify-between gap-2" : "mb-4"}>
         <p className="flex items-center gap-2 font-display text-2xl font-bold text-sea-900">

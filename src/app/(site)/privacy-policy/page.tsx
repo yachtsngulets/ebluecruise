@@ -25,6 +25,7 @@ For any privacy question or request, write to [${site.email}](mailto:${site.emai
 - **Charter portal.** If we invite you to the guest portal: your name, email address, login details, the documents and preference lists you fill in, and messages you exchange with us there.
 - **When you contact us directly** by email, phone or WhatsApp: the content of those conversations.
 - **Technical data.** Our hosting provider records basic technical data such as your IP address, browser type and the pages requested, to keep the site secure and running.
+- **Enquiry statistics.** When you send a form or tap a WhatsApp button, we record the date, the page, the boat or route, your country, and trip details such as dates, group size and budget, to see which pages are useful. These records do not contain your name, contact details or message.
 
 - **Analytics and marketing cookies.** Only if you allow them in our cookie banner. See our [Cookie Policy](/cookie-policy).
 
