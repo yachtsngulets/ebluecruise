@@ -1,6 +1,6 @@
 {
  "/": {
-  "hash": "3c0d575e4051277ddd5ee15f6e13ad990c852b28",
+  "hash": "3919929f8b511280ab7f7bb23510bc7154002b6c",
   "lastmod": "2026-12-27"
  },
  "/3-nights-charter": {
@@ -12,8 +12,8 @@
   "lastmod": "2026-12-23"
  },
  "/all-boats": {
-  "hash": "8384b6d7c9ceb73f3df85019eac766b9cd668b3f",
-  "lastmod": "2026-12-26"
+  "hash": "8becad8f4be9bbbde6c2190ae4647c2bf3bff190",
+  "lastmod": "2026-12-27"
  },
  "/all-boats/acapella": {
   "hash": "ddf8dccd47598b91e44ed0aa1a2704df1dcd5e0c",
@@ -40,8 +40,8 @@
   "lastmod": "2026-12-25"
  },
  "/all-boats/armonica": {
-  "hash": "3047b7450373c2da52742f14a8d004cc653585d8",
-  "lastmod": "2026-12-23"
+  "hash": "e3e78f2a42ba203e080918a932d004dc384f31a7",
+  "lastmod": "2026-12-27"
  },
  "/all-boats/athena": {
   "hash": "5d4453be4d14adaeaf731507ce67d5e2746d88ea",
@@ -164,8 +164,8 @@
   "lastmod": "2026-12-23"
  },
  "/all-boats/eagle-eyes": {
-  "hash": "22a9b5ee409f953456614fc547b08b68ea9a1049",
-  "lastmod": "2026-12-23"
+  "hash": "843b152d5f8bc9c362ba42f13022f237d6d6299a",
+  "lastmod": "2026-12-27"
  },
  "/all-boats/ece-arina": {
   "hash": "ce48b2b67d1f0a9b1256c22148a385d3fd9a380b",
@@ -212,12 +212,12 @@
   "lastmod": "2026-12-24"
  },
  "/all-boats/golden-joy": {
-  "hash": "ab35d8a16dbf767fd0db8d3ba36be2ca1fbd6468",
-  "lastmod": "2026-12-23"
+  "hash": "7ef089ad2df83fd62611dfed6fa7651071117ca0",
+  "lastmod": "2026-12-27"
  },
  "/all-boats/golden-life": {
-  "hash": "6345f379f374dd24c1226a90e5d18fb969f6dd06",
-  "lastmod": "2026-12-23"
+  "hash": "b6fc73fe67edc79324180c8ca68a59727d21f4fa",
+  "lastmod": "2026-12-27"
  },
  "/all-boats/golden-story": {
   "hash": "8f6a54f6c2eb9a2ad097222dd75544e7fe9fb584",
@@ -412,8 +412,8 @@
   "lastmod": "2026-12-23"
  },
  "/all-boats/primadonna": {
-  "hash": "894c69b5cacd8291d1ee0e29be4cb48abb6f52f7",
-  "lastmod": "2026-12-23"
+  "hash": "4885160ae2bb958d74ecc977c33014e4842b8759",
+  "lastmod": "2026-12-27"
  },
  "/all-boats/puravida": {
   "hash": "b6bae6a5768b9cd5ec7b13b8ca7230284d26b26f",
@@ -696,12 +696,12 @@
   "lastmod": "2026-12-26"
  },
  "/collections/2-master-cabins": {
-  "hash": "422337fc5fc4527fc5bf43274e5c94a5899cab1a",
-  "lastmod": "2026-12-26"
+  "hash": "afdedbb2fa1eee797d19fab76529fb884df79b6f",
+  "lastmod": "2026-12-27"
  },
  "/collections/4-cabin-gulets": {
-  "hash": "bb5dad337bb62b8441d0d1934cb4e3031f112ad7",
-  "lastmod": "2026-12-26"
+  "hash": "fb4e803e4c2fbeb075f22e327c5f6f822514dac6",
+  "lastmod": "2026-12-27"
  },
  "/collections/6-cabin-gulets": {
   "hash": "b9ad13567e0a26167bd910171bf369c4a444a32a",
@@ -756,8 +756,8 @@
   "lastmod": "2026-12-26"
  },
  "/de/gulet-mieten-tuerkei": {
-  "hash": "1e2d5a0136311ea48c92e06bccd762c43cf10cb1",
-  "lastmod": "2026-12-26"
+  "hash": "11e4a49054bb975a8f76a3c0503dd59020837d21",
+  "lastmod": "2026-12-27"
  },
  "/de/gulet-nebensaison": {
   "hash": "4b7ffafcc6d23b2c66735ed0b2640c8c21d4cb70",
@@ -812,8 +812,8 @@
   "lastmod": "2026-12-22"
  },
  "/es/alquiler-goleta-turquia": {
-  "hash": "5836895021073127c98ba16f8b10cf82e9cc5b4f",
-  "lastmod": "2026-12-26"
+  "hash": "e22cfb197fda3802a9e8c0601476962eaa4fdde5",
+  "lastmod": "2026-12-27"
  },
  "/es/barcos/ada-deniz": {
   "hash": "6d9cc29f8895479232b60e046a2a7dc7bc6babbb",
@@ -896,12 +896,12 @@
   "lastmod": "2026-12-23"
  },
  "/gulet-charter": {
-  "hash": "613f8c6461d1be834c2eeaf3efbd0b6aa30b93d3",
-  "lastmod": "2026-12-26"
+  "hash": "8e27cad13d4cba93df083985da1cd992e237716e",
+  "lastmod": "2026-12-27"
  },
  "/gulet-price-index": {
-  "hash": "37143705c304905adab1e88c70fd22d761882dba",
-  "lastmod": "2026-12-26"
+  "hash": "b19ae1852b935a34a68baebc5d2d28d1464c0894",
+  "lastmod": "2026-12-27"
  },
  "/how-to-charter": {
   "hash": "28a81d220f35d2cb8982686758a97966e89cd6fc",
@@ -976,8 +976,8 @@
   "lastmod": "2026-12-26"
  },
  "/it/noleggio-caicco-turchia": {
-  "hash": "4babf992956d6290cf88dcaec918d545025328e0",
-  "lastmod": "2026-12-26"
+  "hash": "e7a3b9f9fbdce9b921c1c3f65f6c51d1521591dd",
+  "lastmod": "2026-12-27"
  },
  "/it/richiedi-preventivo": {
   "hash": "7c0427f983a772db0f8dc20bc6d795a6ddd25dd1",
@@ -1360,8 +1360,8 @@
   "lastmod": "2026-12-26"
  },
  "/what-is-a-blue-cruise": {
-  "hash": "1f21413df690ffd23f0ba5cd292c85eda13cf15a",
-  "lastmod": "2026-12-26"
+  "hash": "35b43b6376aac22a3964e6ee4d42980e5f162fd3",
+  "lastmod": "2026-12-27"
  },
  "/what-is-apa": {
   "hash": "8c644067bd8a65d97fa9f4a97ce92d0a5376d129",
