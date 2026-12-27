@@ -95,9 +95,14 @@ export default function AllInclusiveBodrumPage() {
     },
   ];
 
+  const groupQ = {
+    q: "Can we get an all-inclusive price for a friends and family group of adults?",
+    a: "Yes. Friends and family groups of adults can book an all inclusive week on request. On these boats the package covers the private gulet and crew, cruising fuel, breakfast, lunch and dinner cooked by the chef, unlimited water, soft drinks, tea and coffee, ten bottles of Turkish wine and private airport transfers. Other alcohol and a crew tip are extra.",
+  };
+
   return (
     <>
-      <FaqJsonLd faq={faq} />
+      <FaqJsonLd faq={[groupQ, ...faq]} />
       <section className="relative overflow-hidden bg-sea-900 text-white">
         {hero && <Image src={hero} alt="Bella Mare gulet at anchor on an all inclusive cruise from Bodrum" fill priority sizes="100vw" className="object-cover opacity-50" />}
         <div className="absolute inset-0 bg-gradient-to-b from-sea-950/70 via-sea-900/50 to-sea-950/80" />
@@ -303,6 +308,14 @@ export default function AllInclusiveBodrumPage() {
             </div>
             <p className="mt-4 text-slate-700">
               For every boat, route and weekly price from Bodrum, see our <Link href="/itineraries/turkey/bodrum" className="font-semibold text-sea-700 underline">Bodrum blue cruise</Link> page.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="font-display text-3xl font-bold text-sea-900">{groupQ.q}</h2>
+            <p className="mt-3 text-slate-700">
+              {groupQ.a} Prefer to plan meals and drinks yourselves? Compare a standard week on our{" "}
+              <Link href="/gulet-charter" className="font-semibold text-sea-700 underline">private gulet charter</Link> page.
             </p>
           </section>
 
