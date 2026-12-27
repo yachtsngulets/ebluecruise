@@ -2871,5 +2871,26 @@
     ],
     "summary": "Ubi Bene is a 44 m two-masted sailing yacht from Marmaris (built 2009, refit 2025) with 5 en-suite cabins for 12 guests and a crew of 7.",
     "category": "motorsailer"
+  },
+  {
+    "name": "Albatros Explorer",
+    "country": "turkey",
+    "port": "fethiye",
+    "cabins": 6,
+    "cabinsLabel": "6",
+    "lengthM": 23,
+    "guests": 12,
+    "type": "Trawler",
+    "source": "https://www.albatrosyachting.com/yat/trawler-albatros-explorer/",
+    "slug": "albatros-explorer",
+    "images": [
+      "/yachts/albatros-explorer/albatros-explorer-trawler-fethiye-01.webp",
+      "/yachts/albatros-explorer/albatros-explorer-trawler-fethiye-02.webp",
+      "/yachts/albatros-explorer/albatros-explorer-trawler-fethiye-03.webp",
+      "/yachts/albatros-explorer/albatros-explorer-trawler-fethiye-04.webp",
+      "/yachts/albatros-explorer/albatros-explorer-trawler-fethiye-05.webp"
+    ],
+    "summary": "Albatros Explorer is a 23 m trawler from Fethiye, built in 2023, with 6 en-suite cabins (1 master, 4 double, 1 twin) for 12 guests and a crew of 4.",
+    "category": "trawler"
   }
 ]

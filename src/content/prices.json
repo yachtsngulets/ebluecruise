@@ -752,7 +752,12 @@
   "year": 2027,
   "greekSurcharge": {
    "amount": 3000,
-   "months": ["May", "June", "September", "October"]
+   "months": [
+    "May",
+    "June",
+    "September",
+    "October"
+   ]
   }
  },
  "coral": {
@@ -3679,5 +3684,40 @@
   "from": 2000,
   "source": "deyachting",
   "year": 2027
+ },
+ "albatros-explorer": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 2700
+   },
+   {
+    "label": "May",
+    "price": 3200
+   },
+   {
+    "label": "June",
+    "price": 3750
+   },
+   {
+    "label": "July",
+    "price": 4500
+   },
+   {
+    "label": "August",
+    "price": 4500
+   },
+   {
+    "label": "September",
+    "price": 3750
+   },
+   {
+    "label": "October",
+    "price": 3200
+   }
+  ],
+  "from": 2700,
+  "source": "albatros"
  }
 }
