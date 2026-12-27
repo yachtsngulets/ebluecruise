@@ -149,5 +149,8 @@
     "apa": true,
     "apaPercent": 30,
     "fuelNote": "cruising fuel for the planned route"
+  },
+  "de-love": {
+    "apaPercent": 30
   }
 }
