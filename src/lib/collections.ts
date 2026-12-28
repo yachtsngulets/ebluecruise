@@ -112,7 +112,7 @@ export const collections: Collection[] = [
       },
       {
         q: "How much is a gulet for 30 people?",
-        a: `[Tersane 8](/all-boats/tersane-8), for 32 guests, starts at ${weekFrom("tersane-8")} a week. For 36 guests, [Love Boat](/all-boats/love-boat) starts at ${weekFrom("love-boat")} and [Boreas](/all-boats/boreas) at ${weekFrom("boreas")}. With every berth filled, Love Boat works out at about ${perGuest("love-boat")} per person for a week in the cheapest months, before food and drinks.`,
+        a: `[Tersane 8](/all-boats/tersane-8), for 32 guests, starts at ${weekFrom("tersane-8")} a week, with fuel and port fees paid on top. For 36 guests, [Love Boat](/all-boats/love-boat) starts at ${weekFrom("love-boat")} and [Boreas](/all-boats/boreas) at ${weekFrom("boreas")}. With every berth filled, Love Boat works out at about ${perGuest("love-boat")} per person for a week in the cheapest months, before food and drinks.`,
       },
       {
         q: "What is the biggest gulet we can hire for a private group?",
