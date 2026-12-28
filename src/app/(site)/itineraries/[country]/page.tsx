@@ -58,7 +58,7 @@ export default async function CountryItinerariesPage({ params }: PageProps<"/iti
           <p className="mt-6 rounded-xl bg-cream-100 p-4 text-slate-700">
             New to the {countryName(country) === "Turkey" ? "Turkish" : countryName(country) === "Greece" ? "Greek" : "Croatian"} coast? Our{" "}
             <Link href={`/places-to-visit/${country}`} className="font-semibold text-sea-700 underline">
-              {country === "turkey" ? "blue cruise in Turkey guide" : `blue cruise ${countryName(country)} guide`}
+              {country === "turkey" ? "guide to sailing the Turkish coast" : `blue cruise ${countryName(country)} guide`}
             </Link>{" "}
             covers the islands and bays, the best months to sail and how a gulet charter works, before you pick a route below.
             {country !== "turkey" && (

@@ -68,7 +68,7 @@ const why = [
 
 const families = {
   q: "Is a blue cruise good for families with kids?",
-  a: "Yes, a private blue cruise suits families well. The boat, the crew and the route are only for your group, so you choose the bays and how long you stay for swimming. Cabin cruises are different: our cabin cruises in Turkey do not accept children under 10. See our [Turkey blue cruise guide](/places-to-visit/turkey) for routes.",
+  a: "Yes, a private blue cruise suits families well. The boat, the crew and the route are only for your group, so you choose the bays and how long you stay for swimming. Cabin cruises are different: our cabin cruises in Turkey do not accept children under 10. For family-friendly weeks, compare our [gulet routes in Turkey](/itineraries/turkey).",
 };
 
 function varyAnswer() {
@@ -99,7 +99,7 @@ export default function WhatIsABlueCruisePage() {
     <>
       <FaqJsonLd faq={qaSchema([...faq, families])} />
       <section className="relative overflow-hidden bg-sea-950 text-white">
-        {hero && <Image src={hero} alt="A gulet at anchor on a blue cruise in Turkey" fill priority sizes="100vw" className="object-cover opacity-45" />}
+        {hero && <Image src={hero} alt="A gulet at anchor in a bay on the Turkish coast" fill priority sizes="100vw" className="object-cover opacity-45" />}
         <div className="relative mx-auto max-w-6xl px-4 py-20 sm:py-28">
           <p className="text-sm font-bold uppercase tracking-widest text-sun-400">Blue cruise explained</p>
           <h1 className="mt-3 max-w-3xl font-display text-4xl font-bold leading-tight sm:text-6xl">What Is a Blue Cruise?</h1>
