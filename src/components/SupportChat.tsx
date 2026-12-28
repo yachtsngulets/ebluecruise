@@ -4,6 +4,7 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { site } from "@/lib/site";
+import { countWhatsApp } from "@/lib/visit-trail";
 
 /**
  * Fraser-style "online support" panel that routes to WhatsApp.
@@ -115,6 +116,7 @@ export function SupportChat() {
       "",
       `Page: ${pageName ? `${pageName} – ` : ""}${window.location.origin}${path}`,
     ].join("\n");
+    countWhatsApp();
     window.open(`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(body)}`, "_blank", "noopener");
     setMsg("");
   };

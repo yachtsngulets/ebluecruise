@@ -1,7 +1,9 @@
 "use server";
 
+import { after } from "next/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { notifyOffice, type MailRow } from "@/lib/notify";
+import { boatOf, logEnquiry, parseTrail } from "@/lib/enquiry-log";
 import { isLang, LANG_META } from "@/i18n/config";
 import { FORMS } from "@/i18n/forms";
 
@@ -78,6 +80,26 @@ export async function requestQuote(_prev: QuoteState, form: FormData): Promise<Q
   ]
     .filter(Boolean)
     .join("\n");
+
+  // Statistics only (no name or contact details); runs after the reply, so the guest never waits for it.
+  const trail = parseTrail(form.get("trail"));
+  after(() =>
+    logEnquiry({
+      kind: celebration || v.sourcePage === "/birthday-boat-trips" ? "birthday" : "quote",
+      boat: boatOf(v.interest, trail.from),
+      interest: v.interest,
+      page: v.sourcePage,
+      ...trail,
+      country: str(form, "phoneCountry", 2),
+      lang,
+      guests: Number(v.guests) || undefined,
+      dateFrom: validDate(v.dateFrom) ?? undefined,
+      dateTo: validDate(v.dateTo) ?? undefined,
+      destination: v.destination || undefined,
+      boatType: v.boatType || undefined,
+      budget: v.budget || undefined,
+    }),
+  );
 
   let saved = false;
   const db = createAdminClient();

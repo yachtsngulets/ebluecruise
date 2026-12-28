@@ -6,6 +6,7 @@ import { requestQuote, type QuoteState } from "@/app/actions/quote";
 import { site } from "@/lib/site";
 import { PhoneField } from "@/components/PhoneField";
 import { ConsentField } from "@/components/ConsentField";
+import { TrailField } from "@/components/VisitTrail";
 import { useLang } from "@/i18n/LangProvider";
 import { BOAT_TYPES as boatTypes, BUDGETS as budgets, DESTINATIONS as destinations, FORMS } from "@/i18n/forms";
 
@@ -54,6 +55,7 @@ export function QuoteForm({ interest = "", sourcePage = "" }: { interest?: strin
       <input type="hidden" name="sourcePage" value={sourcePage} />
       <input type="hidden" name="lang" value={lang} />
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
+      <TrailField />
 
       {interest && (
         <div>

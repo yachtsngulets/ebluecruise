@@ -7,6 +7,7 @@ import { cabinCruises, cabinYear, getCabinCruise, prettyDate } from "@/lib/cabin
 import { site } from "@/lib/site";
 import { PhoneField } from "@/components/PhoneField";
 import { ConsentField } from "@/components/ConsentField";
+import { TrailField } from "@/components/VisitTrail";
 import { FxNote, Money, useMoneyText } from "@/components/Money";
 import type { ReactNode } from "react";
 
@@ -72,6 +73,7 @@ export function CabinBookingForm({ cruise: initialCruise = "", date: initialDate
   return (
     <form key={JSON.stringify(v)} action={action} className="space-y-6 rounded-2xl border border-sea-100 bg-white p-6 shadow-sm sm:p-8">
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
+      <TrailField />
 
       <div>
         <p className="text-xs font-bold uppercase tracking-wider text-coral-500">Step 1</p>
