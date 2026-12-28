@@ -2934,5 +2934,28 @@
     "category": "gulet",
     "seoTitle": "Caferoglu 7 Gulet: 11 Cabins for 22 Guests, Marmaris",
     "seoDescription": "Caferoglu 7 is a 39 m gulet in Marmaris with 11 en-suite cabins, 6 double and 5 twin, for 22 guests. See photos, weekly prices and what is included."
+  },
+  {
+    "name": "Ametist A",
+    "country": "turkey",
+    "port": "bodrum",
+    "cabins": 9,
+    "cabinsLabel": "9",
+    "lengthM": 30,
+    "guests": 18,
+    "type": "Gulet",
+    "source": "https://www.goldenyachting.com/tr/tekneler/gulet-ametist-a",
+    "slug": "ametist-a",
+    "images": [
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2023/01/09/goldenyachting_at1h-jpg-S2Z.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2023/01/09/goldenyachting_at3c-jpg-y27.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2023/01/09/goldenyachting_at2a-jpg-a5f.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2023/01/09/goldenyachting_at4b-jpg-gMF.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2023/01/09/goldenyachting_at12a-jpg-isn.jpg"
+    ],
+    "summary": "Ametist A is a 30 m gulet from Bodrum with 9 en-suite cabins (2 double, 7 triple) for up to 18 guests and a crew of 4.",
+    "category": "gulet",
+    "seoTitle": "Ametist A Gulet: 9 Cabins for 18 Guests, Bodrum",
+    "seoDescription": "Ametist A is a 30 m gulet in Bodrum with 9 en-suite cabins, 2 double and 7 triple, for 18 guests. See photos, weekly prices and what is included."
   }
 ]
