@@ -49,7 +49,7 @@ export const portHubs: PortHub[] = [
     questions: [
       {
         q: "Can you charter gulets for a company group or event from Bodrum?",
-        a: "Yes. A small company group can charter a single gulet from Bodrum, and larger corporate or event groups can book a tandem charter, where two or more gulets sail the same 7-night Aegean route together. For a company retreat or any group quote, give your number of guests and your dates in your [quote request](/get-a-quote).",
+        a: "Yes. A small company group can charter a single gulet from Bodrum, and larger corporate or event groups can book a tandem charter, where two or more gulets sail the same 7-night Aegean route together. The largest single boats here, [Boreas](/all-boats/boreas) and [Love Boat](/all-boats/love-boat), sleep 36 guests; compare them with others on our page about [large group charters](/collections/large-capacity). For a company retreat or any group quote, give your number of guests and your dates in your [quote request](/get-a-quote).",
       },
       {
         q: "Which Bodrum gulets are right for a group of 12?",

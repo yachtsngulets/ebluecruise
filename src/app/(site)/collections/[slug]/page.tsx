@@ -47,6 +47,11 @@ export default async function CollectionPage({ params }: PageProps<"/collections
             {c.intro.map((t) => <p key={t}><InlineLinks text={t} className="font-semibold text-sea-700 underline" /></p>)}
           </div>
         )}
+        {c.quote && (
+          <Link href={`/get-a-quote?interest=${encodeURIComponent(c.title)}`} className="mt-6 inline-block rounded-full bg-sun-400 px-6 py-3 font-bold uppercase text-sea-950 hover:bg-sun-500">
+            {c.quote}
+          </Link>
+        )}
         <p className="mt-6 flex items-center gap-2 rounded-xl border border-sea-100 bg-white p-4 text-sm text-slate-700">
           <CheckCircle2 size={18} className="shrink-0 text-sea-500" /> <b className="text-sea-900">Every boat on this page:</b> {c.criteria}.
         </p>
@@ -87,6 +92,14 @@ export default async function CollectionPage({ params }: PageProps<"/collections
             </div>
           </section>
         )}
+        {c.sections?.map((sec) => (
+          <section key={sec.h} className="mt-14 max-w-3xl">
+            <h2 className="font-display text-3xl font-bold text-sea-900">{sec.h}</h2>
+            <div className="prose-ebc mt-4 space-y-4">
+              {sec.p.map((t) => <p key={t}><InlineLinks text={t} className="font-semibold text-sea-700 underline" /></p>)}
+            </div>
+          </section>
+        ))}
         {c.faq && (
           <section className="mt-14 max-w-3xl">
             <FaqJsonLd faq={c.faq.map((f) => ({ q: f.q, a: stripLinks(f.a) }))} />

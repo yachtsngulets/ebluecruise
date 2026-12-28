@@ -13,6 +13,10 @@ export type Collection = {
   intro?: string[];
   /** Shows a side-by-side table of size, home port, cabins and weekly price. */
   table?: string;
+  /** Text sections between the table and the questions. */
+  sections?: { h: string; p: string[] }[];
+  /** Label of a quote button under the intro. */
+  quote?: string;
   faq?: { q: string; a: string }[];
   /** false keeps it out of the "Feature" filter, when another filter already covers it. */
   filter?: boolean;
@@ -45,16 +49,93 @@ const sixPrices = six.range(isGulet);
 const eight = sizeFacts(8);
 const eightPrices = eight.range(isGulet);
 
+/** Boats with seven or more cabins, for the large group page. */
+const groups = yachts.filter((y) => cabinCount(y) >= 7);
+const groupsFor = (guests: number) => groups.filter((y) => (y.guests ?? 0) >= guests).length;
+/** Lowest weekly price divided by the guests the boat sleeps. */
+const perGuest = (slug: string) => {
+  const p = getPrice(slug)?.from, g = yachts.find((y) => y.slug === slug)?.guests;
+  return p && g ? euro(Math.round(p / g)) : "a price on request";
+};
+
 /** Curated lists. Boats are picked from their cabin layout and deck features; edit the slugs here to add or remove one. */
 export const collections: Collection[] = [
   {
     slug: "large-capacity",
-    title: "Large Capacity Boats",
-    h1: "Large Capacity Gulets & Yachts for Groups",
-    seoTitle: "Large Gulets for Groups: 7+ Cabins",
-    description: "Private gulets, motor sailers and catamarans with 7 or more cabins. Ideal for big families, friends and company trips on a blue cruise.",
-    criteria: "7 or more cabins",
-    boats: yachts.filter((y) => cabinCount(y) >= 7).map((y) => y.slug),
+    title: "Large Group Yachts",
+    h1: "Large Group Yacht & Gulet Charter",
+    seoTitle: "Large Group Yacht Charter: 14 to 36 Guests",
+    description: "Private yachts and gulets for large groups of 14 to 36 guests, with crew. Compare cabins, layouts and weekly prices for family, friends and company trips.",
+    criteria: "7 or more cabins, chartered privately for your group",
+    groupTitle: "Large group yachts and gulets",
+    quote: "Get a group quote",
+    lead: ["king-of-the-sea", "boreas", "love-boat", "elara-1", "de-love", "nevra-queen", "tersane-8", "grand-admiral"],
+    intro: [
+      `Finding a boat for 12 people is easy. Finding one yacht for 20, 24 or 36 is not, because most yachts are built for 12 guests or fewer. This page lists the boats that keep a big group together: ${groups.length} of them have seven cabins or more, and ${groupsFor(20)} sleep 20 guests or more.`,
+      `Start with these five: [King of the Sea](/all-boats/king-of-the-sea), 50 m, for 22 guests in Marmaris; [Boreas](/all-boats/boreas) and [Love Boat](/all-boats/love-boat), both for 36 guests in Bodrum; [Elara 1](/all-boats/elara-1), for 24 in Bodrum; and [De Love](/all-boats/de-love), 50 m, for 14 guests who want master-size cabins.`,
+    ],
+    table: "Compare large group boats and weekly prices",
+    sections: [
+      {
+        h: "Which yacht fits your group size?",
+        p: [
+          "For 14 guests: [De Love](/all-boats/de-love) for new, master-size cabins, or a 7 cabin gulet such as [Esma Sultan](/all-boats/esma-sultan) in Bodrum.",
+          "For 16 to 19 guests: eight cabins are enough. Compare the [8 cabin gulets](/collections/8-cabin-gulets).",
+          "For 20 to 22 guests: [Nevra Queen](/all-boats/nevra-queen), a 40 m gulet with ten cabins, or [King of the Sea](/all-boats/king-of-the-sea), 50 m and built in 2024.",
+          "For 24 guests: [Elara 1](/all-boats/elara-1), with twelve cabins: six doubles and six twins.",
+          "For 30 to 36 guests: [Tersane 8](/all-boats/tersane-8) sleeps 32. [Boreas](/all-boats/boreas), [Love Boat](/all-boats/love-boat) and [Grand Admiral](/all-boats/grand-admiral) sleep 36.",
+        ],
+      },
+      {
+        h: "Yacht charter for company trips and corporate retreats",
+        p: [
+          "For colleagues, the bed plan matters more than the length of the boat. Count how many people need their own bed, then look for twin cabins: Elara 1 has six, Boreas and Tersane 8 have four each.",
+          "The whole boat is yours, so a morning meeting on deck and an afternoon swim fit in the same day. Tell us about dinners ashore, a team event or a fixed budget per person, and we put it in the offer.",
+        ],
+      },
+      {
+        h: "Gulets for family reunions and groups of friends",
+        p: [
+          "Three generations on one boat usually need a mix of doubles, twins and triples. Love Boat has four triple cabins and Boreas two quads, so children can sleep near their parents.",
+          "If the trip is for a special birthday, our page about [birthday boat trips](/birthday-boat-trips) covers the cake, music and decorations.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Can you charter one yacht for more than 12 guests?",
+        a: `Yes. Many private yachts are limited to 12 guests, but large Turkish gulets are built and licensed for more. On this page ${groupsFor(16)} boats sleep 16 or more, and the largest sleep 36.`,
+      },
+      {
+        q: "How much does it cost to rent a yacht for 20 people?",
+        a: `[Nevra Queen](/all-boats/nevra-queen) sleeps 20 and costs from ${weekFrom("nevra-queen")} a week for the whole boat with crew, about ${perGuest("nevra-queen")} per person. [King of the Sea](/all-boats/king-of-the-sea), larger and newer, sleeps 22 from ${weekFrom("king-of-the-sea")} a week, about ${perGuest("king-of-the-sea")} per person. These are the lowest-season prices; food and drinks are extra.`,
+      },
+      {
+        q: "How much is a gulet for 30 people?",
+        a: `[Tersane 8](/all-boats/tersane-8), for 32 guests, starts at ${weekFrom("tersane-8")} a week. For 36 guests, [Love Boat](/all-boats/love-boat) starts at ${weekFrom("love-boat")} and [Boreas](/all-boats/boreas) at ${weekFrom("boreas")}. With every berth filled, Love Boat works out at about ${perGuest("love-boat")} per person for a week in the cheapest months, before food and drinks.`,
+      },
+      {
+        q: "What is the biggest gulet we can hire for a private group?",
+        a: "By guests, Boreas, Love Boat and Grand Admiral, with 36 each. By length, King of the Sea and De Love, both 50 m, but they carry fewer people in more space: 22 and 14.",
+      },
+      {
+        q: "Is it better to hire one big boat or two smaller ones?",
+        a: "One boat is simpler: one table, one crew, one plan. Two boats make sense when you are more than 36, or when part of the group wants quiet and the other part music. In that case we arrange a tandem charter, where two or more gulets sail the same route and anchor in the same bays.",
+      },
+      {
+        q: "Can a group of more than 12 sail from Turkey to the Greek islands?",
+        a: "On some boats. Boreas, Love Boat, Elara 1 and Nevra Queen hold the papers needed to take more than 12 guests to the Greek islands. For other boats, ask us before you plan the route.",
+      },
+      {
+        q: "Can a large group hire a gulet for 3 or 4 days?",
+        a: "Sometimes. In July and August boats this size go by the week. In spring and autumn some of them accept shorter private trips; see our [3 night charters](/3-nights-charter) and send us your dates.",
+      },
+      {
+        q: "When should a large group book for summer 2027?",
+        a: `As soon as you know your dates and a rough number of guests. We list only ${groupsFor(20)} boats for 20 guests or more, so there is much less choice than for a group of eight or twelve.`,
+      },
+    ],
+    boats: groups.map((y) => y.slug),
   },
   {
     slug: "jacuzzi",
@@ -191,7 +272,7 @@ export const collections: Collection[] = [
       },
       {
         q: "What if our group is too big for eight cabins?",
-        a: "Look at the gulets with [7 or more cabins](/collections/large-capacity), where the largest boats are listed, such as the [Elara 1 gulet](/all-boats/elara-1) from Bodrum with twelve cabins for 24 guests, also cleared for Greek-island cruises with more than 12 guests. Or charter two gulets that sail the same route together.",
+        a: "Look at our page for [large groups](/collections/large-capacity), where the largest boats are listed, such as the [Elara 1 gulet](/all-boats/elara-1) from Bodrum with twelve cabins for 24 guests, also cleared for Greek-island cruises with more than 12 guests. Or charter two gulets that sail the same route together.",
       },
     ],
     boats: eight.boats,
