@@ -3783,5 +3783,36 @@
   "from": 1750,
   "source": "guletbookers",
   "year": 2027
+ },
+ "ametist-a": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1750
+   },
+   {
+    "label": "June",
+    "price": 2250
+   },
+   {
+    "label": "July",
+    "price": 2750
+   },
+   {
+    "label": "August",
+    "price": 2750
+   },
+   {
+    "label": "September",
+    "price": 2250
+   },
+   {
+    "label": "October",
+    "price": 1750
+   }
+  ],
+  "from": 1750,
+  "source": "golden"
  }
 }
