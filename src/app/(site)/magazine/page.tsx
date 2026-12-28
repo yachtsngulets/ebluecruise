@@ -12,7 +12,7 @@ const PDF_SIZE = "5.8 MB";
 const PAGES = 26;
 const PUBLISHED = "2026-12-15";
 /** Change when the PDF or this page is updated. */
-const UPDATED = "2026-12-15";
+const UPDATED: string = "2026-12-28";
 const fmt = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
 export const metadata: Metadata = {
