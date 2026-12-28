@@ -68,6 +68,7 @@ export const getPlace = (country: string, slug: string) =>
 import yachtsData from "@/content/yachts.json";
 import { isFocusBoat } from "@/lib/boat-focus";
 import { typeRank } from "@/lib/categories";
+import { turkeyOnlySeason, visitsGreece } from "@/lib/turkey-only";
 
 export type Yacht = {
   slug: string;
@@ -138,12 +139,14 @@ export function boatsForRoute(r: Route, perRoute = 3): Yacht[] {
     const base = (port: string) => nearestBase[port] ?? port;
     const used = new Set<string>();
     const countryRoutes = routesIn(r.country);
+    // Boats that stay in Turkish waters this season are never offered on a Greek islands route.
+    const fits = (y: Yacht, x: Route) => !(turkeyOnlySeason(y.slug) && visitsGreece(x));
     const ports = [...new Set(countryRoutes.map((x) => base(x.port)))];
     for (const port of ports) {
       const rs = countryRoutes.filter((x) => base(x.port) === port);
       const local = fleet.filter((y) => base(y.port) === port);
       rs.forEach((x, i) => {
-        const picks = local.filter((_, k) => k % rs.length === i).slice(0, perRoute);
+        const picks = local.filter((y, k) => k % rs.length === i && fits(y, x)).slice(0, perRoute);
         picks.forEach((y) => used.add(y.slug));
         byRoute!.set(x.slug, picks);
       });
@@ -152,13 +155,13 @@ export function boatsForRoute(r: Route, perRoute = 3): Yacht[] {
       const picks = byRoute.get(x.slug)!;
       for (const y of fleet) {
         if (picks.length >= perRoute) break;
-        if (!used.has(y.slug)) {
+        if (!used.has(y.slug) && fits(y, x)) {
           picks.push(y);
           used.add(y.slug);
         }
       }
       // Fleet exhausted: fall back to the usual nearby boats.
-      for (const y of yachtsNear(x.country, x.port, perRoute * 3)) if (picks.length < perRoute && !picks.includes(y)) picks.push(y);
+      for (const y of yachtsNear(x.country, x.port, perRoute * 3)) if (picks.length < perRoute && !picks.includes(y) && fits(y, x)) picks.push(y);
     }
     routeBoatCache.set(r.country, byRoute);
   }
