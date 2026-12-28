@@ -2911,5 +2911,28 @@
     ],
     "summary": "Albatros Explorer is a 23 m trawler from Fethiye, built in 2023, with 6 en-suite cabins (1 master, 4 double, 1 twin) for 12 guests and a crew of 4.",
     "category": "trawler"
+  },
+  {
+    "name": "Caferoglu 7",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 11,
+    "cabinsLabel": "11",
+    "lengthM": 39,
+    "guests": 22,
+    "type": "Gulet",
+    "source": "https://www.goldenyachting.com/tr/tekneler/caferoglu-7-gulet",
+    "slug": "caferoglu-7",
+    "images": [
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2020/01/14/goldenyachting_gulet-caferoglu-7-(1)-jpg-N8P.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2020/01/14/goldenyachting_gulet-caferoglu-7-(7)-jpg-eYV.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2020/01/14/goldenyachting_gulet-caferoglu-7-(6)-jpg-TEg.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2020/01/14/goldenyachting_gulet-caferoglu-7-(8)-jpg-5F.jpg",
+      "https://foto.goldenyachting.com/templates/goldenyachting/uploads/2020/01/14/goldenyachting_gulet-caferoglu-7-(11)-jpg-CRj.jpg"
+    ],
+    "summary": "Caferoglu 7 is a 39 m gulet from Marmaris with 11 en-suite cabins (6 double, 5 twin) for up to 22 guests and a crew of 5.",
+    "category": "gulet",
+    "seoTitle": "Caferoglu 7 Gulet: 11 Cabins for 22 Guests, Marmaris",
+    "seoDescription": "Caferoglu 7 is a 39 m gulet in Marmaris with 11 en-suite cabins, 6 double and 5 twin, for 22 guests. See photos, weekly prices and what is included."
   }
 ]
