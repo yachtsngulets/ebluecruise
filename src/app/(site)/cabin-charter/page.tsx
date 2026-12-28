@@ -80,7 +80,7 @@ export default function CabinCharterPage() {
 
           <section id="routes" className="scroll-mt-28">
             <h2 className="font-display text-3xl font-bold text-sea-900">Blue cruise in Turkey by cabin</h2>
-            <p className="mt-2 text-slate-600">Full board on traditional wooden gulets from Bodrum into the Gulf of Gökova.</p>
+            <p className="mt-2 text-slate-600">Full board on traditional wooden gulets from Bodrum into the Gulf of Gökova, plus one premium sailing along the coast to Fethiye on 22 May.</p>
             <div className="mt-6 grid gap-5 sm:grid-cols-2">{turkey.map((c) => <CabinCruiseCard key={c.slug} cruise={c} />)}</div>
           </section>
 
@@ -105,7 +105,7 @@ export default function CabinCharterPage() {
                     <tr key={c.slug} className="border-t border-sea-100">
                       <td className="p-3"><Link href={cabinHref(c)} className="font-semibold text-sea-900 hover:text-coral-500">{c.title}</Link></td>
                       <td className="p-3">{c.nights}</td>
-                      <td className="p-3 whitespace-nowrap">{prettyDate(c.departures[0].from)} to {prettyDate(c.departures.at(-1)!.from)}</td>
+                      <td className="p-3 whitespace-nowrap">{c.departures.length === 1 ? prettyDate(c.departures[0].from) : `${prettyDate(c.departures[0].from)} to ${prettyDate(c.departures.at(-1)!.from)}`}</td>
                       <td className="p-3 text-right font-bold text-sea-900"><Money eur={Math.min(...c.departures.map((d) => d.dbl))} /></td>
                       <td className="p-3 text-right"><Money eur={Math.max(...c.departures.map((d) => d.dbl))} /></td>
                     </tr>

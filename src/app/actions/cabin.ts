@@ -25,6 +25,7 @@ export async function requestCabin(_prev: CabinState, form: FormData): Promise<C
   const v = {
     cruise: str(form, "cruise", 80),
     date: str(form, "date", 5),
+    mst: str(form, "mst", 2),
     dbl: str(form, "dbl", 2),
     trp: str(form, "trp", 2),
     sng: str(form, "sng", 2),
@@ -38,8 +39,8 @@ export async function requestCabin(_prev: CabinState, form: FormData): Promise<C
 
   const c = getCabinCruise(v.cruise);
   const dep = c?.departures.find((d) => d.from === v.date);
-  const n = { dbl: int(v.dbl), trp: dep?.trp ? int(v.trp) : 0, sng: int(v.sng) };
-  const guests = n.dbl * 2 + n.trp * 3 + n.sng;
+  const n = { mst: dep?.mst ? int(v.mst) : 0, dbl: int(v.dbl), trp: dep?.trp ? int(v.trp) : 0, sng: int(v.sng) };
+  const guests = n.mst * 2 + n.dbl * 2 + n.trp * 3 + n.sng;
 
   if (!c) return { status: "error", message: "Please choose a cruise.", values: v };
   if (!dep) return { status: "error", message: "Please choose a departure date.", values: v };
@@ -49,9 +50,9 @@ export async function requestCabin(_prev: CabinState, form: FormData): Promise<C
   if (!v.phone) return { status: "error", message: "Please enter your WhatsApp phone number.", values: v };
   if (form.get("consent") !== "yes") return { status: "error", message: "Please tick the privacy consent box to send your request.", values: v };
 
-  const cruiseTotal = n.dbl * 2 * dep.dbl + n.trp * 3 * (dep.trp ?? 0) + n.sng * dep.sng;
+  const cruiseTotal = n.mst * 2 * (dep.mst ?? 0) + n.dbl * 2 * dep.dbl + n.trp * 3 * (dep.trp ?? 0) + n.sng * dep.sng;
   const port = guests * c.portCharge;
-  const cabins = [n.dbl && `${n.dbl} double`, n.trp && `${n.trp} triple`, n.sng && `${n.sng} single`].filter(Boolean).join(", ");
+  const cabins = [n.mst && `${n.mst} master`, n.dbl && `${n.dbl} double`, n.trp && `${n.trp} triple`, n.sng && `${n.sng} single`].filter(Boolean).join(", ");
   const [d, m] = dep.from.split(".");
   const [d2, m2] = dep.to.split(".");
 

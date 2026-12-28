@@ -40,7 +40,7 @@ export const portHubs: PortHub[] = [
       "Bodrum is the best-known place to start a blue cruise from Turkey's Aegean coast. White houses climb around two bays below the Castle of St Peter, the harbour is lined with classic wooden gulets, and within a few hours you are anchored in a quiet pine bay. A blue cruise from Bodrum can stay in the sheltered Gulf of Gökova, cross to the Greek islands of the North Dodecanese, or sail one way along the coast to Bozburun, Marmaris, Göcek or Fethiye. A Bodrum gulet charter gives your group the whole boat with its captain and crew, and the route is shaped around you.",
     coast:
       "To the east lies the Gulf of Gökova, with Orak Island, the fishing village of Çökertme, the Seven Islands, Longoz and Tuzla bays, Sedir (Cleopatra) Island and English Harbour. To the west, Kos and the islands of the North Dodecanese are a short sail away. Bodrum also has the largest fleet on this site, so there is a wide choice of boat sizes and budgets, up to the [luxury yachts of Turkey](/yacht-charter-turkey) with big crews and water toys.",
-    cabins: ["bodrum-gokova-premium-6-nights", "bodrum-gokova-6-nights", "bodrum-karacasogut-3-nights"],
+    cabins: ["bodrum-gokova-premium-6-nights", "bodrum-gokova-6-nights", "bodrum-karacasogut-3-nights", "bodrum-fethiye-premium-6-nights"],
     threeNights: true,
     arrival:
       "The nearest airport is Milas–Bodrum (BJV), approximately 40 minutes by road from Bodrum town by taxi, private transfer or the Havaş airport shuttle. Gulets board at Bodrum harbour below the castle or at Milta Bodrum Marina, both in the town centre. Your captain confirms the exact berth a few days before departure.",
@@ -93,7 +93,7 @@ export const portHubs: PortHub[] = [
       "West of Fethiye are the Yassıca islands, Tersane Island and Cleopatra's Bath in the Gulf of Göcek. To the east are Gemiler (St. Nicholas) Island, Butterfly Valley, Kalkan and Kaş, then the Kekova region with Simena castle and the ruins under the sea. The town's fish market and Tuesday market are close to the harbour.",
     cabins: [],
     cabinsNear: "Bodrum",
-    nearCabins: ["bodrum-gokova-6-nights", "bodrum-karacasogut-3-nights"],
+    nearCabins: ["bodrum-fethiye-premium-6-nights", "bodrum-gokova-6-nights"],
     threeNights: true,
     questions: [
       {

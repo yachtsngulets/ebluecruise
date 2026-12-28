@@ -38,12 +38,14 @@ export function CabinBookingForm({ cruise: initialCruise = "", date: initialDate
   const c = getCabinCruise(slug);
   const [date, setDate] = useState(v.date ?? initialDate);
   const dep = c?.departures.find((d) => d.from === date);
+  const [mst, setMst] = useState(Number(v.mst ?? 0));
   const [dbl, setDbl] = useState(Number(v.dbl ?? 1));
   const [trp, setTrp] = useState(Number(v.trp ?? 0));
   const [sng, setSng] = useState(Number(v.sng ?? 0));
+  const mstN = dep?.mst ? mst : 0;
   const trpN = dep?.trp ? trp : 0;
-  const guests = dbl * 2 + trpN * 3 + sng;
-  const total = dep ? dbl * 2 * dep.dbl + trpN * 3 * (dep.trp ?? 0) + sng * dep.sng : 0;
+  const guests = mstN * 2 + dbl * 2 + trpN * 3 + sng;
+  const total = dep ? mstN * 2 * (dep.mst ?? 0) + dbl * 2 * dep.dbl + trpN * 3 * (dep.trp ?? 0) + sng * dep.sng : 0;
 
   if (state?.status === "sent") {
     return (
@@ -108,6 +110,7 @@ export function CabinBookingForm({ cruise: initialCruise = "", date: initialDate
         <p className="text-xs font-bold uppercase tracking-wider text-coral-500">Step 2</p>
         <h2 className="font-display text-2xl font-bold text-sea-900">Your cabins</h2>
         <div className="mt-4 space-y-3">
+          {dep?.mst && <Stepper name="mst" value={mst} onChange={setMst} title="Master cabins" note="2 guests sharing" price={<><Money eur={dep.mst} /> pp</>} />}
           <Stepper name="dbl" value={dbl} onChange={setDbl} title="Double cabins" note="2 guests sharing" price={dep && <><Money eur={dep.dbl} /> pp</>} />
           {dep?.trp && <Stepper name="trp" value={trp} onChange={setTrp} title="Triple cabins" note="3 guests sharing" price={<><Money eur={dep.trp} /> pp</>} />}
           <Stepper name="sng" value={sng} onChange={setSng} title="Single cabins" note="1 guest" price={dep && <Money eur={dep.sng} />} />
