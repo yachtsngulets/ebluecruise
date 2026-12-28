@@ -588,7 +588,7 @@
   "lastmod": "2026-12-28"
  },
  "/blog/blue-cruise-2027-what-changes-next-season": {
-  "hash": "54dd4746f42106a471b84046a7e981579f5f30bf",
+  "hash": "8b774f7da31ab48543226b3141a830e88109df93",
   "lastmod": "2026-12-28"
  },
  "/blog/bodrum-to-kos-and-patmos-one-week-two-countries": {
@@ -672,35 +672,39 @@
   "lastmod": "2026-12-28"
  },
  "/cabin-charter": {
-  "hash": "4c831b0d8b32a580162b884d7829fd60ecdbf71b",
+  "hash": "91f3e19db64a9f611f7c9a190504e5362edbac55",
+  "lastmod": "2026-12-28"
+ },
+ "/cabin-charter/bodrum-fethiye-premium-6-nights": {
+  "hash": "01619535bd2653e0c76283801002a08f09cd6f5b",
   "lastmod": "2026-12-28"
  },
  "/cabin-charter/bodrum-gokova-6-nights": {
-  "hash": "cf98de2dec72cf4b65eb1185d59b86beabef4651",
+  "hash": "2e851eb15429e687a6a1175924b7f915c0c902d0",
   "lastmod": "2026-12-28"
  },
  "/cabin-charter/bodrum-gokova-premium-6-nights": {
-  "hash": "37382e9fd0357be3ac7641f461652ea86fa2c946",
+  "hash": "4650062d647015e855b845bb3cf78245c34441e9",
   "lastmod": "2026-12-28"
  },
  "/cabin-charter/bodrum-karacasogut-3-nights": {
-  "hash": "ca8888b984055d580dc13532c2751a4fc524f7cc",
+  "hash": "90de7b1bee296eba0e32b9719d0413e9e79eeb22",
   "lastmod": "2026-12-28"
  },
  "/cabin-charter/corfu-ionian-7-nights": {
-  "hash": "1e641cc4fed9255acc8a8f64385acdf2fa87737c",
+  "hash": "649af3106219101788ddf9a28ab193f73b9b0f3f",
   "lastmod": "2026-12-28"
  },
  "/cabin-charter/karacasogut-bodrum-3-nights": {
-  "hash": "ed0b6ae0aae1647d96184228db61400a4a7e4bf1",
+  "hash": "8dfdfbed5880b7f49c65696ceec44478f8959921",
   "lastmod": "2026-12-28"
  },
  "/cabin-charter/kos-dodecanese-7-nights": {
-  "hash": "50be47fa1c4ec85826a545d7468982004d6a8a1e",
+  "hash": "e456a843680581db80bffe67fa91e7242750b821",
   "lastmod": "2026-12-28"
  },
  "/cabin-charter/rhodes-dodecanese-7-nights": {
-  "hash": "570a45ba987848f303b7c556e38be31049a5791f",
+  "hash": "11fc5f07961acb1be591380ef5b0efec4c480ded",
   "lastmod": "2026-12-28"
  },
  "/caribbean-yacht-charter": {
@@ -920,7 +924,7 @@
   "lastmod": "2026-12-28"
  },
  "/gulet-price-index": {
-  "hash": "288799cb84132fdef2d540195467edac4009c817",
+  "hash": "b52d91b15c2ed5cb8ce679f9b3473f7df82877ef",
   "lastmod": "2026-12-28"
  },
  "/how-to-charter": {
@@ -1072,7 +1076,7 @@
   "lastmod": "2026-12-28"
  },
  "/itineraries/turkey/bodrum": {
-  "hash": "b323d07a1e47cfebf2035d11ff613439893c62c9",
+  "hash": "e5040babd2e85ceb54be17eb17f50779917d96b1",
   "lastmod": "2026-12-28"
  },
  "/itineraries/turkey/bodrum/from-bodrum-to-bozburun": {
@@ -1104,7 +1108,7 @@
   "lastmod": "2026-12-28"
  },
  "/itineraries/turkey/bozburun": {
-  "hash": "b14af76c0830f9694bd950c4b1c55afadb996c9f",
+  "hash": "bba5b93ec0bc464ebe284edfc05832116fb3cf87",
   "lastmod": "2026-12-28"
  },
  "/itineraries/turkey/bozburun/from-bozburun-to-bodrum": {
@@ -1132,7 +1136,7 @@
   "lastmod": "2026-12-28"
  },
  "/itineraries/turkey/fethiye": {
-  "hash": "edae74ec6f664f0ccf2a6fd64fec62989c158c11",
+  "hash": "6758b7bbf3aadd18593fa5072c1be8934abdcd03",
   "lastmod": "2026-12-28"
  },
  "/itineraries/turkey/fethiye/from-fethiye-to-bodrum": {
@@ -1160,7 +1164,7 @@
   "lastmod": "2026-12-28"
  },
  "/itineraries/turkey/gocek": {
-  "hash": "78b03cc69062569481d0e6a321dd4e9e55196fc1",
+  "hash": "47b93389edae17f4857b7cb7c3ece5ef2d95ae46",
   "lastmod": "2026-12-28"
  },
  "/itineraries/turkey/gocek/from-gocek-to-gocek": {
@@ -1172,7 +1176,7 @@
   "lastmod": "2026-12-28"
  },
  "/itineraries/turkey/marmaris": {
-  "hash": "06d8b016dde0b95d7a8764a0bfc0bfc3e4de0af7",
+  "hash": "a5002bc061aced8480ff928433bff26fd6e1c519",
   "lastmod": "2026-12-28"
  },
  "/itineraries/turkey/marmaris/from-marmaris-to-bodrum": {
@@ -1228,7 +1232,7 @@
   "lastmod": "2026-12-28"
  },
  "/places-to-visit/greece": {
-  "hash": "806f11bf95bf0e96b0853753ab98b1a93ba265ed",
+  "hash": "0a8684725606d146eb3d04d76a29d61855bac696",
   "lastmod": "2026-12-28"
  },
  "/places-to-visit/greece/kos": {
@@ -1252,7 +1256,7 @@
   "lastmod": "2026-12-28"
  },
  "/places-to-visit/turkey": {
-  "hash": "7a1fe97c5244b69bde1e0bdaa93482d5e2af763a",
+  "hash": "ed38636fbd724609b575df3dd6c1124ffd0b4e9a",
   "lastmod": "2026-12-28"
  },
  "/places-to-visit/turkey/bedri-rahmi-bay": {
@@ -1368,7 +1372,7 @@
   "lastmod": "2026-12-28"
  },
  "/sitemap": {
-  "hash": "18f44c939e14a5b9f122cf6ac1077271c77cbd98",
+  "hash": "7612fecf59ac2835689a22fc44d5a1640a78d519",
   "lastmod": "2026-12-28"
  },
  "/testimonials": {
