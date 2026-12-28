@@ -520,7 +520,8 @@ export default function YachtCharterTurkeyPage() {
           <section className="scroll-mt-32">
             <h2 className="font-display text-3xl font-bold text-sea-900">Can you charter a private crewed yacht for 10–14 guests in Turkey?</h2>
             <p className="mt-3 text-slate-700">
-              {groupAnswer} Compare layouts on our <Link href="/collections/8-cabin-gulets">8 cabin gulets</Link> list, or join the Greek
+              {groupAnswer} Compare layouts on our <Link href="/collections/8-cabin-gulets">8 cabin gulets</Link> list, see the{" "}
+              <Link href="/collections/large-capacity">boats for larger groups</Link>, or join the Greek
               islands on the{" "}
               {nDodec ? <Link href={routeHref(nDodec)}>Bodrum and North Dodecanese round trip</Link> : "North Dodecanese round trip from Bodrum"}. For more
               than 12 guests in Greek waters, the boat must also hold Lloyd&apos;s papers.

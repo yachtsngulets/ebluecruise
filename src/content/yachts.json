@@ -1272,10 +1272,10 @@
     "name": "King of the Sea",
     "country": "turkey",
     "port": "marmaris",
-    "cabins": null,
-    "cabinsLabel": "9–12",
+    "cabins": 10,
+    "cabinsLabel": "10",
     "lengthM": 50,
-    "guests": null,
+    "guests": 22,
     "type": "Motorsailer",
     "source": "https://akasiayachting.com/king-of-the-sea",
     "slug": "king-of-the-sea",
@@ -1288,7 +1288,10 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/king-of-the-sea/",
     "summary": "King of the Sea is a 2024-built 50m motorsailer with 10 cabins for up to 22 guests.",
-    "category": "motorsailer"
+    "category": "motorsailer",
+    "headingType": "Yacht",
+    "seoTitle": "King of the Sea Yacht: 50 m Charter for 22 Guests, Marmaris",
+    "seoDescription": "King of the Sea is a 50 m yacht built in 2024, with 10 cabins for 22 guests, a jacuzzi, a flybridge and a crew of 8. See photos and weekly prices."
   },
   {
     "name": "De Love",
@@ -1319,10 +1322,10 @@
     "name": "Nevra Queen",
     "country": "turkey",
     "port": "marmaris",
-    "cabins": null,
-    "cabinsLabel": "9–12",
+    "cabins": 10,
+    "cabinsLabel": "10",
     "lengthM": 40,
-    "guests": null,
+    "guests": 20,
     "type": "Gulet",
     "source": "https://www.goldenyachting.com/tr/gulet-nevra-queen",
     "slug": "nevra-queen",
@@ -1335,7 +1338,8 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/nevra-queen-gulet/",
     "summary": "Nevra Queen gulet is 40 meters in length and comprises of 10 cabins to accommodate up to 20 guests. Bodrum, Turkey",
-    "category": "gulet"
+    "category": "gulet",
+    "seoTitle": "Nevra Queen Gulet: 10 Cabins for 20 Guests, Marmaris"
   },
   {
     "name": "Elara 1",
@@ -1357,7 +1361,9 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/elara-1-gulet/",
     "summary": "Elara 1 is a 42 m gulet with 12 cabins for up to 24 guests, offering amazing cruises in Turkey and Greece.",
-    "category": "gulet"
+    "category": "gulet",
+    "seoTitle": "Elara 1 Gulet: 12 Cabins for 24 Guests, Bodrum Charter",
+    "seoDescription": "Elara 1 is a 42 m gulet in Bodrum with 12 cabins for 24 guests, a jacuzzi, a flybridge and a crew of 7. See photos and 2027 weekly prices."
   },
   {
     "name": "Love Boat",
@@ -1379,16 +1385,18 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/love-boat-gulet/",
     "summary": "Love Boat is a 36-guest gulet in Bodrum with 16 cabins. Available for the Greek Islands.",
-    "category": "gulet"
+    "category": "gulet",
+    "seoTitle": "Love Boat Gulet: 16 Cabins, 36 Guests, Bodrum Charter",
+    "seoDescription": "Love Boat is a 40 m gulet in Bodrum with 16 cabins for up to 36 guests and a crew of 7, for reunions, weddings and big families. See 2027 weekly prices."
   },
   {
     "name": "Boreas",
     "country": "turkey",
     "port": "bodrum",
-    "cabins": null,
-    "cabinsLabel": "9–12",
+    "cabins": 16,
+    "cabinsLabel": "16",
     "lengthM": 43,
-    "guests": null,
+    "guests": 36,
     "type": "Gulet",
     "source": "https://www.goldenyachting.com/tr/gulet-boreas",
     "slug": "boreas",
@@ -1401,16 +1409,18 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/boreas-gulet/",
     "summary": "Charter Boreas, a 43 m gulet in Bodrum with 16 cabins for 36 guests and a crew of 8.",
-    "category": "gulet"
+    "category": "gulet",
+    "seoTitle": "Boreas Gulet: 16 Cabins for 36 Guests, Bodrum Charter",
+    "seoDescription": "Boreas is a 43 m gulet in Bodrum with 16 cabins for up to 36 guests and a crew of 8. Made for big groups and company trips. See photos and weekly prices."
   },
   {
     "name": "Tersane 8",
     "country": "turkey",
     "port": "fethiye",
-    "cabins": null,
-    "cabinsLabel": "9–12",
+    "cabins": 14,
+    "cabinsLabel": "14",
     "lengthM": 44,
-    "guests": null,
+    "guests": 32,
     "type": "Gulet",
     "source": "https://www.goldenyachting.com/tr/gulet-tersane-8",
     "slug": "tersane-8",
@@ -1423,7 +1433,8 @@
     ],
     "miryaUrl": "https://miryaguletcharter.com/tersane-8-gulet/",
     "summary": "Tersane 8 gulet is 44 meters in length and comprises of 14 cabins to accommodate up to 32 guests. Fethiye, Turkey",
-    "category": "gulet"
+    "category": "gulet",
+    "seoTitle": "Tersane 8 Gulet: 14 Cabins for 32 Guests, Fethiye"
   },
   {
     "name": "Mar & Mar",
@@ -2811,7 +2822,8 @@
       "/yachts/grand-admiral/grand-admiral-gulet-fethiye-05.webp"
     ],
     "summary": "Grand Admiral is a 46 m three-masted gulet from Fethiye with 18 double cabins for up to 36 guests and a crew of 7 to 9, built for large groups, family reunions and company trips.",
-    "category": "gulet"
+    "category": "gulet",
+    "seoTitle": "Grand Admiral Gulet: 18 Cabins, 36 Guests, Fethiye"
   },
   {
     "name": "Mio Vento",

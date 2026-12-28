@@ -362,7 +362,8 @@ export default function BirthdayPage() {
             <p>
               For more than 36 guests, or for a group that wants separate boats for families and friends, we arrange tandem charters: two or more
               gulets sail the same route together, anchor in the same bays and meet for the birthday dinner. Tell us the total number and the cabin
-              mix and we suggest boats that sail well together.
+              mix and we suggest boats that sail well together. If one boat could be enough, compare our{" "}
+              <Link href="/collections/large-capacity">gulets for 14 to 36 guests</Link> first.
             </p>
             <h2>Planning it for someone else?</h2>
             <p>

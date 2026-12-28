@@ -12,7 +12,7 @@ import { typeRank } from "@/lib/categories";
 type Sized = { cabins: number | null; cabinsLabel: string; guests: number | null; category?: string };
 
 /** Group sizes in the Guests dropdowns: exact numbers, not "N+". */
-export const GUEST_OPTIONS = [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 24, 30];
+export const GUEST_OPTIONS = [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 24, 30, 36];
 
 export const boatCabins = (y: Sized) => (y.cabins ?? parseInt(y.cabinsLabel, 10)) || 0;
 /** Sleeping places; boats without a guest number sleep two per cabin. */

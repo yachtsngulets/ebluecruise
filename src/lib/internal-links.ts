@@ -106,8 +106,14 @@ export function boatLinks(y: Yacht): ExploreLink[] {
     { pre: "See where you can sail on a week ", text: `from ${port}`, post: ".", href: `/itineraries/${y.country}/${y.port}` },
   ]));
   else out.push({ ...countryHub(y.country, y.slug), href: `/itineraries/${y.country}` });
-  const col = collections.find((c) => c.boats.includes(y.slug) || (c.slug === "large-capacity" && (y.cabins ?? 0) >= 7));
-  if (col) out.push({ pre: `${y.name} is part of our `, text: col.title, post: " collection.", href: collectionHref(col) });
+  const col = collections.find((c) => c.boats.includes(y.slug));
+  if (col?.slug === "large-capacity") out.push(pick(y.slug + "l", [
+    { pre: "Travelling with a big party? Compare all ", text: "yachts for large groups", post: ".", href: collectionHref(col) },
+    { pre: "See her next to our other ", text: "large group gulets", post: ", with weekly prices.", href: collectionHref(col) },
+    { pre: "Not sure about the size? Read our guide to ", text: "large group yacht charter", post: ".", href: collectionHref(col) },
+    { pre: "Compare more ", text: "gulets with 7 or more cabins", post: ".", href: collectionHref(col) },
+  ]));
+  else if (col) out.push({ pre: `${y.name} is part of our `, text: col.title, post: " collection.", href: collectionHref(col) });
   // Every crewed boat with four, six or eight cabins points to the comparison page for its size, with rotating anchors.
   const size = CABIN_SIZES.find((k) => collections.some((c) => c.slug === `${k.n}-cabin-gulets` && c.boats.includes(y.slug)));
   if (size && col?.slug !== `${size.n}-cabin-gulets`) {
