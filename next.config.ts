@@ -41,6 +41,8 @@ const nextConfig: NextConfig = {
       // The charter portal is private: never index it or follow its links.
       { source: "/portal/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
       { source: "/portal", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
+      // Office pages (enquiry statistics) must never be indexed (Barış, 2026-12-28).
+      { source: "/ofis/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow, noarchive" }] },
       // The magazine PDF stays out of the index so it never competes with its HTML page (/magazine); links inside it are still followed.
       { source: "/magazine/:file(.+\\.pdf)", headers: [{ key: "X-Robots-Tag", value: "noindex" }] },
       {
