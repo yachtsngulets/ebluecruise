@@ -2934,5 +2934,28 @@
     "category": "gulet",
     "seoTitle": "Caferoglu 7 Gulet: 11 Cabins for 22 Guests, Marmaris",
     "seoDescription": "Caferoglu 7 is a 39 m gulet in Marmaris with 11 en-suite cabins, 6 double and 5 twin, for 22 guests. See photos, weekly prices and what is included."
+  },
+  {
+    "name": "Caferoglu 8",
+    "country": "turkey",
+    "port": "bozburun",
+    "cabins": 8,
+    "cabinsLabel": "8",
+    "lengthM": 35,
+    "guests": 16,
+    "type": "Gulet",
+    "source": "https://www.guletbookers.com/gulet-caferoglu-8/",
+    "slug": "caferoglu-8",
+    "images": [
+      "/yachts/caferoglu-8/caferoglu-8-gulet-bozburun-01.webp",
+      "/yachts/caferoglu-8/caferoglu-8-gulet-bozburun-02.webp",
+      "/yachts/caferoglu-8/caferoglu-8-gulet-bozburun-03.webp",
+      "/yachts/caferoglu-8/caferoglu-8-gulet-bozburun-04.webp",
+      "/yachts/caferoglu-8/caferoglu-8-gulet-bozburun-05.webp"
+    ],
+    "summary": "Caferoglu 8 is a 35 m gulet from Bozburun with 8 en-suite cabins (2 master, 4 double, 2 twin) for up to 16 guests and a crew of 4.",
+    "category": "gulet",
+    "seoTitle": "Caferoglu 8 Gulet: 8 Cabins for 16 Guests, Bozburun",
+    "seoDescription": "Caferoglu 8 is a 35 m gulet in Bozburun with 8 en-suite cabins, 2 of them masters, for 16 guests. See photos, 2027 weekly prices and what is included."
   }
 ]
