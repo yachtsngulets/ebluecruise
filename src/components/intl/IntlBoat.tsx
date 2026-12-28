@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Anchor, BedDouble, CheckCircle2, MessageCircle, Ruler, Ship, Users } from "lucide-react";
+import { Anchor, BedDouble, CheckCircle2, Map, MessageCircle, Ruler, Ship, Users } from "lucide-react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { TrustBar } from "@/components/TrustBar";
 import { GalleryGrid, GalleryHero, GalleryProvider } from "@/components/YachtGallery";
@@ -8,6 +8,7 @@ import { YachtCard } from "@/components/YachtCard";
 import { PriceBox } from "@/components/PriceBox";
 import { GreekSurcharge } from "@/components/GreekSurcharge";
 import { KekovaSurcharge } from "@/components/KekovaSurcharge";
+import { TurkeyOnlyNote } from "@/components/TurkeyOnlyNote";
 import { CurrencyCode, FxNote, Money } from "@/components/Money";
 import { IntlBrokerCard } from "@/components/intl/IntlBrokerCard";
 import { FaqList, content, fmt, intlMetadata, pilotYachts, quoteHref, sec } from "@/components/intl/shared";
@@ -19,6 +20,7 @@ import { getPrice } from "@/lib/prices";
 import { getTerms } from "@/lib/charter-terms";
 import { getSpecs } from "@/lib/specs";
 import { site } from "@/lib/site";
+import { turkeyOnlySeason, turkeyOnlyText } from "@/lib/turkey-only";
 import { PILOT_PORTS, pathFor, type Lang, type PilotBoat, type PilotPort } from "@/i18n/config";
 import { monthLabel, ui } from "@/i18n/ui";
 import { typeIn } from "@/i18n/terms";
@@ -58,7 +60,9 @@ export async function IntlBoat({ lang, slug }: { lang: Lang; slug: PilotBoat }) 
   const built = specs["Built / Refit"]?.match(/Built (\d{4})/)?.[1];
   const refit = specs["Built / Refit"]?.match(/refitted ([\d, and]+)/)?.[1]?.replace(" and ", ", ");
   const speed = specs["Speed"]?.match(/(\d+) knots/)?.[1];
-  const faq = b.faq({
+  const turkeyOnly = turkeyOnlySeason(slug);
+  const tt = turkeyOnlyText[lang];
+  const baseFaq = b.faq({
     name: y.name,
     guests: String(y.guests ?? ""),
     cabins: y.cabinsLabel,
@@ -69,6 +73,7 @@ export async function IntlBoat({ lang, slug }: { lang: Lang; slug: PilotBoat }) 
     hub: `[${hub === "turkey" ? content(lang).turkey.crumb : content(lang).hub.ports[hub.slice(4) as PilotPort].h1}](${hub})`,
     apa: terms.apa,
   });
+  const faq = turkeyOnly ? [...baseFaq, { q: tt.q(y.name), a: tt.a(y.name, turkeyOnly) }] : baseFaq;
 
   const facts = [
     { icon: Ship, label: b.labels.type, value: type },
@@ -76,6 +81,7 @@ export async function IntlBoat({ lang, slug }: { lang: Lang; slug: PilotBoat }) 
     y.guests && { icon: Users, label: b.labels.guests, value: String(y.guests) },
     y.lengthM && { icon: Ruler, label: b.labels.length, value: `${y.lengthM} m` },
     { icon: Anchor, label: b.labels.port, value: where },
+    turkeyOnly && { icon: Map, label: tt.label, value: tt.value },
   ].filter(Boolean) as { icon: typeof Ship; label: string; value: string }[];
 
   const specRows = [
@@ -176,6 +182,7 @@ export async function IntlBoat({ lang, slug }: { lang: Lang; slug: PilotBoat }) 
                 </div>
               ))}
             </dl>
+            <TurkeyOnlyNote slug={slug} name={y.name} lang={lang} className="mt-4 p-4 text-sm" />
             <div className="prose-ebc mt-6">
               <p><Rich text={bt.text} lang={lang} /></p>
               {bt.extra && <p><Rich text={bt.extra} lang={lang} /></p>}

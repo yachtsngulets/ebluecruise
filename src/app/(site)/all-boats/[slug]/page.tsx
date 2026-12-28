@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Anchor, BedDouble, CheckCircle2, MessageCircle, Ruler, Ship, Star, Users } from "lucide-react";
+import { Anchor, BedDouble, CheckCircle2, Map, MessageCircle, Ruler, Ship, Star, Users } from "lucide-react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { BrokerCard } from "@/components/BrokerCard";
 import { NewsletterBox } from "@/components/NewsletterBox";
@@ -20,11 +20,13 @@ import { boatPhotoAlts, pageImageUrl } from "@/lib/image-alt";
 import { PriceBox } from "@/components/PriceBox";
 import { GreekSurcharge } from "@/components/GreekSurcharge";
 import { KekovaSurcharge } from "@/components/KekovaSurcharge";
+import { TurkeyOnlyNote } from "@/components/TurkeyOnlyNote";
 import { PricesLink } from "@/components/PricesLink";
 import { getTerms, type CharterTerms } from "@/lib/charter-terms";
 import { getSpecs } from "@/lib/specs";
 import { getDescription, toParagraphs } from "@/lib/descriptions";
 import { greekClearedLine } from "@/lib/greek-islands-rule";
+import { turkeyOnlySeason, turkeyOnlyText, visitsGreece } from "@/lib/turkey-only";
 
 /** Luxury / APA boats in Turkey link the yacht charter Turkey page; the anchor rotates so the exact phrase stays at a quarter. */
 const yachtTurkeyAnchor = (slug: string) => {
@@ -117,7 +119,8 @@ export default async function YachtPage({ params }: P) {
   // Name-search priority boats get a small pull so more boat pages link to them.
   const score = (o: typeof y) => (isFocusBoat(o.slug) ? -1.5 : 0) + (o.category === y.category ? 0 : 10) + Math.abs((o.lengthM ?? 0) - (y.lengthM ?? 0)) / 4 + (o.port === y.port ? 0 : 1.5) + (o.images.length ? 0 : 20);
   const similar = yachts.filter((o) => o.slug !== y.slug && o.country === y.country).toSorted((a, b) => score(a) - score(b)).slice(0, 3);
-  const routes = routesIn(y.country, y.port).slice(0, 6);
+  const turkeyOnly = turkeyOnlySeason(y.slug);
+  const routes = routesIn(y.country, y.port).filter((r) => !turkeyOnly || !visitsGreece(r)).slice(0, 6);
   const photos = await getGallery(y);
   const alts = boatPhotoAlts(y, photos);
   const selfSail = y.category === "bareboat" || y.category === "catamaran";
@@ -148,6 +151,7 @@ export default async function YachtPage({ params }: P) {
       q: `Where does ${y.name} start its cruises?`,
       a: `${y.name} is based in ${where}, ${countryName(y.country)}.${routeNames.length ? ` From there it can sail routes such as ${routeNames.join(" and ")}, or a route you plan with ${selfSail ? "your skipper" : "the captain"}.` : ""}`,
     },
+    ...(turkeyOnly ? [{ q: turkeyOnlyText.en.q(y.name), a: turkeyOnlyText.en.a(y.name, turkeyOnly) }] : []),
     {
       q: `Can I book a single cabin on ${y.name}, or only the whole boat?`,
       a:
@@ -165,6 +169,7 @@ export default async function YachtPage({ params }: P) {
     y.guests && { icon: Users, label: "Guests", value: String(y.guests) },
     y.lengthM && { icon: Ruler, label: "Length", value: `${y.lengthM} m` },
     { icon: Anchor, label: "Home port", value: `${where}, ${countryName(y.country)}` },
+    turkeyOnly && { icon: Map, label: turkeyOnlyText.en.label, value: turkeyOnlyText.en.value },
   ].filter(Boolean) as { icon: typeof Ship; label: string; value: string }[];
 
   const crew = crewCount(spec["Crew"]);
@@ -294,6 +299,7 @@ export default async function YachtPage({ params }: P) {
                 </div>
               ))}
             </dl>
+            <TurkeyOnlyNote slug={y.slug} name={y.name} className="mt-4 p-4 text-sm" />
             <div className="prose-ebc mt-6">
               {toParagraphs(getDescription(y.slug) ?? y.summary ?? "").map((p) => <p key={p}>{p}</p>)}
               {greekClearedLine(y.slug, y.name) && <p>{greekClearedLine(y.slug, y.name)}</p>}
