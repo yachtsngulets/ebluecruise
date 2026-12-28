@@ -3752,6 +3752,38 @@
   "from": 2000,
   "source": "golden"
  },
+ "caferoglu-8": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 1750
+   },
+   {
+    "label": "June",
+    "price": 2000
+   },
+   {
+    "label": "July",
+    "price": 2600
+   },
+   {
+    "label": "August",
+    "price": 2600
+   },
+   {
+    "label": "September",
+    "price": 2000
+   },
+   {
+    "label": "October",
+    "price": 1750
+   }
+  ],
+  "from": 1750,
+  "source": "guletbookers",
+  "year": 2027
+ },
  "ametist-a": {
   "unit": "day",
   "rows": [
