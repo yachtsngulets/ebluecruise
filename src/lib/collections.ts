@@ -194,7 +194,7 @@ export const collections: Collection[] = [
       },
       {
         q: "Do all four cabins have their own bathroom?",
-        a: "On most boats yes, but not on all. On some, the master cabins have their own bathroom and the smaller cabins share one. Check the cabin layout on the boat page, or ask us before you book.",
+        a: "On most boats yes. Layouts differ from boat to boat, so check the cabin layout on the boat page or ask us before you book.",
       },
     ],
     boats: four.boats,
