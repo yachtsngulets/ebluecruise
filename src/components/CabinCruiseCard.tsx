@@ -1,13 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
 import { CalendarDays, MapPin, Moon } from "lucide-react";
-import { getYacht } from "@/lib/content";
-import { cabinCruises, cabinHref, fromPrice, prettyDate, type CabinCruise } from "@/lib/cabin-cruises";
+import { cabinHref, fromPrice, sailingDates, type CabinCruise } from "@/lib/cabin-cruises";
 import { Money } from "@/components/Money";
 
 export function CabinCruiseCard({ cruise }: { cruise: CabinCruise }) {
-  const imgs = getYacht(cruise.heroYacht)?.images ?? [];
-  const photo = imgs[cabinCruises.indexOf(cruise) % Math.max(imgs.length, 1)];
+  const photo = cruise.photos[0];
   return (
     <Link href={cabinHref(cruise)} className="group flex flex-col overflow-hidden rounded-2xl border border-sea-100 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg">
       <div className="relative aspect-[16/10] bg-sea-100">
@@ -23,7 +21,7 @@ export function CabinCruiseCard({ cruise }: { cruise: CabinCruise }) {
         <ul className="mt-4 space-y-1.5 text-sm text-slate-700">
           <li className="flex items-center gap-2"><Moon size={15} className="text-sea-500" /> {cruise.nights} nights, {cruise.board.toLowerCase()}</li>
           <li className="flex items-center gap-2"><MapPin size={15} className="text-sea-500" /> {cruise.startPort === cruise.endPort ? `${cruise.startPort} round trip` : `${cruise.startPort} to ${cruise.endPort}`}</li>
-          <li className="flex items-center gap-2"><CalendarDays size={15} className="text-sea-500" /> Every {cruise.startDay}, {prettyDate(cruise.departures[0].from)} to {prettyDate(cruise.departures.at(-1)!.from)}</li>
+          <li className="flex items-center gap-2"><CalendarDays size={15} className="text-sea-500" /> {sailingDates(cruise)}</li>
         </ul>
         <span className="mt-auto pt-4 text-sm font-bold uppercase text-coral-500">See dates, prices and route</span>
       </div>

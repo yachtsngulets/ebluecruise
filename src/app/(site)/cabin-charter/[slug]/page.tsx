@@ -9,9 +9,7 @@ import { BrokerCard } from "@/components/BrokerCard";
 import { CabinCruiseCard } from "@/components/CabinCruiseCard";
 import { TrustBar } from "@/components/TrustBar";
 import { GalleryGrid, GalleryProvider } from "@/components/YachtGallery";
-import { cabinCruises, cabinHref, cabinYear, eur, fromPrice, getCabinCruise, prettyDate } from "@/lib/cabin-cruises";
-import { getYacht } from "@/lib/content";
-import { getGallery } from "@/lib/gallery";
+import { cabinCruises, cabinHref, cabinYear, eur, fromPrice, getCabinCruise, prettyDate, sailingDates } from "@/lib/cabin-cruises";
 import { site } from "@/lib/site";
 import { ExploreLinks } from "@/components/ExploreLinks";
 import { cabinLinks } from "@/lib/internal-links";
@@ -28,7 +26,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   if (!c) return {};
   return {
     title: { absolute: `${c.title} ${cabinYear} | ${c.nights} Nights from ${eur(fromPrice(c))} | eBlueCruise` },
-    description: `${c.nights} night cabin charter blue cruise, ${c.startPort === c.endPort ? `${c.startPort} round trip` : `${c.startPort} to ${c.endPort}`}. Every ${c.startDay} from ${prettyDate(c.departures[0].from)} to ${prettyDate(c.departures.at(-1)!.from)} ${cabinYear}, ${c.board.toLowerCase()}, from ${eur(fromPrice(c))} per person. Day by day route and all prices.`,
+    description: `${c.nights} night cabin charter blue cruise, ${c.startPort === c.endPort ? `${c.startPort} round trip` : `${c.startPort} to ${c.endPort}`}. ${sailingDates(c)} ${cabinYear}, ${c.board.toLowerCase()}, from ${eur(fromPrice(c))} per person. Day by day route and all prices.`,
     alternates: { canonical: cabinHref(c) },
   };
 }
@@ -36,11 +34,11 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
 export default async function CabinCruisePage({ params }: P) {
   const c = getCabinCruise((await params).slug);
   if (!c) notFound();
-  const boat = getYacht(c.heroYacht);
-  const photos = boat ? (await getGallery(boat)).slice(0, 12) : [];
-  const hero = photos[cabinCruises.indexOf(c) % Math.max(photos.length, 1)];
+  const photos = c.photos;
+  const hero = photos[0];
   const quote = (date?: string) => `/cabin-charter/book?cruise=${c.slug}${date ? `&date=${date}` : ""}`;
   const wa = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(`Hello ${site.broker.firstName}, I am interested in a cabin on the ${c.title} (${cabinYear}).`)}`;
+  const hasMaster = c.departures.some((d) => d.mst);
   const hasTriple = c.departures.some((d) => d.trp);
   // Rotate from this cruise's position so every cruise shows up as a sibling somewhere.
   const ci = cabinCruises.indexOf(c);
@@ -48,7 +46,7 @@ export default async function CabinCruisePage({ params }: P) {
   const facts = [
     { icon: Moon, label: "Duration", value: `${c.nights} nights` },
     { icon: Anchor, label: "Route", value: c.startPort === c.endPort ? `${c.startPort} round trip` : `${c.startPort} to ${c.endPort}` },
-    { icon: CalendarDays, label: "Departures", value: `Every ${c.startDay}` },
+    { icon: CalendarDays, label: "Departures", value: c.schedule ?? `Every ${c.startDay}` },
     { icon: Utensils, label: "Meals", value: c.board },
     { icon: Ship, label: "Boat", value: c.boat },
     { icon: Snowflake, label: "Air conditioning", value: c.aircon },
@@ -134,6 +132,7 @@ export default async function CabinCruisePage({ params }: P) {
                   <tr>
                     <th className="p-3">Check-in</th>
                     <th className="p-3">Check-out</th>
+                    {hasMaster && <th className="p-3 text-right">Master cabin</th>}
                     <th className="p-3 text-right">Double cabin</th>
                     {hasTriple && <th className="p-3 text-right">Triple cabin</th>}
                     <th className="p-3 text-right">Single use</th>
@@ -143,8 +142,9 @@ export default async function CabinCruisePage({ params }: P) {
                 <tbody>
                   {c.departures.map((d) => (
                     <tr key={d.from} className="border-t border-sea-100">
-                      <td className="p-3 font-semibold text-sea-900">{c.startDay.slice(0, 3)} {prettyDate(d.from)}</td>
-                      <td className="p-3">{c.endDay.slice(0, 3)} {prettyDate(d.to)}</td>
+                      <td className="p-3 whitespace-nowrap font-semibold text-sea-900">{c.startDay.slice(0, 3)} {prettyDate(d.from)}</td>
+                      <td className="p-3 whitespace-nowrap">{c.endDay.slice(0, 3)} {prettyDate(d.to)}</td>
+                      {hasMaster && <td className="p-3 text-right">{d.mst ? <Money eur={d.mst} /> : "-"}</td>}
                       <td className="p-3 text-right font-bold text-sea-900"><Money eur={d.dbl} /></td>
                       {hasTriple && <td className="p-3 text-right">{d.trp ? <Money eur={d.trp} /> : "-"}</td>}
                       <td className="p-3 text-right"><Money eur={d.sng} /></td>
@@ -160,7 +160,7 @@ export default async function CabinCruisePage({ params }: P) {
                 </tbody>
               </table>
             </div>
-            <p className="mt-2 text-xs text-slate-500">Double and triple prices are per person when sharing the cabin. &quot;On request&quot; means we check the cabins with the boat for you.</p>
+            <p className="mt-2 text-xs text-slate-500">{hasMaster ? "Master, double and triple" : hasTriple ? "Double and triple" : "Double"} prices are per person when sharing the cabin. &quot;On request&quot; means we check the cabins with the boat for you.</p>
           </section>
 
           <section className="grid gap-5 md:grid-cols-2">
@@ -197,7 +197,7 @@ export default async function CabinCruisePage({ params }: P) {
             </section>
           )}
 
-          <GalleryGrid title="Life on board" note="Photos of an example gulet on this route. The boat is assigned according to the number of cabins booked." />
+          <GalleryGrid title="Life on board" note="Photos of example gulets for this route. The boat is assigned according to the number of cabins booked." />
 
           <section className="rounded-2xl bg-cream-100 p-6">
             <h2 className="flex items-center gap-2 font-display text-2xl font-bold text-sea-900"><BedDouble className="text-sea-700" /> Good to know</h2>

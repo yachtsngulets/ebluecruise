@@ -1,7 +1,12 @@
 import type { NextConfig } from "next";
 
+// The cabin charter operator raises its prices for bookings from 1 January 2027 (Istanbul time).
+// Every build on or after that day uses the new list, see src/lib/cabin-cruises.ts.
+const cabinPriceList = Date.now() >= Date.parse("2027-01-01T00:00:00+03:00") ? "2027" : "2026";
+
 const nextConfig: NextConfig = {
   /* config options here */
+  env: { CABIN_PRICE_LIST: process.env.CABIN_PRICE_LIST ?? cabinPriceList },
   cacheComponents: true,
   images: {
     // Vercel bills every image transformation that misses its cache. These settings keep that count low:
