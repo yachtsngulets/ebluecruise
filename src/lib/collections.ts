@@ -256,7 +256,7 @@ export const collections: Collection[] = [
     faq: [
       {
         q: "How many people can sleep on an 8 cabin gulet?",
-        a: "Sixteen guests with two in each cabin. Gulets with triple cabins take more: Kaptan Mehmet Bugra sleeps 18, [Sun World 8](/all-boats/sun-world-8) 19 and [Oguz Bey](/all-boats/oguzbey) 21.",
+        a: "Sixteen guests with two in each cabin, so a family or group of 15 fits on one boat. Gulets with triple cabins take more: Kaptan Mehmet Bugra sleeps 18, [Sun World 8](/all-boats/sun-world-8) 19 and [Oguz Bey](/all-boats/oguzbey) 21. The cabin mix varies between doubles, twins and triples, and we send the cabin layouts with your quote.",
       },
       {
         q: "How much does it cost to charter an 8 cabin gulet in Turkey?",

@@ -158,6 +158,10 @@ export const portHubs: PortHub[] = [
         a: "Mainly because Göcek is close to Dalaman Airport, about 25 minutes by road, and opens straight onto the sheltered bays of the 12 Islands, where the sea stays calm. Six marinas make boarding easy. Marina entry in Göcek is extra on many boats, and your offer shows whether it applies. Compare the [routes from Göcek](/itineraries/turkey/gocek/from-gocek-to-gocek).",
       },
       {
+        q: "Which Göcek route suits a relaxed week with short sailing days?",
+        a: "The round trip from Göcek suits a relaxed week best. The 12 Islands lie close together, so on most days you are only about an hour under way between the Yassıca Islands, Tersane Island, Cleopatra's Bath, Göbün and Sarsala, with calm, sheltered water for swimming in between. For ideas ashore, read our [Göcek travel tips](/places-to-visit/turkey/gocek).",
+      },
+      {
         q: "Which bays near Göcek are worth a stop?",
         a: "The best-loved stops near Göcek are the [Yassıca Islands](/places-to-visit/turkey/yassica-islands) for shallow turquoise water, [Tersane Island](/places-to-visit/turkey/tersane-island) for its ruins, [Cleopatra's Bath](/places-to-visit/turkey/cleopatras-bath), and the quiet [Sarsala](/places-to-visit/turkey/sarsala-bay) and [Bedri Rahmi](/places-to-visit/turkey/bedri-rahmi-bay) bays. All of them are within a short sail of each other, so a week from Göcek can include most of them. From Ekincik you can also visit [Dalyan](/places-to-visit/turkey/dalyan).",
       },
