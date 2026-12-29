@@ -1396,31 +1396,32 @@
   "rows": [
    {
     "label": "May",
-    "price": 2500
+    "price": 3500
    },
    {
     "label": "June",
-    "price": 4500
+    "price": 4750
    },
    {
     "label": "July",
-    "price": 4500
+    "price": 5500
    },
    {
     "label": "August",
-    "price": 4500
+    "price": 5500
    },
    {
     "label": "September",
-    "price": 4500
+    "price": 4750
    },
    {
     "label": "October",
-    "price": 2500
+    "price": 3500
    }
   ],
-  "from": 2500,
-  "source": "golden"
+  "from": 3500,
+  "source": "owner",
+  "year": 2027
  },
  "lycian-queen": {
   "unit": "day",
