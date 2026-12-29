@@ -182,14 +182,14 @@
     "lengthM": 20,
     "guests": 8,
     "type": "Trawler",
-    "source": "https://www.goldenyachting.com/tr/trawler-golden-story",
+    "source": "https://www.goldenyachting.com/en/yachts/golden-story",
     "slug": "golden-story",
     "images": [
-      "/yachts/golden-story/luxury-yacht-golden-story.webp",
-      "/yachts/golden-story/golden-story-turkey.webp",
-      "/yachts/golden-story/golden-story-bodrum.webp",
-      "/yachts/golden-story/golden-story-boat.webp",
-      "/yachts/golden-story/trawler-boat-golden-story.webp"
+      "/yachts/golden-story/golden-story-trawler-bodrum.webp",
+      "/yachts/golden-story/golden-story-aft-deck-dining.webp",
+      "/yachts/golden-story/golden-story-saloon.webp",
+      "/yachts/golden-story/golden-story-cabin-1.webp",
+      "/yachts/golden-story/golden-story-bow-exterior.webp"
     ],
     "summary": "Golden Story is a 20 m trawler with 4 double cabins and flybridge living areas, for up to 8 guests.",
     "category": "trawler"
