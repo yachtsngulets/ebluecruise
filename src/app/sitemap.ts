@@ -4,7 +4,7 @@ import { countries, yachts, yachtHref, placeHref, places, portsIn, routeHref, ro
 import { site } from "@/lib/site";
 import { boatCategories } from "@/lib/categories";
 import { cabinCruises, cabinHref } from "@/lib/cabin-cruises";
-import { postHref, postUpdated, posts } from "@/lib/blog";
+import { postBodyImages, postHref, postUpdated, posts } from "@/lib/blog";
 import lastmod from "@/content/lastmod.json";
 import { bayHref, bays } from "@/lib/bays";
 import { sitemapAlternates } from "@/i18n/sitemap";
@@ -57,12 +57,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // lastmod.json is kept by the IndexNow workflow: a page's date moves only when its visible text changes.
   const seen = lastmod as Record<string, { lastmod: string }>;
   // Image sitemap entries: each photo is listed on the page that is its natural home for Google Images
-  // (boat photos on the boat page, blog covers on the post, bay photos on the bay page), never on list pages.
+  // (boat photos on the boat page, blog covers, in-article photos and pin images on the post, bay photos on the bay page), never on list pages.
   const photo = (slug: string) => yachts.find((y) => y.slug === slug)?.images[0];
   const imagesFor = new Map<string, (string | undefined)[]>([
     ["/", [photo("bella-mare"), photo("prenses-esila")]],
     ["/magazine", ["/magazine/cover.jpg"]],
-    ...posts.map((p) => [postHref(p), [p.image]] as [string, (string | undefined)[]]),
+    ...posts.map((p) => [postHref(p), [p.image, ...postBodyImages(p), p.pin]] as [string, (string | undefined)[]]),
     ...bays.map((b) => [bayHref(b), (b.images ?? []).map((im) => im.src)] as [string, string[]]),
     ...(await Promise.all(yachts.map(async (y) => [yachtHref(y), await getGallery(y)] as [string, string[]]))),
   ]);
