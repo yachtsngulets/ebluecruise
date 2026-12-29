@@ -92,11 +92,11 @@ const worthIt = { q: "Is a 3-night gulet cruise worth it?", a: "Yes, a 3-night g
 const faq = [
   {
     q: "Can I book a 3 night gulet charter in July or August?",
-    a: "In July and August almost all gulets only take weekly charters, usually Saturday to Saturday. 3 night charters are offered in April, May, June, September, October and November. In some cases a short gap between two weekly bookings opens up in high season, so it is always worth asking.",
+    a: "Sometimes. In July and August most gulets take weekly charters, usually Saturday to Saturday, so 3 night charters are easiest from April to June and from September to November. Some boats accept a short charter in high season on request, especially for last-minute dates, so it is always worth asking.",
   },
   {
     q: "Can you hire a gulet for 5 nights?",
-    a: "Yes, in April, May, June, September, October and November some gulets accept a private charter of 5 nights, depending on the bookings before and after. In July and August private charters are almost always 7 nights. Send us your dates and the number of nights, and we ask the boats in your area which ones accept it.",
+    a: "Yes, in April, May, June, September, October and November some gulets accept a private charter of 5 nights, depending on the bookings before and after. In July and August most private charters are 7 nights, but some boats accept a shorter one on request, especially for last-minute dates. Send us your dates and the number of nights, and we ask the boats in your area which ones accept it.",
   },
   {
     q: "Why can't I see a list of boats for 3 night charters?",

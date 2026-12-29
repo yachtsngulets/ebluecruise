@@ -134,7 +134,7 @@ export default function BirthdayPage() {
     },
     {
       q: "Can we hire a gulet for just a long weekend for a birthday?",
-      a: "Sometimes. In mid and low season some boats accept private charters shorter than 7 nights, depending on their other bookings. In July and August private charters are almost always 7 nights. Give us your dates and we check which boats accept a shorter trip.",
+      a: "Sometimes. In mid and low season some boats accept private charters shorter than 7 nights, depending on their other bookings. In July and August most are 7 nights, but some boats accept a shorter trip on request, especially for last-minute dates. Give us your dates and we check which boats accept a shorter trip.",
     },
     {
       q: "We are more than 36 people. Can we still celebrate together?",
@@ -326,7 +326,7 @@ export default function BirthdayPage() {
           <section className="prose-ebc">
             <h2>A week or a long weekend?</h2>
             <p>
-              Private charters are booked by the week, and in July and August that is almost always the rule. In mid and low season some boats accept shorter private trips, such as three or four nights, depending on their other
+              Private charters are usually booked by the week, especially in July and August, when only some boats accept a shorter trip on request, mostly for last-minute dates. In mid and low season more boats accept shorter private trips, such as three or four nights, depending on their other
               bookings: see our <Link href="/3-nights-charter">short gulet charters</Link>. A one-way week, for example from Bodrum to Göcek, is
               possible when the boat agrees to it.
             </p>

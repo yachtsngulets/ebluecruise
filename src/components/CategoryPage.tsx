@@ -175,7 +175,7 @@ function GuletSalesCopy() {
     },
     {
       q: "Can you hire a private gulet for 4 days?",
-      a: "Yes, from April to June and from September to November some boats accept a private charter shorter than 7 nights, such as 4 days, depending on their other bookings. In July and August private charters are almost always 7 nights. Give your dates and length in your request and we check which boats accept it, or see our [short gulet charters](/3-nights-charter).",
+      a: "Yes, from April to June and from September to November some boats accept a private charter shorter than 7 nights, such as 4 days, depending on their other bookings. In July and August most charters are 7 nights, though some boats accept a shorter one on request, especially for last-minute dates. Give your dates and length in your request and we check which boats accept it, or see our [short gulet charters](/3-nights-charter).",
     },
     {
       q: "How big is a luxury gulet?",

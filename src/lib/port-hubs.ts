@@ -151,7 +151,7 @@ export const portHubs: PortHub[] = [
     questions: [
       {
         q: "What boat trips can you take from Göcek?",
-        a: "From Göcek you can take a day boat trip around the 12 Islands, a private 3 night charter in spring or autumn, or a full week by gulet. A week usually combines the Yassıca Islands, Tersane Island and Cleopatra's Bath with Fethiye, or sails east towards Kaş and Kekova. See the [Göcek to Kaş and Kekova route](/itineraries/turkey/gocek/from-gocek-to-kas-and-kekova).",
+        a: "From Göcek you can take a day boat trip around the 12 Islands, a private 3 night charter, easiest in spring or autumn, or a full week by gulet. The calm, sheltered islands also suit a shorter family charter of 4 or 5 nights, on boats that accept one. A week usually combines the Yassıca Islands, Tersane Island and Cleopatra's Bath with Fethiye, or sails east towards Kaş and Kekova. See the [Göcek to Kaş and Kekova route](/itineraries/turkey/gocek/from-gocek-to-kas-and-kekova).",
       },
       {
         q: "Why do so many gulet cruises start in Göcek?",

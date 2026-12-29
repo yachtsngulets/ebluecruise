@@ -84,7 +84,7 @@ const faq = [
   { q: "What is a blue cruise?", a: "A blue cruise is a holiday on a traditional wooden gulet or a crewed yacht. You sail a short distance each day along the coast of Turkey, Greece or Croatia, swim in quiet bays, eat fresh food cooked on board and sleep in your own cabin." },
   { q: "Where does the name blue cruise come from?", a: "The name comes from the Turkish 'Mavi Yolculuk'. Writers and artists from Bodrum, led by Cevat Şakir Kabaağaçlı, known as the Fisherman of Halicarnassus, made these trips on sponge divers' boats popular in the mid 20th century." },
   { q: "Why do gulet prices vary so much?", a: varyAnswer() },
-  { q: "How long is a blue cruise?", a: "The classic blue cruise is 7 nights and 8 days, usually Saturday to Saturday. Short 3 night cruises are possible in spring and autumn." },
+  { q: "How long is a blue cruise?", a: "The classic blue cruise is 7 nights and 8 days, usually Saturday to Saturday. Short 3 night cruises are easiest in spring and autumn, and some boats accept them in high season on request." },
   { q: "When is the best time for a blue cruise?", a: "The season runs from April to November. June and September offer warm water and fewer boats, July and August are the warmest and busiest months, and May and October are ideal for quiet cruises." },
   { q: "Do I need sailing experience?", a: "No. A professional captain and crew sail the boat, cook and look after you. You only need to relax." },
 ];
