@@ -9,7 +9,7 @@ import { TrustBar } from "@/components/TrustBar";
 import { GalleryGrid, GalleryHero, GalleryProvider } from "@/components/YachtGallery";
 import { YachtCard } from "@/components/YachtCard";
 import { countryName, getYacht, portName, routeHref, routesIn, yachtHref, yachts, type Yacht } from "@/lib/content";
-import { GOOGLE_RATING, GOOGLE_URL, reviewsFor } from "@/lib/testimonials";
+import { boatFeedbackFor, GOOGLE_RATING, GOOGLE_URL, reviewsFor } from "@/lib/testimonials";
 import { isPick, PICKS_YEAR } from "@/lib/picks";
 import { isOwnFleet } from "@/lib/own-fleet";
 import { FaqJsonLd } from "@/components/FaqJsonLd";
@@ -185,6 +185,7 @@ export default async function YachtPage({ params }: P) {
   ].filter((x): x is { id: string; label: string } => Boolean(x));
 
   const guestReviews = reviewsFor(y.slug);
+  const feedback = boatFeedbackFor(y.slug);
   const focus = getFocus(y.slug);
   const built = spec["Built / Refit"]?.match(/Built (\d{4})/)?.[1];
   const props = [
@@ -448,6 +449,24 @@ export default async function YachtPage({ params }: P) {
                 Routes, boats and prices for every start from {where}:{" "}
                 <Link href={`/itineraries/${y.country}/${y.port}`} className="font-semibold text-sea-700 underline">{hubAnchor(y.slug, where)}</Link>.
               </p>
+            </section>
+          )}
+
+          {/* Passed on by the boat, not from our own guests: labelled as such and left out of the review schema. */}
+          {feedback && (
+            <section>
+              <h2 className="font-display text-3xl font-bold text-sea-900">What guests said about {y.name}</h2>
+              <p className="mt-2 text-sm text-slate-600">
+                Guest feedback shared by the boat, {feedback.year}. Not reviews from our own bookings.
+              </p>
+              <ul className="mt-5 grid gap-4 sm:grid-cols-2">
+                {feedback.quotes.map((q) => (
+                  <li key={q.text} className="rounded-2xl border border-sea-100 bg-white p-5">
+                    <blockquote className="text-slate-700">“{q.text}”</blockquote>
+                    <p className="mt-3 text-sm text-slate-500">Guest on {y.name}, {q.date}</p>
+                  </li>
+                ))}
+              </ul>
             </section>
           )}
 

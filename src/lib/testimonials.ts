@@ -24,3 +24,21 @@ export const reviews: Review[] = [
 
 /** Reviews of one boat that is listed on the site. */
 export const reviewsFor = (slug: string) => reviews.filter((r) => r.slug === slug);
+
+/**
+ * Feedback a boat's own team passed on to us. These are not our guests: keep them out of `reviews`, the testimonials page,
+ * the Google rating and the review schema. Quotes are word for word; cuts are marked with […].
+ */
+export type BoatFeedback = { year: number; quotes: { text: string; date: string }[] };
+
+const boatFeedback: Record<string, BoatFeedback> = {
+  "tajna-mora": {
+    year: 2026,
+    quotes: [
+      { text: "[…] The total commitment of everybody onboard was something that is hard to find these days. In addition the quality of the food (in my opinion) was up to par with a lot of top restaurants I know […]", date: "June 2026" },
+      { text: "We had a fabulous time!! We loved Tajna Mora, she was the dream boat for us!", date: "August 2026" },
+    ],
+  },
+};
+
+export const boatFeedbackFor = (slug: string): BoatFeedback | undefined => boatFeedback[slug];
