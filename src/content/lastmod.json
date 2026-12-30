@@ -1,19 +1,19 @@
 {
  "/": {
-  "hash": "7028855dcdacbb0cb92315f556454a57bb50efca",
+  "hash": "71dfb4d783b743c840508e36a642dcad73e2dec8",
   "lastmod": "2026-12-30"
  },
  "/3-nights-charter": {
-  "hash": "40cd9ee0e0ef5cc07e9047bd2fa6bdea33eb9b6f",
-  "lastmod": "2026-12-29"
+  "hash": "db2d3a65c8a16309432b8ef59b9292a8cfddaae9",
+  "lastmod": "2026-12-30"
  },
  "/about-us": {
   "hash": "5616068af4b37079a12811d46e6ec9a8debeb3b4",
   "lastmod": "2026-12-28"
  },
  "/all-boats": {
-  "hash": "e27bd3f396343a60441fc0c55711d8c943ff2583",
-  "lastmod": "2026-12-29"
+  "hash": "80dae3be29bd55b8f161d2edebaba5fd23f4af2d",
+  "lastmod": "2026-12-30"
  },
  "/all-boats/acapella": {
   "hash": "0cd1ea41ce8e10b11275eaec3d2648b78dc486fb",
@@ -236,8 +236,8 @@
   "lastmod": "2026-12-28"
  },
  "/all-boats/golden-story": {
-  "hash": "25e16a4c0e47a68be03b1e6536df66370288148a",
-  "lastmod": "2026-12-29"
+  "hash": "c60a21b73c54b2ed12eee4a7224e61c5a709d117",
+  "lastmod": "2026-12-30"
  },
  "/all-boats/good-life": {
   "hash": "bf1a05642cc6d046ad9e6f1e4acf894bc47cbb09",
@@ -280,8 +280,8 @@
   "lastmod": "2026-12-23"
  },
  "/all-boats/junior-simay": {
-  "hash": "89f9b7bb802eab6f0a31fa929142f987efa6e22f",
-  "lastmod": "2026-12-28"
+  "hash": "73a23f793f6a5240f8fc243580ae8e194f6b569f",
+  "lastmod": "2026-12-30"
  },
  "/all-boats/kaptan-mehmet-bugra": {
   "hash": "acabcac8d2e8f795bae01f8f598dacf822f3f266",
@@ -348,8 +348,8 @@
   "lastmod": "2026-12-23"
  },
  "/all-boats/maske-3": {
-  "hash": "d08a2344570bb079a86741ddcfd4276545be75d1",
-  "lastmod": "2026-12-28"
+  "hash": "656ab116308763392ee5234800b308ec77aa0377",
+  "lastmod": "2026-12-30"
  },
  "/all-boats/maske-5": {
   "hash": "02c0282e752140d803ee41924ca5da2a4c8847ef",
@@ -471,6 +471,10 @@
   "hash": "be5e53638449b131d5e687f01474c72e33a471bb",
   "lastmod": "2026-12-29"
  },
+ "/all-boats/ruzanna-1": {
+  "hash": "9cd2abd79bf4cd3caa6ec4ad97865b561c86d20c",
+  "lastmod": "2026-12-30"
+ },
  "/all-boats/salamander": {
   "hash": "86e8470285e662a5c5c4c321a5eced9ea93c3e99",
   "lastmod": "2026-12-28"
@@ -568,144 +572,144 @@
   "lastmod": "2026-12-28"
  },
  "/bareboat-charter": {
-  "hash": "0d8fc964cbfed85f704ec4b96e8ed6ce19b0f18a",
-  "lastmod": "2026-12-28"
+  "hash": "7c0dcb6625ba9677ce8c5a85efb23fdafd0110a4",
+  "lastmod": "2026-12-30"
  },
  "/birthday-boat-trips": {
-  "hash": "fbe0fc33f06ea5356a588bab59976d2a19424b73",
-  "lastmod": "2026-12-29"
+  "hash": "5fa70b3f171d0b3397c22e2b2396500b2b3c7ecc",
+  "lastmod": "2026-12-30"
  },
  "/blog": {
   "hash": "f0a9d15c04c4e1b59a9bfd498c05ec2b5eb8e5ce",
   "lastmod": "2026-12-30"
  },
  "/blog/a-day-on-a-gulet-hour-by-hour": {
-  "hash": "4b9c6442a4a58e0a8cdf89ff3f0fc39f929b2fc9",
-  "lastmod": "2026-12-28"
+  "hash": "9d4b5c17646856f32ce720374a75b18a689cd39c",
+  "lastmod": "2026-12-30"
  },
  "/blog/best-time-for-a-blue-cruise-month-by-month": {
-  "hash": "24201f3896e6b005f6fbfbb082731031d8798653",
-  "lastmod": "2026-12-28"
+  "hash": "cbba505f61907026dbdd464cab0806c70c3857b7",
+  "lastmod": "2026-12-30"
  },
  "/blog/blue-cruise-2027-what-changes-next-season": {
-  "hash": "e4390bd351d4a169dfc32a679e344e48243b7f36",
-  "lastmod": "2026-12-28"
+  "hash": "e3447ff9ca80e83eb32f34b49bb3b39af5b40847",
+  "lastmod": "2026-12-30"
  },
  "/blog/bodrum-to-kos-and-patmos-one-week-two-countries": {
-  "hash": "671078a1db7e6a73a9f44da01916b0394625d74c",
-  "lastmod": "2026-12-28"
+  "hash": "510474ea0fbbd59a300621c372661edcdad62a5c",
+  "lastmod": "2026-12-30"
  },
  "/blog/christmas-gift-gulet-week-summer-2027": {
-  "hash": "bbc6500477a1421f0f4cd3ab0b24847e29ec4055",
-  "lastmod": "2026-12-28"
+  "hash": "a41f42141dbeb5f3db4974dfa0919b22fca1b838",
+  "lastmod": "2026-12-30"
  },
  "/blog/cross-border-yacht-charters-turkey-greece-and-croatia-essentials": {
-  "hash": "f96b5ebf6fd3a9d3469d0a0bd74800752df2317a",
-  "lastmod": "2026-12-28"
+  "hash": "ad60137b9aeae7f569b2031917626c262124d7b6",
+  "lastmod": "2026-12-30"
  },
  "/blog/first-time-blue-cruise-checklist-crucial-rules-for-guests": {
-  "hash": "0b91a4385fb77c25cb6c3481a69ee6dd81e908e3",
-  "lastmod": "2026-12-28"
+  "hash": "6df5ab1db0368afd87a78bb012ff9eabdf04e816",
+  "lastmod": "2026-12-30"
  },
  "/blog/how-does-on-board-dining-work-on-a-private-yacht-charter": {
-  "hash": "5ff5345963383c915c83c01f642265eebfb1b120",
-  "lastmod": "2026-12-28"
+  "hash": "5690eef7ac4040b3d30c34b7bc921d13502fe4d4",
+  "lastmod": "2026-12-30"
  },
  "/blog/how-to-choose-a-7-night-gulet-route-turkey": {
-  "hash": "e23e72ffca6ff73635b8043720cb50016532b991",
-  "lastmod": "2026-12-28"
+  "hash": "abe12938e5b103f5bad9151c431dfbfa5c8ee346",
+  "lastmod": "2026-12-30"
  },
  "/blog/how-to-pick-the-best-yacht-for-your-cruise": {
-  "hash": "9c6ea09b3429bb88b4140c9bad9450c8f8f4c323",
-  "lastmod": "2026-12-28"
+  "hash": "d7eb7b03777ece2d908d8b350565135fcc5e916c",
+  "lastmod": "2026-12-30"
  },
  "/blog/how-to-tailor-the-perfect-itinerary-with-your-yacht-captain": {
-  "hash": "4775643d0f55621361d327a1351327b97fbdde49",
-  "lastmod": "2026-12-28"
+  "hash": "31a1f7efcdc958df7f5bc71e351986131a523798",
+  "lastmod": "2026-12-30"
  },
  "/blog/sailing-over-a-sunken-city-kekova": {
-  "hash": "8965d1f1fb05d8f777e12ae5439e0cb037a47f36",
-  "lastmod": "2026-12-28"
+  "hash": "a7fcbbee158d2eb36403dfdeba209e13e091d1d4",
+  "lastmod": "2026-12-30"
  },
  "/blog/seven-bays-on-the-turkish-coast-you-can-only-reach-by-sea": {
-  "hash": "c9bbf37390e21d340b0b9d5cb0deac81cc4aede6",
-  "lastmod": "2026-12-29"
+  "hash": "4f9cdc98b19aad7ada39abd72f78abdeb9c57e8b",
+  "lastmod": "2026-12-30"
  },
  "/blog/shared-cabin-or-the-whole-boat-choosing-your-week-at-sea": {
-  "hash": "fbde78eb80a21e5b3e9ada4376f2e0e12fe49f56",
-  "lastmod": "2026-12-29"
+  "hash": "cfe01f009b4d893ef5975ec91ec9c70d64e744e6",
+  "lastmod": "2026-12-30"
  },
  "/blog/split-or-dubrovnik-and-the-islands-in-between": {
-  "hash": "3ab4e320051fb1ff262e06c701182f3748d69047",
+  "hash": "2ace2f1340d245cbdb510282ed31e93b1a34bda0",
   "lastmod": "2026-12-30"
  },
  "/blog/the-meltemi-explained-and-what-happens-when-the-weather-turns": {
-  "hash": "af56cabd9547e3635a22bc6d286c05e6ba75dceb",
+  "hash": "f88d1797dd2e63e47ab8ff11331951748c79ba0a",
   "lastmod": "2026-12-30"
  },
  "/blog/turkey-greece-or-croatia-2027-honest-comparison": {
-  "hash": "b3c606b3cbaae6ac3759465a2cc5c93c25131cb8",
-  "lastmod": "2026-12-28"
+  "hash": "35c0a03443a1c8e520610b68573d38ff6100eebc",
+  "lastmod": "2026-12-30"
  },
  "/blog/turkish-food-on-board-and-village-tavernas-worth-the-walk": {
-  "hash": "9872456de09c93187082904f37c6191ccf16ae7f",
+  "hash": "d18a97f1317d5c6a7b9f2b7f6b0b7212fd6a2046",
   "lastmod": "2026-12-30"
  },
  "/blog/understanding-yacht-charter-agreements-terms-you-should-know": {
-  "hash": "46cf3a67db0af7b264296fd88afc55fc873a4870",
-  "lastmod": "2026-12-28"
+  "hash": "73aed003a510abec2a3f5811132a16850080ba61",
+  "lastmod": "2026-12-30"
  },
  "/blog/what-is-included-and-excluded-in-a-yacht-charter-cost": {
-  "hash": "92835420fd8039b80272de9ec54a7e954c33bd66",
-  "lastmod": "2026-12-28"
+  "hash": "1853cf787190a78f81f27f9bcc43416018697e8a",
+  "lastmod": "2026-12-30"
  },
  "/blog/what-to-pack-for-a-private-yacht-charter": {
-  "hash": "ada1ef3fc147d7290f99e88711a908413864747a",
-  "lastmod": "2026-12-28"
+  "hash": "b61e39eb86e5066bf00a3ee8b7a8db1947151688",
+  "lastmod": "2026-12-30"
  },
  "/blog/which-region-suits-your-sailing-style": {
-  "hash": "b94987f5389683b36e3b81d5d81aeefc46052756",
-  "lastmod": "2026-12-28"
+  "hash": "196ce2d056516c6048297bee21da5db13edb6878",
+  "lastmod": "2026-12-30"
  },
  "/blog/why-rent-a-gulet-in-turkey-greece-or-croatia": {
-  "hash": "72aec3823d2aa1542a704c68d00884f519295e4b",
-  "lastmod": "2026-12-28"
+  "hash": "c42b59aa7a36db457b12f7867c45c12675156f9c",
+  "lastmod": "2026-12-30"
  },
  "/blog/will-i-get-seasick-a-practical-guide-for-first-timers": {
-  "hash": "b89efb81001c16d766f668dc8d6cf32fff8978cc",
+  "hash": "32e05540a25102446c720cf5cf39b73ee2d06e7e",
   "lastmod": "2026-12-30"
  },
  "/booking-conditions": {
-  "hash": "dc8424814365e0b4d0c10a2c17c42389a55453db",
-  "lastmod": "2026-12-28"
+  "hash": "f0c8372889d226daecbe20e9b9e64375186047cb",
+  "lastmod": "2026-12-30"
  },
  "/cabin-charter": {
-  "hash": "e9ed3ac8e8226ee341a293266aab9a4481b8866d",
-  "lastmod": "2026-12-28"
+  "hash": "5fd5cdfab8ea72dd12ba3dc7991e401bfb03fd10",
+  "lastmod": "2026-12-30"
  },
  "/cabin-charter/bodrum-fethiye-premium-6-nights": {
-  "hash": "c89bfdce86a0424b94229191f0648ee641913395",
-  "lastmod": "2026-12-28"
+  "hash": "4cd3907cbfc670fab7c50e14977df96e63a39217",
+  "lastmod": "2026-12-30"
  },
  "/cabin-charter/bodrum-gokova-6-nights": {
-  "hash": "f0af9e771a1a305948db5f18b23997cca850050e",
-  "lastmod": "2026-12-28"
+  "hash": "30db9df12e27b7d69fca84f17447f773e4d7db26",
+  "lastmod": "2026-12-30"
  },
  "/cabin-charter/bodrum-gokova-premium-6-nights": {
-  "hash": "f3d2482f225ddc698bbe71ce60370eee556281c6",
-  "lastmod": "2026-12-28"
+  "hash": "0bf6f5f7d67a05116b7c7eeed86907dad4249473",
+  "lastmod": "2026-12-30"
  },
  "/cabin-charter/bodrum-karacasogut-3-nights": {
-  "hash": "c0434a68a587241f1be2bd6978e3ce9f3041ed40",
-  "lastmod": "2026-12-28"
+  "hash": "6007a9ff3cd7aceacf69c4bd8cb4f495c2a84842",
+  "lastmod": "2026-12-30"
  },
  "/cabin-charter/corfu-ionian-7-nights": {
   "hash": "6e9cafdffac3c82a9537c72a5e3a884c3d29b896",
   "lastmod": "2026-12-28"
  },
  "/cabin-charter/karacasogut-bodrum-3-nights": {
-  "hash": "57155c4838e91dfe90d472be9060d277c93941f1",
-  "lastmod": "2026-12-28"
+  "hash": "93a6ea4c43ebd74728f494852db7ca9b051b6a65",
+  "lastmod": "2026-12-30"
  },
  "/cabin-charter/kos-dodecanese-7-nights": {
   "hash": "8c23f2382e8d48491c268b8d2ac187d1494c8ad2",
@@ -720,8 +724,8 @@
   "lastmod": "2026-12-23"
  },
  "/catamaran-charter": {
-  "hash": "e9f645e3a57e41cabd932d647d718b448c3aaea8",
-  "lastmod": "2026-12-28"
+  "hash": "6a0245f58f5a300b01a4f424d26197f40a4fc245",
+  "lastmod": "2026-12-30"
  },
  "/collections": {
   "hash": "fba9ab7c51007dbecb32022d60049ee5e0144ec3",
@@ -752,8 +756,8 @@
   "lastmod": "2026-12-29"
  },
  "/cookie-policy": {
-  "hash": "d592407c28aa385e76750163e7e0579d71603678",
-  "lastmod": "2026-12-28"
+  "hash": "d236d7f48e941b0cc14bbb69460c433c2dc67961",
+  "lastmod": "2026-12-30"
  },
  "/cooperation": {
   "hash": "f48f9d15a2f9ca30552f5b6cf47584eccea8eedd",
@@ -772,12 +776,12 @@
   "lastmod": "2026-12-28"
  },
  "/de/blaue-reise-fethiye": {
-  "hash": "4664a5082f2b22c94eb7b2098f0de546a3ff856e",
-  "lastmod": "2026-12-29"
+  "hash": "2835efb67b5a23e95885fe9b90a2d64c2849f7f4",
+  "lastmod": "2026-12-30"
  },
  "/de/blaue-reise-goecek": {
-  "hash": "0b08a90c207ee60795f04d4a8b2959da9051081c",
-  "lastmod": "2026-12-29"
+  "hash": "2df8aec0fbf7862bf159cf7b3ca921a69ae80251",
+  "lastmod": "2026-12-30"
  },
  "/de/blaue-reise-marmaris": {
   "hash": "2853b6f904a08508332e92cb19d054b1c37ff47e",
@@ -788,8 +792,8 @@
   "lastmod": "2026-12-29"
  },
  "/de/gulet-mieten-tuerkei": {
-  "hash": "f874563c06eb22d46e04f24bff29dd44a1631419",
-  "lastmod": "2026-12-29"
+  "hash": "70d9f8c2a05e88b4b4a4b9f50c753f395a3df5ac",
+  "lastmod": "2026-12-30"
  },
  "/de/gulet-nebensaison": {
   "hash": "4b7ffafcc6d23b2c66735ed0b2640c8c21d4cb70",
@@ -844,8 +848,8 @@
   "lastmod": "2026-12-29"
  },
  "/es/alquiler-goleta-turquia": {
-  "hash": "85d16b8c24b94c9c21fb61fc983d2f890bba5d02",
-  "lastmod": "2026-12-29"
+  "hash": "d053b1c71ebd99a8bbb06dc86d4e2f5438d66634",
+  "lastmod": "2026-12-30"
  },
  "/es/barcos/ada-deniz": {
   "hash": "a3523b1f5b98eb25d98850a8fe135d6d5d434c04",
@@ -892,12 +896,12 @@
   "lastmod": "2026-12-28"
  },
  "/es/goleta-fethiye": {
-  "hash": "14227dbde6cc793b5e5f0b280c7cf2ce13322bed",
-  "lastmod": "2026-12-29"
+  "hash": "a79a358064b882f058440422402ab645f1d4bd0b",
+  "lastmod": "2026-12-30"
  },
  "/es/goleta-gocek": {
-  "hash": "c4a3b55d992fae1fec3d7dd637e79391631231fe",
-  "lastmod": "2026-12-29"
+  "hash": "c138133fe4b1277961365b1d896be58b0730830e",
+  "lastmod": "2026-12-30"
  },
  "/es/goleta-marmaris": {
   "hash": "f6513afd73b74950a918c72a418eea8c5d6b79ec",
@@ -928,8 +932,8 @@
   "lastmod": "2026-12-28"
  },
  "/gulet-charter": {
-  "hash": "ae1913ab61677f2389ae9894e138eddec8199b95",
-  "lastmod": "2026-12-29"
+  "hash": "f3d5bc328d7c4f9a5ad286a40d243239d1457930",
+  "lastmod": "2026-12-30"
  },
  "/gulet-price-index": {
   "hash": "ce38496543f305d6efb0a25e2c507f01048a0de7",
@@ -988,12 +992,12 @@
   "lastmod": "2026-12-28"
  },
  "/it/caicco-fethiye": {
-  "hash": "48f20695923c30f032cee73817e87d4862786b3d",
-  "lastmod": "2026-12-29"
+  "hash": "279613af883fb7722b1ee22a02800cf28d5d2eee",
+  "lastmod": "2026-12-30"
  },
  "/it/caicco-gocek": {
-  "hash": "c64dce3a1be31845998eec97c41264dccfdac6cb",
-  "lastmod": "2026-12-29"
+  "hash": "70610b5f23ea2c0fc06c19c390bf9b3eac37fc87",
+  "lastmod": "2026-12-30"
  },
  "/it/caicco-marmaris": {
   "hash": "14789b3ce433fd0a933565e45316eebb88db07cf",
@@ -1008,8 +1012,8 @@
   "lastmod": "2026-12-29"
  },
  "/it/noleggio-caicco-turchia": {
-  "hash": "d7a909134d994adb28e24f54a62dcd25c8735673",
-  "lastmod": "2026-12-29"
+  "hash": "ba571d3922b18556054651482bceb187baab721e",
+  "lastmod": "2026-12-30"
  },
  "/it/richiedi-preventivo": {
   "hash": "7c0427f983a772db0f8dc20bc6d795a6ddd25dd1",
@@ -1020,8 +1024,8 @@
   "lastmod": "2026-12-16"
  },
  "/itineraries": {
-  "hash": "db62059296501d95ba57836a879bc98e3b52877b",
-  "lastmod": "2026-12-28"
+  "hash": "b8e3f7193ed29decb1c6efd9b753a9b112fa0aa3",
+  "lastmod": "2026-12-30"
  },
  "/itineraries/croatia": {
   "hash": "9354e48a38c9463ce7affa0edc1c62b308e956c4",
@@ -1080,8 +1084,8 @@
   "lastmod": "2026-12-28"
  },
  "/itineraries/turkey": {
-  "hash": "c529090abf9f595567cd72c050bb2bca87e030b1",
-  "lastmod": "2026-12-28"
+  "hash": "3030075fa1f54fd12f48416a24f8bf78d84a3eea",
+  "lastmod": "2026-12-30"
  },
  "/itineraries/turkey/bodrum": {
   "hash": "c132cf93ab2d1781cd62a5a1bc8ed38ad6105d00",
@@ -1144,32 +1148,32 @@
   "lastmod": "2026-12-28"
  },
  "/itineraries/turkey/fethiye": {
-  "hash": "22e9a626182b8a628b15466c22372803ae0c3a08",
-  "lastmod": "2026-12-29"
+  "hash": "f47abc22e54df6a70e0af9488ba1b1be72dd2dd2",
+  "lastmod": "2026-12-30"
  },
  "/itineraries/turkey/fethiye/from-fethiye-to-bodrum": {
-  "hash": "ae96ebb4a44bb54845628372397e756ec0ca7a30",
-  "lastmod": "2026-12-28"
+  "hash": "0254ffdbd7384d73c5f64d0b7ce7ffee11f9ad0b",
+  "lastmod": "2026-12-30"
  },
  "/itineraries/turkey/fethiye/from-fethiye-to-bozburun": {
-  "hash": "5fb35bf09bbf49ee6b80a0c644e96815de9ebb16",
-  "lastmod": "2026-12-28"
+  "hash": "5e865d60cf9841d0253184fca2f830ab49b66924",
+  "lastmod": "2026-12-30"
  },
  "/itineraries/turkey/fethiye/from-fethiye-to-gocek": {
-  "hash": "5927ec347f76f26b8e1a3773edfa620fa2b08b15",
-  "lastmod": "2026-12-28"
+  "hash": "40d6331c138f427ec52f2d6974d75500cc5771ee",
+  "lastmod": "2026-12-30"
  },
  "/itineraries/turkey/fethiye/from-fethiye-to-gocek-islands-and-return-to-fethiye": {
-  "hash": "e47171a7a3e814e0c9740721a159fb9ef67100cd",
-  "lastmod": "2026-12-28"
+  "hash": "86a4a6d252fd272ad3182429b5ed7e2fa5119032",
+  "lastmod": "2026-12-30"
  },
  "/itineraries/turkey/fethiye/from-fethiye-to-kas-kalkan-kekova-and-return-to-fethiye": {
-  "hash": "57a4fff14adf9a889992dbd96dec43daf8c97700",
-  "lastmod": "2026-12-28"
+  "hash": "2f1302f09b8f67e9677c5d0f68274fd6403444d3",
+  "lastmod": "2026-12-30"
  },
  "/itineraries/turkey/fethiye/from-fethiye-to-marmaris": {
-  "hash": "f0c93c60a4a15c8202853e5cb2999928da18f437",
-  "lastmod": "2026-12-28"
+  "hash": "9e04395b2edc9da484af4d363813f95a2f9bf0a6",
+  "lastmod": "2026-12-30"
  },
  "/itineraries/turkey/gocek": {
   "hash": "b7200f6a58e97fdd7d9fdcce7ec2266da9ce1d60",
@@ -1208,24 +1212,24 @@
   "lastmod": "2026-12-28"
  },
  "/low-season-gulet-cruises": {
-  "hash": "69882853a9b4158fa180be30eb4336ea1d7372af",
-  "lastmod": "2026-12-28"
+  "hash": "076dac494b164b34536a585d5f2a9d7a9f24c561",
+  "lastmod": "2026-12-30"
  },
  "/magazine": {
   "hash": "149cc74846463fc0624030e94a84a8ff87bf68da",
   "lastmod": "2026-12-28"
  },
  "/motor-yacht-charter": {
-  "hash": "41fe96d6d7f89c5ccc3f52d2820bb30f7243a019",
-  "lastmod": "2026-12-28"
+  "hash": "bf03a3aaadd382089c4f5fc89c3f8d228e0e0695",
+  "lastmod": "2026-12-30"
  },
  "/motorsailer-charter": {
-  "hash": "269279dfd0c04cbaca1db70737236ab35d45ef18",
+  "hash": "215c416e87c050312cc03ecf54e95539c193f4f1",
   "lastmod": "2026-12-30"
  },
  "/places-to-visit": {
-  "hash": "001221e48a002b43f937eabe6f1f0c7f70509ab3",
-  "lastmod": "2026-12-28"
+  "hash": "0bb5065157a98b69d2d223e02f6d6c54165c6dbf",
+  "lastmod": "2026-12-30"
  },
  "/places-to-visit/croatia": {
   "hash": "cc92450a31906ec0ea85eb55f4b67b5d7c48bb3a",
@@ -1264,28 +1268,28 @@
   "lastmod": "2026-12-30"
  },
  "/places-to-visit/turkey": {
-  "hash": "7d4a5571625060cafee30520c1327ff1b064674f",
-  "lastmod": "2026-12-29"
+  "hash": "74ad6b033f49ff5537aef0e2e9df7181907ed8f6",
+  "lastmod": "2026-12-30"
  },
  "/places-to-visit/turkey/bedri-rahmi-bay": {
   "hash": "eaaefdbc6a7879ec7334bedbb10ac835863aa731",
   "lastmod": "2026-12-28"
  },
  "/places-to-visit/turkey/bodrum": {
-  "hash": "68c413ff483c90e62d41b12aeb477105c0db7cd4",
-  "lastmod": "2026-12-28"
+  "hash": "f3d463f36e2546bd29952531d1185a39039b0345",
+  "lastmod": "2026-12-30"
  },
  "/places-to-visit/turkey/bozburun": {
-  "hash": "475b71662ba5b658a44ff3947f495adefd7f71ec",
-  "lastmod": "2026-12-28"
+  "hash": "4b7bd6812c0c41f3d57c30b18d26c94f07211d42",
+  "lastmod": "2026-12-30"
  },
  "/places-to-visit/turkey/bozukkale": {
   "hash": "7fea2dadb99278da7595e75f6edf2e865d18b49a",
   "lastmod": "2026-12-28"
  },
  "/places-to-visit/turkey/butterfly-valley": {
-  "hash": "d4796c269715a1f1ffb59ac8be2cee739a7e30f6",
-  "lastmod": "2026-12-28"
+  "hash": "082e0a254c69ab70c9f7b6137087cc8059fd6b7d",
+  "lastmod": "2026-12-30"
  },
  "/places-to-visit/turkey/cleopatras-bath": {
   "hash": "2f94871fa24c61999a72cfdf80255a2788519091",
@@ -1304,19 +1308,19 @@
   "lastmod": "2026-12-28"
  },
  "/places-to-visit/turkey/fethiye": {
-  "hash": "f5ea664c2c51b7e58256400a42e1ce3fb54b8362",
-  "lastmod": "2026-12-29"
+  "hash": "555047cf61b46aaf3e9134bc70ffe87a5b4b2873",
+  "lastmod": "2026-12-30"
  },
  "/places-to-visit/turkey/gemiler-island": {
-  "hash": "e1e7d3c21df2c88a9fb755299d4fda15bc75eb7c",
-  "lastmod": "2026-12-28"
+  "hash": "d80e698bfd695c77af26cade52179c526ff06b25",
+  "lastmod": "2026-12-30"
  },
  "/places-to-visit/turkey/gocek": {
-  "hash": "9cfd24048aabec3e7142b5c7e7008cda2e9a4499",
-  "lastmod": "2026-12-28"
+  "hash": "83cb89e519f6f4dfdddfd397fd95f2026d1bec06",
+  "lastmod": "2026-12-30"
  },
  "/places-to-visit/turkey/gokova": {
-  "hash": "6bce1946eea7c55f070bc358cbc62cf833bede55",
+  "hash": "b4e5cbf4cb352a4930cc618751a7d6a36f651fc2",
   "lastmod": "2026-12-30"
  },
  "/places-to-visit/turkey/karaada": {
@@ -1324,24 +1328,24 @@
   "lastmod": "2026-12-28"
  },
  "/places-to-visit/turkey/kas": {
-  "hash": "fd2e69137db382f1d50992c7319ee5091350f5cc",
+  "hash": "0db1a1dbf9f20bacc6b32cc41232642f9a9a8f44",
   "lastmod": "2026-12-30"
  },
  "/places-to-visit/turkey/kekova-sunken-city": {
-  "hash": "4960a15d03700890fe8671c9752eb2a9e9044589",
-  "lastmod": "2026-12-28"
+  "hash": "2734f39f4e3140f68bb0b21ec41576ed44a064ce",
+  "lastmod": "2026-12-30"
  },
  "/places-to-visit/turkey/knidos": {
   "hash": "7b88ad4a485c935142b318fd9b3392cada43cb4a",
   "lastmod": "2026-12-28"
  },
  "/places-to-visit/turkey/marmaris": {
-  "hash": "b9f78d8ca2fc7e1dcff4282031acd3b84bea0122",
-  "lastmod": "2026-12-28"
+  "hash": "57fa1e4603d27638e46b8cf011485020ebdfa788",
+  "lastmod": "2026-12-30"
  },
  "/places-to-visit/turkey/oludeniz": {
-  "hash": "ce804d39d784c84754cfd8ed9ca50d14b8ac674d",
-  "lastmod": "2026-12-28"
+  "hash": "8e7e46571acbce2b08d9a70980bb1d8d91a88487",
+  "lastmod": "2026-12-30"
  },
  "/places-to-visit/turkey/orak-island": {
   "hash": "1153194b9fe102a2a73292bb9dcb831a74f935c8",
@@ -1376,11 +1380,11 @@
   "lastmod": "2026-12-28"
  },
  "/privacy-policy": {
-  "hash": "6f3fe8602f5d72c1ad5fb12909a14bf61c5c1b83",
-  "lastmod": "2026-12-28"
+  "hash": "99f6b6f1cd1f61f5aaa74f2858e03016ca9199b9",
+  "lastmod": "2026-12-30"
  },
  "/sitemap": {
-  "hash": "29c8d3dd3f503168cbce86856bc7d5f231ccefb9",
+  "hash": "80f6b0ad86e9c4348bf3128afea8e5ae5a277064",
   "lastmod": "2026-12-30"
  },
  "/testimonials": {
@@ -1388,19 +1392,19 @@
   "lastmod": "2026-12-28"
  },
  "/trawler-charter": {
-  "hash": "424eb5ee677c0f75210a325588bc23840542008b",
+  "hash": "5813abbbd25162c844b09769599544d1062a06a4",
   "lastmod": "2026-12-30"
  },
  "/what-is-a-blue-cruise": {
-  "hash": "d7c0cbe5360fe789d4f88726bf0a77efc27b9a10",
-  "lastmod": "2026-12-29"
+  "hash": "d0d67482b848d3648a04333a3f8cf525fb229906",
+  "lastmod": "2026-12-30"
  },
  "/what-is-apa": {
-  "hash": "7c3629ba5979c528ece9a7dad1e0dce29c527524",
-  "lastmod": "2026-12-28"
+  "hash": "fbe5f2abe01f8e7fe4a428a564fec76f56add0e9",
+  "lastmod": "2026-12-30"
  },
  "/yacht-charter-turkey": {
-  "hash": "ab19c577c0ea80f8a8be950ede4e4eaa8c556a82",
+  "hash": "9275d9263c1c9f969e7ca384dc822346a5eebdb2",
   "lastmod": "2026-12-30"
  }
 }
