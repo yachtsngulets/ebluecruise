@@ -31,7 +31,7 @@ export const boatCategories: BoatCategory[] = [
     seoDescription:
       "Modern motorsailers with large en-suite cabins, jacuzzis and water toys. Charter a crewed motorsailer for your blue cruise in Turkey, Croatia or Greece.",
     intro:
-      "A motorsailer keeps the spirit of the gulet but adds a modern design: larger cabins, more glass, smart interiors and often a jacuzzi on the flybridge. It is the choice for guests who want the blue cruise feeling with superyacht comfort.",
+      "A motorsailer keeps the spirit of the gulet but adds a modern design: larger cabins, more glass, smart interiors and often a jacuzzi on the flybridge. It is the choice for guests who want the blue cruise feeling with superyacht comfort. In Turkey, a motor sailer charter usually starts from Bodrum or Marmaris.",
     points: ["Modern design and interiors", "Larger en-suite cabins", "Often a flybridge jacuzzi and water toys", "Professional crew and chef"],
   },
   {

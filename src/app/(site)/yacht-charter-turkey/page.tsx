@@ -364,7 +364,9 @@ export default function YachtCharterTurkeyPage() {
           <section className="scroll-mt-32">
             <h2 className="font-display text-3xl font-bold text-sea-900">Can you charter a motor sailer in Turkey?</h2>
             <p className="mt-3 text-slate-700">
-              {msAnswer} Prefer the traditional wooden boats? Compare them on our{" "}
+              {msAnswer.split(`${msCount} larger motorsailers`)[0]}
+              <Link href="/motorsailer-charter">{msCount} larger motorsailers</Link>
+              {msAnswer.split(`${msCount} larger motorsailers`)[1]} Prefer the traditional wooden boats? Compare them on our{" "}
               <Link href="/gulet-charter">classic Turkish gulets</Link> page.
             </p>
           </section>
