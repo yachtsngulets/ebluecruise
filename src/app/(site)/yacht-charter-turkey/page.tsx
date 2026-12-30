@@ -188,8 +188,11 @@ export default function YachtCharterTurkeyPage() {
   /** Questions answered as H2 sections in the body; they join the FAQPage with the accordion questions. */
   const luxAnswer = `In Bodrum first: it is home to most of Turkey's luxury motorsailers, with big crews, jacuzzis and water toys. Marmaris has the next largest choice and Fethiye a few, and many of these yachts can also board in Göcek on request for a week in the 12 Islands. We list ${s.luxuryCount} luxury yachts in Turkey with a top week of €40,000 or more.`;
   const groupAnswer = `Yes. For 10 to 14 guests, the usual choice is a private gulet with six to eight cabins and a full crew of captain, cook and deckhands. We list ${grp.count} of them in Turkey, sleeping ${grp.low} to ${grp.high} guests, mostly in Bodrum, Marmaris and Fethiye.`;
+  const msCount = types.find((t) => t.category === "motorsailer")?.count ?? 0;
+  const msAnswer = `Yes. The classic choice is the gulet, a traditional wooden motor sailer that cruises gently, mostly under engine, from bay to bay. For more space and service, we also list ${msCount} larger motorsailers in Turkey, often 35 to 55 metres, with hotel-style cabins, bigger crews, jacuzzis and water toys, most of them in Bodrum and Marmaris.`;
   const bodyQs = [
     { q: "Where can I charter a luxury yacht in Turkey?", a: luxAnswer },
+    { q: "Can you charter a motor sailer in Turkey?", a: msAnswer },
     { q: "Can you charter a private crewed yacht for 10–14 guests in Turkey?", a: groupAnswer },
   ];
 
@@ -356,6 +359,14 @@ export default function YachtCharterTurkeyPage() {
                 );
               })}
             </div>
+          </section>
+
+          <section className="scroll-mt-32">
+            <h2 className="font-display text-3xl font-bold text-sea-900">Can you charter a motor sailer in Turkey?</h2>
+            <p className="mt-3 text-slate-700">
+              {msAnswer} Prefer the traditional wooden boats? Compare them on our{" "}
+              <Link href="/gulet-charter">classic Turkish gulets</Link> page.
+            </p>
           </section>
 
           {/* Ports */}
