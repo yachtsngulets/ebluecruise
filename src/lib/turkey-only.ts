@@ -3,9 +3,10 @@ import type { AnyLang } from "@/i18n/config";
 /**
  * Boats that stay in Turkish waters for a whole season and do not cross to the Greek islands (slug → season).
  * Prenses Esila: Barış, 2026-12-28. The boat page says so, and she is never shown on or linked to a Greek islands route.
+ * Ruzanna 1: cruises in Turkish waters only (her Mirya page, 2026-12-30).
  * Remove the entry when the boat sails to Greece again.
  */
-const TURKEY_ONLY: Record<string, number> = { "prenses-esila": 2027 };
+const TURKEY_ONLY: Record<string, number> = { "prenses-esila": 2027, "ruzanna-1": 2027 };
 
 export const turkeyOnlySeason = (slug: string): number | undefined => TURKEY_ONLY[slug];
 

@@ -2980,5 +2980,27 @@
     "category": "gulet",
     "seoTitle": "Ametist A Gulet: 9 Cabins for 18 Guests, Bodrum",
     "seoDescription": "Ametist A is a 30 m gulet in Bodrum with 9 en-suite cabins, 2 double and 7 triple, for 18 guests. See photos, weekly prices and what is included."
+  },
+  {
+    "name": "Ruzanna 1",
+    "country": "turkey",
+    "port": "fethiye",
+    "cabins": 3,
+    "cabinsLabel": "3",
+    "lengthM": 20,
+    "guests": 6,
+    "type": "Trawler",
+    "source": null,
+    "slug": "ruzanna-1",
+    "images": [
+      "/yachts/ruzanna-1/ruzanna-1-trawler-fethiye-01.webp",
+      "/yachts/ruzanna-1/ruzanna-1-trawler-fethiye-02.webp",
+      "/yachts/ruzanna-1/ruzanna-1-trawler-fethiye-03.webp",
+      "/yachts/ruzanna-1/ruzanna-1-trawler-fethiye-04.webp",
+      "/yachts/ruzanna-1/ruzanna-1-trawler-fethiye-05.webp"
+    ],
+    "miryaUrl": "https://miryaguletcharter.com/trawler-ruzanna-1/",
+    "summary": "Ruzanna 1 is a 20 m trawler from Fethiye, built in 2017 and refitted in 2023, with 3 en-suite double cabins for 6 guests and a crew of 3.",
+    "category": "trawler"
   }
 ]

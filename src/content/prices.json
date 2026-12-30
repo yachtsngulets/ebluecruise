@@ -3815,5 +3815,41 @@
   ],
   "from": 1750,
   "source": "golden"
+ },
+ "ruzanna-1": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "April",
+    "price": 1250
+   },
+   {
+    "label": "May",
+    "price": 1250
+   },
+   {
+    "label": "June",
+    "price": 1500
+   },
+   {
+    "label": "July",
+    "price": 1750
+   },
+   {
+    "label": "August",
+    "price": 1750
+   },
+   {
+    "label": "September",
+    "price": 1500
+   },
+   {
+    "label": "October",
+    "price": 1250
+   }
+  ],
+  "from": 1250,
+  "source": "mirya",
+  "year": 2027
  }
 }
