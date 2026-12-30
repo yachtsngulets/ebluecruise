@@ -27,7 +27,7 @@ export const boatCategories: BoatCategory[] = [
     path: "/motorsailer-charter",
     label: "Motorsailers",
     h1: "Motorsailer Charter: Modern Comfort with Sails",
-    seoTitle: "Motorsailer Charter in Turkey, Croatia & Greece | Luxury Blue Cruise",
+    seoTitle: "Motorsailer Charter in Turkey, Croatia & Greece",
     seoDescription:
       "Modern motorsailers with large en-suite cabins, jacuzzis and water toys. Charter a crewed motorsailer for your blue cruise in Turkey, Croatia or Greece.",
     intro:
@@ -51,7 +51,7 @@ export const boatCategories: BoatCategory[] = [
     path: "/trawler-charter",
     label: "Trawlers",
     h1: "Trawler Yacht Charter: Cosy, Stable and Easy Going",
-    seoTitle: "Trawler Yacht Charter in Fethiye, Göcek & Bodrum | Blue Cruise",
+    seoTitle: "Trawler Yacht Charter in Fethiye, Göcek & Bodrum",
     seoDescription:
       "Trawler yachts for a calm, comfortable blue cruise. Stable, economical boats with flybridge living areas, ideal for couples and small families in Fethiye, Göcek and Bodrum.",
     intro:
