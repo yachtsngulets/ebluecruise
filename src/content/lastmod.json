@@ -1,7 +1,7 @@
 {
  "/": {
-  "hash": "c98dcc03ddf126839c7c0df05c07906194bfab5d",
-  "lastmod": "2026-12-29"
+  "hash": "7028855dcdacbb0cb92315f556454a57bb50efca",
+  "lastmod": "2026-12-30"
  },
  "/3-nights-charter": {
   "hash": "40cd9ee0e0ef5cc07e9047bd2fa6bdea33eb9b6f",
@@ -576,8 +576,8 @@
   "lastmod": "2026-12-29"
  },
  "/blog": {
-  "hash": "b920f1f2542c2b1d11505f185bad5fa74b075c66",
-  "lastmod": "2026-12-29"
+  "hash": "f0a9d15c04c4e1b59a9bfd498c05ec2b5eb8e5ce",
+  "lastmod": "2026-12-30"
  },
  "/blog/a-day-on-a-gulet-hour-by-hour": {
   "hash": "4b9c6442a4a58e0a8cdf89ff3f0fc39f929b2fc9",
@@ -636,16 +636,20 @@
   "lastmod": "2026-12-29"
  },
  "/blog/split-or-dubrovnik-and-the-islands-in-between": {
-  "hash": "e7905afd11625890225ac3eb408ca3bfaf1fecc2",
-  "lastmod": "2026-12-29"
+  "hash": "3ab4e320051fb1ff262e06c701182f3748d69047",
+  "lastmod": "2026-12-30"
+ },
+ "/blog/the-meltemi-explained-and-what-happens-when-the-weather-turns": {
+  "hash": "af56cabd9547e3635a22bc6d286c05e6ba75dceb",
+  "lastmod": "2026-12-30"
  },
  "/blog/turkey-greece-or-croatia-2027-honest-comparison": {
   "hash": "b3c606b3cbaae6ac3759465a2cc5c93c25131cb8",
   "lastmod": "2026-12-28"
  },
  "/blog/turkish-food-on-board-and-village-tavernas-worth-the-walk": {
-  "hash": "ef9ee9fdfcac581f3460b98332f6d52e515e7ba1",
-  "lastmod": "2026-12-29"
+  "hash": "9872456de09c93187082904f37c6191ccf16ae7f",
+  "lastmod": "2026-12-30"
  },
  "/blog/understanding-yacht-charter-agreements-terms-you-should-know": {
   "hash": "46cf3a67db0af7b264296fd88afc55fc873a4870",
@@ -668,8 +672,8 @@
   "lastmod": "2026-12-28"
  },
  "/blog/will-i-get-seasick-a-practical-guide-for-first-timers": {
-  "hash": "f8f5886693f7e8f1978ee86794f9610adda18dfc",
-  "lastmod": "2026-12-29"
+  "hash": "b89efb81001c16d766f668dc8d6cf32fff8978cc",
+  "lastmod": "2026-12-30"
  },
  "/booking-conditions": {
   "hash": "dc8424814365e0b4d0c10a2c17c42389a55453db",
@@ -1228,36 +1232,36 @@
   "lastmod": "2026-12-28"
  },
  "/places-to-visit/croatia/dubrovnik": {
-  "hash": "1cb71c4900cc607a5241443e461711b868e17d96",
-  "lastmod": "2026-12-29"
+  "hash": "ef06045ead13cdc124c036e31c8bccb03689ba46",
+  "lastmod": "2026-12-30"
  },
  "/places-to-visit/croatia/split": {
-  "hash": "b543328a33f8e367fac2d60c757cbe2b027ab367",
-  "lastmod": "2026-12-29"
+  "hash": "93cb8d4917a12f189b00f5557698cdff20542670",
+  "lastmod": "2026-12-30"
  },
  "/places-to-visit/greece": {
   "hash": "ee6d001de47bd1a9ae960b9f0756b7ea76670711",
   "lastmod": "2026-12-28"
  },
  "/places-to-visit/greece/kos": {
-  "hash": "f620dea9a88fbd52887143385b86d618f7a1f84f",
-  "lastmod": "2026-12-29"
+  "hash": "60a6cb778a58f7e655a43fee5a6d17f65cc9b326",
+  "lastmod": "2026-12-30"
  },
  "/places-to-visit/greece/mykonos": {
-  "hash": "1442cfbd315014213db1c7be8e77ebc92ed4755f",
-  "lastmod": "2026-12-29"
+  "hash": "ffc993f560ff1a7ac06446e847b9ea2452fa1366",
+  "lastmod": "2026-12-30"
  },
  "/places-to-visit/greece/patmos": {
-  "hash": "f61ecd845dc1806bcb41893ae8969666fa9d6fb0",
-  "lastmod": "2026-12-29"
+  "hash": "313f7a8339de0b10ed7cd9bde075c0145c982791",
+  "lastmod": "2026-12-30"
  },
  "/places-to-visit/greece/rhodes": {
-  "hash": "64b0e98518c1c41b89078a5a6034646ea60e318c",
-  "lastmod": "2026-12-29"
+  "hash": "40c130a1fe2f1daceaff3ff56a7afbda1e335d1d",
+  "lastmod": "2026-12-30"
  },
  "/places-to-visit/greece/santorini": {
-  "hash": "2938471074a80fb0e117d7a532ce8afd7a8fe107",
-  "lastmod": "2026-12-29"
+  "hash": "8dcbd7eb3a881736535b32db176b9f7a2adeb682",
+  "lastmod": "2026-12-30"
  },
  "/places-to-visit/turkey": {
   "hash": "7d4a5571625060cafee30520c1327ff1b064674f",
@@ -1312,16 +1316,16 @@
   "lastmod": "2026-12-28"
  },
  "/places-to-visit/turkey/gokova": {
-  "hash": "314acd6258d1f2dd5e215be08a38b2d92da55fc7",
-  "lastmod": "2026-12-29"
+  "hash": "6bce1946eea7c55f070bc358cbc62cf833bede55",
+  "lastmod": "2026-12-30"
  },
  "/places-to-visit/turkey/karaada": {
   "hash": "66a323ec818265c0b4ec96bbf1bdd042e67ba11a",
   "lastmod": "2026-12-28"
  },
  "/places-to-visit/turkey/kas": {
-  "hash": "3423d9bff3164bb2090d5a36ddbc8b6716dd4054",
-  "lastmod": "2026-12-29"
+  "hash": "fd2e69137db382f1d50992c7319ee5091350f5cc",
+  "lastmod": "2026-12-30"
  },
  "/places-to-visit/turkey/kekova-sunken-city": {
   "hash": "4960a15d03700890fe8671c9752eb2a9e9044589",
@@ -1376,8 +1380,8 @@
   "lastmod": "2026-12-28"
  },
  "/sitemap": {
-  "hash": "909af1cda08139ac4f30b7c3f92628b3c7371d6b",
-  "lastmod": "2026-12-29"
+  "hash": "29c8d3dd3f503168cbce86856bc7d5f231ccefb9",
+  "lastmod": "2026-12-30"
  },
  "/testimonials": {
   "hash": "bd8751f1cbf3e1558421440014db53a6338432e2",
