@@ -6,6 +6,7 @@
  * until 31 December 2026 and a higher one for bookings from 1 January 2027. Both are kept here;
  * next.config.ts picks one per build from the date (CABIN_PRICE_LIST), so the pages, the booking form
  * and the enquiry emails always agree. Greek prices are the same in both lists.
+ * The January list applies to every production build since 1 January 2027 (prices checked against the sheet that day).
  * Weeks marked on request are sold out in the operator's availability sheet (checked 28 December 2026).
  *
  * The Marmaris-based routes (Marmaris and Gulf of Fethiye 6 nights, Marmaris to Fethiye and
