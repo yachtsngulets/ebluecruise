@@ -1,7 +1,7 @@
 {
  "/": {
-  "hash": "71dfb4d783b743c840508e36a642dcad73e2dec8",
-  "lastmod": "2026-12-30"
+  "hash": "635a50da4414bd495061e44ea94f16bfca4d6199",
+  "lastmod": "2026-12-31"
  },
  "/3-nights-charter": {
   "hash": "db2d3a65c8a16309432b8ef59b9292a8cfddaae9",
@@ -580,8 +580,8 @@
   "lastmod": "2026-12-30"
  },
  "/blog": {
-  "hash": "f0a9d15c04c4e1b59a9bfd498c05ec2b5eb8e5ce",
-  "lastmod": "2026-12-30"
+  "hash": "6f853264d59599cc356721409a61ec75ee6e24bb",
+  "lastmod": "2026-12-31"
  },
  "/blog/a-day-on-a-gulet-hour-by-hour": {
   "hash": "9d4b5c17646856f32ce720374a75b18a689cd39c",
@@ -627,6 +627,10 @@
   "hash": "31a1f7efcdc958df7f5bc71e351986131a523798",
   "lastmod": "2026-12-30"
  },
+ "/blog/kids-at-sea-practical-tips-for-a-boat-holiday-with-toddlers": {
+  "hash": "46a408ecde4e73c232062af3cc1372b5bacdb96b",
+  "lastmod": "2026-12-31"
+ },
  "/blog/sailing-over-a-sunken-city-kekova": {
   "hash": "a7fcbbee158d2eb36403dfdeba209e13e091d1d4",
   "lastmod": "2026-12-30"
@@ -640,12 +644,12 @@
   "lastmod": "2026-12-30"
  },
  "/blog/split-or-dubrovnik-and-the-islands-in-between": {
-  "hash": "2ace2f1340d245cbdb510282ed31e93b1a34bda0",
-  "lastmod": "2026-12-30"
+  "hash": "18b786368c146ef5b3e9a1ad672ab9423d0179b0",
+  "lastmod": "2026-12-31"
  },
  "/blog/the-meltemi-explained-and-what-happens-when-the-weather-turns": {
-  "hash": "f88d1797dd2e63e47ab8ff11331951748c79ba0a",
-  "lastmod": "2026-12-30"
+  "hash": "6896f50e903a4b606eb60d07cfa803f6b46d2266",
+  "lastmod": "2026-12-31"
  },
  "/blog/turkey-greece-or-croatia-2027-honest-comparison": {
   "hash": "35c0a03443a1c8e520610b68573d38ff6100eebc",
@@ -676,8 +680,8 @@
   "lastmod": "2026-12-30"
  },
  "/blog/will-i-get-seasick-a-practical-guide-for-first-timers": {
-  "hash": "32e05540a25102446c720cf5cf39b73ee2d06e7e",
-  "lastmod": "2026-12-30"
+  "hash": "54b57ee526634ad1bc99e0bb3316bd444dbe527a",
+  "lastmod": "2026-12-31"
  },
  "/booking-conditions": {
   "hash": "f0c8372889d226daecbe20e9b9e64375186047cb",
@@ -1236,36 +1240,36 @@
   "lastmod": "2026-12-28"
  },
  "/places-to-visit/croatia/dubrovnik": {
-  "hash": "ef06045ead13cdc124c036e31c8bccb03689ba46",
-  "lastmod": "2026-12-30"
+  "hash": "8643cd5db35708fe415090517bf94a61d2ca3f75",
+  "lastmod": "2026-12-31"
  },
  "/places-to-visit/croatia/split": {
-  "hash": "93cb8d4917a12f189b00f5557698cdff20542670",
-  "lastmod": "2026-12-30"
+  "hash": "c424573a2ee4e175e198d7386b9ad08630f0aa50",
+  "lastmod": "2026-12-31"
  },
  "/places-to-visit/greece": {
   "hash": "ee6d001de47bd1a9ae960b9f0756b7ea76670711",
   "lastmod": "2026-12-28"
  },
  "/places-to-visit/greece/kos": {
-  "hash": "60a6cb778a58f7e655a43fee5a6d17f65cc9b326",
-  "lastmod": "2026-12-30"
+  "hash": "867232b996d67d1d5ade00a8ce8acb197a7f7128",
+  "lastmod": "2026-12-31"
  },
  "/places-to-visit/greece/mykonos": {
-  "hash": "ffc993f560ff1a7ac06446e847b9ea2452fa1366",
-  "lastmod": "2026-12-30"
+  "hash": "bb2b4789e4e2623fe486763a34155d066b1eef12",
+  "lastmod": "2026-12-31"
  },
  "/places-to-visit/greece/patmos": {
-  "hash": "313f7a8339de0b10ed7cd9bde075c0145c982791",
-  "lastmod": "2026-12-30"
+  "hash": "f61ecd845dc1806bcb41893ae8969666fa9d6fb0",
+  "lastmod": "2026-12-31"
  },
  "/places-to-visit/greece/rhodes": {
-  "hash": "40c130a1fe2f1daceaff3ff56a7afbda1e335d1d",
-  "lastmod": "2026-12-30"
+  "hash": "ff873d6f27ef1fe316e0442eabd2ecc6a0b85eba",
+  "lastmod": "2026-12-31"
  },
  "/places-to-visit/greece/santorini": {
-  "hash": "8dcbd7eb3a881736535b32db176b9f7a2adeb682",
-  "lastmod": "2026-12-30"
+  "hash": "7957739cda5de4efd66864e5dd511cd189798197",
+  "lastmod": "2026-12-31"
  },
  "/places-to-visit/turkey": {
   "hash": "74ad6b033f49ff5537aef0e2e9df7181907ed8f6",
@@ -1328,8 +1332,8 @@
   "lastmod": "2026-12-28"
  },
  "/places-to-visit/turkey/kas": {
-  "hash": "0db1a1dbf9f20bacc6b32cc41232642f9a9a8f44",
-  "lastmod": "2026-12-30"
+  "hash": "7fcf4bedcf5d7b7cd9621f5c339c039871d2227b",
+  "lastmod": "2026-12-31"
  },
  "/places-to-visit/turkey/kekova-sunken-city": {
   "hash": "2734f39f4e3140f68bb0b21ec41576ed44a064ce",
@@ -1384,8 +1388,8 @@
   "lastmod": "2026-12-30"
  },
  "/sitemap": {
-  "hash": "80f6b0ad86e9c4348bf3128afea8e5ae5a277064",
-  "lastmod": "2026-12-30"
+  "hash": "21f81226f249424939d188d87a76fb5bd1601bf3",
+  "lastmod": "2026-12-31"
  },
  "/testimonials": {
   "hash": "bd8751f1cbf3e1558421440014db53a6338432e2",
