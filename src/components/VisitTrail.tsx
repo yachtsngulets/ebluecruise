@@ -2,7 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
-import { countWhatsApp, trailFor, visit } from "@/lib/visit-trail";
+import { countWhatsApp, trackEvent, trailFor, visit } from "@/lib/visit-trail";
 
 /** Remembers the page path in memory and counts taps on wa.me links (enquiry statistics at /ofis/talepler). */
 export function VisitTrail() {
@@ -36,4 +36,11 @@ export function TrailField() {
     return () => form.removeEventListener("submit", fill, true);
   }, []);
   return <input ref={input} type="hidden" name="trail" />;
+}
+
+/** Reports a sent enquiry form to Google Analytics once (key event "generate_lead"). */
+export function useLeadEvent(sent: boolean, form: "quote" | "cabin" | "birthday") {
+  useEffect(() => {
+    if (sent) trackEvent("generate_lead", { form_type: form });
+  }, [sent, form]);
 }

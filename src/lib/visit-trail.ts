@@ -1,3 +1,5 @@
+import { readConsent } from "@/lib/consent";
+
 /**
  * Which pages led to an enquiry. Kept in memory only (no cookie, no localStorage), so it needs no consent
  * and is gone when the tab closes or the page is fully reloaded.
@@ -38,4 +40,10 @@ export function countWhatsApp() {
     const page = window.location.pathname;
     navigator.sendBeacon("/api/wa-click", JSON.stringify({ page, ...trailFor(page) }));
   } catch {}
+  trackEvent("whatsapp_click");
+}
+
+/** Google Analytics event. Sent only when the visitor allowed analytics cookies; never include personal details. */
+export function trackEvent(name: "generate_lead" | "whatsapp_click", params: Record<string, string> = {}) {
+  if (readConsent()?.analytics) window.gtag?.("event", name, params);
 }

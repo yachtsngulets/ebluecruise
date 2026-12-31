@@ -6,7 +6,7 @@ import { requestQuote, type QuoteState } from "@/app/actions/quote";
 import { site } from "@/lib/site";
 import { PhoneField } from "@/components/PhoneField";
 import { ConsentField } from "@/components/ConsentField";
-import { TrailField } from "@/components/VisitTrail";
+import { TrailField, useLeadEvent } from "@/components/VisitTrail";
 import { useLang } from "@/i18n/LangProvider";
 import { BOAT_TYPES as boatTypes, BUDGETS as budgets, DESTINATIONS as destinations, FORMS } from "@/i18n/forms";
 
@@ -15,6 +15,7 @@ const label = "mb-1 block text-sm font-semibold text-sea-900";
 
 export function QuoteForm({ interest = "", sourcePage = "" }: { interest?: string; sourcePage?: string }) {
   const [state, action, pending] = useActionState<QuoteState, FormData>(requestQuote, null);
+  useLeadEvent(state?.status === "sent", "quote");
   const lang = useLang();
   const t = FORMS[lang];
 

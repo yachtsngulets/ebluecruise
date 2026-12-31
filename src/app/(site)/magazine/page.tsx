@@ -29,24 +29,24 @@ const inside = [
     title: "Signature routes on the Turkish coast: Bozburun, Gökova and Lycia",
     text: "The magazine opens with the three loops we suggest most often. From Marmaris, the Bozburun peninsula packs short hops, the Kızkumu sandbar and family-run quayside restaurants in Selimiye and Bozburun into one week. From Bodrum, the Gulf of Gökova is the calm, green original: Orak Island, Sedir Island and the fjord of Longoz, with very little road access. From Fethiye, the Lycian coast offers two moods: the sheltered islands of the Gulf of Göcek for young families, or Butterfly Valley, Kaş and the sunken city of Kekova for history lovers. Each route comes with a map, a day-by-day outline and a captain's tip.",
     links: [
-      { label: "Marmaris round trip", href: "/itineraries/turkey/from-marmaris-to-marmaris" },
-      { label: "Gulf of Gökova from Bodrum", href: "/itineraries/turkey/from-bodrum-to-gokova-and-return-to-bodrum" },
-      { label: "Fethiye, Kaş and Kekova", href: "/itineraries/turkey/from-fethiye-to-kas-kalkan-kekova-and-return-to-fethiye" },
+      { label: "Marmaris round trip", href: "/itineraries/turkey/marmaris/from-marmaris-to-marmaris" },
+      { label: "Gulf of Gökova from Bodrum", href: "/itineraries/turkey/bodrum/from-bodrum-to-gokova-and-return-to-bodrum" },
+      { label: "Fethiye, Kaş and Kekova", href: "/itineraries/turkey/fethiye/from-fethiye-to-kas-kalkan-kekova-and-return-to-fethiye" },
     ],
   },
   {
     title: "Greek island routes from Bodrum and Marmaris",
     text: "Two round trips cross the border for four or five days in Greek waters. From Bodrum, the North Dodecanese loop visits Leros, Patmos and its monastery, Lipsi and the tiny islets of Arki and Marathi, with Kalymnos on the way home. From Marmaris, the South Dodecanese loop takes in the Old Town of Rhodes, the acropolis at Lindos, the painted harbour of Symi and the crater on Nisyros. The section explains passports, customs at Kos or Rhodes and Greek port fees, and why we recommend only survey-checked Turkish-flagged boats, or Greek-flagged yachts from Kos or Rhodes, for these weeks.",
     links: [
-      { label: "Bodrum and the North Dodecanese", href: "/itineraries/turkey/from-bodrum-to-north-dodecanese-and-return-to-bodrum" },
-      { label: "Marmaris and the South Dodecanese", href: "/itineraries/turkey/from-marmaris-to-south-dodecanese-and-return-to-marmaris" },
+      { label: "Bodrum and the North Dodecanese", href: "/itineraries/turkey/bodrum/from-bodrum-to-north-dodecanese-and-return-to-bodrum" },
+      { label: "Marmaris and the South Dodecanese", href: "/itineraries/turkey/marmaris/from-marmaris-to-south-dodecanese-and-return-to-marmaris" },
     ],
   },
   {
     title: "Croatia: Split to Dubrovnik and three Adriatic yachts",
     text: "Croatia feels different from the Turkish coast: Venetian towns, busy café harbours and islands close enough to swim in a cove at lunch and walk a medieval old town the same evening. Our favourite week runs one way from Split through Brač, Hvar and the Pakleni islands, Korčula, the national park on Mljet and the Elafiti islands to the walls of Dubrovnik. The fleet leans towards large motorsailers and modern yachts, so we profile three we know: the sailing yacht Rara Avis, the new 53 m motor yacht Maia and the steel-hulled motorsailer Son de Mar.",
     links: [
-      { label: "Split to Dubrovnik", href: "/itineraries/croatia/from-split-to-dubrovnik" },
+      { label: "Split to Dubrovnik", href: "/itineraries/croatia/split/from-split-to-dubrovnik" },
       { label: "Rara Avis", href: "/all-boats/rara-avis" },
       { label: "Maia", href: "/all-boats/maia" },
       { label: "Son de Mar", href: "/all-boats/son-de-mar" },

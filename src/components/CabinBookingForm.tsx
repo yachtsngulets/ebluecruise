@@ -7,7 +7,7 @@ import { cabinCruises, cabinYear, getCabinCruise, prettyDate } from "@/lib/cabin
 import { site } from "@/lib/site";
 import { PhoneField } from "@/components/PhoneField";
 import { ConsentField } from "@/components/ConsentField";
-import { TrailField } from "@/components/VisitTrail";
+import { TrailField, useLeadEvent } from "@/components/VisitTrail";
 import { FxNote, Money, useMoneyText } from "@/components/Money";
 import type { ReactNode } from "react";
 
@@ -32,6 +32,7 @@ function Stepper({ name, value, onChange, title, note, price }: { name: string; 
 
 export function CabinBookingForm({ cruise: initialCruise = "", date: initialDate = "" }: { cruise?: string; date?: string }) {
   const [state, action, pending] = useActionState<CabinState, FormData>(requestCabin, null);
+  useLeadEvent(state?.status === "sent", "cabin");
   const v = state?.status === "error" ? state.values : {};
   const money = useMoneyText();
   const [slug, setSlug] = useState(v.cruise ?? (getCabinCruise(initialCruise) ? initialCruise : ""));
