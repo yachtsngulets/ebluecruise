@@ -7,7 +7,7 @@ import { requestQuote, type QuoteState } from "@/app/actions/quote";
 import { site } from "@/lib/site";
 import { PhoneField } from "@/components/PhoneField";
 import { ConsentField } from "@/components/ConsentField";
-import { TrailField } from "@/components/VisitTrail";
+import { TrailField, useLeadEvent } from "@/components/VisitTrail";
 // Kept here (not imported from lib/birthday) so the boat data stays out of the browser bundle.
 const BIRTHDAY_HREF = "/birthday-boat-trips";
 const birthdayYear = 2027;
@@ -24,6 +24,7 @@ const EXTRAS = ["Birthday cake", "Decorations", "DJ party", "Live music"];
  */
 export function BirthdayQuoteForm({ layout = "card", idPrefix = "b" }: { layout?: "card" | "band"; idPrefix?: string }) {
   const [state, action, pending] = useActionState<QuoteState, FormData>(requestQuote, null);
+  useLeadEvent(state?.status === "sent", "birthday");
   const boat = (useSearchParams().get("boat") ?? "").slice(0, 80);
 
   if (state?.status === "sent") {
