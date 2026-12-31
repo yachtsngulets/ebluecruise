@@ -91,9 +91,7 @@ export const portHubs: PortHub[] = [
       "Fethiye is a lively harbour town on the Lycian coast, set in a wide bay full of islands, with ancient rock tombs above the town and the Blue Lagoon of Ölüdeniz a short drive away. A blue cruise from Fethiye can sail west through the Göcek islands, east to Kalkan, Kaş and the Sunken City of Kekova, or one way along the coast to Marmaris, Bozburun or Bodrum. A Fethiye gulet charter gives your group the whole boat with its captain and crew, and it is close to Dalaman airport.",
     coast:
       "West of Fethiye are the Yassıca islands, Tersane Island and Cleopatra's Bath in the Gulf of Göcek. To the east are Gemiler (St. Nicholas) Island, Butterfly Valley, Kalkan and Kaş, then the Kekova region with Simena castle and the ruins under the sea. The town's fish market and Tuesday market are close to the harbour.",
-    cabins: [],
-    cabinsNear: "Bodrum",
-    nearCabins: ["bodrum-fethiye-premium-6-nights", "bodrum-gokova-6-nights"],
+    cabins: ["fethiye-bodrum-premium-6-nights"],
     threeNights: true,
     questions: [
       {

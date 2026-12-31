@@ -80,7 +80,7 @@ export default function CabinCharterPage() {
 
           <section id="routes" className="scroll-mt-28">
             <h2 className="font-display text-3xl font-bold text-sea-900">Blue cruise in Turkey by cabin</h2>
-            <p className="mt-2 text-slate-600">Full board on traditional wooden gulets from Bodrum into the Gulf of Gökova, plus one premium sailing along the coast to Fethiye on 22 May.</p>
+            <p className="mt-2 text-slate-600">Full board on traditional wooden gulets from Bodrum into the Gulf of Gökova, plus three premium one-way sailings between Bodrum and Fethiye in May, June and July.</p>
             <div className="mt-6 grid gap-5 sm:grid-cols-2">{turkey.map((c) => <CabinCruiseCard key={c.slug} cruise={c} />)}</div>
           </section>
 

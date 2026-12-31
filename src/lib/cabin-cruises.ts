@@ -7,6 +7,8 @@
  * next.config.ts picks one per build from the date (CABIN_PRICE_LIST), so the pages, the booking form
  * and the enquiry emails always agree. Greek prices are the same in both lists.
  * The January list applies to every production build since 1 January 2027 (prices checked against the sheet that day).
+ * The premium gulet sails Bodrum to Fethiye on 22 May and 5 June, and Fethiye to Bodrum on 10 July, so those
+ * weeks are not in the Gökova programme (operator sheet, 31 December 2026).
  * Weeks marked on request are sold out in the operator's availability sheet (checked 28 December 2026).
  *
  * The Marmaris-based routes (Marmaris and Gulf of Fethiye 6 nights, Marmaris to Fethiye and
@@ -48,7 +50,7 @@ export type CabinCruise = {
   menus?: string;
   rules: string[];
   departures: Departure[];
-  /** Set when the cruise does not sail every week of its season. */
+  /** Set when the cruise does not sail every week of its season. "On request" weeks stay in the list. */
   schedule?: string;
 };
 
@@ -234,9 +236,9 @@ export const cabinCruises: CabinCruise[] = [
           { until: "24.07", dbl: 1530, trp: 1270, sng: 1990 },
           { until: "21.08", dbl: 1560, trp: 1300, sng: 2020 },
         ],
-      ), 1),
+      ), 1, ["24.07"]).filter((d) => d.from !== "10.07"),
     ],
-    schedule: "Saturdays: 15 May, then 19 Jun to 21 Aug",
+    schedule: "Saturdays: 15 May, 19 Jun to 3 Jul, 17 Jul to 21 Aug",
   },
   {
     ...trBase,
@@ -412,7 +414,7 @@ export const cabinCruises: CabinCruise[] = [
     portChargeWhen: "paid when you book",
     photos: startWith(premiumPhotos, 1),
     intro:
-      "One coast, end to end. This one-way week leaves Bodrum on 22 May 2027 and finishes in Fethiye, so you never see the same bay twice: ancient Knidos, the old streets of Datça, the quiet inlets of the Bozburun peninsula, the river mouth at Ekincik and the islands of Göcek.",
+      "One coast, end to end. This one-way week leaves Bodrum on 22 May or 5 June 2027 and finishes in Fethiye, so you never see the same bay twice: ancient Knidos, the old streets of Datça, the quiet inlets of the Bozburun peninsula, the river mouth at Ekincik and the islands of Göcek.",
     highlights: ["One way, with a new stretch of coast every day", "Ancient Knidos and Loryma from the water", "Göcek's islands and Cleopatra's Bath", "Master, double, twin and triple cabins"],
     days: [
       { title: "Bodrum to Haremtan or Aquarium Bay", text: "Boarding from 15:00 in Bodrum harbour. The gulet leaves at 18:00 for a first evening at anchor in Haremtan or Aquarium Bay, just outside town." },
@@ -446,8 +448,67 @@ export const cabinCruises: CabinCruise[] = [
       { name: "Dalyan and Kaunos by river boat (day 4)", price: "€40 per person", note: "Half day from Ekincik without a guide, minimum 8 guests" },
       { name: "Massage on board", price: "€75 per half hour, €120 per hour", note: "Minimum 2 guests" },
     ],
-    departures: weekly("22.05", "22.05", 6, [premiumMay], 1),
-    schedule: "One sailing: 22 to 28 May",
+    departures: [
+      ...weekly("22.05", "22.05", 6, [premiumMay], 1),
+      ...weekly("05.06", "05.06", 6, [{ until: "05.06", mst: 1400, dbl: 1280, trp: 1070, sng: 1660 }], 1),
+    ],
+    schedule: "Two sailings: 22 May and 5 Jun",
+  },
+  {
+    ...trBase,
+    slug: "fethiye-bodrum-premium-6-nights",
+    title: "Premium Fethiye to Bodrum Cabin Cruise",
+    short: "One way back to Bodrum on a 40 m+ premium gulet",
+    area: "Fethiye, Göcek, Datça and Bodrum",
+    nights: 6,
+    tier: "Premium",
+    startPort: "Fethiye",
+    endPort: "Bodrum",
+    startDay: "Saturday",
+    endDay: "Friday",
+    boarding: "Saturday, Fethiye harbour (time confirmed with your booking)",
+    disembark: "Friday, Bodrum harbour (time confirmed with your booking)",
+    board: "Full board",
+    boat: "Premium gulet, 40 m+, 16 cabins, up to 36 guests",
+    aircon: "Up to 12 hours a day",
+    portCharge: 50,
+    portChargeWhen: "paid when you book",
+    photos: startWith(premiumPhotos, 2),
+    intro:
+      "The same coast, sailed the other way. On 10 July 2027 the premium gulet leaves Fethiye for Bodrum, starting among the islands of Göcek and finishing with Datça and ancient Knidos before Bodrum comes into view.",
+    highlights: ["The only cabin cruise that starts in Fethiye", "Göcek's islands on your first full day", "Datça and ancient Knidos", "Master, double, twin and triple cabins"],
+    days: [
+      { title: "Fethiye", text: "Board in Fethiye harbour, meet the crew and settle into your cabin. The first swim is off Kızılada, the red island at the mouth of the bay." },
+      { title: "The bays of Göcek", text: "A slow start between pine-covered islands, with short hops and long swims in calm, sheltered water." },
+      { title: "The Sunken Baths and Ekincik", text: "Swim over the ruins in the bay of the Sunken Baths, also called Cleopatra's Bath, then head west to Ekincik, where river boats leave for Dalyan and the rock tombs of Kaunos." },
+      { title: "Bozukkale and Bozburun", text: "Around to the Bozburun peninsula. Bozukkale lies below the long walls of ancient Loryma, with the villages of Bozburun and Selimiye further in." },
+      { title: "Datça and Palamutbükü", text: "Time for a walk through Datça, then a swim at Palamutbükü, a long pebble beach near the tip of the peninsula." },
+      { title: "Knidos to Bodrum", text: "See the ruins of Knidos above its two harbours, then cross to the bays outside Bodrum for the last night on board." },
+      { title: "Bodrum", text: "Breakfast on board and disembarkation in Bodrum harbour." },
+    ],
+    included: [
+      "Full board: 6 breakfasts, 5 lunches, 6 afternoon snacks and 6 dinners",
+      "Unlimited drinking water, tea and coffee at breakfast and snack time, free tea all day",
+      "Captain and crew service",
+      "Fuel, mooring fees and yacht insurance",
+      "Bed linen, bath and beach towels, changed mid-week",
+      "Snorkel gear, fishing tackle and water toys on board",
+      "Wi-Fi on board",
+      "VAT",
+    ],
+    excluded: [
+      "Soft drinks and alcohol (sold at the bar on board)",
+      "Optional excursions and entrance fees",
+      "Port charges of €50 per person, paid when you book",
+      "Flights, airport transfers and travel insurance",
+      "Crew tip (customary 10%, at your discretion)",
+    ],
+    extras: [
+      { name: "Dalyan and Kaunos by river boat (day 3)", price: "€40 per person", note: "Half day from Ekincik without a guide, minimum 8 guests" },
+      { name: "Massage on board", price: "€75 per half hour, €120 per hour", note: "Minimum 2 guests" },
+    ],
+    departures: weekly("10.07", "10.07", 6, [{ until: "10.07", mst: 1680, dbl: 1530, trp: 1270, sng: 1990 }], 1),
+    schedule: "One sailing: 10 to 16 July",
   },
   {
     slug: "kos-dodecanese-7-nights",
