@@ -76,6 +76,13 @@ export default function CabinCharterPage() {
                 </div>
               ))}
             </div>
+            <p className="mt-5 text-slate-600">
+              Not sure whether to share a boat or book the whole gulet? Our guide{" "}
+              <Link href="/blog/shared-cabin-or-the-whole-boat-choosing-your-week-at-sea" className="font-semibold text-sea-700 underline hover:text-sea-900">
+                Shared cabin or the whole boat
+              </Link>{" "}
+              compares cost, privacy, routes and who each one suits.
+            </p>
           </section>
 
           <section id="routes" className="scroll-mt-28">
