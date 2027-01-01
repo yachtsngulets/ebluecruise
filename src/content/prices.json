@@ -3851,5 +3851,36 @@
   "from": 1250,
   "source": "mirya",
   "year": 2027
+ },
+ "la-liberta": {
+  "unit": "day",
+  "rows": [
+   {
+    "label": "May",
+    "price": 2000
+   },
+   {
+    "label": "June",
+    "price": 3000
+   },
+   {
+    "label": "July",
+    "price": 3000
+   },
+   {
+    "label": "August",
+    "price": 3000
+   },
+   {
+    "label": "September",
+    "price": 3000
+   },
+   {
+    "label": "October",
+    "price": 2000
+   }
+  ],
+  "from": 2000,
+  "source": "golden"
  }
 }
