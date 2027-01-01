@@ -3853,34 +3853,34 @@
   "year": 2027
  },
  "la-liberta": {
-  "unit": "week",
+  "unit": "day",
   "rows": [
    {
     "label": "May",
-    "price": 13350
+    "price": 2000
    },
    {
     "label": "June",
-    "price": 16000
+    "price": 3000
    },
    {
     "label": "July",
-    "price": 18500
+    "price": 3000
    },
    {
     "label": "August",
-    "price": 18500
+    "price": 3000
    },
    {
     "label": "September",
-    "price": 16000
+    "price": 3000
    },
    {
     "label": "October",
-    "price": 13350
+    "price": 2000
    }
   ],
-  "from": 13350,
-  "source": "akasia"
+  "from": 2000,
+  "source": "golden"
  }
 }
