@@ -269,7 +269,7 @@ export function PortHubPage({ hub, country }: { hub: PortHub; country: string })
             {cabins.length > 0 ? (
               <p>
                 Not travelling as a group? On a <Link href="/cabin-charter">cabin charter</Link> you book a single cabin on a shared gulet, on a
-                fixed route with set weekly dates. These cabin cruises board in {n}:
+                fixed route with set dates. {cabins.length === 1 ? "This cabin cruise boards" : "These cabin cruises board"} in {n}:
               </p>
             ) : (
               <p>

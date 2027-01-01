@@ -148,7 +148,7 @@ export function placeLinks(p: Place): ExploreLink[] {
     { pre: "Compare boats for a ", text: `${p.name} gulet charter`, post: ".", href: "/gulet-charter" },
     { pre: "Most guests explore ", text: `${p.name} by gulet`, post: ", a classic wooden boat with crew.", href: "/gulet-charter" },
   ]));
-  // No cabin cruise from this port (e.g. Marmaris and Fethiye in 2027): point Turkish places to the Bodrum one.
+  // No cabin cruise from this port (e.g. Marmaris in 2027): point Turkish places to the Bodrum one.
   const cabin =
     cabinCruises.find((c) => ascii(c.startPort) === port || ascii(c.startPort) === p.slug) ??
     (p.country === "turkey" ? cabinCruises.find((c) => c.slug === "bodrum-gokova-6-nights") : undefined);
