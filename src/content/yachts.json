@@ -3002,5 +3002,28 @@
     "miryaUrl": "https://miryaguletcharter.com/trawler-ruzanna-1/",
     "summary": "Ruzanna 1 is a 20 m trawler from Fethiye, built in 2017 and refitted in 2023, with 3 en-suite double cabins for 6 guests and a crew of 3.",
     "category": "trawler"
+  },
+  {
+    "name": "La Liberta",
+    "country": "turkey",
+    "port": "marmaris",
+    "cabins": 6,
+    "cabinsLabel": "6",
+    "lengthM": 24,
+    "guests": 12,
+    "type": "Gulet",
+    "source": "https://lalibertayachting.com/la-liberta/",
+    "slug": "la-liberta",
+    "images": [
+      "/yachts/la-liberta/la-liberta-gulet-marmaris-01.webp",
+      "/yachts/la-liberta/la-liberta-gulet-marmaris-02.webp",
+      "/yachts/la-liberta/la-liberta-gulet-marmaris-03.webp",
+      "/yachts/la-liberta/la-liberta-gulet-marmaris-04.webp",
+      "/yachts/la-liberta/la-liberta-gulet-marmaris-05.webp"
+    ],
+    "summary": "La Liberta is a 24 m gulet from Marmaris, built in 2023, with 6 en-suite cabins (2 master, 3 double, 1 triple) for up to 12 guests and a crew of 5.",
+    "category": "gulet",
+    "seoTitle": "La Liberta Gulet: 6 Cabins for 12 Guests, Marmaris",
+    "seoDescription": "La Liberta is a 24 m gulet in Marmaris, built in 2023, with 6 en-suite cabins for 12 guests, an upper sun deck and a seabob. See photos and weekly prices."
   }
 ]

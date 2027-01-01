@@ -3851,5 +3851,36 @@
   "from": 1250,
   "source": "mirya",
   "year": 2027
+ },
+ "la-liberta": {
+  "unit": "week",
+  "rows": [
+   {
+    "label": "May",
+    "price": 13350
+   },
+   {
+    "label": "June",
+    "price": 16000
+   },
+   {
+    "label": "July",
+    "price": 18500
+   },
+   {
+    "label": "August",
+    "price": 18500
+   },
+   {
+    "label": "September",
+    "price": 16000
+   },
+   {
+    "label": "October",
+    "price": 13350
+   }
+  ],
+  "from": 13350,
+  "source": "akasia"
  }
 }
