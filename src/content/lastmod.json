@@ -1,7 +1,7 @@
 {
  "/": {
-  "hash": "9a5d5ecac5b9967967943d2f120f0abc4ec00704",
-  "lastmod": "2027-01-01"
+  "hash": "5c64930214ddce459d7e54cdf08b7ce74f559d9d",
+  "lastmod": "2027-01-02"
  },
  "/3-nights-charter": {
   "hash": "3fa2d5d37374050986d2cc7d49f8b673e61ed4b9",
@@ -584,16 +584,16 @@
   "lastmod": "2027-01-01"
  },
  "/blog": {
-  "hash": "25144335db682654366b81e70066d044149b1064",
-  "lastmod": "2027-01-01"
+  "hash": "eef7e11c5bd7dda90db5ee960401df842da45679",
+  "lastmod": "2027-01-02"
  },
  "/blog/a-day-on-a-gulet-hour-by-hour": {
   "hash": "94a5c9aa7dff7929ac625a784da479ce4aa9f2fa",
   "lastmod": "2027-01-01"
  },
  "/blog/ancient-ruins-you-can-sail-to-knidos-kekova-loryma-kaunos": {
-  "hash": "9cd76a51bea5b50fc59723633ec4e289bd4b303b",
-  "lastmod": "2027-01-01"
+  "hash": "31f357717e31e2b7c442731891d0a577fe860878",
+  "lastmod": "2027-01-02"
  },
  "/blog/best-time-for-a-blue-cruise-month-by-month": {
   "hash": "bc27cbca7d6f7f81085913e3bab316ca12b15be1",
@@ -636,8 +636,8 @@
   "lastmod": "2027-01-01"
  },
  "/blog/kids-at-sea-practical-tips-for-a-boat-holiday-with-toddlers": {
-  "hash": "781180a9cf71d4596f0ea8c22ffa3daff22d2675",
-  "lastmod": "2027-01-01"
+  "hash": "8f6fc266cc590a3d80ce2bfc4b471ef235c1863b",
+  "lastmod": "2027-01-02"
  },
  "/blog/sailing-over-a-sunken-city-kekova": {
   "hash": "1834b69c64ab8196337d396e2aa3659221a6395d",
@@ -656,8 +656,8 @@
   "lastmod": "2027-01-01"
  },
  "/blog/the-meltemi-explained-and-what-happens-when-the-weather-turns": {
-  "hash": "485ed87893025064bc62e3d3909c1760e5f716d9",
-  "lastmod": "2027-01-01"
+  "hash": "556abaca44995cfae6c7ec4b0785a4712d4809df",
+  "lastmod": "2027-01-02"
  },
  "/blog/turkey-greece-or-croatia-2027-honest-comparison": {
   "hash": "071f252226d04536f09244ca11ae4400f62ef2d5",
@@ -678,6 +678,10 @@
  "/blog/what-to-pack-for-a-private-yacht-charter": {
   "hash": "0912b394c765b5c96c5745988eeca241bc6ae249",
   "lastmod": "2027-01-01"
+ },
+ "/blog/where-the-water-is-clearest-for-snorkelling-on-the-turkish-coast": {
+  "hash": "f278f5d7a3395d27d2f35b406f27d5db4be7ac0e",
+  "lastmod": "2027-01-02"
  },
  "/blog/which-region-suits-your-sailing-style": {
   "hash": "922ef1be4db92e3a42a4134682dbf575bd412baf",
@@ -1252,36 +1256,36 @@
   "lastmod": "2026-12-28"
  },
  "/places-to-visit/croatia/dubrovnik": {
-  "hash": "9a9312bf267b6d1fc1042177933cbead0755a2dd",
-  "lastmod": "2027-01-01"
+  "hash": "00f77b9ac143908a61117463d62b4c550de9b9ad",
+  "lastmod": "2027-01-02"
  },
  "/places-to-visit/croatia/split": {
-  "hash": "6c7d90f2421f36bdc1c8b8b3d30493550fdd3018",
-  "lastmod": "2027-01-01"
+  "hash": "e8bc6ecd07e0960a6b0ec9cfc1d7a71ade403c57",
+  "lastmod": "2027-01-02"
  },
  "/places-to-visit/greece": {
   "hash": "ee6d001de47bd1a9ae960b9f0756b7ea76670711",
   "lastmod": "2026-12-28"
  },
  "/places-to-visit/greece/kos": {
-  "hash": "96715014d40f87939b714bc4920e67eb5ccffee5",
-  "lastmod": "2027-01-01"
+  "hash": "8ffa32880f8a419c8ebe0274ec0afe1d6f6336fc",
+  "lastmod": "2027-01-02"
  },
  "/places-to-visit/greece/mykonos": {
-  "hash": "bb2b4789e4e2623fe486763a34155d066b1eef12",
-  "lastmod": "2026-12-31"
+  "hash": "70a1231219c5e7c70f07cae16eec35815ff00cff",
+  "lastmod": "2027-01-02"
  },
  "/places-to-visit/greece/patmos": {
-  "hash": "54778f5dc174533587cf3669658a695380f7f8e9",
-  "lastmod": "2027-01-01"
+  "hash": "cf2da89403308bba44d02227943322a0b7f937d3",
+  "lastmod": "2027-01-02"
  },
  "/places-to-visit/greece/rhodes": {
-  "hash": "ee0e77ab14246f7bae426e9ab478c324a97fc5aa",
-  "lastmod": "2027-01-01"
+  "hash": "64b0e98518c1c41b89078a5a6034646ea60e318c",
+  "lastmod": "2027-01-02"
  },
  "/places-to-visit/greece/santorini": {
-  "hash": "4c78f5805069f7d521fb06ed720220fdf1322ab9",
-  "lastmod": "2027-01-01"
+  "hash": "2c6252d4314758a57f940c471a1c9d250cdf4b49",
+  "lastmod": "2027-01-02"
  },
  "/places-to-visit/turkey": {
   "hash": "9ea41e46dd3af84115e982719dc38fcaaabc14e2",
@@ -1336,16 +1340,16 @@
   "lastmod": "2027-01-01"
  },
  "/places-to-visit/turkey/gokova": {
-  "hash": "ee11aafc6e385caed8236afa02af9254f46a6828",
-  "lastmod": "2027-01-01"
+  "hash": "a64daf57541f7913a7f6ef468324507910c7ae95",
+  "lastmod": "2027-01-02"
  },
  "/places-to-visit/turkey/karaada": {
   "hash": "66a323ec818265c0b4ec96bbf1bdd042e67ba11a",
   "lastmod": "2026-12-28"
  },
  "/places-to-visit/turkey/kas": {
-  "hash": "142d7e5c114c0477dcf8fb05d2a1e4d74c28ee8d",
-  "lastmod": "2027-01-01"
+  "hash": "680398753ed3d3e3d9a2bad8fcf4476398332e1b",
+  "lastmod": "2027-01-02"
  },
  "/places-to-visit/turkey/kekova-sunken-city": {
   "hash": "2734f39f4e3140f68bb0b21ec41576ed44a064ce",
@@ -1392,16 +1396,16 @@
   "lastmod": "2026-12-28"
  },
  "/places-to-visit/turkey/yassica-islands": {
-  "hash": "5d6cbd9a51b3f3a0715af20476d465ae7e0437fb",
-  "lastmod": "2026-12-28"
+  "hash": "5c5508051c069201b8b887801dbb681ab5bb9ca9",
+  "lastmod": "2027-01-02"
  },
  "/privacy-policy": {
   "hash": "7225228d20e485a192918c5e2e8d389e07863f38",
   "lastmod": "2027-01-01"
  },
  "/sitemap": {
-  "hash": "f6932d2d800a2639b4db8b00740b101d9bd5e928",
-  "lastmod": "2027-01-01"
+  "hash": "8b694fcecb92804a007035dc8d2e14f51cd34191",
+  "lastmod": "2027-01-02"
  },
  "/testimonials": {
   "hash": "bd8751f1cbf3e1558421440014db53a6338432e2",
